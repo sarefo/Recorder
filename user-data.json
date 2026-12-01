@@ -2284,8 +2284,8 @@
       "status": "practicing",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-11-23T05:42:57.832Z",
-      "playCount": 5,
+      "lastPlayed": "2026-12-01T11:09:24.103Z",
+      "playCount": 6,
       "createdAt": "2026-10-24T11:46:54.432Z",
       "updatedAt": "2026-10-25T05:25:54.091Z"
     },
@@ -5293,8 +5293,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-11-23T05:42:54.686Z",
-      "playCount": 4,
+      "lastPlayed": "2026-12-01T11:09:21.108Z",
+      "playCount": 5,
       "createdAt": "2026-11-07T03:10:49.713Z",
       "updatedAt": "2026-11-15T04:46:13.471Z"
     },
@@ -5690,6 +5690,14 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "japanese/oborozukiyo.abc",
+      "timestamp": "2026-12-01T11:09:24.103Z"
+    },
+    {
+      "filePath": "tv/pippi longstocking.abc",
+      "timestamp": "2026-12-01T11:09:21.108Z"
+    },
+    {
       "filePath": "scottish/sweet_molly.abc",
       "timestamp": "2026-12-01T11:04:20.520Z"
     },
@@ -5760,14 +5768,6 @@
     {
       "filePath": "japanese/kojo no tsuki.abc",
       "timestamp": "2026-11-25T05:34:22.520Z"
-    },
-    {
-      "filePath": "jazz/tea for two.abc",
-      "timestamp": "2026-11-25T05:34:21.003Z"
-    },
-    {
-      "filePath": "pop/no doubt/don't speak.abc",
-      "timestamp": "2026-11-25T05:33:51.040Z"
     }
   ],
   "activity": {
@@ -6364,6 +6364,7 @@
     },
     "2026-12-01": {
       "italian/bella ciao.abc": 1,
+      "japanese/oborozukiyo.abc": 1,
       "scottish/sweet_molly.abc": 1,
       "tv/a-team.abc": 1,
       "yiddish/dos kelbl.abc": 1
