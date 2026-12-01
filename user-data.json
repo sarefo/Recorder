@@ -4377,8 +4377,8 @@
       "status": "needs-practice",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-11-23T05:25:35.527Z",
-      "playCount": 3,
+      "lastPlayed": "2026-12-01T11:33:47.459Z",
+      "playCount": 4,
       "createdAt": "2026-11-02T12:53:18.132Z",
       "updatedAt": "2026-11-02T13:06:05.893Z"
     },
@@ -5690,6 +5690,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "pop/jamiroquai/canned heat.abc",
+      "timestamp": "2026-12-01T11:33:47.459Z"
+    },
+    {
       "filePath": "pop/final_countdown.abc",
       "timestamp": "2026-12-01T11:30:12.928Z"
     },
@@ -5764,10 +5768,6 @@
     {
       "filePath": "norwegian/bortkomne.abc",
       "timestamp": "2026-11-26T10:56:59.569Z"
-    },
-    {
-      "filePath": "tv/rawhide.abc",
-      "timestamp": "2026-11-26T10:53:58.013Z"
     }
   ],
   "activity": {
