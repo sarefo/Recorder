@@ -4957,8 +4957,8 @@
       "status": "practicing",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-11-17T07:22:38.230Z",
-      "playCount": 7,
+      "lastPlayed": "2026-12-01T10:58:09.450Z",
+      "playCount": 8,
       "createdAt": "2026-01-18T20:46:38.367Z",
       "updatedAt": "2026-11-06T13:07:34.755Z"
     },
@@ -5690,6 +5690,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "tv/a-team.abc",
+      "timestamp": "2026-12-01T10:58:09.450Z"
+    },
+    {
       "filePath": "peruvian/el condor pasa.abc",
       "timestamp": "2026-12-01T10:54:10.920Z"
     },
@@ -5764,10 +5768,6 @@
     {
       "filePath": "pop/mad world.abc",
       "timestamp": "2026-11-25T05:27:45.284Z"
-    },
-    {
-      "filePath": "pop/final_countdown.abc",
-      "timestamp": "2026-11-25T05:24:03.064Z"
     }
   ],
   "activity": {
