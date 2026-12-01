@@ -1721,8 +1721,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-11-25T04:54:22.569Z",
-      "playCount": 9,
+      "lastPlayed": "2026-12-01T11:28:43.768Z",
+      "playCount": 10,
       "createdAt": "2026-10-24T11:46:54.430Z",
       "updatedAt": "2026-10-26T03:48:01.463Z"
     },
@@ -5690,6 +5690,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "german/maria durch ein dornwald ging.abc",
+      "timestamp": "2026-12-01T11:28:43.768Z"
+    },
+    {
       "filePath": "japanese/sakura.abc",
       "timestamp": "2026-12-01T11:26:57.042Z"
     },
@@ -5764,10 +5768,6 @@
     {
       "filePath": "philippine/bahay kubo.abc",
       "timestamp": "2026-11-26T10:53:53.859Z"
-    },
-    {
-      "filePath": "jamaican/banana boat song.abc",
-      "timestamp": "2026-11-26T10:53:52.556Z"
     }
   ],
   "activity": {
@@ -6364,6 +6364,7 @@
     },
     "2026-12-01": {
       "albanian/jarnana.abc": 1,
+      "german/maria durch ein dornwald ging.abc": 1,
       "italian/bella ciao.abc": 1,
       "japanese/oborozukiyo.abc": 1,
       "japanese/sakura.abc": 2,
