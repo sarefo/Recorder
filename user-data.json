@@ -4351,8 +4351,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-11-25T05:24:03.064Z",
-      "playCount": 13,
+      "lastPlayed": "2026-12-01T11:30:12.928Z",
+      "playCount": 14,
       "createdAt": "2026-01-18T20:46:38.367Z",
       "updatedAt": "2026-10-29T07:31:46.377Z"
     },
@@ -4702,8 +4702,8 @@
       "status": "practicing",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-11-06T07:24:19.835Z",
-      "playCount": 10,
+      "lastPlayed": "2026-12-01T11:30:11.165Z",
+      "playCount": 11,
       "createdAt": "2026-01-18T20:46:38.367Z",
       "updatedAt": "2026-10-25T10:16:26.989Z"
     },
@@ -5690,6 +5690,14 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "pop/final_countdown.abc",
+      "timestamp": "2026-12-01T11:30:12.928Z"
+    },
+    {
+      "filePath": "scottish/clanranald.abc",
+      "timestamp": "2026-12-01T11:30:11.165Z"
+    },
+    {
       "filePath": "german/maria durch ein dornwald ging.abc",
       "timestamp": "2026-12-01T11:28:43.768Z"
     },
@@ -5760,14 +5768,6 @@
     {
       "filePath": "tv/rawhide.abc",
       "timestamp": "2026-11-26T10:53:58.013Z"
-    },
-    {
-      "filePath": "trinidadian/matilda.abc",
-      "timestamp": "2026-11-26T10:53:56.563Z"
-    },
-    {
-      "filePath": "philippine/bahay kubo.abc",
-      "timestamp": "2026-11-26T10:53:53.859Z"
     }
   ],
   "activity": {
@@ -6370,6 +6370,7 @@
       "japanese/sakura.abc": 2,
       "japanese/tinsagu nu hana.abc": 1,
       "jazz/girl from ipanema.abc": 1,
+      "pop/final_countdown.abc": 1,
       "pop/mad world.abc": 1,
       "scottish/sweet_molly.abc": 1,
       "tv/a-team.abc": 1,
