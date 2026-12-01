@@ -4421,8 +4421,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-11-25T05:27:45.284Z",
-      "playCount": 9,
+      "lastPlayed": "2026-12-01T11:23:09.917Z",
+      "playCount": 10,
       "createdAt": "2026-10-27T14:01:49.066Z",
       "updatedAt": "2026-10-28T02:44:12.110Z"
     },
@@ -5690,6 +5690,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "pop/mad world.abc",
+      "timestamp": "2026-12-01T11:23:09.917Z"
+    },
+    {
       "filePath": "pop/no doubt/don't speak.abc",
       "timestamp": "2026-12-01T11:21:57.943Z"
     },
@@ -5764,10 +5768,6 @@
     {
       "filePath": "austrian/lieber augustin.abc",
       "timestamp": "2026-11-26T10:53:51.316Z"
-    },
-    {
-      "filePath": "classical/bach/adams_fall.abc",
-      "timestamp": "2026-11-26T10:51:40.837Z"
     }
   ],
   "activity": {
@@ -6368,6 +6368,7 @@
       "japanese/oborozukiyo.abc": 1,
       "japanese/tinsagu nu hana.abc": 1,
       "jazz/girl from ipanema.abc": 1,
+      "pop/mad world.abc": 1,
       "scottish/sweet_molly.abc": 1,
       "tv/a-team.abc": 1,
       "yiddish/dos kelbl.abc": 1
