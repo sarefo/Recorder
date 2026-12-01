@@ -4439,8 +4439,8 @@
       "status": "needs-practice",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-11-25T05:33:51.040Z",
-      "playCount": 3,
+      "lastPlayed": "2026-12-01T11:21:57.943Z",
+      "playCount": 4,
       "createdAt": "2026-11-02T13:15:10.953Z",
       "updatedAt": "2026-11-02T13:18:49.234Z"
     },
@@ -5690,6 +5690,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "pop/no doubt/don't speak.abc",
+      "timestamp": "2026-12-01T11:21:57.943Z"
+    },
+    {
       "filePath": "jazz/girl from ipanema.abc",
       "timestamp": "2026-12-01T11:18:23.675Z"
     },
@@ -5764,10 +5768,6 @@
     {
       "filePath": "classical/bach/adams_fall.abc",
       "timestamp": "2026-11-26T10:51:40.837Z"
-    },
-    {
-      "filePath": "latino/tango/por una cabeza.abc",
-      "timestamp": "2026-11-25T05:41:19.337Z"
     }
   ],
   "activity": {
