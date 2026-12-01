@@ -4794,8 +4794,8 @@
       "status": "practicing",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-11-07T03:35:53.881Z",
-      "playCount": 4,
+      "lastPlayed": "2026-12-01T11:04:20.520Z",
+      "playCount": 5,
       "createdAt": "2026-11-02T06:52:05.628Z",
       "updatedAt": "2026-11-02T07:00:33.911Z"
     },
@@ -5690,6 +5690,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "scottish/sweet_molly.abc",
+      "timestamp": "2026-12-01T11:04:20.520Z"
+    },
+    {
       "filePath": "italian/bella ciao.abc",
       "timestamp": "2026-12-01T11:02:15.039Z"
     },
@@ -5764,10 +5768,6 @@
     {
       "filePath": "pop/no doubt/don't speak.abc",
       "timestamp": "2026-11-25T05:33:51.040Z"
-    },
-    {
-      "filePath": "pop/the bangles/eternal flame.abc",
-      "timestamp": "2026-11-25T05:30:00.878Z"
     }
   ],
   "activity": {
@@ -6364,6 +6364,7 @@
     },
     "2026-12-01": {
       "italian/bella ciao.abc": 1,
+      "scottish/sweet_molly.abc": 1,
       "tv/a-team.abc": 1,
       "yiddish/dos kelbl.abc": 1
     }
