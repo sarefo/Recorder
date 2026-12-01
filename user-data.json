@@ -2415,8 +2415,8 @@
       "status": "practicing",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-11-11T09:59:53.512Z",
-      "playCount": 11,
+      "lastPlayed": "2026-12-01T11:18:23.675Z",
+      "playCount": 12,
       "createdAt": "2026-10-13T03:57:34.036Z",
       "updatedAt": "2026-11-01T03:42:21.250Z"
     },
@@ -5690,6 +5690,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "jazz/girl from ipanema.abc",
+      "timestamp": "2026-12-01T11:18:23.675Z"
+    },
+    {
       "filePath": "albanian/jarnana.abc",
       "timestamp": "2026-12-01T11:16:50.131Z"
     },
@@ -5764,10 +5768,6 @@
     {
       "filePath": "latino/tango/por una cabeza.abc",
       "timestamp": "2026-11-25T05:41:19.337Z"
-    },
-    {
-      "filePath": "japanese/hashire kotaro.abc",
-      "timestamp": "2026-11-25T05:36:54.966Z"
     }
   ],
   "activity": {
