@@ -13,8 +13,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-12-01T11:16:50.131Z",
-      "playCount": 5,
+      "lastPlayed": "2026-12-04T11:42:47.096Z",
+      "playCount": 6,
       "createdAt": "2026-10-24T11:46:54.430Z",
       "updatedAt": "2026-10-24T12:19:25.043Z"
     },
@@ -1069,8 +1069,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-11-15T04:53:17.110Z",
-      "playCount": 11,
+      "lastPlayed": "2026-12-04T11:42:44.831Z",
+      "playCount": 12,
       "createdAt": "2026-01-18T20:46:38.366Z"
     },
     "film/hes a pirate.abc": {
@@ -1597,8 +1597,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-11-03T01:59:18.526Z",
-      "playCount": 9,
+      "lastPlayed": "2026-12-04T11:42:43.366Z",
+      "playCount": 10,
       "createdAt": "2026-09-22T12:46:37.240Z",
       "updatedAt": "2026-11-03T02:03:53.623Z"
     },
@@ -5690,6 +5690,18 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "albanian/jarnana.abc",
+      "timestamp": "2026-12-04T11:42:47.096Z"
+    },
+    {
+      "filePath": "film/here's to you.abc",
+      "timestamp": "2026-12-04T11:42:44.831Z"
+    },
+    {
+      "filePath": "french/tourdion.abc",
+      "timestamp": "2026-12-04T11:42:43.366Z"
+    },
+    {
       "filePath": "breton/les filles des forges de paimpont.abc",
       "timestamp": "2026-12-04T11:41:10.021Z"
     },
@@ -5738,10 +5750,6 @@
       "timestamp": "2026-12-01T11:18:23.675Z"
     },
     {
-      "filePath": "albanian/jarnana.abc",
-      "timestamp": "2026-12-01T11:16:50.131Z"
-    },
-    {
       "filePath": "japanese/tinsagu nu hana.abc",
       "timestamp": "2026-12-01T11:14:41.472Z"
     },
@@ -5760,14 +5768,6 @@
     {
       "filePath": "italian/bella ciao.abc",
       "timestamp": "2026-12-01T11:02:15.039Z"
-    },
-    {
-      "filePath": "tv/a-team.abc",
-      "timestamp": "2026-12-01T10:58:09.450Z"
-    },
-    {
-      "filePath": "peruvian/el condor pasa.abc",
-      "timestamp": "2026-12-01T10:54:10.920Z"
     }
   ],
   "activity": {
@@ -6377,6 +6377,7 @@
       "yiddish/dos kelbl.abc": 1
     },
     "2026-12-04": {
+      "albanian/jarnana.abc": 1,
       "breton/les filles des forges de paimpont.abc": 1,
       "french/belle qui tiens ma vie.abc": 1,
       "french/douce dame jolie.abc": 1,
@@ -7266,6 +7267,16 @@
     }
   ],
   "marks": {
+    "albanian/jarnana.abc": {
+      "2": {
+        "pitch": "A",
+        "prev": "A",
+        "pitchSeen": 7,
+        "transSeen": 3,
+        "count": 1,
+        "at": "2026-12-04T11:42:59.260Z"
+      }
+    },
     "american/which side are you on.abc": {
       "8": {
         "pitch": "_B",
@@ -10420,6 +10431,15 @@
     }
   },
   "markStates": {
+    "albanian/jarnana.abc": {
+      "at": "2026-12-04T11:42:49.256Z",
+      "notes": {
+        "2": {
+          "state": "red",
+          "pitch": "A"
+        }
+      }
+    },
     "american/which side are you on.abc": {
       "at": "2026-11-13T05:23:17.685Z",
       "notes": {
