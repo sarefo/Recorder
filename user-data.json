@@ -462,8 +462,8 @@
       "status": null,
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-11-04T15:42:16.707Z",
-      "playCount": 1,
+      "lastPlayed": "2026-12-04T11:46:06.720Z",
+      "playCount": 2,
       "createdAt": "2026-11-04T15:39:53.916Z",
       "updatedAt": "2026-11-04T15:42:34.436Z"
     },
@@ -2187,8 +2187,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-10-28T02:49:23.289Z",
-      "playCount": 2,
+      "lastPlayed": "2026-12-04T11:46:20.537Z",
+      "playCount": 3,
       "createdAt": "2026-10-24T11:46:54.432Z",
       "updatedAt": "2026-10-25T05:13:45.725Z"
     },
@@ -5536,8 +5536,8 @@
       "status": "practicing",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-10-07T10:43:49.789Z",
-      "playCount": 4,
+      "lastPlayed": "2026-12-04T11:46:05.068Z",
+      "playCount": 5,
       "createdAt": "2026-01-18T20:46:38.367Z"
     },
     "unsorted/spin the wheel.abc": {
@@ -5690,6 +5690,18 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "japanese/fuyu keshiki.abc",
+      "timestamp": "2026-12-04T11:46:20.537Z"
+    },
+    {
+      "filePath": "classical/bach/brandenburg/brandenburg 4 allegro.abc",
+      "timestamp": "2026-12-04T11:46:06.720Z"
+    },
+    {
+      "filePath": "unsorted/people united.abc",
+      "timestamp": "2026-12-04T11:46:05.068Z"
+    },
+    {
       "filePath": "albanian/jarnana.abc",
       "timestamp": "2026-12-04T11:42:47.096Z"
     },
@@ -5756,18 +5768,6 @@
     {
       "filePath": "japanese/oborozukiyo.abc",
       "timestamp": "2026-12-01T11:09:24.103Z"
-    },
-    {
-      "filePath": "tv/pippi longstocking.abc",
-      "timestamp": "2026-12-01T11:09:21.108Z"
-    },
-    {
-      "filePath": "scottish/sweet_molly.abc",
-      "timestamp": "2026-12-01T11:04:20.520Z"
-    },
-    {
-      "filePath": "italian/bella ciao.abc",
-      "timestamp": "2026-12-01T11:02:15.039Z"
     }
   ],
   "activity": {
@@ -6379,8 +6379,10 @@
     "2026-12-04": {
       "albanian/jarnana.abc": 1,
       "breton/les filles des forges de paimpont.abc": 1,
+      "classical/bach/brandenburg/brandenburg 4 allegro.abc": 1,
       "french/belle qui tiens ma vie.abc": 1,
       "french/douce dame jolie.abc": 1,
+      "japanese/fuyu keshiki.abc": 1,
       "occitan/la cambo me fai mau.abc": 2
     }
   },
@@ -12767,6 +12769,27 @@
           "pitch": "_e"
         },
         "40": {
+          "state": "red",
+          "pitch": "_e"
+        }
+      }
+    },
+    "unsorted/people united.abc": {
+      "at": "2026-12-04T11:46:05.186Z",
+      "notes": {
+        "5": {
+          "state": "red",
+          "pitch": "_A"
+        },
+        "11": {
+          "state": "red",
+          "pitch": "_B"
+        },
+        "21": {
+          "state": "red",
+          "pitch": "_d"
+        },
+        "85": {
           "state": "red",
           "pitch": "_e"
         }
