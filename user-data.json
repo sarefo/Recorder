@@ -139,8 +139,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-11-25T05:08:56.731Z",
-      "playCount": 13,
+      "lastPlayed": "2026-12-04T11:41:10.021Z",
+      "playCount": 14,
       "createdAt": "2026-09-22T12:46:37.240Z",
       "updatedAt": "2026-11-03T08:15:34.884Z"
     },
@@ -5690,6 +5690,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "breton/les filles des forges de paimpont.abc",
+      "timestamp": "2026-12-04T11:41:10.021Z"
+    },
+    {
       "filePath": "occitan/la cambo me fai mau.abc",
       "timestamp": "2026-12-04T11:38:18.563Z"
     },
@@ -5764,10 +5768,6 @@
     {
       "filePath": "peruvian/el condor pasa.abc",
       "timestamp": "2026-12-01T10:54:10.920Z"
-    },
-    {
-      "filePath": "yiddish/dos kelbl.abc",
-      "timestamp": "2026-11-27T06:34:04.561Z"
     }
   ],
   "activity": {
@@ -6377,6 +6377,7 @@
       "yiddish/dos kelbl.abc": 1
     },
     "2026-12-04": {
+      "breton/les filles des forges de paimpont.abc": 1,
       "french/belle qui tiens ma vie.abc": 1,
       "french/douce dame jolie.abc": 1,
       "occitan/la cambo me fai mau.abc": 2
