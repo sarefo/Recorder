@@ -131,16 +131,16 @@
       "status": null,
       "favorite": false,
       "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
+      "lastPlayed": "2026-12-06T06:30:11.002Z",
+      "playCount": 1,
       "createdAt": "2026-08-01T08:03:26.600Z"
     },
     "breton/les filles des forges de paimpont.abc": {
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-12-06T06:26:01.955Z",
-      "playCount": 16,
+      "lastPlayed": "2026-12-06T06:30:28.449Z",
+      "playCount": 17,
       "createdAt": "2026-09-22T12:46:37.240Z",
       "updatedAt": "2026-11-03T08:15:34.884Z"
     },
@@ -1828,8 +1828,8 @@
       "status": null,
       "favorite": false,
       "notes": "",
-      "lastPlayed": "2026-10-14T04:59:05.421Z",
-      "playCount": 2,
+      "lastPlayed": "2026-12-06T06:29:46.631Z",
+      "playCount": 3,
       "createdAt": "2026-08-01T08:03:26.600Z"
     },
     "inuit/the returning hunter.abc": {
@@ -3130,8 +3130,8 @@
       "status": null,
       "favorite": false,
       "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
+      "lastPlayed": "2026-12-06T06:29:55.351Z",
+      "playCount": 1,
       "createdAt": "2026-11-07T03:10:49.711Z"
     },
     "klezmer/germans freilachs.abc": {
@@ -4924,8 +4924,8 @@
       "status": "practicing",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-12-06T06:28:53.932Z",
-      "playCount": 13,
+      "lastPlayed": "2026-12-06T06:29:44.943Z",
+      "playCount": 14,
       "createdAt": "2026-08-31T03:23:32.151Z",
       "updatedAt": "2026-10-08T07:29:58.605Z"
     },
@@ -5690,6 +5690,26 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "breton/les filles des forges de paimpont.abc",
+      "timestamp": "2026-12-06T06:30:28.449Z"
+    },
+    {
+      "filePath": "brazilian/atirei o pau no gato.abc",
+      "timestamp": "2026-12-06T06:30:11.002Z"
+    },
+    {
+      "filePath": "klezmer/garofitsa freylach.abc",
+      "timestamp": "2026-12-06T06:29:55.351Z"
+    },
+    {
+      "filePath": "indonesian/rasa sayange.abc",
+      "timestamp": "2026-12-06T06:29:46.631Z"
+    },
+    {
+      "filePath": "trinidadian/matilda.abc",
+      "timestamp": "2026-12-06T06:29:44.943Z"
+    },
+    {
       "filePath": "klezmer/shiroh hora.abc",
       "timestamp": "2026-12-06T06:28:57.156Z"
     },
@@ -5698,20 +5718,12 @@
       "timestamp": "2026-12-06T06:28:55.247Z"
     },
     {
-      "filePath": "trinidadian/matilda.abc",
-      "timestamp": "2026-12-06T06:28:53.932Z"
-    },
-    {
       "filePath": "welsh/llwyn onn.abc",
       "timestamp": "2026-12-06T06:28:52.278Z"
     },
     {
       "filePath": "breton/son ar chistr.abc",
       "timestamp": "2026-12-06T06:27:50.887Z"
-    },
-    {
-      "filePath": "breton/les filles des forges de paimpont.abc",
-      "timestamp": "2026-12-06T06:26:01.955Z"
     },
     {
       "filePath": "albanian/jarnana.abc",
@@ -5756,18 +5768,6 @@
     {
       "filePath": "pop/jamiroquai/canned heat.abc",
       "timestamp": "2026-12-01T11:33:47.459Z"
-    },
-    {
-      "filePath": "pop/final_countdown.abc",
-      "timestamp": "2026-12-01T11:30:12.928Z"
-    },
-    {
-      "filePath": "scottish/clanranald.abc",
-      "timestamp": "2026-12-01T11:30:11.165Z"
-    },
-    {
-      "filePath": "german/maria durch ein dornwald ging.abc",
-      "timestamp": "2026-12-01T11:28:43.768Z"
     }
   ],
   "activity": {
@@ -6390,6 +6390,8 @@
       "breton/les filles des forges de paimpont.abc": 1,
       "breton/son ar chistr.abc": 1,
       "french/belle qui tiens ma vie.abc": 2,
+      "indonesian/rasa sayange.abc": 1,
+      "klezmer/garofitsa freylach.abc": 1,
       "klezmer/shiroh hora.abc": 1
     }
   },
@@ -9124,6 +9126,40 @@
         "at": "2026-11-06T17:04:47.894Z"
       }
     },
+    "klezmer/garofitsa freylach.abc": {
+      "4": {
+        "pitch": "_B",
+        "prev": "c",
+        "pitchSeen": 5,
+        "transSeen": 2,
+        "count": 1,
+        "at": "2026-12-06T06:30:05.472Z"
+      },
+      "74": {
+        "pitch": "^F",
+        "prev": null,
+        "pitchSeen": 18,
+        "transSeen": 0,
+        "count": 1,
+        "at": "2026-12-06T06:30:05.474Z"
+      },
+      "77": {
+        "pitch": "_E",
+        "prev": "^F",
+        "pitchSeen": 16,
+        "transSeen": 10,
+        "count": 1,
+        "at": "2026-12-06T06:30:05.476Z"
+      },
+      "82": {
+        "pitch": "^C",
+        "prev": "D",
+        "pitchSeen": 4,
+        "transSeen": 4,
+        "count": 1,
+        "at": "2026-12-06T06:30:05.478Z"
+      }
+    },
     "klezmer/shiroh hora.abc": {
       "7": {
         "pitch": "_e",
@@ -11281,6 +11317,15 @@
         }
       }
     },
+    "indonesian/rasa sayange.abc": {
+      "at": "2026-12-06T06:29:46.737Z",
+      "notes": {
+        "11": {
+          "state": "red",
+          "pitch": "_B"
+        }
+      }
+    },
     "israeli/artsa alinu.abc": {
       "at": "2026-11-04T10:21:26.284Z",
       "notes": {
@@ -11867,6 +11912,27 @@
         "60": {
           "state": "red",
           "pitch": "_B"
+        }
+      }
+    },
+    "klezmer/garofitsa freylach.abc": {
+      "at": "2026-12-06T06:29:55.473Z",
+      "notes": {
+        "4": {
+          "state": "red",
+          "pitch": "_B"
+        },
+        "74": {
+          "state": "red",
+          "pitch": "^F"
+        },
+        "77": {
+          "state": "red",
+          "pitch": "_E"
+        },
+        "82": {
+          "state": "red",
+          "pitch": "^C"
         }
       }
     },
