@@ -2440,8 +2440,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-11-25T05:14:46.186Z",
-      "playCount": 15,
+      "lastPlayed": "2026-12-08T06:08:56.618Z",
+      "playCount": 16,
       "createdAt": "2026-11-03T12:52:58.238Z",
       "updatedAt": "2026-11-04T01:54:06.152Z"
     },
@@ -5690,6 +5690,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "jazz/moon river.abc",
+      "timestamp": "2026-12-08T06:08:56.618Z"
+    },
+    {
       "filePath": "jazz/blue moon.abc",
       "timestamp": "2026-12-08T06:06:27.127Z"
     },
@@ -5764,10 +5768,6 @@
     {
       "filePath": "classical/bach/tiefer_not.abc",
       "timestamp": "2026-12-04T11:47:55.113Z"
-    },
-    {
-      "filePath": "japanese/fuyu keshiki.abc",
-      "timestamp": "2026-12-04T11:46:20.537Z"
     }
   ],
   "activity": {
@@ -6401,6 +6401,7 @@
       "french/douce dame jolie.abc": 1,
       "french/la foule.abc": 1,
       "jazz/blue moon.abc": 1,
+      "jazz/moon river.abc": 2,
       "philippine/bahay kubo.abc": 2,
       "philippine/ili-ili tulog anay.abc": 1
     }
