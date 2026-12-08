@@ -4173,8 +4173,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-11-26T10:53:53.859Z",
-      "playCount": 18,
+      "lastPlayed": "2026-12-08T06:00:52.860Z",
+      "playCount": 19,
       "createdAt": "2026-08-01T05:59:20.044Z",
       "updatedAt": "2026-11-01T10:05:28.377Z"
     },
@@ -5690,6 +5690,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "philippine/bahay kubo.abc",
+      "timestamp": "2026-12-08T06:00:52.860Z"
+    },
+    {
       "filePath": "philippine/ili-ili tulog anay.abc",
       "timestamp": "2026-12-08T05:58:53.205Z"
     },
@@ -5764,10 +5768,6 @@
     {
       "filePath": "french/tourdion.abc",
       "timestamp": "2026-12-04T11:42:43.366Z"
-    },
-    {
-      "filePath": "occitan/la cambo me fai mau.abc",
-      "timestamp": "2026-12-04T11:38:18.563Z"
     }
   ],
   "activity": {
@@ -6397,6 +6397,7 @@
     "2026-12-08": {
       "french/belle qui tiens ma vie.abc": 1,
       "french/douce dame jolie.abc": 1,
+      "philippine/bahay kubo.abc": 1,
       "philippine/ili-ili tulog anay.abc": 1
     }
   },
