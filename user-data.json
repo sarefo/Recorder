@@ -191,8 +191,8 @@
       "status": "practicing",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-11-15T04:55:05.938Z",
-      "playCount": 5,
+      "lastPlayed": "2026-12-08T06:03:51.601Z",
+      "playCount": 6,
       "createdAt": "2026-09-27T06:51:55.209Z"
     },
     "cajun/colinda.abc": {
@@ -1527,8 +1527,8 @@
       "status": "practicing",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-11-05T10:30:26.598Z",
-      "playCount": 1,
+      "lastPlayed": "2026-12-08T06:03:25.815Z",
+      "playCount": 2,
       "createdAt": "2026-10-26T13:35:38.000Z",
       "updatedAt": "2026-11-05T10:33:18.632Z"
     },
@@ -5690,6 +5690,14 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "cajun/bosco stomp.abc",
+      "timestamp": "2026-12-08T06:03:51.601Z"
+    },
+    {
+      "filePath": "french/la foule.abc",
+      "timestamp": "2026-12-08T06:03:25.815Z"
+    },
+    {
       "filePath": "philippine/bahay kubo.abc",
       "timestamp": "2026-12-08T06:00:52.860Z"
     },
@@ -5760,14 +5768,6 @@
     {
       "filePath": "unsorted/people united.abc",
       "timestamp": "2026-12-04T11:46:05.068Z"
-    },
-    {
-      "filePath": "film/here's to you.abc",
-      "timestamp": "2026-12-04T11:42:44.831Z"
-    },
-    {
-      "filePath": "french/tourdion.abc",
-      "timestamp": "2026-12-04T11:42:43.366Z"
     }
   ],
   "activity": {
@@ -6395,8 +6395,10 @@
       "klezmer/shiroh hora.abc": 1
     },
     "2026-12-08": {
+      "cajun/bosco stomp.abc": 1,
       "french/belle qui tiens ma vie.abc": 1,
       "french/douce dame jolie.abc": 1,
+      "french/la foule.abc": 1,
       "philippine/bahay kubo.abc": 2,
       "philippine/ili-ili tulog anay.abc": 1
     }
