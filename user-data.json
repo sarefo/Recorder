@@ -2382,8 +2382,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-11-13T07:48:03.633Z",
-      "playCount": 9,
+      "lastPlayed": "2026-12-08T06:06:27.127Z",
+      "playCount": 10,
       "createdAt": "2026-10-13T03:57:34.035Z",
       "updatedAt": "2026-11-02T12:21:24.056Z"
     },
@@ -5690,6 +5690,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "jazz/blue moon.abc",
+      "timestamp": "2026-12-08T06:06:27.127Z"
+    },
+    {
       "filePath": "cajun/madame sosthene.abc",
       "timestamp": "2026-12-08T06:04:24.501Z"
     },
@@ -5764,10 +5768,6 @@
     {
       "filePath": "japanese/fuyu keshiki.abc",
       "timestamp": "2026-12-04T11:46:20.537Z"
-    },
-    {
-      "filePath": "classical/bach/brandenburg/brandenburg 4 allegro.abc",
-      "timestamp": "2026-12-04T11:46:06.720Z"
     }
   ],
   "activity": {
@@ -6400,6 +6400,7 @@
       "french/belle qui tiens ma vie.abc": 1,
       "french/douce dame jolie.abc": 1,
       "french/la foule.abc": 1,
+      "jazz/blue moon.abc": 1,
       "philippine/bahay kubo.abc": 2,
       "philippine/ili-ili tulog anay.abc": 1
     }
