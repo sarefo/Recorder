@@ -468,6 +468,18 @@ class AbcPlayer {
                     }
                     return false;
                 }
+            } else if ((event.key === 'f' || event.key === 'F') &&
+                       !event.ctrlKey && !event.shiftKey && !event.altKey && !event.metaKey) {
+                // F - open the files/folder view (same as the Files button).
+                // isDialogOpen() also stops a second dialog stacking on top
+                // of the first while it is open.
+                if (!isTextEntry(event.target) && !isDialogOpen()) {
+                    event.preventDefault();
+                    if (event.type === 'keydown' && !event.repeat) {
+                        this.fileManager.openFilesDialog();
+                    }
+                    return false;
+                }
             } else if ((event.key === 'ArrowLeft' || event.key === 'ArrowRight') &&
                        !event.ctrlKey && !event.shiftKey && !event.altKey) {
                 if (!isArrowTarget(event.target) && !isDialogOpen()) {
