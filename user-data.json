@@ -313,8 +313,8 @@
       "status": "practicing",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-11-04T10:16:35.599Z",
-      "playCount": 3,
+      "lastPlayed": "2026-12-09T07:04:42.953Z",
+      "playCount": 4,
       "createdAt": "2026-07-31T10:42:24.803Z",
       "updatedAt": "2026-10-22T06:46:46.330Z"
     },
@@ -5690,6 +5690,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "chinese/liangshanbo.abc",
+      "timestamp": "2026-12-09T07:04:42.953Z"
+    },
+    {
       "filePath": "tv/i dream of jeannie.abc",
       "timestamp": "2026-12-09T06:57:17.466Z"
     },
@@ -5764,10 +5768,6 @@
     {
       "filePath": "breton/son ar chistr.abc",
       "timestamp": "2026-12-06T06:27:50.887Z"
-    },
-    {
-      "filePath": "albanian/jarnana.abc",
-      "timestamp": "2026-12-06T06:25:53.321Z"
     }
   ],
   "activity": {
@@ -6406,6 +6406,7 @@
       "philippine/ili-ili tulog anay.abc": 1
     },
     "2026-12-09": {
+      "chinese/liangshanbo.abc": 1,
       "jazz/moon river.abc": 1,
       "tv/i dream of jeannie.abc": 2
     }
