@@ -313,8 +313,8 @@
       "status": "practicing",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-12-09T07:04:42.953Z",
-      "playCount": 4,
+      "lastPlayed": "2026-12-09T07:07:37.181Z",
+      "playCount": 5,
       "createdAt": "2026-07-31T10:42:24.803Z",
       "updatedAt": "2026-10-22T06:46:46.330Z"
     },
@@ -330,8 +330,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-11-15T07:39:12.227Z",
-      "playCount": 37,
+      "lastPlayed": "2026-12-09T07:07:41.512Z",
+      "playCount": 38,
       "createdAt": "2026-07-31T10:42:24.803Z"
     },
     "chinese/na jiushi wo.abc": {
@@ -5690,12 +5690,16 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
-      "filePath": "chinese/zou xikou.abc",
-      "timestamp": "2026-12-09T07:05:58.660Z"
+      "filePath": "chinese/molihua.abc",
+      "timestamp": "2026-12-09T07:07:41.512Z"
     },
     {
       "filePath": "chinese/liangshanbo.abc",
-      "timestamp": "2026-12-09T07:04:42.953Z"
+      "timestamp": "2026-12-09T07:07:37.181Z"
+    },
+    {
+      "filePath": "chinese/zou xikou.abc",
+      "timestamp": "2026-12-09T07:05:58.660Z"
     },
     {
       "filePath": "tv/i dream of jeannie.abc",
@@ -5764,10 +5768,6 @@
     {
       "filePath": "pop/mr sandman.abc",
       "timestamp": "2026-12-06T06:28:55.247Z"
-    },
-    {
-      "filePath": "welsh/llwyn onn.abc",
-      "timestamp": "2026-12-06T06:28:52.278Z"
     }
   ],
   "activity": {
@@ -6407,6 +6407,7 @@
     },
     "2026-12-09": {
       "chinese/liangshanbo.abc": 1,
+      "chinese/molihua.abc": 1,
       "chinese/zou xikou.abc": 2,
       "jazz/moon river.abc": 1,
       "tv/i dream of jeannie.abc": 2
