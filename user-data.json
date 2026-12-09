@@ -2240,8 +2240,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-11-25T05:36:54.966Z",
-      "playCount": 13,
+      "lastPlayed": "2026-12-09T07:11:11.036Z",
+      "playCount": 14,
       "createdAt": "2026-08-31T18:32:58.388Z",
       "updatedAt": "2026-10-17T05:30:22.284Z"
     },
@@ -5690,6 +5690,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "japanese/hashire kotaro.abc",
+      "timestamp": "2026-12-09T07:11:11.036Z"
+    },
+    {
       "filePath": "japanese/hana.abc",
       "timestamp": "2026-12-09T07:09:27.276Z"
     },
@@ -5764,10 +5768,6 @@
     {
       "filePath": "trinidadian/matilda.abc",
       "timestamp": "2026-12-06T06:29:44.943Z"
-    },
-    {
-      "filePath": "klezmer/shiroh hora.abc",
-      "timestamp": "2026-12-06T06:28:57.156Z"
     }
   ],
   "activity": {
@@ -6410,6 +6410,7 @@
       "chinese/molihua.abc": 1,
       "chinese/zou xikou.abc": 2,
       "japanese/hana.abc": 1,
+      "japanese/hashire kotaro.abc": 1,
       "jazz/moon river.abc": 1,
       "tv/i dream of jeannie.abc": 2
     }
