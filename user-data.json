@@ -2214,8 +2214,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-11-25T05:35:33.903Z",
-      "playCount": 49,
+      "lastPlayed": "2026-12-09T07:09:27.276Z",
+      "playCount": 50,
       "createdAt": "2026-01-18T20:46:38.366Z"
     },
     "japanese/hanagasa ondo.abc": {
@@ -5690,6 +5690,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "japanese/hana.abc",
+      "timestamp": "2026-12-09T07:09:27.276Z"
+    },
+    {
       "filePath": "chinese/molihua.abc",
       "timestamp": "2026-12-09T07:07:41.512Z"
     },
@@ -5764,10 +5768,6 @@
     {
       "filePath": "klezmer/shiroh hora.abc",
       "timestamp": "2026-12-06T06:28:57.156Z"
-    },
-    {
-      "filePath": "pop/mr sandman.abc",
-      "timestamp": "2026-12-06T06:28:55.247Z"
     }
   ],
   "activity": {
@@ -6409,6 +6409,7 @@
       "chinese/liangshanbo.abc": 1,
       "chinese/molihua.abc": 1,
       "chinese/zou xikou.abc": 2,
+      "japanese/hana.abc": 1,
       "jazz/moon river.abc": 1,
       "tv/i dream of jeannie.abc": 2
     }
