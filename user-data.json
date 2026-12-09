@@ -394,8 +394,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-11-23T05:38:23.026Z",
-      "playCount": 26,
+      "lastPlayed": "2026-12-09T07:05:58.660Z",
+      "playCount": 27,
       "createdAt": "2026-07-31T10:42:24.803Z"
     },
     "classical/bach/adams_fall.abc": {
@@ -5690,6 +5690,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "chinese/zou xikou.abc",
+      "timestamp": "2026-12-09T07:05:58.660Z"
+    },
+    {
       "filePath": "chinese/liangshanbo.abc",
       "timestamp": "2026-12-09T07:04:42.953Z"
     },
@@ -5764,10 +5768,6 @@
     {
       "filePath": "welsh/llwyn onn.abc",
       "timestamp": "2026-12-06T06:28:52.278Z"
-    },
-    {
-      "filePath": "breton/son ar chistr.abc",
-      "timestamp": "2026-12-06T06:27:50.887Z"
     }
   ],
   "activity": {
@@ -6407,6 +6407,7 @@
     },
     "2026-12-09": {
       "chinese/liangshanbo.abc": 1,
+      "chinese/zou xikou.abc": 2,
       "jazz/moon river.abc": 1,
       "tv/i dream of jeannie.abc": 2
     }
