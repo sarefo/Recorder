@@ -5219,8 +5219,8 @@
       "status": "practicing",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-11-15T05:53:28.117Z",
-      "playCount": 4,
+      "lastPlayed": "2026-12-09T06:57:17.466Z",
+      "playCount": 5,
       "createdAt": "2026-11-07T03:10:49.713Z",
       "updatedAt": "2026-11-10T12:06:15.331Z"
     },
@@ -5690,6 +5690,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "tv/i dream of jeannie.abc",
+      "timestamp": "2026-12-09T06:57:17.466Z"
+    },
+    {
       "filePath": "jazz/moon river.abc",
       "timestamp": "2026-12-08T06:08:56.618Z"
     },
@@ -5764,10 +5768,6 @@
     {
       "filePath": "albanian/jarnana.abc",
       "timestamp": "2026-12-06T06:25:53.321Z"
-    },
-    {
-      "filePath": "classical/bach/tiefer_not.abc",
-      "timestamp": "2026-12-04T11:47:55.113Z"
     }
   ],
   "activity": {
@@ -6406,7 +6406,8 @@
       "philippine/ili-ili tulog anay.abc": 1
     },
     "2026-12-09": {
-      "jazz/moon river.abc": 1
+      "jazz/moon river.abc": 1,
+      "tv/i dream of jeannie.abc": 1
     }
   },
   "statusLog": [
