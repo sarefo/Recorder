@@ -139,8 +139,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-12-06T06:30:28.449Z",
-      "playCount": 17,
+      "lastPlayed": "2026-12-09T07:13:54.148Z",
+      "playCount": 18,
       "createdAt": "2026-09-22T12:46:37.240Z",
       "updatedAt": "2026-11-03T08:15:34.884Z"
     },
@@ -5690,6 +5690,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "breton/les filles des forges de paimpont.abc",
+      "timestamp": "2026-12-09T07:13:54.148Z"
+    },
+    {
       "filePath": "japanese/kojo no tsuki.abc",
       "timestamp": "2026-12-09T07:12:35.032Z"
     },
@@ -5752,10 +5756,6 @@
     {
       "filePath": "french/belle qui tiens ma vie.abc",
       "timestamp": "2026-12-08T05:54:43.772Z"
-    },
-    {
-      "filePath": "breton/les filles des forges de paimpont.abc",
-      "timestamp": "2026-12-06T06:30:28.449Z"
     },
     {
       "filePath": "brazilian/atirei o pau no gato.abc",
@@ -6406,6 +6406,7 @@
       "philippine/ili-ili tulog anay.abc": 1
     },
     "2026-12-09": {
+      "breton/les filles des forges de paimpont.abc": 2,
       "chinese/liangshanbo.abc": 1,
       "chinese/molihua.abc": 1,
       "chinese/zou xikou.abc": 2,
