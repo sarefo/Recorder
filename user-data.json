@@ -156,8 +156,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-12-06T06:27:50.887Z",
-      "playCount": 33,
+      "lastPlayed": "2026-12-09T07:15:09.837Z",
+      "playCount": 34,
       "createdAt": "2026-09-22T12:46:37.240Z",
       "updatedAt": "2026-11-03T08:21:15.611Z"
     },
@@ -5690,6 +5690,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "breton/son ar chistr.abc",
+      "timestamp": "2026-12-09T07:15:09.837Z"
+    },
+    {
       "filePath": "breton/les filles des forges de paimpont.abc",
       "timestamp": "2026-12-09T07:13:54.148Z"
     },
@@ -5764,10 +5768,6 @@
     {
       "filePath": "klezmer/garofitsa freylach.abc",
       "timestamp": "2026-12-06T06:29:55.351Z"
-    },
-    {
-      "filePath": "indonesian/rasa sayange.abc",
-      "timestamp": "2026-12-06T06:29:46.631Z"
     }
   ],
   "activity": {
@@ -6407,6 +6407,7 @@
     },
     "2026-12-09": {
       "breton/les filles des forges de paimpont.abc": 2,
+      "breton/son ar chistr.abc": 1,
       "chinese/liangshanbo.abc": 1,
       "chinese/molihua.abc": 1,
       "chinese/zou xikou.abc": 2,
