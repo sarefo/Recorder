@@ -10268,6 +10268,14 @@
       }
     },
     "tv/i dream of jeannie.abc": {
+      "47": {
+        "pitch": "_d",
+        "prev": "_e",
+        "pitchSeen": 6,
+        "transSeen": 2,
+        "count": 1,
+        "at": "2026-12-09T06:58:20.489Z"
+      },
       "48": {
         "pitch": "_e",
         "prev": "_d",
@@ -12760,8 +12768,12 @@
       }
     },
     "tv/i dream of jeannie.abc": {
-      "at": "2026-11-15T07:06:34.628Z",
+      "at": "2026-12-09T06:58:10.485Z",
       "notes": {
+        "47": {
+          "state": "red",
+          "pitch": "_d"
+        },
         "48": {
           "state": "red",
           "pitch": "_e"
