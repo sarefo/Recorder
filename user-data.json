@@ -10268,13 +10268,21 @@
       }
     },
     "tv/i dream of jeannie.abc": {
+      "46": {
+        "pitch": "_B",
+        "prev": "c",
+        "pitchSeen": 6,
+        "transSeen": 1,
+        "count": 1,
+        "at": "2026-12-09T07:00:00.087Z"
+      },
       "47": {
-        "pitch": "_d",
-        "prev": "_e",
+        "pitch": "_A",
+        "prev": "_B",
         "pitchSeen": 6,
         "transSeen": 2,
-        "count": 1,
-        "at": "2026-12-09T06:58:20.489Z"
+        "count": 2,
+        "at": "2026-12-09T07:00:01.303Z"
       },
       "48": {
         "pitch": "_e",
@@ -12768,11 +12776,15 @@
       }
     },
     "tv/i dream of jeannie.abc": {
-      "at": "2026-12-09T06:58:10.485Z",
+      "at": "2026-12-09T06:59:51.299Z",
       "notes": {
+        "46": {
+          "state": "red",
+          "pitch": "_B"
+        },
         "47": {
           "state": "red",
-          "pitch": "_d"
+          "pitch": "_A"
         },
         "48": {
           "state": "red",
