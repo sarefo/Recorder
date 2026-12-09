@@ -2267,8 +2267,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-11-25T05:34:22.520Z",
-      "playCount": 43,
+      "lastPlayed": "2026-12-09T07:12:35.032Z",
+      "playCount": 44,
       "createdAt": "2026-01-18T20:46:38.366Z"
     },
     "japanese/momiji.abc": {
@@ -5690,6 +5690,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "japanese/kojo no tsuki.abc",
+      "timestamp": "2026-12-09T07:12:35.032Z"
+    },
+    {
       "filePath": "japanese/hashire kotaro.abc",
       "timestamp": "2026-12-09T07:11:11.036Z"
     },
@@ -5764,10 +5768,6 @@
     {
       "filePath": "indonesian/rasa sayange.abc",
       "timestamp": "2026-12-06T06:29:46.631Z"
-    },
-    {
-      "filePath": "trinidadian/matilda.abc",
-      "timestamp": "2026-12-06T06:29:44.943Z"
     }
   ],
   "activity": {
@@ -6411,6 +6411,7 @@
       "chinese/zou xikou.abc": 2,
       "japanese/hana.abc": 1,
       "japanese/hashire kotaro.abc": 1,
+      "japanese/kojo no tsuki.abc": 1,
       "jazz/moon river.abc": 1,
       "tv/i dream of jeannie.abc": 2
     }
