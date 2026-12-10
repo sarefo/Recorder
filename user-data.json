@@ -1597,8 +1597,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-12-04T11:42:43.366Z",
-      "playCount": 10,
+      "lastPlayed": "2026-12-10T03:29:54.784Z",
+      "playCount": 11,
       "createdAt": "2026-09-22T12:46:37.240Z",
       "updatedAt": "2026-11-03T02:03:53.623Z"
     },
@@ -5699,6 +5699,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "french/tourdion.abc",
+      "timestamp": "2026-12-10T03:29:54.784Z"
+    },
+    {
       "filePath": "jazz/moon river.abc",
       "timestamp": "2026-12-10T03:28:30.753Z"
     },
@@ -5773,10 +5777,6 @@
     {
       "filePath": "philippine/bahay kubo.abc",
       "timestamp": "2026-12-08T06:00:52.860Z"
-    },
-    {
-      "filePath": "philippine/ili-ili tulog anay.abc",
-      "timestamp": "2026-12-08T05:58:53.205Z"
     }
   ],
   "activity": {
@@ -6430,6 +6430,7 @@
       "tv/i dream of jeannie.abc": 2
     },
     "2026-12-10": {
+      "french/tourdion.abc": 2,
       "german/lili marleen.abc": 2,
       "jazz/moon river.abc": 2
     }
