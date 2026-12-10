@@ -1501,8 +1501,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-12-08T05:56:12.691Z",
-      "playCount": 30,
+      "lastPlayed": "2026-12-10T04:05:40.682Z",
+      "playCount": 31,
       "createdAt": "2026-09-22T12:46:37.240Z",
       "updatedAt": "2026-10-18T03:20:14.847Z"
     },
@@ -5699,6 +5699,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "french/douce dame jolie.abc",
+      "timestamp": "2026-12-10T04:05:40.682Z"
+    },
+    {
       "filePath": "french/tourdion.abc",
       "timestamp": "2026-12-10T03:29:54.784Z"
     },
@@ -5773,10 +5777,6 @@
     {
       "filePath": "french/la foule.abc",
       "timestamp": "2026-12-08T06:03:25.815Z"
-    },
-    {
-      "filePath": "philippine/bahay kubo.abc",
-      "timestamp": "2026-12-08T06:00:52.860Z"
     }
   ],
   "activity": {
@@ -6430,6 +6430,7 @@
       "tv/i dream of jeannie.abc": 2
     },
     "2026-12-10": {
+      "french/douce dame jolie.abc": 1,
       "french/tourdion.abc": 4,
       "german/lili marleen.abc": 2,
       "jazz/moon river.abc": 2
