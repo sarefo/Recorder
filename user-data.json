@@ -5320,8 +5320,8 @@
       "status": "practicing",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-11-26T10:53:58.013Z",
-      "playCount": 2,
+      "lastPlayed": "2026-12-10T04:07:43.431Z",
+      "playCount": 3,
       "createdAt": "2026-11-07T03:10:49.713Z",
       "updatedAt": "2026-11-26T10:56:58.162Z"
     },
@@ -5699,6 +5699,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "tv/rawhide.abc",
+      "timestamp": "2026-12-10T04:07:43.431Z"
+    },
+    {
       "filePath": "french/douce dame jolie.abc",
       "timestamp": "2026-12-10T04:05:40.682Z"
     },
@@ -5773,10 +5777,6 @@
     {
       "filePath": "cajun/bosco stomp.abc",
       "timestamp": "2026-12-08T06:03:51.601Z"
-    },
-    {
-      "filePath": "french/la foule.abc",
-      "timestamp": "2026-12-08T06:03:25.815Z"
     }
   ],
   "activity": {
