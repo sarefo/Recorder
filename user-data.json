@@ -2284,8 +2284,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-11-19T03:37:21.706Z",
-      "playCount": 2,
+      "lastPlayed": "2026-12-10T04:08:52.614Z",
+      "playCount": 3,
       "createdAt": "2026-10-24T11:46:54.432Z",
       "updatedAt": "2026-10-25T05:25:07.083Z"
     },
@@ -5699,6 +5699,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "japanese/momiji.abc",
+      "timestamp": "2026-12-10T04:08:52.614Z"
+    },
+    {
       "filePath": "tv/rawhide.abc",
       "timestamp": "2026-12-10T04:07:43.431Z"
     },
@@ -5773,10 +5777,6 @@
     {
       "filePath": "cajun/madame sosthene.abc",
       "timestamp": "2026-12-08T06:04:24.501Z"
-    },
-    {
-      "filePath": "cajun/bosco stomp.abc",
-      "timestamp": "2026-12-08T06:03:51.601Z"
     }
   ],
   "activity": {
