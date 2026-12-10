@@ -1718,13 +1718,13 @@
       "updatedAt": "2026-10-24T12:10:18.189Z"
     },
     "german/lili marleen.abc": {
-      "status": null,
+      "status": "practicing",
       "favorite": true,
       "notes": "",
       "lastPlayed": "2026-12-10T02:20:08.913Z",
       "playCount": 1,
       "createdAt": "2026-12-10T02:19:52.797Z",
-      "updatedAt": "2026-12-10T02:20:29.135Z"
+      "updatedAt": "2026-12-10T02:21:49.463Z"
     },
     "german/maria durch ein dornwald ging.abc": {
       "status": "good",
@@ -7313,6 +7313,11 @@
       "path": "tv/rawhide.abc",
       "status": "practicing",
       "at": "2026-11-26T10:56:58.162Z"
+    },
+    {
+      "path": "german/lili marleen.abc",
+      "status": "practicing",
+      "at": "2026-12-10T02:21:49.463Z"
     }
   ],
   "marks": {
