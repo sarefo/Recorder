@@ -316,11 +316,12 @@ lower-case with spaces.
 
 ## Committing
 
-Commit from inside `Recorder/`; the pre-commit hook regenerates the file lists
-and bumps `sw.js` / `main.js`. **`Recorder` is its own repo** nested inside the
-`sarefo.github.io` working copy, and GitHub Pages serves it at
-`sarefo.github.io/Recorder` — so a tune is only live once `master` of the
-`Recorder` repo is pushed. Committing to a side branch deploys nothing.
+Always commit and push `master` from inside `Recorder/` when done (unless asked
+otherwise). The pre-commit hook regenerates the file lists and bumps `sw.js` /
+`main.js`. **`Recorder` is its own repo** nested inside the `sarefo.github.io`
+working copy, and GitHub Pages serves it at `sarefo.github.io/Recorder` — so a
+tune is only live once `master` of the `Recorder` repo is pushed. Committing to
+a side branch deploys nothing.
 
 ## Use repeat marks for repeated music
 

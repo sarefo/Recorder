@@ -45,6 +45,14 @@ This is a browser-based web application for displaying and playing ABC music not
   crawling with sixteenths and fractional durations (`c3/2 d/`) was almost
   certainly transcribed at half the intended note values — see the `abc-rhythm`
   skill.
+- **Always include chord symbols** on every tune added to `abc/` — use sourced
+  chords where available, otherwise derive them following the `abc-chords` skill.
+
+## Finishing Work
+
+- **Always commit and push `master` when done** (unless asked otherwise). The
+  pre-commit hook regenerates file lists and bumps `sw.js` / `main.js`, and
+  GitHub Pages serves from `master`.
 
 ## MCP Server Usage
 
