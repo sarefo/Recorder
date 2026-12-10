@@ -2449,8 +2449,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-12-08T06:08:56.618Z",
-      "playCount": 16,
+      "lastPlayed": "2026-12-10T03:28:30.753Z",
+      "playCount": 17,
       "createdAt": "2026-11-03T12:52:58.238Z",
       "updatedAt": "2026-11-04T01:54:06.152Z"
     },
@@ -5699,6 +5699,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "jazz/moon river.abc",
+      "timestamp": "2026-12-10T03:28:30.753Z"
+    },
+    {
       "filePath": "german/lili marleen.abc",
       "timestamp": "2026-12-10T02:20:08.913Z"
     },
@@ -5749,10 +5753,6 @@
     {
       "filePath": "tv/i dream of jeannie.abc",
       "timestamp": "2026-12-09T06:57:17.466Z"
-    },
-    {
-      "filePath": "jazz/moon river.abc",
-      "timestamp": "2026-12-08T06:08:56.618Z"
     },
     {
       "filePath": "jazz/blue moon.abc",
@@ -6430,7 +6430,8 @@
       "tv/i dream of jeannie.abc": 2
     },
     "2026-12-10": {
-      "german/lili marleen.abc": 2
+      "german/lili marleen.abc": 2,
+      "jazz/moon river.abc": 2
     }
   },
   "statusLog": [
