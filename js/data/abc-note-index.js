@@ -209,6 +209,7 @@ class AbcNoteIndex {
         "german/ich hab die nacht getraeumet.abc": [62,66,67,69,70,72,74,75,79],
         "german/innsbruck ich muss dich lassen.abc": [64,65,67,69,70,72],
         "german/kein schoener land.abc": [60,64,65,67,69,70,72],
+        "german/lili marleen.abc": [61,62,64,66,67,69,71,73,74,76],
         "german/maria durch ein dornwald ging.abc": [62,67,69,70,72,74,75],
         "german/muss i denn.abc": [61,62,64,66,67,69,71,74],
         "german/o strassburg o strassburg.abc": [60,64,65,67,69,70,72,74],

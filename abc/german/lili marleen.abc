@@ -1,0 +1,15 @@
+X:1
+T:Lili Marleen
+C:Norbert Schultze (1938)
+O:Germany
+N:Melody and chords from trillian.mit.edu (K:D), cross-checked against
+N:three independent MIDI arrangements (BitMidi 68824, hamienet 0134 and
+N:0495). Bar 4 pickup, dotted rhythm in bars 4-5, and bar 10 (d6 F2)
+N:follow the consensus of the MIDIs. No lyrics.
+M:4/4
+Q:1/4=96
+L:1/8
+K:D
+"D" F>F FG A2 F2 |"A7" G>G Gd c4 |"A7" E>E EF G2 GA |"A7" c>B A>G "D" F3 D |
+"G" B2 c>d c2 B2 |"D" B2 A2 c3 B |"A7" A2 G2 B3 A |"D" G2 F2 A3 F |
+"A7" A3 G G2 e2 |"D" d6 F2 |"A7" A3 G G2 C2 |"D" D6 z2 |]

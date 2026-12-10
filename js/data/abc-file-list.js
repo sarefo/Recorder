@@ -1445,6 +1445,13 @@ class AbcFileList {
                 "added": "2026-10-24"
         },
         {
+                "name": "Lili Marleen",
+                "file": "german/lili marleen.abc",
+                "category": "german",
+                "hash": "0893ac0af7",
+                "added": "2026-12-10"
+        },
+        {
                 "name": "Maria durch ein Dornwald ging",
                 "file": "german/maria durch ein dornwald ging.abc",
                 "category": "german",
