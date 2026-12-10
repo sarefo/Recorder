@@ -1717,6 +1717,15 @@
       "createdAt": "2026-10-24T11:46:54.430Z",
       "updatedAt": "2026-10-24T12:10:18.189Z"
     },
+    "german/lili marleen.abc": {
+      "status": null,
+      "favorite": true,
+      "notes": "",
+      "lastPlayed": "2026-12-10T02:20:08.913Z",
+      "playCount": 1,
+      "createdAt": "2026-12-10T02:19:52.797Z",
+      "updatedAt": "2026-12-10T02:20:29.135Z"
+    },
     "german/maria durch ein dornwald ging.abc": {
       "status": "good",
       "favorite": true,
@@ -5690,6 +5699,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "german/lili marleen.abc",
+      "timestamp": "2026-12-10T02:20:08.913Z"
+    },
+    {
       "filePath": "occitan/ai vist lo lop.abc",
       "timestamp": "2026-12-09T07:20:36.836Z"
     },
@@ -5764,10 +5777,6 @@
     {
       "filePath": "philippine/ili-ili tulog anay.abc",
       "timestamp": "2026-12-08T05:58:53.205Z"
-    },
-    {
-      "filePath": "french/douce dame jolie.abc",
-      "timestamp": "2026-12-08T05:56:12.691Z"
     }
   ],
   "activity": {
@@ -6419,6 +6428,9 @@
       "occitan/ai vist lo lop.abc": 3,
       "occitan/la cambo me fai mau.abc": 2,
       "tv/i dream of jeannie.abc": 2
+    },
+    "2026-12-10": {
+      "german/lili marleen.abc": 1
     }
   },
   "statusLog": [
@@ -8330,6 +8342,32 @@
         "transSeen": 4,
         "count": 1,
         "at": "2026-10-24T12:06:42.334Z"
+      }
+    },
+    "german/lili marleen.abc": {
+      "0": {
+        "pitch": "^F",
+        "prev": null,
+        "pitchSeen": 9,
+        "transSeen": 0,
+        "count": 1,
+        "at": "2026-12-10T02:20:19.037Z"
+      },
+      "10": {
+        "pitch": "^c",
+        "prev": "d",
+        "pitchSeen": 5,
+        "transSeen": 2,
+        "count": 1,
+        "at": "2026-12-10T02:20:19.041Z"
+      },
+      "50": {
+        "pitch": "^C",
+        "prev": "G",
+        "pitchSeen": 1,
+        "transSeen": 1,
+        "count": 1,
+        "at": "2026-12-10T02:20:19.043Z"
       }
     },
     "german/maria durch ein dornwald ging.abc": {
@@ -11329,6 +11367,23 @@
         "5": {
           "state": "red",
           "pitch": "_B"
+        }
+      }
+    },
+    "german/lili marleen.abc": {
+      "at": "2026-12-10T02:20:09.035Z",
+      "notes": {
+        "0": {
+          "state": "red",
+          "pitch": "^F"
+        },
+        "10": {
+          "state": "red",
+          "pitch": "^c"
+        },
+        "50": {
+          "state": "red",
+          "pitch": "^C"
         }
       }
     },
