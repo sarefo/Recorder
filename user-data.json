@@ -2364,8 +2364,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-11-25T05:17:32.233Z",
-      "playCount": 27,
+      "lastPlayed": "2026-12-11T11:11:56.560Z",
+      "playCount": 28,
       "createdAt": "2026-10-13T03:57:34.032Z",
       "updatedAt": "2026-10-30T05:00:26.736Z"
     },
@@ -5699,6 +5699,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "jazz/autumn leaves.abc",
+      "timestamp": "2026-12-11T11:11:56.560Z"
+    },
+    {
       "filePath": "jazz/moon river.abc",
       "timestamp": "2026-12-11T11:09:09.740Z"
     },
@@ -5773,10 +5777,6 @@
     {
       "filePath": "chinese/liangshanbo.abc",
       "timestamp": "2026-12-09T07:07:37.181Z"
-    },
-    {
-      "filePath": "chinese/zou xikou.abc",
-      "timestamp": "2026-12-09T07:05:58.660Z"
     }
   ],
   "activity": {
@@ -6440,6 +6440,7 @@
       "japanese/hana.abc": 1,
       "japanese/kojo no tsuki.abc": 1,
       "japanese/momiji.abc": 1,
+      "jazz/autumn leaves.abc": 1,
       "jazz/moon river.abc": 1,
       "philippine/bahay kubo.abc": 1,
       "scottish/balquidder_lasses.abc": 1
