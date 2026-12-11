@@ -4678,8 +4678,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-11-16T11:01:27.129Z",
-      "playCount": 56,
+      "lastPlayed": "2026-12-11T11:05:51.458Z",
+      "playCount": 57,
       "createdAt": "2026-01-18T20:46:38.367Z"
     },
     "scottish/birkhall.abc": {
@@ -5699,6 +5699,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "scottish/balquidder_lasses.abc",
+      "timestamp": "2026-12-11T11:05:51.458Z"
+    },
+    {
       "filePath": "american/when johnny comes marching home.abc",
       "timestamp": "2026-12-11T11:01:28.559Z"
     },
@@ -5773,10 +5777,6 @@
     {
       "filePath": "chinese/zou xikou.abc",
       "timestamp": "2026-12-09T07:05:58.660Z"
-    },
-    {
-      "filePath": "tv/i dream of jeannie.abc",
-      "timestamp": "2026-12-09T06:57:17.466Z"
     }
   ],
   "activity": {
@@ -6440,7 +6440,8 @@
       "japanese/hana.abc": 1,
       "japanese/kojo no tsuki.abc": 1,
       "japanese/momiji.abc": 1,
-      "philippine/bahay kubo.abc": 1
+      "philippine/bahay kubo.abc": 1,
+      "scottish/balquidder_lasses.abc": 1
     }
   },
   "statusLog": [
