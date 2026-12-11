@@ -987,8 +987,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-11-14T01:48:45.723Z",
-      "playCount": 8,
+      "lastPlayed": "2026-12-11T11:28:03.568Z",
+      "playCount": 9,
       "createdAt": "2026-11-01T02:08:18.261Z",
       "updatedAt": "2026-11-01T02:19:13.542Z"
     },
@@ -5699,6 +5699,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "film/anything goes.abc",
+      "timestamp": "2026-12-11T11:28:03.568Z"
+    },
+    {
       "filePath": "pop/the bangles/eternal flame.abc",
       "timestamp": "2026-12-11T11:21:23.746Z"
     },
@@ -5773,10 +5777,6 @@
     {
       "filePath": "breton/les filles des forges de paimpont.abc",
       "timestamp": "2026-12-09T07:13:54.148Z"
-    },
-    {
-      "filePath": "japanese/hashire kotaro.abc",
-      "timestamp": "2026-12-09T07:11:11.036Z"
     }
   ],
   "activity": {
@@ -6437,6 +6437,7 @@
     },
     "2026-12-11": {
       "american/when johnny comes marching home.abc": 1,
+      "film/anything goes.abc": 1,
       "japanese/hana.abc": 1,
       "japanese/kojo no tsuki.abc": 1,
       "japanese/momiji.abc": 1,
