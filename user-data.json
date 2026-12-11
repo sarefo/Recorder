@@ -4499,8 +4499,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-11-25T05:30:00.878Z",
-      "playCount": 7,
+      "lastPlayed": "2026-12-11T11:21:23.746Z",
+      "playCount": 8,
       "createdAt": "2026-11-02T13:15:10.953Z",
       "updatedAt": "2026-11-02T13:26:44.368Z"
     },
@@ -5699,6 +5699,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "pop/the bangles/eternal flame.abc",
+      "timestamp": "2026-12-11T11:21:23.746Z"
+    },
+    {
       "filePath": "pop/mad world.abc",
       "timestamp": "2026-12-11T11:15:40.583Z"
     },
@@ -5773,10 +5777,6 @@
     {
       "filePath": "japanese/hashire kotaro.abc",
       "timestamp": "2026-12-09T07:11:11.036Z"
-    },
-    {
-      "filePath": "chinese/molihua.abc",
-      "timestamp": "2026-12-09T07:07:41.512Z"
     }
   ],
   "activity": {
@@ -6444,6 +6444,7 @@
       "jazz/moon river.abc": 1,
       "philippine/bahay kubo.abc": 1,
       "pop/mad world.abc": 1,
+      "pop/the bangles/eternal flame.abc": 1,
       "scottish/balquidder_lasses.abc": 1
     }
   },
