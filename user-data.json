@@ -4430,8 +4430,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-12-01T11:23:09.917Z",
-      "playCount": 10,
+      "lastPlayed": "2026-12-11T11:15:40.583Z",
+      "playCount": 11,
       "createdAt": "2026-10-27T14:01:49.066Z",
       "updatedAt": "2026-10-28T02:44:12.110Z"
     },
@@ -5699,6 +5699,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "pop/mad world.abc",
+      "timestamp": "2026-12-11T11:15:40.583Z"
+    },
+    {
       "filePath": "jazz/autumn leaves.abc",
       "timestamp": "2026-12-11T11:11:56.560Z"
     },
@@ -5773,10 +5777,6 @@
     {
       "filePath": "chinese/molihua.abc",
       "timestamp": "2026-12-09T07:07:41.512Z"
-    },
-    {
-      "filePath": "chinese/liangshanbo.abc",
-      "timestamp": "2026-12-09T07:07:37.181Z"
     }
   ],
   "activity": {
