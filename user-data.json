@@ -2223,8 +2223,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-12-09T07:09:27.276Z",
-      "playCount": 50,
+      "lastPlayed": "2026-12-11T10:55:15.917Z",
+      "playCount": 51,
       "createdAt": "2026-01-18T20:46:38.366Z"
     },
     "japanese/hanagasa ondo.abc": {
@@ -5699,6 +5699,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "japanese/hana.abc",
+      "timestamp": "2026-12-11T10:55:15.917Z"
+    },
+    {
       "filePath": "japanese/momiji.abc",
       "timestamp": "2026-12-10T04:08:52.614Z"
     },
@@ -5749,10 +5753,6 @@
     {
       "filePath": "japanese/hashire kotaro.abc",
       "timestamp": "2026-12-09T07:11:11.036Z"
-    },
-    {
-      "filePath": "japanese/hana.abc",
-      "timestamp": "2026-12-09T07:09:27.276Z"
     },
     {
       "filePath": "chinese/molihua.abc",
@@ -6436,6 +6436,7 @@
       "jazz/moon river.abc": 2
     },
     "2026-12-11": {
+      "japanese/hana.abc": 1,
       "japanese/momiji.abc": 1
     }
   },
