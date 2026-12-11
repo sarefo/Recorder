@@ -2449,8 +2449,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-12-10T03:28:30.753Z",
-      "playCount": 17,
+      "lastPlayed": "2026-12-11T11:09:09.740Z",
+      "playCount": 18,
       "createdAt": "2026-11-03T12:52:58.238Z",
       "updatedAt": "2026-11-04T01:54:06.152Z"
     },
@@ -5699,6 +5699,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "jazz/moon river.abc",
+      "timestamp": "2026-12-11T11:09:09.740Z"
+    },
+    {
       "filePath": "scottish/balquidder_lasses.abc",
       "timestamp": "2026-12-11T11:05:51.458Z"
     },
@@ -5733,10 +5737,6 @@
     {
       "filePath": "french/tourdion.abc",
       "timestamp": "2026-12-10T03:29:54.784Z"
-    },
-    {
-      "filePath": "jazz/moon river.abc",
-      "timestamp": "2026-12-10T03:28:30.753Z"
     },
     {
       "filePath": "german/lili marleen.abc",
@@ -6440,6 +6440,7 @@
       "japanese/hana.abc": 1,
       "japanese/kojo no tsuki.abc": 1,
       "japanese/momiji.abc": 1,
+      "jazz/moon river.abc": 1,
       "philippine/bahay kubo.abc": 1,
       "scottish/balquidder_lasses.abc": 1
     }
