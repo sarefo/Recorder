@@ -30,8 +30,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-11-13T07:48:05.294Z",
-      "playCount": 18,
+      "lastPlayed": "2026-12-11T11:01:28.559Z",
+      "playCount": 19,
       "createdAt": "2026-07-28T06:53:46.507Z"
     },
     "american/which side are you on.abc": {
@@ -5699,6 +5699,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "american/when johnny comes marching home.abc",
+      "timestamp": "2026-12-11T11:01:28.559Z"
+    },
+    {
       "filePath": "philippine/bahay kubo.abc",
       "timestamp": "2026-12-11T10:58:59.519Z"
     },
@@ -5773,10 +5777,6 @@
     {
       "filePath": "tv/i dream of jeannie.abc",
       "timestamp": "2026-12-09T06:57:17.466Z"
-    },
-    {
-      "filePath": "jazz/blue moon.abc",
-      "timestamp": "2026-12-08T06:06:27.127Z"
     }
   ],
   "activity": {
@@ -6436,6 +6436,7 @@
       "jazz/moon river.abc": 2
     },
     "2026-12-11": {
+      "american/when johnny comes marching home.abc": 1,
       "japanese/hana.abc": 1,
       "japanese/kojo no tsuki.abc": 1,
       "japanese/momiji.abc": 1,
