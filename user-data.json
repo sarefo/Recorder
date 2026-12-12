@@ -2249,8 +2249,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-12-09T07:11:11.036Z",
-      "playCount": 14,
+      "lastPlayed": "2026-12-12T03:57:09.166Z",
+      "playCount": 15,
       "createdAt": "2026-08-31T18:32:58.388Z",
       "updatedAt": "2026-10-17T05:30:22.284Z"
     },
@@ -5699,6 +5699,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "japanese/hashire kotaro.abc",
+      "timestamp": "2026-12-12T03:57:09.166Z"
+    },
+    {
       "filePath": "israeli/hevenu shalom aleichem.abc",
       "timestamp": "2026-12-12T03:54:02.419Z"
     },
@@ -5773,10 +5777,6 @@
     {
       "filePath": "occitan/ai vist lo lop.abc",
       "timestamp": "2026-12-09T07:20:36.836Z"
-    },
-    {
-      "filePath": "occitan/adiu paure carnaval.abc",
-      "timestamp": "2026-12-09T07:19:30.313Z"
     }
   ],
   "activity": {
@@ -6450,7 +6450,8 @@
     },
     "2026-12-12": {
       "film/anything goes.abc": 1,
-      "israeli/hevenu shalom aleichem.abc": 2
+      "israeli/hevenu shalom aleichem.abc": 2,
+      "japanese/hashire kotaro.abc": 3
     }
   },
   "statusLog": [
