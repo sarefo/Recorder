@@ -1060,8 +1060,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-11-05T06:18:14.915Z",
-      "playCount": 13,
+      "lastPlayed": "2026-12-12T03:58:52.544Z",
+      "playCount": 14,
       "createdAt": "2026-08-30T09:37:29.371Z",
       "updatedAt": "2026-10-31T08:21:20.627Z"
     },
@@ -5699,6 +5699,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "film/herbie's theme.abc",
+      "timestamp": "2026-12-12T03:58:52.544Z"
+    },
+    {
       "filePath": "japanese/hashire kotaro.abc",
       "timestamp": "2026-12-12T03:57:09.166Z"
     },
@@ -5773,10 +5777,6 @@
     {
       "filePath": "german/lili marleen.abc",
       "timestamp": "2026-12-10T02:20:08.913Z"
-    },
-    {
-      "filePath": "occitan/ai vist lo lop.abc",
-      "timestamp": "2026-12-09T07:20:36.836Z"
     }
   ],
   "activity": {
@@ -6450,6 +6450,7 @@
     },
     "2026-12-12": {
       "film/anything goes.abc": 1,
+      "film/herbie's theme.abc": 2,
       "israeli/hevenu shalom aleichem.abc": 2,
       "japanese/hashire kotaro.abc": 3
     }
