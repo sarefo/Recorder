@@ -290,6 +290,7 @@ class AbcNoteIndex {
         "jazz/blue monk.abc": [60,67,68,69,70,71,72,74,75,76,77,78,79,80],
         "jazz/blue moon.abc": [65,66,67,69,71,72,74,76],
         "jazz/bye bye blackbird.abc": [62,64,65,66,67,69,70,72],
+        "jazz/comin home baby.abc": [60,62,65,67,68,69,70,71,72,74,75,76,77,79,80,81],
         "jazz/days of wine and roses.abc": [60,61,62,64,65,67,69,70,72,74,76],
         "jazz/embraceable you.abc": [60,62,64,65,67,69,70,71,72,73],
         "jazz/girl from ipanema.abc": [60,62,63,64,65,66,67,68,69,70,71,72,74],

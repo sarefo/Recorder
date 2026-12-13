@@ -2012,6 +2012,13 @@ class AbcFileList {
                 "added": "2026-10-12"
         },
         {
+                "name": "Comin' Home Baby",
+                "file": "jazz/comin home baby.abc",
+                "category": "jazz",
+                "hash": "8260814c4b",
+                "added": "2026-12-13"
+        },
+        {
                 "name": "Days of Wine and Roses",
                 "file": "jazz/days of wine and roses.abc",
                 "category": "jazz",
