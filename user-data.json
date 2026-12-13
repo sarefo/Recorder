@@ -2405,12 +2405,13 @@
       "createdAt": "2026-10-13T03:57:34.035Z"
     },
     "jazz/comin home baby.abc": {
-      "status": null,
-      "favorite": false,
+      "status": "needs-practice",
+      "favorite": true,
       "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-13T13:21:36.784Z"
+      "lastPlayed": "2026-12-13T13:22:29.800Z",
+      "playCount": 1,
+      "createdAt": "2026-12-13T13:21:36.784Z",
+      "updatedAt": "2026-12-13T13:22:59.879Z"
     },
     "jazz/days of wine and roses.abc": {
       "status": null,
@@ -5707,6 +5708,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "jazz/comin home baby.abc",
+      "timestamp": "2026-12-13T13:22:29.800Z"
+    },
+    {
       "filePath": "film/herbie's theme.abc",
       "timestamp": "2026-12-12T03:58:52.544Z"
     },
@@ -5781,10 +5786,6 @@
     {
       "filePath": "french/tourdion.abc",
       "timestamp": "2026-12-10T03:29:54.784Z"
-    },
-    {
-      "filePath": "german/lili marleen.abc",
-      "timestamp": "2026-12-10T02:20:08.913Z"
     }
   ],
   "activity": {
@@ -6461,6 +6462,9 @@
       "film/herbie's theme.abc": 2,
       "israeli/hevenu shalom aleichem.abc": 2,
       "japanese/hashire kotaro.abc": 3
+    },
+    "2026-12-13": {
+      "jazz/comin home baby.abc": 1
     }
   },
   "statusLog": [
@@ -7348,6 +7352,11 @@
       "path": "german/lili marleen.abc",
       "status": "practicing",
       "at": "2026-12-10T02:21:49.463Z"
+    },
+    {
+      "path": "jazz/comin home baby.abc",
+      "status": "needs-practice",
+      "at": "2026-12-13T13:22:59.879Z"
     }
   ],
   "marks": {
@@ -8967,6 +8976,16 @@
         "transSeen": 1,
         "count": 1,
         "at": "2026-11-03T13:07:14.049Z"
+      }
+    },
+    "jazz/comin home baby.abc": {
+      "32": {
+        "pitch": "_B",
+        "prev": null,
+        "pitchSeen": 7,
+        "transSeen": 0,
+        "count": 1,
+        "at": "2026-12-13T13:22:39.943Z"
       }
     },
     "jazz/girl from ipanema.abc": {
@@ -11872,6 +11891,15 @@
         "24": {
           "state": "red",
           "pitch": "_E"
+        }
+      }
+    },
+    "jazz/comin home baby.abc": {
+      "at": "2026-12-13T13:22:29.932Z",
+      "notes": {
+        "32": {
+          "state": "red",
+          "pitch": "_B"
         }
       }
     },
