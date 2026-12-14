@@ -6467,7 +6467,7 @@
       "jazz/comin home baby.abc": 1
     },
     "2026-12-14": {
-      "jazz/comin home baby.abc": 1
+      "jazz/comin home baby.abc": 2
     }
   },
   "statusLog": [
@@ -8982,6 +8982,14 @@
       }
     },
     "jazz/comin home baby.abc": {
+      "13": {
+        "pitch": "_A",
+        "prev": "F",
+        "pitchSeen": 6,
+        "transSeen": 2,
+        "count": 1,
+        "at": "2026-12-14T01:55:47.519Z"
+      },
       "32": {
         "pitch": "_B",
         "prev": null,
@@ -8989,6 +8997,38 @@
         "transSeen": 0,
         "count": 1,
         "at": "2026-12-13T13:22:39.943Z"
+      },
+      "54": {
+        "pitch": "^G",
+        "prev": "G",
+        "pitchSeen": 3,
+        "transSeen": 1,
+        "count": 1,
+        "at": "2026-12-14T01:56:01.340Z"
+      },
+      "82": {
+        "pitch": "_a",
+        "prev": "g",
+        "pitchSeen": 2,
+        "transSeen": 1,
+        "count": 1,
+        "at": "2026-12-14T01:56:25.950Z"
+      },
+      "119": {
+        "pitch": "^G",
+        "prev": "A",
+        "pitchSeen": 3,
+        "transSeen": 1,
+        "count": 1,
+        "at": "2026-12-14T01:57:00.388Z"
+      },
+      "137": {
+        "pitch": "_e",
+        "prev": "=B",
+        "pitchSeen": 1,
+        "transSeen": 1,
+        "count": 1,
+        "at": "2026-12-14T01:57:26.204Z"
       }
     },
     "jazz/girl from ipanema.abc": {
@@ -11898,11 +11938,31 @@
       }
     },
     "jazz/comin home baby.abc": {
-      "at": "2026-12-13T13:22:29.932Z",
+      "at": "2026-12-14T01:57:16.200Z",
       "notes": {
+        "13": {
+          "state": "red",
+          "pitch": "_A"
+        },
         "32": {
           "state": "red",
           "pitch": "_B"
+        },
+        "54": {
+          "state": "red",
+          "pitch": "^G"
+        },
+        "82": {
+          "state": "red",
+          "pitch": "_a"
+        },
+        "119": {
+          "state": "red",
+          "pitch": "^G"
+        },
+        "137": {
+          "state": "red",
+          "pitch": "_e"
         }
       }
     },
