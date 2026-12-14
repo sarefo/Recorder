@@ -2364,8 +2364,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-12-11T11:11:56.560Z",
-      "playCount": 28,
+      "lastPlayed": "2026-12-14T02:04:15.921Z",
+      "playCount": 29,
       "createdAt": "2026-10-13T03:57:34.032Z",
       "updatedAt": "2026-10-30T05:00:26.736Z"
     },
@@ -5708,6 +5708,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "jazz/autumn leaves.abc",
+      "timestamp": "2026-12-14T02:04:15.921Z"
+    },
+    {
       "filePath": "jazz/moon river.abc",
       "timestamp": "2026-12-14T02:01:28.766Z"
     },
@@ -5746,10 +5750,6 @@
     {
       "filePath": "pop/mad world.abc",
       "timestamp": "2026-12-11T11:15:40.583Z"
-    },
-    {
-      "filePath": "jazz/autumn leaves.abc",
-      "timestamp": "2026-12-11T11:11:56.560Z"
     },
     {
       "filePath": "scottish/balquidder_lasses.abc",
@@ -6467,6 +6467,7 @@
       "jazz/comin home baby.abc": 1
     },
     "2026-12-14": {
+      "jazz/autumn leaves.abc": 1,
       "jazz/comin home baby.abc": 2,
       "jazz/moon river.abc": 1
     }
