@@ -2355,8 +2355,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-11-25T05:20:13.455Z",
-      "playCount": 13,
+      "lastPlayed": "2026-12-14T02:07:00.215Z",
+      "playCount": 14,
       "createdAt": "2026-01-18T20:46:38.366Z",
       "updatedAt": "2026-11-02T12:15:59.746Z"
     },
@@ -5708,6 +5708,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "jazz/all of me.abc",
+      "timestamp": "2026-12-14T02:07:00.215Z"
+    },
+    {
       "filePath": "jazz/autumn leaves.abc",
       "timestamp": "2026-12-14T02:04:15.921Z"
     },
@@ -5782,10 +5786,6 @@
     {
       "filePath": "french/douce dame jolie.abc",
       "timestamp": "2026-12-10T04:05:40.682Z"
-    },
-    {
-      "filePath": "french/tourdion.abc",
-      "timestamp": "2026-12-10T03:29:54.784Z"
     }
   ],
   "activity": {
@@ -6467,6 +6467,7 @@
       "jazz/comin home baby.abc": 1
     },
     "2026-12-14": {
+      "jazz/all of me.abc": 1,
       "jazz/autumn leaves.abc": 1,
       "jazz/comin home baby.abc": 2,
       "jazz/moon river.abc": 1
