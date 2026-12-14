@@ -2405,13 +2405,13 @@
       "createdAt": "2026-10-13T03:57:34.035Z"
     },
     "jazz/comin home baby.abc": {
-      "status": "needs-practice",
+      "status": "practicing",
       "favorite": true,
       "notes": "",
       "lastPlayed": "2026-12-13T13:22:29.800Z",
       "playCount": 1,
       "createdAt": "2026-12-13T13:21:36.784Z",
-      "updatedAt": "2026-12-13T13:22:59.879Z"
+      "updatedAt": "2026-12-14T02:01:15.431Z"
     },
     "jazz/days of wine and roses.abc": {
       "status": null,
@@ -2458,8 +2458,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-12-11T11:09:09.740Z",
-      "playCount": 18,
+      "lastPlayed": "2026-12-14T02:01:28.766Z",
+      "playCount": 19,
       "createdAt": "2026-11-03T12:52:58.238Z",
       "updatedAt": "2026-11-04T01:54:06.152Z"
     },
@@ -5708,6 +5708,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "jazz/moon river.abc",
+      "timestamp": "2026-12-14T02:01:28.766Z"
+    },
+    {
       "filePath": "jazz/comin home baby.abc",
       "timestamp": "2026-12-13T13:22:29.800Z"
     },
@@ -5746,10 +5750,6 @@
     {
       "filePath": "jazz/autumn leaves.abc",
       "timestamp": "2026-12-11T11:11:56.560Z"
-    },
-    {
-      "filePath": "jazz/moon river.abc",
-      "timestamp": "2026-12-11T11:09:09.740Z"
     },
     {
       "filePath": "scottish/balquidder_lasses.abc",
@@ -6467,7 +6467,8 @@
       "jazz/comin home baby.abc": 1
     },
     "2026-12-14": {
-      "jazz/comin home baby.abc": 2
+      "jazz/comin home baby.abc": 2,
+      "jazz/moon river.abc": 1
     }
   },
   "statusLog": [
@@ -7360,6 +7361,11 @@
       "path": "jazz/comin home baby.abc",
       "status": "needs-practice",
       "at": "2026-12-13T13:22:59.879Z"
+    },
+    {
+      "path": "jazz/comin home baby.abc",
+      "status": "practicing",
+      "at": "2026-12-14T02:01:15.431Z"
     }
   ],
   "marks": {
