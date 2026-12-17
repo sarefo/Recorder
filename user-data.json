@@ -65,8 +65,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-11-17T07:19:34.272Z",
-      "playCount": 36,
+      "lastPlayed": "2026-12-17T14:56:22.236Z",
+      "playCount": 37,
       "createdAt": "2026-01-18T20:46:38.366Z"
     },
     "austrian/es wird scho gleich dumpa.abc": {
@@ -5708,6 +5708,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "australian/waltzing matilda.abc",
+      "timestamp": "2026-12-17T14:56:22.236Z"
+    },
+    {
       "filePath": "jazz/all of me.abc",
       "timestamp": "2026-12-14T02:07:00.215Z"
     },
@@ -5782,10 +5786,6 @@
     {
       "filePath": "tv/rawhide.abc",
       "timestamp": "2026-12-10T04:07:43.431Z"
-    },
-    {
-      "filePath": "french/douce dame jolie.abc",
-      "timestamp": "2026-12-10T04:05:40.682Z"
     }
   ],
   "activity": {
@@ -6471,6 +6471,10 @@
       "jazz/autumn leaves.abc": 1,
       "jazz/comin home baby.abc": 2,
       "jazz/moon river.abc": 1
+    },
+    "2026-12-17": {
+      "australian/waltzing matilda.abc": 1,
+      "jazz/all of me.abc": 1
     }
   },
   "statusLog": [
