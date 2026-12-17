@@ -1622,8 +1622,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-11-25T04:48:11.145Z",
-      "playCount": 9,
+      "lastPlayed": "2026-12-17T14:58:01.640Z",
+      "playCount": 10,
       "createdAt": "2026-10-24T11:46:54.430Z",
       "updatedAt": "2026-10-24T11:49:16.156Z"
     },
@@ -5708,6 +5708,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "german/ach bittrer winter.abc",
+      "timestamp": "2026-12-17T14:58:01.640Z"
+    },
+    {
       "filePath": "australian/waltzing matilda.abc",
       "timestamp": "2026-12-17T14:56:22.236Z"
     },
@@ -5782,10 +5786,6 @@
     {
       "filePath": "japanese/momiji.abc",
       "timestamp": "2026-12-10T04:08:52.614Z"
-    },
-    {
-      "filePath": "tv/rawhide.abc",
-      "timestamp": "2026-12-10T04:07:43.431Z"
     }
   ],
   "activity": {
@@ -6474,6 +6474,7 @@
     },
     "2026-12-17": {
       "australian/waltzing matilda.abc": 1,
+      "german/ach bittrer winter.abc": 1,
       "jazz/all of me.abc": 1
     }
   },
