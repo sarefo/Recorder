@@ -4508,8 +4508,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-12-11T11:21:23.746Z",
-      "playCount": 8,
+      "lastPlayed": "2026-12-17T15:10:46.115Z",
+      "playCount": 9,
       "createdAt": "2026-11-02T13:15:10.953Z",
       "updatedAt": "2026-11-02T13:26:44.368Z"
     },
@@ -5708,6 +5708,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "pop/the bangles/eternal flame.abc",
+      "timestamp": "2026-12-17T15:10:46.115Z"
+    },
+    {
       "filePath": "pop/mr sandman.abc",
       "timestamp": "2026-12-17T15:09:34.136Z"
     },
@@ -5774,10 +5778,6 @@
     {
       "filePath": "film/anything goes.abc",
       "timestamp": "2026-12-11T11:28:03.568Z"
-    },
-    {
-      "filePath": "pop/the bangles/eternal flame.abc",
-      "timestamp": "2026-12-11T11:21:23.746Z"
     },
     {
       "filePath": "pop/mad world.abc",
@@ -6479,7 +6479,8 @@
       "film/hisaishi/summer.abc": 1,
       "german/ach bittrer winter.abc": 1,
       "jazz/all of me.abc": 1,
-      "pop/mr sandman.abc": 2
+      "pop/mr sandman.abc": 2,
+      "pop/the bangles/eternal flame.abc": 1
     }
   },
   "statusLog": [
