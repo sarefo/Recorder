@@ -1093,8 +1093,8 @@
       "status": "mastered",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-11-20T07:54:18.306Z",
-      "playCount": 29,
+      "lastPlayed": "2026-12-17T15:07:15.636Z",
+      "playCount": 30,
       "createdAt": "2026-01-18T20:46:38.366Z",
       "updatedAt": "2026-10-25T04:58:17.617Z"
     },
@@ -1102,8 +1102,8 @@
       "status": "needs-practice",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-11-10T12:12:30.813Z",
-      "playCount": 1,
+      "lastPlayed": "2026-12-17T15:06:44.439Z",
+      "playCount": 2,
       "createdAt": "2026-11-07T03:10:49.713Z",
       "updatedAt": "2026-11-10T12:14:33.584Z"
     },
@@ -1111,8 +1111,8 @@
       "status": "practicing",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-10-13T03:59:18.725Z",
-      "playCount": 21,
+      "lastPlayed": "2026-12-17T15:06:08.250Z",
+      "playCount": 22,
       "createdAt": "2026-01-18T20:46:38.366Z"
     },
     "film/hisaishi/tonari no totoro.abc": {
@@ -5708,6 +5708,18 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "film/hisaishi/mononoke.abc",
+      "timestamp": "2026-12-17T15:07:15.636Z"
+    },
+    {
+      "filePath": "film/hisaishi/sonatine.abc",
+      "timestamp": "2026-12-17T15:06:44.439Z"
+    },
+    {
+      "filePath": "film/hisaishi/summer.abc",
+      "timestamp": "2026-12-17T15:06:08.250Z"
+    },
+    {
       "filePath": "philippine/bahay kubo.abc",
       "timestamp": "2026-12-17T14:58:48.986Z"
     },
@@ -5774,18 +5786,6 @@
     {
       "filePath": "american/when johnny comes marching home.abc",
       "timestamp": "2026-12-11T11:01:28.559Z"
-    },
-    {
-      "filePath": "japanese/kojo no tsuki.abc",
-      "timestamp": "2026-12-11T10:56:37.745Z"
-    },
-    {
-      "filePath": "japanese/hana.abc",
-      "timestamp": "2026-12-11T10:55:15.917Z"
-    },
-    {
-      "filePath": "japanese/momiji.abc",
-      "timestamp": "2026-12-10T04:08:52.614Z"
     }
   ],
   "activity": {
@@ -6474,6 +6474,9 @@
     },
     "2026-12-17": {
       "australian/waltzing matilda.abc": 1,
+      "film/hisaishi/mononoke.abc": 1,
+      "film/hisaishi/sonatine.abc": 1,
+      "film/hisaishi/summer.abc": 1,
       "german/ach bittrer winter.abc": 1,
       "jazz/all of me.abc": 1
     }
@@ -8024,6 +8027,16 @@
         "transSeen": 1,
         "count": 1,
         "at": "2026-11-10T12:12:40.964Z"
+      }
+    },
+    "film/hisaishi/summer.abc": {
+      "41": {
+        "pitch": "_B",
+        "prev": "A",
+        "pitchSeen": 2,
+        "transSeen": 2,
+        "count": 1,
+        "at": "2026-12-17T15:06:18.358Z"
       }
     },
     "film/imperial march.abc": {
@@ -11202,6 +11215,15 @@
       "at": "2026-11-10T12:12:30.963Z",
       "notes": {
         "54": {
+          "state": "red",
+          "pitch": "_B"
+        }
+      }
+    },
+    "film/hisaishi/summer.abc": {
+      "at": "2026-12-17T15:06:08.356Z",
+      "notes": {
+        "41": {
           "state": "red",
           "pitch": "_B"
         }
