@@ -470,13 +470,13 @@ class AbcPlayer {
                 }
             } else if ((event.key === 'f' || event.key === 'F') &&
                        !event.ctrlKey && !event.shiftKey && !event.altKey && !event.metaKey) {
-                // F - open the files/folder view (same as the Files button).
-                // isDialogOpen() also stops a second dialog stacking on top
-                // of the first while it is open.
+                // F - open the files/folder view and focus the search input so
+                // the user can type right away. isDialogOpen() also stops a
+                // second dialog stacking on top of the first while it is open.
                 if (!isTextEntry(event.target) && !isDialogOpen()) {
                     event.preventDefault();
                     if (event.type === 'keydown' && !event.repeat) {
-                        this.fileManager.openFilesDialog();
+                        this.fileManager.openFilesDialog({ focusSearch: true });
                     }
                     return false;
                 }

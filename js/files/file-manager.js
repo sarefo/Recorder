@@ -179,7 +179,14 @@ class FileManager {
         return container;
     }
 
-    openFilesDialog() {
+    /**
+     * Opens the files/folder dialog.
+     * @param {Object} [options] - Dialog options
+     * @param {boolean} [options.focusSearch=false] - Focus the search input immediately
+     *   (used when opened via the keyboard shortcut, avoided for button taps so mobile
+     *   doesn't pop up the on-screen keyboard)
+     */
+    openFilesDialog({ focusSearch = false } = {}) {
         this.applyDefaultFilter();
         // Create dialog overlay
         const dialogOverlay = document.createElement('div');
@@ -292,8 +299,9 @@ class FileManager {
 
         this.revealCurrentFile(filesList);
 
-        // Focus search input after a brief delay (for mobile keyboard)
-        //setTimeout(() => searchInput.focus(), 100);
+        if (focusSearch) {
+            searchInput.focus({ preventScroll: true });
+        }
     }
 
     /**
