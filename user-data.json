@@ -4448,8 +4448,8 @@
       "status": "practicing",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-12-06T06:28:55.247Z",
-      "playCount": 9,
+      "lastPlayed": "2026-12-17T15:09:34.136Z",
+      "playCount": 10,
       "createdAt": "2026-10-26T11:24:25.705Z",
       "updatedAt": "2026-10-26T11:24:40.651Z"
     },
@@ -5708,6 +5708,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "pop/mr sandman.abc",
+      "timestamp": "2026-12-17T15:09:34.136Z"
+    },
+    {
       "filePath": "film/hisaishi/mononoke.abc",
       "timestamp": "2026-12-17T15:07:15.636Z"
     },
@@ -5782,10 +5786,6 @@
     {
       "filePath": "scottish/balquidder_lasses.abc",
       "timestamp": "2026-12-11T11:05:51.458Z"
-    },
-    {
-      "filePath": "american/when johnny comes marching home.abc",
-      "timestamp": "2026-12-11T11:01:28.559Z"
     }
   ],
   "activity": {
@@ -6478,7 +6478,8 @@
       "film/hisaishi/sonatine.abc": 1,
       "film/hisaishi/summer.abc": 1,
       "german/ach bittrer winter.abc": 1,
-      "jazz/all of me.abc": 1
+      "jazz/all of me.abc": 1,
+      "pop/mr sandman.abc": 2
     }
   },
   "statusLog": [
