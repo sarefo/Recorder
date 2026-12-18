@@ -2041,8 +2041,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-12-12T03:54:02.419Z",
-      "playCount": 7,
+      "lastPlayed": "2026-12-18T02:59:35.236Z",
+      "playCount": 8,
       "createdAt": "2026-10-18T11:52:56.718Z",
       "updatedAt": "2026-11-06T10:38:19.807Z"
     },
@@ -5708,6 +5708,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "israeli/hevenu shalom aleichem.abc",
+      "timestamp": "2026-12-18T02:59:35.236Z"
+    },
+    {
       "filePath": "israeli/yerushalayim shel zahav.abc",
       "timestamp": "2026-12-18T02:56:22.128Z"
     },
@@ -5770,10 +5774,6 @@
     {
       "filePath": "japanese/hashire kotaro.abc",
       "timestamp": "2026-12-12T03:57:09.166Z"
-    },
-    {
-      "filePath": "israeli/hevenu shalom aleichem.abc",
-      "timestamp": "2026-12-12T03:54:02.419Z"
     },
     {
       "filePath": "japanese/edo komoriuta.abc",
