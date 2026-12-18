@@ -156,8 +156,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-12-09T07:15:09.837Z",
-      "playCount": 34,
+      "lastPlayed": "2026-12-18T01:47:35.625Z",
+      "playCount": 35,
       "createdAt": "2026-09-22T12:46:37.240Z",
       "updatedAt": "2026-11-03T08:21:15.611Z"
     },
@@ -5708,6 +5708,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "breton/son ar chistr.abc",
+      "timestamp": "2026-12-18T01:47:35.625Z"
+    },
+    {
       "filePath": "pop/the bangles/eternal flame.abc",
       "timestamp": "2026-12-17T15:10:46.115Z"
     },
@@ -5782,10 +5786,6 @@
     {
       "filePath": "pop/mad world.abc",
       "timestamp": "2026-12-11T11:15:40.583Z"
-    },
-    {
-      "filePath": "scottish/balquidder_lasses.abc",
-      "timestamp": "2026-12-11T11:05:51.458Z"
     }
   ],
   "activity": {
@@ -6483,6 +6483,7 @@
       "pop/the bangles/eternal flame.abc": 1
     },
     "2026-12-18": {
+      "breton/son ar chistr.abc": 1,
       "pop/the bangles/eternal flame.abc": 2
     }
   },
