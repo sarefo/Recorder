@@ -2090,8 +2090,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-11-20T04:06:10.035Z",
-      "playCount": 4,
+      "lastPlayed": "2026-12-18T02:56:22.128Z",
+      "playCount": 5,
       "createdAt": "2026-10-18T11:52:56.718Z",
       "updatedAt": "2026-11-13T07:41:30.859Z"
     },
@@ -5708,6 +5708,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "israeli/yerushalayim shel zahav.abc",
+      "timestamp": "2026-12-18T02:56:22.128Z"
+    },
+    {
       "filePath": "breton/son ar chistr.abc",
       "timestamp": "2026-12-18T01:47:35.625Z"
     },
@@ -5782,10 +5786,6 @@
     {
       "filePath": "film/anything goes.abc",
       "timestamp": "2026-12-11T11:28:03.568Z"
-    },
-    {
-      "filePath": "pop/mad world.abc",
-      "timestamp": "2026-12-11T11:15:40.583Z"
     }
   ],
   "activity": {
