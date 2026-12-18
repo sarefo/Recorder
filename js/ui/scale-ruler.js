@@ -481,6 +481,7 @@ ${tones.join(' ')}|]
 
         this.cells = [];
         this.notesEl.replaceChildren(this.frameEl);
+        const markBaroqueDiff = fm.currentFingeringSystem === 'baroque';
         for (const abcName of fm._getReferenceNotesList()) {
             const fingering = fm.getFingeringForNote(abcName);
             if (!fingering) continue;
@@ -489,7 +490,14 @@ ${tones.join(' ')}|]
             cell.className = 'scale-ribbon-cell';
             const label = document.createElement('div');
             label.className = 'scale-ribbon-label';
-            cell.append(label, fm._createSimpleFingeringDiagram(fingering, abcName));
+            const diagram = fm._createSimpleFingeringDiagram(fingering, abcName);
+            if (markBaroqueDiff && fm.differsFromGerman(abcName)) {
+                cell.classList.add('baroque-diff');
+                cell.title = 'Baroque fingering differs from German';
+                // Let the baroque-diff stylesheet tint override the default inline color
+                diagram.style.backgroundColor = '';
+            }
+            cell.append(label, diagram);
             this.notesEl.appendChild(cell);
             this.cells.push({ cell, label, pc: ScaleRuler.pitchClass(abcName) });
         }

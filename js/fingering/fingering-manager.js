@@ -606,6 +606,19 @@ class FingeringManager {
     }
 
     /**
+     * Returns whether a note's Baroque fingering differs from its German fingering
+     * @param {string} noteName - ABC note name (e.g. 'F', '^F', '^c')
+     * @returns {boolean} True when Baroque and German use different fingerings
+     */
+    differsFromGerman(noteName) {
+        const baroque = this.fingeringData[noteName];
+        const german = this.fingeringDataGerman[noteName];
+        if (!baroque || !german) return false;
+        return baroque.left.some((v, i) => v !== german.left[i])
+            || baroque.right.some((v, i) => v !== german.right[i]);
+    }
+
+    /**
      * Sets the fingering system to a specific type
      * @param {string} system - The fingering system ('baroque', 'german', or 'diziD')
      */

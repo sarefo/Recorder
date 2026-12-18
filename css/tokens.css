@@ -32,6 +32,11 @@
     --color-scale-change-soft: rgba(46, 158, 91, 0.16);
     --color-scale-outside:    #a8a8a8;
 
+    /* Baroque notes whose fingering differs from German (scale ribbon).
+       Warm amber: clear of blue chord tones and green scale changes. */
+    --color-baroque-diff:     #d97706;
+    --color-baroque-diff-bg:  #ffe0b2;
+
     /* ----- Colors: Neutrals (light mode) ----- */
     --color-bg:               #ffffff;
     --color-surface:          #f8f9fa;
@@ -167,6 +172,8 @@
         --color-scale-change:   #81c784;
         --color-scale-change-soft: rgba(129, 199, 132, 0.18);
         --color-scale-outside:  #6b7178;
+        --color-baroque-diff:   #f59e0b;
+        --color-baroque-diff-bg: #ffdca8;
 
         --color-overlay:        rgba(0, 0, 0, 0.65);
         --color-overlay-strong: rgba(0, 0, 0, 0.85);
@@ -203,6 +210,8 @@
     --color-scale-change:   #81c784;
     --color-scale-change-soft: rgba(129, 199, 132, 0.18);
     --color-scale-outside:  #6b7178;
+    --color-baroque-diff:   #f59e0b;
+    --color-baroque-diff-bg: #ffdca8;
 
     --color-overlay:        rgba(0, 0, 0, 0.65);
     --color-overlay-strong: rgba(0, 0, 0, 0.85);
