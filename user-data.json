@@ -156,8 +156,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-12-18T01:47:35.625Z",
-      "playCount": 35,
+      "lastPlayed": "2026-12-18T09:22:59.823Z",
+      "playCount": 36,
       "createdAt": "2026-09-22T12:46:37.240Z",
       "updatedAt": "2026-11-03T08:21:15.611Z"
     },
@@ -5708,6 +5708,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "breton/son ar chistr.abc",
+      "timestamp": "2026-12-18T09:22:59.823Z"
+    },
+    {
       "filePath": "jazz/the way you look tonight.abc",
       "timestamp": "2026-12-18T09:19:06.611Z"
     },
@@ -5726,10 +5730,6 @@
     {
       "filePath": "israeli/yerushalayim shel zahav.abc",
       "timestamp": "2026-12-18T02:56:22.128Z"
-    },
-    {
-      "filePath": "breton/son ar chistr.abc",
-      "timestamp": "2026-12-18T01:47:35.625Z"
     },
     {
       "filePath": "pop/the bangles/eternal flame.abc",
