@@ -2538,8 +2538,8 @@
       "status": "practicing",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-11-05T10:01:38.747Z",
-      "playCount": 3,
+      "lastPlayed": "2026-12-18T09:19:06.611Z",
+      "playCount": 4,
       "createdAt": "2026-10-13T03:57:34.036Z",
       "updatedAt": "2026-11-01T04:24:22.969Z"
     },
@@ -5708,6 +5708,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "jazz/the way you look tonight.abc",
+      "timestamp": "2026-12-18T09:19:06.611Z"
+    },
+    {
       "filePath": "pop/top of the world.abc",
       "timestamp": "2026-12-18T05:53:22.012Z"
     },
@@ -5782,10 +5786,6 @@
     {
       "filePath": "japanese/hashire kotaro.abc",
       "timestamp": "2026-12-12T03:57:09.166Z"
-    },
-    {
-      "filePath": "japanese/edo komoriuta.abc",
-      "timestamp": "2026-12-12T03:54:00.922Z"
     }
   ],
   "activity": {
@@ -6484,6 +6484,7 @@
     },
     "2026-12-18": {
       "breton/son ar chistr.abc": 3,
+      "jazz/the way you look tonight.abc": 1,
       "pop/the bangles/eternal flame.abc": 2,
       "pop/top of the world.abc": 2
     }
