@@ -5011,8 +5011,8 @@
       "status": "practicing",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-11-15T04:37:30.940Z",
-      "playCount": 6,
+      "lastPlayed": "2026-12-19T08:31:20.015Z",
+      "playCount": 7,
       "createdAt": "2026-11-12T13:45:11.365Z",
       "updatedAt": "2026-11-13T07:37:13.676Z"
     },
@@ -5237,8 +5237,8 @@
       "status": "practicing",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-12-19T08:21:46.184Z",
-      "playCount": 6,
+      "lastPlayed": "2026-12-19T08:31:24.181Z",
+      "playCount": 7,
       "createdAt": "2026-11-07T03:10:49.713Z",
       "updatedAt": "2026-11-10T12:06:15.331Z"
     },
@@ -5709,7 +5709,11 @@
   "recentlyPlayed": [
     {
       "filePath": "tv/i dream of jeannie.abc",
-      "timestamp": "2026-12-19T08:21:46.184Z"
+      "timestamp": "2026-12-19T08:31:24.181Z"
+    },
+    {
+      "filePath": "tv/biene maja.abc",
+      "timestamp": "2026-12-19T08:31:20.015Z"
     },
     {
       "filePath": "breton/son ar chistr.abc",
@@ -5782,10 +5786,6 @@
     {
       "filePath": "jazz/comin home baby.abc",
       "timestamp": "2026-12-13T13:22:29.800Z"
-    },
-    {
-      "filePath": "film/herbie's theme.abc",
-      "timestamp": "2026-12-12T03:58:52.544Z"
     }
   ],
   "activity": {
