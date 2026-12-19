@@ -4687,8 +4687,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-12-11T11:05:51.458Z",
-      "playCount": 57,
+      "lastPlayed": "2026-12-19T09:48:00.830Z",
+      "playCount": 58,
       "createdAt": "2026-01-18T20:46:38.367Z"
     },
     "scottish/birkhall.abc": {
@@ -5708,6 +5708,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "scottish/balquidder_lasses.abc",
+      "timestamp": "2026-12-19T09:48:00.830Z"
+    },
+    {
       "filePath": "scottish/francis_robertson.abc",
       "timestamp": "2026-12-19T09:14:05.067Z"
     },
@@ -5782,10 +5786,6 @@
     {
       "filePath": "jazz/all of me.abc",
       "timestamp": "2026-12-14T02:07:00.215Z"
-    },
-    {
-      "filePath": "jazz/autumn leaves.abc",
-      "timestamp": "2026-12-14T02:04:15.921Z"
     }
   ],
   "activity": {
