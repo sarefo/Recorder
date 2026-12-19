@@ -509,12 +509,10 @@ ${tones.join(' ')}|]
             ? 'Baroque fingering differs from German'
             : 'German fingering differs from Baroque';
 
-        for (const { cell, diagram, abcName } of this.cells) {
+        for (const { cell, abcName } of this.cells) {
             const isDiff = active && fm.differsFromGerman(abcName);
             cell.classList.toggle('baroque-diff', isDiff);
             cell.title = isDiff ? tooltip : '';
-            // Let the baroque-diff stylesheet tint override the default inline color
-            diagram.style.backgroundColor = isDiff ? '' : fm.config.backgroundColor;
         }
     }
 

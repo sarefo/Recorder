@@ -310,9 +310,7 @@ class FingeringManager {
             if (diagram) {
                 diagram.setAttribute('data-state', 'neutral');
                 diagram.classList.remove('clicked');
-                diagram.style.backgroundColor = diagram.classList.contains('baroque-diff')
-                    ? ''
-                    : this.config.backgroundColor;
+                diagram.style.backgroundColor = this.config.backgroundColor;
             }
 
             if (this.onNoteMarkingChanged) {
@@ -370,9 +368,7 @@ class FingeringManager {
                 diagram.style.backgroundColor = this.config.greenColor;
                 diagram.classList.add('clicked');
             } else {
-                diagram.style.backgroundColor = diagram.classList.contains('baroque-diff')
-                    ? ''
-                    : this.config.backgroundColor;
+                diagram.style.backgroundColor = this.config.backgroundColor;
             }
         }
 

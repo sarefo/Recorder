@@ -64,14 +64,10 @@ section .fingering-diagram {
 }
 
 /* Score fingering diagrams for notes whose Baroque/German fingerings differ:
-   same warm amber card + 2px ring as the scale ribbon. When the user marks
-   the note red/green, that tint still shows inside the amber border. */
+   amber border only — keeps the card's normal background (neutral yellow,
+   red-marked peach, or green-marked) so it is never confused with a red mark. */
 .fingering-diagram-container.baroque-diff {
-    box-shadow: inset 0 0 0 2px var(--color-baroque-diff), var(--shadow-sm);
-}
-
-.fingering-diagram-container.baroque-diff[data-state="neutral"] {
-    background-color: var(--color-baroque-diff-bg);
+    box-shadow: 0 0 0 2px var(--color-baroque-diff), var(--shadow-sm);
 }
 
 /* Note label inside a diagram */
@@ -153,7 +149,7 @@ section .fingering-diagram {
 }
 
 /* Note marker zones (invisible click targets above the notation).
-   Tap cycles the red/green marking; long-press plays from the note,
+   Tap cycles the red/green notehead bubble; long-press plays from the note,
    so selection/callout on press-and-hold must be suppressed. */
 .note-marker-zone {
     position: absolute;
@@ -165,17 +161,6 @@ section .fingering-diagram {
     user-select: none;
     -webkit-user-select: none;
     -webkit-touch-callout: none;
-}
-
-.note-marker-zone::after {
-    content: '';
-    position: absolute;
-    height: 4px;
-    width: 100%;
-    top: 25%;
-    left: 0;
-    background: transparent;
-    transition: background-color var(--motion-base) var(--ease-standard);
 }
 
 /* Long-press playback anchors: start (▶) and end (◀) of the practice region */
@@ -235,31 +220,6 @@ section .fingering-diagram {
 
 .anchor-choice-popup button:hover {
     background: var(--color-surface-sunken);
-}
-
-/* Mark states */
-.note-marker-zone[data-state="red"]::after {
-    background-color: rgba(255, 0, 0, 0.6);
-}
-
-.note-marker-zone[data-state="green"]::after {
-    background-color: rgba(0, 128, 0, 0.6);
-}
-
-.note-marker-zone[data-state="neutral"]::after {
-    background-color: transparent;
-}
-
-.note-marker-zone:hover::after {
-    background-color: rgba(200, 200, 200, 0.3);
-}
-
-.note-marker-zone[data-state="red"]:hover::after {
-    background-color: rgba(255, 0, 0, 0.8);
-}
-
-.note-marker-zone[data-state="green"]:hover::after {
-    background-color: rgba(0, 128, 0, 0.8);
 }
 
 /* Scale ribbon: every recorder note with its fingering, the notes of the
@@ -549,8 +509,8 @@ body.mobile-controls-active.scale-ribbon-on:not(.mobile-bar-hidden):not(.mobile-
     filter: none;
 }
 
-/* Baroque notes whose fingering differs from German: warm amber diagram card,
-   inset ring, and top corner dot — clear of blue chord tones and green changes */
+/* Baroque/German differing notes in the scale ribbon: amber border + corner
+   dot while keeping the card's standard background color */
 .scale-ribbon-cell.baroque-diff::before {
     content: '';
     position: absolute;
@@ -564,8 +524,7 @@ body.mobile-controls-active.scale-ribbon-on:not(.mobile-bar-hidden):not(.mobile-
 }
 
 .scale-ribbon-cell.baroque-diff .fingering-diagram-container {
-    background-color: var(--color-baroque-diff-bg);
-    box-shadow: inset 0 0 0 2px var(--color-baroque-diff), var(--shadow-sm);
+    box-shadow: 0 0 0 2px var(--color-baroque-diff), var(--shadow-sm);
 }
 
 /* Chord chips that change notes against the home: an underline */

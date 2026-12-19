@@ -69,9 +69,10 @@ class AbcPlayer {
 
         this.diagramRenderer = new DiagramRenderer(this.fingeringManager, this.fingeringConfig);
 
-        // Set up callback for note marking changes (for dynamic diagram updates in 'marked' mode)
+        // Set up callback for note marking changes (bubble sync + dynamic diagrams in 'marked' mode)
         this.fingeringManager.onNoteMarkingChanged = (noteIndex, newState, oldState) => {
             this.markTracker?.onChange(noteIndex, newState);
+            this.diagramRenderer.updateSingleNoteBubble(noteIndex, newState);
             this.handleNoteMarkingChanged(noteIndex, newState, oldState);
         };
 
@@ -275,7 +276,7 @@ class AbcPlayer {
         } else {
             this.diagramRenderer.clearFingeringDiagrams();
         }
-        this.diagramRenderer.updateDiffHalos(notes);
+        this.diagramRenderer.updateNoteBubbles(notes);
         this.updateMarkerZoneZIndexes();
     }
 
@@ -364,7 +365,7 @@ class AbcPlayer {
         if (this.fingeringManager.hasVisibleDiagrams()) {
             this.diagramRenderer.addFingeringDiagrams(abcContainer, notes);
         }
-        this.diagramRenderer.updateDiffHalos(notes);
+        this.diagramRenderer.updateNoteBubbles(notes);
         this.renderManager.applyAnchorMarker();
     }
 

@@ -32,12 +32,17 @@
     --color-scale-change-soft: rgba(46, 158, 91, 0.16);
     --color-scale-outside:    #a8a8a8;
 
-    /* Baroque/German fingering differences (scale ribbon, score halos & cards).
+    /* Baroque/German fingering differences (scale ribbon, score bubbles & card border).
        Warm amber: clear of blue key-sig/chord tones and green scale changes. */
     --color-baroque-diff:      #d97706;
-    --color-baroque-diff-bg:   #ffe0b2;
     --color-baroque-diff-halo: rgba(245, 158, 11, 0.28);
     --color-baroque-diff-text: #92400e;
+
+    /* Notehead practice mark bubbles (red = trouble, green = practiced) */
+    --color-mark-red:          #e53935;
+    --color-mark-red-halo:     rgba(244, 67, 54, 0.24);
+    --color-mark-green:        #43a047;
+    --color-mark-green-halo:   rgba(76, 175, 80, 0.24);
 
     /* ----- Colors: Neutrals (light mode) ----- */
     --color-bg:               #ffffff;
@@ -175,9 +180,12 @@
         --color-scale-change-soft: rgba(129, 199, 132, 0.18);
         --color-scale-outside:  #6b7178;
         --color-baroque-diff:      #f59e0b;
-        --color-baroque-diff-bg:   #ffdca8;
         --color-baroque-diff-halo: rgba(245, 158, 11, 0.24);
         --color-baroque-diff-text: #fef3c7;
+        --color-mark-red:          #ef5350;
+        --color-mark-red-halo:     rgba(244, 67, 54, 0.28);
+        --color-mark-green:        #66bb6a;
+        --color-mark-green-halo:   rgba(76, 175, 80, 0.28);
 
         --color-overlay:        rgba(0, 0, 0, 0.65);
         --color-overlay-strong: rgba(0, 0, 0, 0.85);
@@ -215,9 +223,12 @@
     --color-scale-change-soft: rgba(129, 199, 132, 0.18);
     --color-scale-outside:  #6b7178;
     --color-baroque-diff:      #f59e0b;
-    --color-baroque-diff-bg:   #ffdca8;
     --color-baroque-diff-halo: rgba(245, 158, 11, 0.24);
     --color-baroque-diff-text: #fef3c7;
+    --color-mark-red:          #ef5350;
+    --color-mark-red-halo:     rgba(244, 67, 54, 0.28);
+    --color-mark-green:        #66bb6a;
+    --color-mark-green-halo:   rgba(76, 175, 80, 0.28);
 
     --color-overlay:        rgba(0, 0, 0, 0.65);
     --color-overlay-strong: rgba(0, 0, 0, 0.85);

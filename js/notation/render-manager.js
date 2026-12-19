@@ -67,8 +67,8 @@ class RenderManager {
                     this.player.diagramRenderer.addFingeringDiagrams(abcContainer, notes);
                 }
 
-                // Soft amber halos behind Baroque↔German differing noteheads
-                this.player.diagramRenderer.updateDiffHalos(notes);
+                // Soft bubbles behind noteheads for red/green marks and Baroque↔German diffs
+                this.player.diagramRenderer.updateNoteBubbles(notes);
 
                 // Marker zones were rebuilt; re-show the playback anchor
                 this.applyAnchorMarker();
@@ -564,6 +564,10 @@ class RenderManager {
             });
         }
 
+        // Re-sync notehead bubbles with restored red/green marks
+        const notes = this.player.notationParser.extractCleanedNotes();
+        this.player.diagramRenderer.updateNoteBubbles(notes);
+
         // Restore fingering visibility if it was enabled
         if (states.fingeringVisibility !== 'off' && this.player.fingeringManager.fingeringDisplayMode === 'off') {
             this.player.fingeringManager.fingeringDisplayMode = states.fingeringVisibility;
@@ -586,9 +590,7 @@ class RenderManager {
             backgroundColor = this.player.fingeringConfig.greenColor;
             diagram.classList.add('clicked');
         } else {
-            backgroundColor = diagram.classList.contains('baroque-diff')
-                ? ''
-                : this.player.fingeringConfig.backgroundColor;
+            backgroundColor = this.player.fingeringConfig.backgroundColor;
             diagram.classList.remove('clicked');
         }
         

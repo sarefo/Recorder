@@ -7,6 +7,9 @@ class DiagramRenderer {
     constructor(fingeringManager, config) {
         this.fingeringManager = fingeringManager;
         this.config = config;
+        // Cached data-index values of notes in the current score whose
+        // Baroque and German fingerings differ (for O(1) single-note updates)
+        this.diffNoteIndices = new Set();
     }
 
     createDiagramLayer() {
@@ -234,9 +237,6 @@ class DiagramRenderer {
                         diagram.setAttribute('data-state', markerState);
                         diagram.style.backgroundColor = markerState === 'red' ? this.config.redColor : this.config.greenColor;
                         if (markerState === 'green') diagram.classList.add('clicked');
-                    } else if (isDiff) {
-                        // Let .baroque-diff stylesheet tint win over the default inline color
-                        diagram.style.backgroundColor = '';
                     }
 
                     // Position the diagram
@@ -254,70 +254,125 @@ class DiagramRenderer {
     }
 
     /**
-     * Draws (or clears) soft amber highlight pills behind every notehead in the
-     * score whose Baroque and German fingerings differ. Placed in a dedicated
-     * <g class="baroque-diff-halos"> at the bottom of each staff wrapper so the
-     * staff lines and noteheads (including key-sig blue, scale-fit green, and
+     * Draws (or clears) soft highlight bubbles behind noteheads for red/green
+     * practice marks and Baroque↔German differing notes. Placed in a dedicated
+     * <g class="note-bubbles"> at the bottom of each staff wrapper so staff
+     * lines and noteheads (including key-sig blue, scale-fit green, and
      * playing orange) stay completely untouched on top.
      * @param {Array} notesData - Extracted notes array from NotationParser
      */
-    updateDiffHalos(notesData) {
-        this.clearDiffHalos();
-        if (!this.fingeringManager.isDiffHintsActive()) return;
+    updateNoteBubbles(notesData) {
+        this.clearNoteBubbles();
+        this.diffNoteIndices.clear();
 
         const noteElements = this.findNoteElements();
         if (!noteElements.length) return;
 
         const noteDataMap = this.buildNoteDataMapping(notesData);
-        const svgNs = 'http://www.w3.org/2000/svg';
-        const haloGroups = new Map();
-        const padX = 4;
-        const padY = 3.5;
+        const diffActive = this.fingeringManager.isDiffHintsActive();
 
         noteElements.forEach(noteEl => {
             const dataIndex = parseInt(noteEl.getAttribute('data-index') || '-1', 10);
+            if (dataIndex < 0) return;
+
             const noteData = noteDataMap.get(dataIndex);
-            if (!noteData || noteData.name === 'rest' || noteData.suppressDiagram) return;
-            if (!this.fingeringManager.differsFromGerman(noteData.name)) return;
-
-            const host = noteEl.closest('.abcjs-staff-wrapper') || noteEl.closest('svg');
-            if (!host) return;
-
-            let group = haloGroups.get(host);
-            if (!group) {
-                group = document.createElementNS(svgNs, 'g');
-                group.setAttribute('class', 'baroque-diff-halos');
-                host.insertBefore(group, host.firstChild);
-                haloGroups.set(host, group);
+            const isDiff = Boolean(
+                noteData && noteData.name !== 'rest' && !noteData.suppressDiagram
+                && this.fingeringManager.differsFromGerman(noteData.name)
+            );
+            if (isDiff) {
+                this.diffNoteIndices.add(dataIndex);
             }
 
-            const heads = noteEl.querySelectorAll('.abcjs-notehead');
-            const targets = heads.length ? heads : [noteEl];
-            targets.forEach(head => {
-                try {
-                    const bbox = head.getBBox();
-                    if (!bbox.width || !bbox.height) return;
-                    const rect = document.createElementNS(svgNs, 'rect');
-                    rect.setAttribute('class', 'baroque-diff-halo');
-                    rect.setAttribute('x', (bbox.x - padX).toFixed(2));
-                    rect.setAttribute('y', (bbox.y - padY).toFixed(2));
-                    rect.setAttribute('width', (bbox.width + 2 * padX).toFixed(2));
-                    rect.setAttribute('height', (bbox.height + 2 * padY).toFixed(2));
-                    rect.setAttribute('rx', '6');
-                    rect.setAttribute('ry', '6');
-                    group.appendChild(rect);
-                } catch (error) {
-                    // getBBox throws on detached/hidden SVG; ignore
-                }
-            });
+            const zone = document.querySelector(`[data-note-index="${dataIndex}"].note-marker-zone`);
+            const markState = zone ? zone.getAttribute('data-state') : 'neutral';
+            this._drawBubbleForNote(noteEl, dataIndex, markState, diffActive && isDiff);
         });
     }
 
     /**
-     * Removes all Baroque↔German diff highlight halos from the score SVG
+     * Updates the notehead bubble for a single note when its red/green mark
+     * changes, without rebuilding bubbles for the rest of the score.
+     * @param {string|number} noteIndex - The note's data-index
+     * @param {string} markState - 'red', 'green', or 'neutral'
      */
-    clearDiffHalos() {
-        document.querySelectorAll('#abc-notation .baroque-diff-halos')
+    updateSingleNoteBubble(noteIndex, markState) {
+        const idx = parseInt(noteIndex, 10);
+        if (Number.isNaN(idx)) return;
+
+        document.querySelectorAll(`#abc-notation .note-bubble[data-note-index="${idx}"]`)
+            .forEach(el => el.remove());
+
+        const isDiff = this.fingeringManager.isDiffHintsActive() && this.diffNoteIndices.has(idx);
+        if (markState !== 'red' && markState !== 'green' && !isDiff) return;
+
+        const noteEl = document.querySelector(`#abc-notation .abcjs-note[data-index="${idx}"]`);
+        if (!noteEl) return;
+
+        this._drawBubbleForNote(noteEl, idx, markState, isDiff);
+    }
+
+    /**
+     * Appends the bubble <rect> for one notehead into its staff wrapper's
+     * <g class="note-bubbles"> layer when a mark or diff hint applies.
+     * @param {Element} noteEl - The rendered .abcjs-note SVG group
+     * @param {number} dataIndex - Note index
+     * @param {string} markState - 'red', 'green', or 'neutral'
+     * @param {boolean} showDiff - Whether Baroque↔German diff styling applies
+     * @private
+     */
+    _drawBubbleForNote(noteEl, dataIndex, markState, showDiff) {
+        const hasRed = markState === 'red';
+        const hasGreen = markState === 'green';
+        if (!hasRed && !hasGreen && !showDiff) return;
+
+        const host = noteEl.closest('.abcjs-staff-wrapper') || noteEl.closest('svg');
+        if (!host) return;
+
+        const svgNs = 'http://www.w3.org/2000/svg';
+        let group = host.querySelector(':scope > .note-bubbles');
+        if (!group) {
+            group = document.createElementNS(svgNs, 'g');
+            group.setAttribute('class', 'note-bubbles');
+            host.insertBefore(group, host.firstChild);
+        }
+
+        const classes = ['note-bubble'];
+        if (hasRed) classes.push('note-bubble-red');
+        if (hasGreen) classes.push('note-bubble-green');
+        if (showDiff) classes.push('note-bubble-diff');
+        const classAttr = classes.join(' ');
+
+        const padX = 4;
+        const padY = 3.5;
+        const heads = noteEl.querySelectorAll('.abcjs-notehead');
+        const targets = heads.length ? heads : [noteEl];
+
+        targets.forEach(head => {
+            try {
+                const bbox = head.getBBox();
+                if (!bbox.width || !bbox.height) return;
+                const rect = document.createElementNS(svgNs, 'rect');
+                rect.setAttribute('class', classAttr);
+                rect.setAttribute('data-note-index', String(dataIndex));
+                rect.setAttribute('x', (bbox.x - padX).toFixed(2));
+                rect.setAttribute('y', (bbox.y - padY).toFixed(2));
+                rect.setAttribute('width', (bbox.width + 2 * padX).toFixed(2));
+                rect.setAttribute('height', (bbox.height + 2 * padY).toFixed(2));
+                rect.setAttribute('rx', '6');
+                rect.setAttribute('ry', '6');
+                group.appendChild(rect);
+            } catch (error) {
+                // getBBox throws on detached/hidden SVG; ignore
+            }
+        });
+    }
+
+    /**
+     * Removes all notehead highlight bubbles from the score SVG
+     */
+    clearNoteBubbles() {
+        document.querySelectorAll('#abc-notation .note-bubbles')
             .forEach(el => el.remove());
     }
 
@@ -511,8 +566,6 @@ class DiagramRenderer {
             } else if (markerState === 'green') {
                 diagram.style.backgroundColor = this.config.greenColor;
                 diagram.classList.add('clicked');
-            } else if (isDiff) {
-                diagram.style.backgroundColor = '';
             }
         }
 
