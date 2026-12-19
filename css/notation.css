@@ -64,11 +64,11 @@
     stroke: var(--color-scale-outside) !important;
 }
 
-/* Soft highlight bubbles drawn behind noteheads for practice marks (red/green)
-   and Baroque↔German differing notes (amber). Kept in their own <g> outside
-   .abcjs-note so notehead colors (blue key-sig, green scale-fit, orange
-   playing) stay untouched. When a note has both a mark and a diff, the fill
-   shows the red/green mark and the border stays amber — matching the card above. */
+/* Highlight bubbles drawn behind noteheads for practice marks (red/green fill)
+   and Baroque↔German differing notes (amber outline only — no fill, matching
+   the border-only diff fingering cards so unmarked variants never read like red
+   practice marks). Kept in their own <g> outside .abcjs-note so notehead colors
+   (blue key-sig, green scale-fit, orange playing) stay untouched. */
 .note-bubbles {
     pointer-events: none;
 }
@@ -78,8 +78,9 @@
 }
 
 .note-bubble-diff {
-    fill: var(--color-baroque-diff-halo);
+    fill: none;
     stroke: var(--color-baroque-diff);
+    stroke-width: 2;
 }
 
 .note-bubble-red {

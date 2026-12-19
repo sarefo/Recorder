@@ -40,9 +40,9 @@
 
     /* Notehead practice mark bubbles (red = trouble, green = practiced) */
     --color-mark-red:          #e53935;
-    --color-mark-red-halo:     rgba(244, 67, 54, 0.24);
+    --color-mark-red-halo:     rgba(244, 67, 54, 0.34);
     --color-mark-green:        #43a047;
-    --color-mark-green-halo:   rgba(76, 175, 80, 0.24);
+    --color-mark-green-halo:   rgba(76, 175, 80, 0.34);
 
     /* ----- Colors: Neutrals (light mode) ----- */
     --color-bg:               #ffffff;
@@ -183,9 +183,9 @@
         --color-baroque-diff-halo: rgba(245, 158, 11, 0.24);
         --color-baroque-diff-text: #fef3c7;
         --color-mark-red:          #ef5350;
-        --color-mark-red-halo:     rgba(244, 67, 54, 0.28);
+        --color-mark-red-halo:     rgba(244, 67, 54, 0.38);
         --color-mark-green:        #66bb6a;
-        --color-mark-green-halo:   rgba(76, 175, 80, 0.28);
+        --color-mark-green-halo:   rgba(76, 175, 80, 0.38);
 
         --color-overlay:        rgba(0, 0, 0, 0.65);
         --color-overlay-strong: rgba(0, 0, 0, 0.85);
@@ -226,9 +226,9 @@
     --color-baroque-diff-halo: rgba(245, 158, 11, 0.24);
     --color-baroque-diff-text: #fef3c7;
     --color-mark-red:          #ef5350;
-    --color-mark-red-halo:     rgba(244, 67, 54, 0.28);
+    --color-mark-red-halo:     rgba(244, 67, 54, 0.38);
     --color-mark-green:        #66bb6a;
-    --color-mark-green-halo:   rgba(76, 175, 80, 0.28);
+    --color-mark-green-halo:   rgba(76, 175, 80, 0.38);
 
     --color-overlay:        rgba(0, 0, 0, 0.65);
     --color-overlay-strong: rgba(0, 0, 0, 0.85);
