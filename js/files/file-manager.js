@@ -192,19 +192,25 @@ class FileManager {
         const dialogOverlay = document.createElement('div');
         dialogOverlay.className = 'files-dialog-overlay';
         
+        // Close dialog and detach its escape listener
+        const closeDialog = () => {
+            if (dialogOverlay.parentNode) {
+                dialogOverlay.parentNode.removeChild(dialogOverlay);
+            }
+            document.removeEventListener('keydown', handleEscape);
+        };
+
         // Add escape key handler to close dialog
         const handleEscape = (e) => {
             if (e.key === 'Escape') {
-                document.body.removeChild(dialogOverlay);
-                document.removeEventListener('keydown', handleEscape);
+                closeDialog();
             }
         };
         document.addEventListener('keydown', handleEscape);
         
         dialogOverlay.addEventListener('click', (e) => {
             if (e.target === dialogOverlay) {
-                document.body.removeChild(dialogOverlay);
-                document.removeEventListener('keydown', handleEscape);
+                closeDialog();
             }
         });
 
@@ -236,6 +242,15 @@ class FileManager {
         searchInput.addEventListener('input', (e) => {
             this.filterFilesList(e.target.value, filesList);
         });
+        searchInput.addEventListener('keydown', (e) => {
+            if (e.key !== 'Enter' || e.isComposing) return;
+            const visible = filesList.querySelectorAll('.file-item:not(.hidden)');
+            if (visible.length === 1 && visible[0].offsetParent !== null) {
+                e.preventDefault();
+                this.loadFile(visible[0].dataset.file);
+                closeDialog();
+            }
+        });
 
         const searchIcon = document.createElement('span');
         searchIcon.className = 'files-search-icon';
@@ -263,10 +278,7 @@ class FileManager {
         const closeButton = document.createElement('button');
         closeButton.className = 'files-dialog-close';
         closeButton.innerHTML = '×';
-        closeButton.addEventListener('click', () => {
-            document.body.removeChild(dialogOverlay);
-            document.removeEventListener('keydown', handleEscape);
-        });
+        closeButton.addEventListener('click', closeDialog);
         header.appendChild(closeButton);
 
         // Create filter tabs
