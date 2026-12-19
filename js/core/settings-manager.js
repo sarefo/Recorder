@@ -4,6 +4,7 @@ class SettingsManager {
         this.defaults = {
             fingeringVisible: true,
             fingeringStyle: 'baroque',
+            baroqueDiffHints: false,
             voicesOn: true,
             chordsOn: false,
             metronomeOn: true,

@@ -179,71 +179,20 @@ class UIControls {
     }
 
     /**
-     * Creates system toggle button with long-press for baroque
+     * Creates the fingering system button (opens the anchored system/diff popover)
      * @returns {HTMLElement} The system toggle button
      */
     createSystemToggleButton() {
         const systemToggle = document.createElement('button');
         systemToggle.id = 'system-toggle';
-        systemToggle.title = 'Toggle German/Dizi D Fingering\nHold for Baroque (when German is active)';
+        systemToggle.title = 'Fingering system & Baroque/German diff hints';
 
-        // Set initial text content based on current system
+        // Set initial text content and badge based on current system
         const currentSystem = this.player.fingeringManager.currentFingeringSystem;
         this._setSystemButton(systemToggle, currentSystem);
 
-        let longPressTimer = null;
-        let isLongPress = false;
-        let mousePressed = false;
-
-        // Handle mouse/touch start
-        const startPress = () => {
-            mousePressed = true;
-            isLongPress = false;
-            const currentSys = this.player.fingeringManager.currentFingeringSystem;
-
-            // Only allow long press when german or baroque is active
-            if (currentSys === 'german' || currentSys === 'baroque') {
-                longPressTimer = setTimeout(() => {
-                    isLongPress = true;
-                    // Toggle to baroque/german on long press
-                    const newSystem = this.player.toggleBaroqueSystem();
-                    this._setSystemButton(systemToggle, newSystem);
-                    // Provide haptic feedback if available
-                    if (navigator.vibrate) {
-                        navigator.vibrate(50);
-                    }
-                }, UIControls.LONG_PRESS_DURATION);
-            }
-        };
-
-        // Handle mouse/touch end
-        const endPress = (e) => {
-            if (longPressTimer) {
-                clearTimeout(longPressTimer);
-                longPressTimer = null;
-            }
-
-            // Only toggle normally if there was a mouse press AND it wasn't a long press
-            if (mousePressed && !isLongPress) {
-                const newSystem = this.player.toggleFingeringSystem();
-                this._setSystemButton(systemToggle, newSystem);
-            }
-
-            // Reset the pressed state
-            mousePressed = false;
-        };
-
-        // Add event listeners for both mouse and touch
-        systemToggle.addEventListener('mousedown', startPress);
-        systemToggle.addEventListener('mouseup', endPress);
-        systemToggle.addEventListener('mouseleave', endPress); // Cancel if mouse leaves
-        systemToggle.addEventListener('touchstart', (e) => {
-            e.preventDefault(); // Prevent mouse events from firing
-            startPress();
-        });
-        systemToggle.addEventListener('touchend', (e) => {
-            e.preventDefault(); // Prevent mouse events from firing
-            endPress(e);
+        systemToggle.addEventListener('click', () => {
+            this.player.mobileUI.toggleSystemMenu();
         });
 
         return systemToggle;
@@ -251,7 +200,8 @@ class UIControls {
 
     /**
      * Shows a fingering system on its toggle button. data-system lets the
-     * mobile icon bar swap the full name for a short one via CSS.
+     * mobile icon bar swap the full name for a short one via CSS, and
+     * diff-hints-on adds the amber indicator dot.
      * @param {HTMLElement} button - The system toggle button
      * @param {string} system - The fingering system name
      * @private
@@ -259,6 +209,7 @@ class UIControls {
     _setSystemButton(button, system) {
         button.textContent = this._getSystemDisplayText(system);
         button.dataset.system = system;
+        button.classList.toggle('diff-hints-on', this.player.fingeringManager.isDiffHintsActive());
     }
 
     /**

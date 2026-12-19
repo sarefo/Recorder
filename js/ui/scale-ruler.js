@@ -481,7 +481,6 @@ ${tones.join(' ')}|]
 
         this.cells = [];
         this.notesEl.replaceChildren(this.frameEl);
-        const markBaroqueDiff = fm.currentFingeringSystem === 'baroque';
         for (const abcName of fm._getReferenceNotesList()) {
             const fingering = fm.getFingeringForNote(abcName);
             if (!fingering) continue;
@@ -491,17 +490,32 @@ ${tones.join(' ')}|]
             const label = document.createElement('div');
             label.className = 'scale-ribbon-label';
             const diagram = fm._createSimpleFingeringDiagram(fingering, abcName);
-            if (markBaroqueDiff && fm.differsFromGerman(abcName)) {
-                cell.classList.add('baroque-diff');
-                cell.title = 'Baroque fingering differs from German';
-                // Let the baroque-diff stylesheet tint override the default inline color
-                diagram.style.backgroundColor = '';
-            }
             cell.append(label, diagram);
             this.notesEl.appendChild(cell);
-            this.cells.push({ cell, label, pc: ScaleRuler.pitchClass(abcName) });
+            this.cells.push({ cell, label, diagram, abcName, pc: ScaleRuler.pitchClass(abcName) });
         }
         this.cellsSystem = fm.currentFingeringSystem;
+        this.refreshDiffHighlights();
+    }
+
+    /**
+     * Updates the amber Baroque↔German diff highlight on every scale ribbon cell
+     * without rebuilding the ribbon or losing scroll position.
+     */
+    refreshDiffHighlights() {
+        const fm = this.player.fingeringManager;
+        const active = fm.isDiffHintsActive();
+        const tooltip = fm.currentFingeringSystem === 'baroque'
+            ? 'Baroque fingering differs from German'
+            : 'German fingering differs from Baroque';
+
+        for (const { cell, diagram, abcName } of this.cells) {
+            const isDiff = active && fm.differsFromGerman(abcName);
+            cell.classList.toggle('baroque-diff', isDiff);
+            cell.title = isDiff ? tooltip : '';
+            // Let the baroque-diff stylesheet tint override the default inline color
+            diagram.style.backgroundColor = isDiff ? '' : fm.config.backgroundColor;
+        }
     }
 
     /** On a narrow screen, scrolls the ribbon so the tonic octave is in view. */

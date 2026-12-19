@@ -166,6 +166,23 @@ body.mobile-bar-hidden .mobile-control-bar {
     font-size: 18px;
 }
 
+/* Warm amber corner dot + border tint on Bar/Ger when diff hints are active */
+#mobile-control-bar #system-toggle.diff-hints-on {
+    border-color: var(--color-baroque-diff);
+}
+
+#mobile-control-bar #system-toggle.diff-hints-on::before {
+    content: '';
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    width: 7px;
+    height: 7px;
+    border-radius: var(--radius-full);
+    background-color: var(--color-baroque-diff);
+    pointer-events: none;
+}
+
 /* ----- Overlay ("more") -----
    A dimmed backdrop over the page, and in its free area (beside or below the
    bar) a panel centered both ways. Panel layout: tempo across the full width,
@@ -418,6 +435,80 @@ body.mobile-bar-left .mobile-overlay {
 }
 
 #mobile-transpose-panel #mobile-transpose-save:disabled {
+    opacity: 0.4;
+    cursor: default;
+}
+
+/* ----- System & diff-hints popover -----
+   Same floating-panel pattern as Transpose: sits beside #system-toggle without
+   covering the score, letting you flip German/Baroque/DiziD and toggle the
+   amber Baroque↔German diff hints in one tap. */
+
+#mobile-system-panel {
+    display: none;
+    position: fixed;
+    /* top/left are set by MobileUI.positionAnchoredPanel */
+    z-index: var(--z-modal-backdrop);
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-2);
+    max-width: calc(100vw - 16px);
+    width: max-content;
+    margin: 0;
+    padding: var(--space-2);
+    background-color: var(--color-surface-alt);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-xl);
+}
+
+#mobile-system-panel.open {
+    display: flex;
+}
+
+#mobile-system-panel button {
+    height: 44px;
+    min-height: 44px;
+    margin: 0;
+    padding: 0 var(--space-3);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    font-size: var(--font-size-base);
+    font-weight: var(--font-weight-medium);
+    white-space: nowrap;
+    border-radius: var(--radius-md);
+    transform: none;
+}
+
+#mobile-system-panel button:hover {
+    transform: none;
+}
+
+#mobile-system-panel .mobile-system-divider {
+    width: 1px;
+    height: 28px;
+    background-color: var(--color-border-strong);
+    flex-shrink: 0;
+}
+
+#mobile-system-panel #mobile-diff-hints-toggle .diff-hints-dot {
+    width: 9px;
+    height: 9px;
+    border-radius: var(--radius-full);
+    background-color: var(--color-baroque-diff);
+    flex-shrink: 0;
+}
+
+#mobile-system-panel #mobile-diff-hints-toggle.active {
+    background-color: var(--color-baroque-diff-halo);
+    border-color: var(--color-baroque-diff);
+    color: var(--color-baroque-diff-text);
+    box-shadow: inset 0 0 0 1px var(--color-baroque-diff);
+}
+
+#mobile-system-panel #mobile-diff-hints-toggle:disabled {
     opacity: 0.4;
     cursor: default;
 }

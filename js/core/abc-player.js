@@ -197,21 +197,41 @@ class AbcPlayer {
     }
 
     /**
+     * Switches directly to a fingering system ('german', 'baroque', or 'diziD').
+     * Switching between German and Baroque updates diagrams, halos, the reference
+     * row, and the scale ribbon in place without interrupting playback.
+     * @param {string} newSystem - Target fingering system
+     * @returns {string} The active fingering system
+     */
+    setFingeringSystem(newSystem) {
+        const previousSystem = this.fingeringManager.currentFingeringSystem;
+        if (newSystem === previousSystem) return previousSystem;
+
+        this.fingeringManager.setFingeringSystem(newSystem);
+        this.settingsManager.set('fingeringStyle', newSystem);
+
+        const shift = this.transposeManager.getFingeringSystemShift(previousSystem, newSystem);
+        if (shift !== 0) {
+            this.applyAutoTransposition(previousSystem, newSystem);
+            this.render();
+        } else {
+            this.refreshFingeringDisplay();
+            this.scaleRuler?.onRender(this.renderManager.currentVisualObj);
+        }
+
+        this.fingeringManager.populateReferenceRow();
+        this.uiControls.updateFingeringButtons();
+        this.mobileUI.updateSystemPanelState();
+        return newSystem;
+    }
+
+    /**
      * Toggles between German and Dizi D fingering systems with automatic transposition
      * @returns {string} The new fingering system
      */
     toggleFingeringSystem() {
-        const previousSystem = this.fingeringManager.currentFingeringSystem;
-        const newSystem = this.fingeringManager.toggleFingeringSystem();
-
-        // Apply automatic transposition when switching to/from dizi
-        this.applyAutoTransposition(previousSystem, newSystem);
-
-        this.settingsManager.set('fingeringStyle', newSystem);
-        this.render();
-        // Update the reference row
-        this.fingeringManager.populateReferenceRow();
-        return newSystem;
+        const current = this.fingeringManager.currentFingeringSystem;
+        return this.setFingeringSystem(current === 'diziD' ? 'german' : 'diziD');
     }
 
     /**
@@ -219,12 +239,44 @@ class AbcPlayer {
      * @returns {string} The new fingering system
      */
     toggleBaroqueSystem() {
-        const newSystem = this.fingeringManager.toggleBaroqueSystem();
-        this.settingsManager.set('fingeringStyle', newSystem);
-        this.render();
-        // Update the reference row
-        this.fingeringManager.populateReferenceRow();
-        return newSystem;
+        const current = this.fingeringManager.currentFingeringSystem;
+        if (current === 'german') return this.setFingeringSystem('baroque');
+        if (current === 'baroque') return this.setFingeringSystem('german');
+        return current;
+    }
+
+    /**
+     * Toggles Baroque↔German diff hints (amber notehead halos, first-occurrence
+     * diff fingering diagrams, and scale-ribbon amber highlights).
+     * @returns {boolean} The new enabled state
+     */
+    toggleBaroqueDiffHints() {
+        const enabled = !this.fingeringManager.diffHintsEnabled;
+        this.fingeringManager.diffHintsEnabled = enabled;
+        this.settingsManager.set('baroqueDiffHints', enabled);
+        this.refreshFingeringDisplay();
+        this.scaleRuler?.refreshDiffHighlights();
+        this.uiControls.updateFingeringButtons();
+        this.mobileUI.updateSystemPanelState();
+        return enabled;
+    }
+
+    /**
+     * Rebuilds fingering diagrams and Baroque↔German diff halos over the
+     * current score without re-rendering the ABC SVG.
+     */
+    refreshFingeringDisplay() {
+        const abcContainer = document.getElementById('abc-notation');
+        if (!abcContainer || !this.renderManager.currentVisualObj) return;
+
+        const notes = this.notationParser.extractCleanedNotes();
+        if (this.fingeringManager.hasVisibleDiagrams()) {
+            this.diagramRenderer.addFingeringDiagrams(abcContainer, notes);
+        } else {
+            this.diagramRenderer.clearFingeringDiagrams();
+        }
+        this.diagramRenderer.updateDiffHalos(notes);
+        this.updateMarkerZoneZIndexes();
     }
 
     /**
@@ -262,11 +314,11 @@ class AbcPlayer {
 
         this.settingsManager.set('fingeringDisplayMode', this.fingeringManager.fingeringDisplayMode);
 
-        if (this.fingeringManager.fingeringDisplayMode === 'off') {
-            this.hideFingeringDiagrams();
-        } else {
-            // For both 'full' and 'marked' modes, show diagrams (filtering happens in renderer)
+        if (this.fingeringManager.hasVisibleDiagrams()) {
+            // For 'full', 'marked', or active diff hints, show diagrams (filtering happens in renderer)
             this.showFingeringDiagrams();
+        } else {
+            this.hideFingeringDiagrams();
         }
 
         // Update marker zone z-indexes after toggling
@@ -281,7 +333,7 @@ class AbcPlayer {
     updateMarkerZoneZIndexes() {
         const markerZones = document.querySelectorAll('.note-marker-zone');
         markerZones.forEach(zone => {
-            if (this.fingeringManager.fingeringDisplayMode !== 'off') {
+            if (this.fingeringManager.hasVisibleDiagrams()) {
                 zone.style.zIndex = '5'; // Lower when fingering diagrams are visible
             } else {
                 zone.style.zIndex = '15'; // Higher when fingering diagrams are hidden
@@ -309,9 +361,10 @@ class AbcPlayer {
         this.renderManager.restoreAnnotationStates(savedStates);
 
         // Diagrams take their red/green state from the restored marker zones
-        if (this.fingeringManager.fingeringDisplayMode !== 'off') {
+        if (this.fingeringManager.hasVisibleDiagrams()) {
             this.diagramRenderer.addFingeringDiagrams(abcContainer, notes);
         }
+        this.diagramRenderer.updateDiffHalos(notes);
         this.renderManager.applyAnchorMarker();
     }
 
@@ -351,8 +404,11 @@ class AbcPlayer {
             const notes = this.notationParser.extractCleanedNotes();
             this.diagramRenderer.addSingleDiagram(noteIndex, notes);
         } else if (!isNowRed && wasRed) {
-            // Note is no longer red - remove the diagram
-            this.diagramRenderer.removeSingleDiagram(noteIndex);
+            // Keep first-occurrence diff-hint diagrams alive when leaving red
+            const diagram = document.querySelector(`[data-note-index="${noteIndex}"].fingering-diagram-container`);
+            if (!diagram || diagram.dataset.diffHint !== 'true') {
+                this.diagramRenderer.removeSingleDiagram(noteIndex);
+            }
         }
     }
 
@@ -480,6 +536,34 @@ class AbcPlayer {
                     }
                     return false;
                 }
+            } else if ((event.key === 'd' || event.key === 'D') &&
+                       !event.ctrlKey && !event.shiftKey && !event.altKey && !event.metaKey) {
+                // D - toggle Baroque↔German diff hints
+                if (!isTextEntry(event.target) && !isDialogOpen()) {
+                    event.preventDefault();
+                    if (event.type === 'keydown' && !event.repeat) {
+                        const enabled = this.toggleBaroqueDiffHints();
+                        const inDizi = this.fingeringManager.currentFingeringSystem === 'diziD';
+                        Utils.showFeedback(inDizi
+                            ? `Diff hints ${enabled ? 'enabled' : 'disabled'} (applies to Baroque/German)`
+                            : `Baroque/German diff hints: ${enabled ? 'ON' : 'OFF'}`, 1400);
+                    }
+                    return false;
+                }
+            } else if ((event.key === 'b' || event.key === 'B') &&
+                       !event.ctrlKey && !event.shiftKey && !event.altKey && !event.metaKey) {
+                // B - quick-flip between Baroque and German fingering
+                if (!isTextEntry(event.target) && !isDialogOpen()) {
+                    event.preventDefault();
+                    if (event.type === 'keydown' && !event.repeat) {
+                        const sys = this.fingeringManager.currentFingeringSystem;
+                        if (sys === 'baroque' || sys === 'german') {
+                            const next = this.toggleBaroqueSystem();
+                            Utils.showFeedback(`Fingering: ${next === 'baroque' ? 'Baroque' : 'German'}`, 1400);
+                        }
+                    }
+                    return false;
+                }
             } else if ((event.key === 'ArrowLeft' || event.key === 'ArrowRight') &&
                        !event.ctrlKey && !event.shiftKey && !event.altKey) {
                 if (!isArrowTarget(event.target) && !isDialogOpen()) {
@@ -550,9 +634,10 @@ class AbcPlayer {
             this.fingeringManager.fingeringDisplayMode = oldVisible ? 'full' : 'off';
         }
 
-        // Set fingering style
+        // Set fingering style and Baroque↔German diff hints
         const fingeringStyle = this.settingsManager.get('fingeringStyle');
         this.fingeringManager.setFingeringSystem(fingeringStyle);
+        this.fingeringManager.diffHintsEnabled = this.settingsManager.get('baroqueDiffHints') === true;
 
         // Apply initial transposition if starting with dizi fingering
         // This ensures the default ABC notation is transposed down 3 semitones

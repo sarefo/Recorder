@@ -63,6 +63,17 @@ section .fingering-diagram {
     background-color: rgba(200, 230, 255, 0.95);
 }
 
+/* Score fingering diagrams for notes whose Baroque/German fingerings differ:
+   same warm amber card + 2px ring as the scale ribbon. When the user marks
+   the note red/green, that tint still shows inside the amber border. */
+.fingering-diagram-container.baroque-diff {
+    box-shadow: inset 0 0 0 2px var(--color-baroque-diff), var(--shadow-sm);
+}
+
+.fingering-diagram-container.baroque-diff[data-state="neutral"] {
+    background-color: var(--color-baroque-diff-bg);
+}
+
 /* Note label inside a diagram */
 .fingering-note-label {
     font-size: var(--font-size-xs);

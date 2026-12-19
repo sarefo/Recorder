@@ -158,8 +158,19 @@ class DiagramRenderer {
     }
 
     renderDiagramsByStaff(staffMap, noteDataMap, containerRect, layer) {
-        // For each staff line
-        staffMap.forEach(staff => {
+        const mode = this.fingeringManager.fingeringDisplayMode;
+        const diffHintsActive = this.fingeringManager.isDiffHintsActive();
+        const diffTooltip = this.fingeringManager.currentFingeringSystem === 'baroque'
+            ? 'Baroque fingering (differs from German)'
+            : 'German fingering (differs from Baroque)';
+        const seenDiffPitches = new Set();
+
+        // Walk staff lines top-to-bottom so "first occurrence" of each
+        // differing pitch always lands on its earliest appearance in the tune
+        const sortedStaves = Array.from(staffMap.values())
+            .sort((a, b) => a.lineNumber - b.lineNumber);
+
+        sortedStaves.forEach(staff => {
             if (!staff.notes.length) return;
 
             // Sort notes by horizontal position within each staff
@@ -181,18 +192,24 @@ class DiagramRenderer {
                 // Get the corresponding note data using data-index
                 const noteData = noteDataMap.get(note.dataIndex);
 
-
                 if (noteData && noteData.name !== 'rest' && !noteData.suppressDiagram) {
-                    // Check if we're in 'marked' mode and if so, only show marked notes
-                    if (this.fingeringManager.fingeringDisplayMode === 'marked') {
-                        // Find the marker zone for this note
-                        const markerZone = document.querySelector(`[data-note-index="${note.dataIndex}"].note-marker-zone`);
-                        const markerState = markerZone ? markerZone.getAttribute('data-state') : 'neutral';
-
-                        // Skip this note if it's not marked red
-                        if (markerState !== 'red') {
-                            return;
+                    const isDiff = diffHintsActive && this.fingeringManager.differsFromGerman(noteData.name);
+                    let isFirstDiff = false;
+                    if (isDiff) {
+                        const canonical = this.fingeringManager.canonicalNoteName(noteData.name);
+                        if (canonical && !seenDiffPitches.has(canonical)) {
+                            seenDiffPitches.add(canonical);
+                            isFirstDiff = true;
                         }
+                    }
+
+                    const markerZone = document.querySelector(`[data-note-index="${note.dataIndex}"].note-marker-zone`);
+                    const markerState = markerZone ? markerZone.getAttribute('data-state') : 'neutral';
+
+                    if (mode === 'off') {
+                        if (!isFirstDiff) return;
+                    } else if (mode === 'marked') {
+                        if (markerState !== 'red' && !isFirstDiff) return;
                     }
 
                     // Create and position the diagram
@@ -204,13 +221,22 @@ class DiagramRenderer {
                     // Add note index for coupling with marker zones
                     diagram.setAttribute('data-note-index', note.dataIndex);
 
+                    if (isDiff) {
+                        diagram.classList.add('baroque-diff');
+                        diagram.title = diffTooltip;
+                        if (isFirstDiff) {
+                            diagram.dataset.diffHint = 'true';
+                        }
+                    }
+
                     // Carry over a red/green mark the note already has
-                    const markedZone = document.querySelector(`[data-note-index="${note.dataIndex}"].note-marker-zone`);
-                    const markedState = markedZone ? markedZone.getAttribute('data-state') : 'neutral';
-                    if (markedState === 'red' || markedState === 'green') {
-                        diagram.setAttribute('data-state', markedState);
-                        diagram.style.backgroundColor = markedState === 'red' ? this.config.redColor : this.config.greenColor;
-                        if (markedState === 'green') diagram.classList.add('clicked');
+                    if (markerState === 'red' || markerState === 'green') {
+                        diagram.setAttribute('data-state', markerState);
+                        diagram.style.backgroundColor = markerState === 'red' ? this.config.redColor : this.config.greenColor;
+                        if (markerState === 'green') diagram.classList.add('clicked');
+                    } else if (isDiff) {
+                        // Let .baroque-diff stylesheet tint win over the default inline color
+                        diagram.style.backgroundColor = '';
                     }
 
                     // Position the diagram
@@ -225,6 +251,74 @@ class DiagramRenderer {
             });
 
         });
+    }
+
+    /**
+     * Draws (or clears) soft amber highlight pills behind every notehead in the
+     * score whose Baroque and German fingerings differ. Placed in a dedicated
+     * <g class="baroque-diff-halos"> at the bottom of each staff wrapper so the
+     * staff lines and noteheads (including key-sig blue, scale-fit green, and
+     * playing orange) stay completely untouched on top.
+     * @param {Array} notesData - Extracted notes array from NotationParser
+     */
+    updateDiffHalos(notesData) {
+        this.clearDiffHalos();
+        if (!this.fingeringManager.isDiffHintsActive()) return;
+
+        const noteElements = this.findNoteElements();
+        if (!noteElements.length) return;
+
+        const noteDataMap = this.buildNoteDataMapping(notesData);
+        const svgNs = 'http://www.w3.org/2000/svg';
+        const haloGroups = new Map();
+        const padX = 4;
+        const padY = 3.5;
+
+        noteElements.forEach(noteEl => {
+            const dataIndex = parseInt(noteEl.getAttribute('data-index') || '-1', 10);
+            const noteData = noteDataMap.get(dataIndex);
+            if (!noteData || noteData.name === 'rest' || noteData.suppressDiagram) return;
+            if (!this.fingeringManager.differsFromGerman(noteData.name)) return;
+
+            const host = noteEl.closest('.abcjs-staff-wrapper') || noteEl.closest('svg');
+            if (!host) return;
+
+            let group = haloGroups.get(host);
+            if (!group) {
+                group = document.createElementNS(svgNs, 'g');
+                group.setAttribute('class', 'baroque-diff-halos');
+                host.insertBefore(group, host.firstChild);
+                haloGroups.set(host, group);
+            }
+
+            const heads = noteEl.querySelectorAll('.abcjs-notehead');
+            const targets = heads.length ? heads : [noteEl];
+            targets.forEach(head => {
+                try {
+                    const bbox = head.getBBox();
+                    if (!bbox.width || !bbox.height) return;
+                    const rect = document.createElementNS(svgNs, 'rect');
+                    rect.setAttribute('class', 'baroque-diff-halo');
+                    rect.setAttribute('x', (bbox.x - padX).toFixed(2));
+                    rect.setAttribute('y', (bbox.y - padY).toFixed(2));
+                    rect.setAttribute('width', (bbox.width + 2 * padX).toFixed(2));
+                    rect.setAttribute('height', (bbox.height + 2 * padY).toFixed(2));
+                    rect.setAttribute('rx', '6');
+                    rect.setAttribute('ry', '6');
+                    group.appendChild(rect);
+                } catch (error) {
+                    // getBBox throws on detached/hidden SVG; ignore
+                }
+            });
+        });
+    }
+
+    /**
+     * Removes all Baroque↔German diff highlight halos from the score SVG
+     */
+    clearDiffHalos() {
+        document.querySelectorAll('#abc-notation .baroque-diff-halos')
+            .forEach(el => el.remove());
     }
 
     renderNoteMarkerZones(staff, staffRect, containerRect, layer) {
@@ -261,8 +355,8 @@ class DiagramRenderer {
             markerZone.style.width = `${rawLeft + zoneWidth - zoneLeft}px`;
             markerZone.style.height = `${this.config.noteMarkingHeight}px`;
             
-            // Set initial z-index based on whether fingering diagrams are shown
-            if (this.fingeringManager.fingeringDisplayMode !== 'off') {
+            // Set initial z-index based on whether any fingering diagrams are shown
+            if (this.fingeringManager.hasVisibleDiagrams()) {
                 markerZone.style.zIndex = '5'; // Lower when fingering diagrams are visible
             } else {
                 markerZone.style.zIndex = '15'; // Higher when fingering diagrams are hidden
@@ -358,6 +452,11 @@ class DiagramRenderer {
         const layer = document.getElementById('fingering-layer');
         if (!layer || !abcContainer) return;
 
+        // Avoid stacking a duplicate when a diff-hint diagram is already shown
+        if (document.querySelector(`[data-note-index="${noteIndex}"].fingering-diagram-container`)) {
+            return;
+        }
+
         // Convert noteIndex to integer for map lookup
         const noteIndexInt = parseInt(noteIndex, 10);
 
@@ -393,6 +492,15 @@ class DiagramRenderer {
         const diagram = this.fingeringManager.createFingeringDiagram(fingeringData, noteData.name);
         diagram.setAttribute('data-note-index', noteIndex);
 
+        const isDiff = this.fingeringManager.isDiffHintsActive()
+            && this.fingeringManager.differsFromGerman(noteData.name);
+        if (isDiff) {
+            diagram.classList.add('baroque-diff');
+            diagram.title = this.fingeringManager.currentFingeringSystem === 'baroque'
+                ? 'Baroque fingering (differs from German)'
+                : 'German fingering (differs from Baroque)';
+        }
+
         // Check if this note already has a marked state and apply it
         const markerZone = document.querySelector(`[data-note-index="${noteIndex}"].note-marker-zone`);
         if (markerZone) {
@@ -403,6 +511,8 @@ class DiagramRenderer {
             } else if (markerState === 'green') {
                 diagram.style.backgroundColor = this.config.greenColor;
                 diagram.classList.add('clicked');
+            } else if (isDiff) {
+                diagram.style.backgroundColor = '';
             }
         }
 

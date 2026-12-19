@@ -80,6 +80,7 @@ class FingeringManager {
 
         this.currentFingeringSystem = 'german';
         this.fingeringDisplayMode = 'off'; // 'off', 'full', or 'marked'
+        this.diffHintsEnabled = false; // Highlight & show diagrams for Baroque↔German differing notes
         this.onNoteMarkingChanged = null; // Callback for when note marking changes
     }
 
@@ -309,7 +310,9 @@ class FingeringManager {
             if (diagram) {
                 diagram.setAttribute('data-state', 'neutral');
                 diagram.classList.remove('clicked');
-                diagram.style.backgroundColor = this.config.backgroundColor;
+                diagram.style.backgroundColor = diagram.classList.contains('baroque-diff')
+                    ? ''
+                    : this.config.backgroundColor;
             }
 
             if (this.onNoteMarkingChanged) {
@@ -367,7 +370,9 @@ class FingeringManager {
                 diagram.style.backgroundColor = this.config.greenColor;
                 diagram.classList.add('clicked');
             } else {
-                diagram.style.backgroundColor = this.config.backgroundColor;
+                diagram.style.backgroundColor = diagram.classList.contains('baroque-diff')
+                    ? ''
+                    : this.config.backgroundColor;
             }
         }
 
@@ -606,13 +611,68 @@ class FingeringManager {
     }
 
     /**
-     * Returns whether a note's Baroque fingering differs from its German fingering
-     * @param {string} noteName - ABC note name (e.g. 'F', '^F', '^c')
+     * Whether Baroque↔German diff hints are currently active (enabled and
+     * viewing a recorder fingering system, not Dizi D)
+     * @returns {boolean}
+     */
+    isDiffHintsActive() {
+        return this.diffHintsEnabled
+            && (this.currentFingeringSystem === 'baroque' || this.currentFingeringSystem === 'german');
+    }
+
+    /**
+     * Whether any fingering diagrams may be displayed on the score
+     * @returns {boolean}
+     */
+    hasVisibleDiagrams() {
+        return this.fingeringDisplayMode !== 'off' || this.isDiffHintsActive();
+    }
+
+    /**
+     * Resolves an ABC note name (including natural prefixes and enharmonic
+     * spellings such as `_G` or `=F`) to the canonical key in fingeringData
+     * @param {string} noteName - ABC note name
+     * @returns {string|null} Canonical note key (e.g. 'F', '^F', '^c') or null
+     */
+    canonicalNoteName(noteName) {
+        if (!noteName || noteName === 'rest') return null;
+
+        let clean = noteName
+            .replace(/^==/, '=')
+            .replace(/^__/, '_')
+            .replace(/^\^\^/, '^');
+        if (clean.startsWith('=')) {
+            clean = clean.substring(1);
+        }
+        if (this.fingeringData[clean]) {
+            return clean;
+        }
+
+        const noteMatch = clean.match(/^([_^]*)([A-Ga-g])([,']*)$/);
+        if (!noteMatch) return null;
+
+        const [, accidental, noteLetter, octaveMarkers] = noteMatch;
+        const mapped = this._getEnharmonicMap()[accidental + noteLetter];
+        if (mapped) {
+            const candidate = mapped + octaveMarkers;
+            if (this.fingeringData[candidate]) {
+                return candidate;
+            }
+        }
+        return null;
+    }
+
+    /**
+     * Returns whether a note's Baroque fingering differs from its German fingering.
+     * Handles natural prefixes (`=F`) and enharmonic spellings (`_G`, `_d`, etc.).
+     * @param {string} noteName - ABC note name (e.g. 'F', '^F', '_G', '^c')
      * @returns {boolean} True when Baroque and German use different fingerings
      */
     differsFromGerman(noteName) {
-        const baroque = this.fingeringData[noteName];
-        const german = this.fingeringDataGerman[noteName];
+        const canonical = this.canonicalNoteName(noteName);
+        if (!canonical) return false;
+        const baroque = this.fingeringData[canonical];
+        const german = this.fingeringDataGerman[canonical];
         if (!baroque || !german) return false;
         return baroque.left.some((v, i) => v !== german.left[i])
             || baroque.right.some((v, i) => v !== german.right[i]);

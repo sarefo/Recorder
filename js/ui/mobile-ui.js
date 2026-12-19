@@ -18,6 +18,7 @@ class MobileUI {
         this.player = player;
         this.overlayOpen = false;
         this.transposing = false;
+        this.systemMenuOpen = false;
         this.abcBeforeTranspose = null;
         // Net shift from the tune file as loaded, kept across transpose sessions
         this.transposeSteps = 0;
@@ -60,26 +61,43 @@ class MobileUI {
                 this.setOverlayOpen(false);
             } else if (e.key === 'Escape' && this.transposing) {
                 this.endTransposeMode(false);
+            } else if (e.key === 'Escape' && this.systemMenuOpen) {
+                this.setSystemMenuOpen(false);
             } else if (e.key === 'Enter' && this.transposing) {
                 this.endTransposeMode(true);
             }
         });
 
-        // Rotating or resizing moves the transpose button; keep the panel beside it
+        // Tapping anywhere outside the system popover closes it
+        document.addEventListener('pointerdown', (e) => {
+            if (!this.systemMenuOpen) return;
+            const panel = document.getElementById('mobile-system-panel');
+            const toggle = document.getElementById('system-toggle');
+            if (panel?.contains(e.target) || toggle?.contains(e.target)) return;
+            this.setSystemMenuOpen(false);
+        });
+
+        // Rotating or resizing moves anchored bar buttons; keep open panels beside them
         window.addEventListener('resize', () => {
-            const panel = document.getElementById('mobile-transpose-panel');
-            if (panel && panel.classList.contains('open')) {
-                this.positionTransposePanel(panel);
+            const transposePanel = document.getElementById('mobile-transpose-panel');
+            if (transposePanel && transposePanel.classList.contains('open')) {
+                this.positionTransposePanel(transposePanel);
+            }
+            const systemPanel = document.getElementById('mobile-system-panel');
+            if (systemPanel && systemPanel.classList.contains('open')) {
+                this.positionAnchoredPanel(systemPanel, document.getElementById('system-toggle'));
             }
         });
     }
 
     /**
-     * Closes the overlay (called when playback starts)
+     * Closes the overlay or system popover (called when playback starts)
      */
     collapseControls() {
-        if (this.player.isMobile && this.overlayOpen) {
-            this.setOverlayOpen(false);
+        if (this.player.isMobile && (this.overlayOpen || this.systemMenuOpen)) {
+            this.overlayOpen = false;
+            this.systemMenuOpen = false;
+            this.applyMobileState();
         }
     }
 
@@ -110,9 +128,30 @@ class MobileUI {
     setOverlayOpen(open) {
         if (open) {
             this.endTransposeMode(true);
+            this.systemMenuOpen = false;
         }
         this.overlayOpen = open;
         this.applyMobileState();
+    }
+
+    /**
+     * Opens or closes the anchored fingering-system / diff-hints popover
+     * @param {boolean} open - Whether the popover should be open
+     */
+    setSystemMenuOpen(open) {
+        if (open) {
+            this.endTransposeMode(true);
+            this.overlayOpen = false;
+        }
+        this.systemMenuOpen = open;
+        this.applyMobileState();
+    }
+
+    /**
+     * Toggles the anchored fingering-system / diff-hints popover
+     */
+    toggleSystemMenu() {
+        this.setSystemMenuOpen(!this.systemMenuOpen);
     }
 
     /**
@@ -124,6 +163,7 @@ class MobileUI {
         this.endTransposeMode(true);
         this.barHidden = hidden;
         this.overlayOpen = false;
+        this.systemMenuOpen = false;
         this.player.settingsManager.set('mobileBarHidden', hidden);
 
         if (hidden) {
@@ -154,6 +194,7 @@ class MobileUI {
         this.stepsBeforeTranspose = this.transposeSteps;
         this.transposing = true;
         this.overlayOpen = false;
+        this.systemMenuOpen = false;
         this.applyMobileState();
     }
 
@@ -349,6 +390,16 @@ class MobileUI {
             transposeButton.classList.toggle('active', this.transposing);
         }
 
+        const systemPanel = document.getElementById('mobile-system-panel');
+        if (systemPanel) {
+            const systemOpen = this.systemMenuOpen && !this.barHidden;
+            systemPanel.classList.toggle('open', systemOpen);
+            if (systemOpen) {
+                this.positionAnchoredPanel(systemPanel, document.getElementById('system-toggle'));
+            }
+        }
+        this.updateSystemPanelState();
+
         const moreButton = document.getElementById('mobile-more-toggle');
         if (moreButton) {
             moreButton.classList.toggle('active', overlayOpen);
@@ -371,26 +422,76 @@ class MobileUI {
     }
 
     /**
-     * Places the open transpose panel beside the bar's transpose button:
-     * below it when the bar is on top, right of it on the left rail, kept
-     * inside the window
-     * @param {HTMLElement} panel - The transpose panel (already displayed)
+     * Refreshes the active/disabled state of the system popover buttons and
+     * the main bar's #system-toggle button.
      */
-    positionTransposePanel(panel) {
-        const button = document.getElementById('mobile-transpose-button');
+    updateSystemPanelState() {
+        const fm = this.player.fingeringManager;
+        const current = fm.currentFingeringSystem;
+        const diffActive = fm.isDiffHintsActive();
+        const inDizi = current === 'diziD';
+
+        const systemButton = document.getElementById('system-toggle');
+        if (systemButton) {
+            systemButton.classList.toggle('active', this.systemMenuOpen && !this.barHidden);
+            systemButton.classList.toggle('diff-hints-on', diffActive);
+        }
+
+        const panel = document.getElementById('mobile-system-panel');
+        if (!panel) return;
+
+        panel.querySelectorAll('button[data-system]').forEach(btn => {
+            const selected = btn.dataset.system === current;
+            btn.classList.toggle('active', selected);
+            btn.setAttribute('aria-pressed', String(selected));
+        });
+
+        const diffBtn = panel.querySelector('#mobile-diff-hints-toggle');
+        if (diffBtn) {
+            diffBtn.classList.toggle('active', diffActive);
+            diffBtn.disabled = inDizi;
+            diffBtn.setAttribute('aria-pressed', String(diffActive));
+            diffBtn.title = inDizi
+                ? 'Only applies to Baroque and German recorder'
+                : 'Highlight notes whose Baroque and German fingerings differ (D)';
+        }
+    }
+
+    /**
+     * Places a floating panel beside its anchor button in the bar: below it
+     * when the bar is on top, right of it on the left rail, clamped inside
+     * the window.
+     * @param {HTMLElement} panel - The floating panel (already displayed)
+     * @param {HTMLElement|null} button - Anchor button in the bar
+     */
+    positionAnchoredPanel(panel, button) {
         if (!button) return;
         const anchor = button.getBoundingClientRect();
         const margin = 8;
-        const maxLeft = window.innerWidth - panel.offsetWidth - margin;
-        const maxTop = window.innerHeight - panel.offsetHeight - margin;
+
+        // Reset left/top before measuring so the panel takes its natural width
+        // instead of wrapping against a stale horizontal offset from an earlier size
+        panel.style.left = `${margin}px`;
+        panel.style.top = `${margin}px`;
+
+        const maxLeft = Math.max(margin, window.innerWidth - panel.offsetWidth - margin);
+        const maxTop = Math.max(margin, window.innerHeight - panel.offsetHeight - margin);
 
         if (this.barPosition === 'left') {
-            panel.style.left = `${anchor.right + margin}px`;
+            panel.style.left = `${Math.min(anchor.right + margin, maxLeft)}px`;
             panel.style.top = `${Math.max(margin, Math.min(anchor.top, maxTop))}px`;
         } else {
             panel.style.left = `${Math.max(margin, Math.min(anchor.left, maxLeft))}px`;
-            panel.style.top = `${anchor.bottom + margin}px`;
+            panel.style.top = `${Math.min(anchor.bottom + margin, maxTop)}px`;
         }
+    }
+
+    /**
+     * Places the open transpose panel beside the bar's transpose button
+     * @param {HTMLElement} panel - The transpose panel (already displayed)
+     */
+    positionTransposePanel(panel) {
+        this.positionAnchoredPanel(panel, document.getElementById('mobile-transpose-button'));
     }
 
     /**
@@ -552,6 +653,47 @@ class MobileUI {
             this.createIconButton('mobile-transpose-restore', MobileUI.ICONS.restore,
                 'Restore the original key', () => this.restoreOriginalKey()),
         ]);
+
+        // --- System popover: German / Baroque / 笛子D + Baroque↔German diff hints ---
+        let systemPanel = byId('mobile-system-panel');
+        if (!systemPanel) {
+            systemPanel = document.createElement('div');
+            systemPanel.id = 'mobile-system-panel';
+            systemPanel.className = 'mobile-extras-row';
+            document.body.appendChild(systemPanel);
+        }
+        systemPanel.innerHTML = '';
+
+        const systemChoices = [
+            { id: 'german', label: 'German', title: 'German recorder fingering (B to flip)' },
+            { id: 'baroque', label: 'Baroque', title: 'Baroque recorder fingering (B to flip)' },
+            { id: 'diziD', label: '笛子D', title: 'Dizi D fingering (auto-transposes)' },
+        ];
+        systemChoices.forEach(({ id, label, title }) => {
+            const btn = document.createElement('button');
+            btn.type = 'button';
+            btn.dataset.system = id;
+            btn.textContent = label;
+            btn.title = title;
+            btn.addEventListener('click', () => {
+                this.player.setFingeringSystem(id);
+            });
+            systemPanel.appendChild(btn);
+        });
+
+        const divider = document.createElement('span');
+        divider.className = 'mobile-system-divider';
+        divider.setAttribute('aria-hidden', 'true');
+        systemPanel.appendChild(divider);
+
+        const diffBtn = document.createElement('button');
+        diffBtn.type = 'button';
+        diffBtn.id = 'mobile-diff-hints-toggle';
+        diffBtn.innerHTML = '<span class="diff-hints-dot" aria-hidden="true"></span><span>Diff hints</span>';
+        diffBtn.addEventListener('click', () => {
+            this.player.toggleBaroqueDiffHints();
+        });
+        systemPanel.appendChild(diffBtn);
 
         // --- Restore button, only visible while the bar is hidden ---
         if (!byId('mobile-show-bar')) {

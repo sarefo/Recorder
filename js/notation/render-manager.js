@@ -62,10 +62,13 @@ class RenderManager {
                 // Marks left on this tune earlier, before diagrams pick up their state
                 this.player.markTracker?.restore(notes);
 
-                // Add fingering diagrams if they should be shown
-                if (this.player.fingeringManager.fingeringDisplayMode !== 'off') {
+                // Add fingering diagrams if regular display or diff hints are active
+                if (this.player.fingeringManager.hasVisibleDiagrams()) {
                     this.player.diagramRenderer.addFingeringDiagrams(abcContainer, notes);
                 }
+
+                // Soft amber halos behind Baroque↔German differing noteheads
+                this.player.diagramRenderer.updateDiffHalos(notes);
 
                 // Marker zones were rebuilt; re-show the playback anchor
                 this.applyAnchorMarker();
@@ -176,7 +179,7 @@ class RenderManager {
      * @param {HTMLElement} abcContainer - The container element
      */
     renderFingeringDiagrams(abcContainer) {
-        if (this.player.fingeringManager.fingeringDisplayMode !== 'off') {
+        if (this.player.fingeringManager.hasVisibleDiagrams()) {
             setTimeout(() => {
                 const notes = this.player.notationParser.extractCleanedNotes();
                 this.player.diagramRenderer.addFingeringDiagrams(abcContainer, notes);
@@ -583,7 +586,9 @@ class RenderManager {
             backgroundColor = this.player.fingeringConfig.greenColor;
             diagram.classList.add('clicked');
         } else {
-            backgroundColor = this.player.fingeringConfig.backgroundColor;
+            backgroundColor = diagram.classList.contains('baroque-diff')
+                ? ''
+                : this.player.fingeringConfig.backgroundColor;
             diagram.classList.remove('clicked');
         }
         

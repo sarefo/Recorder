@@ -78,7 +78,7 @@ class BackGuard {
         // These dialogs and modes clean up after themselves on Escape
         const mobileUI = this.player.mobileUI;
         if (document.querySelector('.notes-dialog-overlay, .files-dialog-overlay')
-            || mobileUI?.overlayOpen || mobileUI?.transposing) {
+            || mobileUI?.overlayOpen || mobileUI?.transposing || mobileUI?.systemMenuOpen) {
             document.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape', bubbles: true }));
             return true;
         }
