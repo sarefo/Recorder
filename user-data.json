@@ -4746,8 +4746,8 @@
       "status": "practicing",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-11-14T02:31:46.743Z",
-      "playCount": 10,
+      "lastPlayed": "2026-12-19T09:14:05.067Z",
+      "playCount": 11,
       "createdAt": "2026-01-18T20:46:38.367Z",
       "updatedAt": "2026-10-25T10:01:51.085Z"
     },
@@ -5708,6 +5708,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "scottish/francis_robertson.abc",
+      "timestamp": "2026-12-19T09:14:05.067Z"
+    },
+    {
       "filePath": "tv/a-team.abc",
       "timestamp": "2026-12-19T09:08:40.116Z"
     },
@@ -5782,10 +5786,6 @@
     {
       "filePath": "jazz/autumn leaves.abc",
       "timestamp": "2026-12-14T02:04:15.921Z"
-    },
-    {
-      "filePath": "jazz/moon river.abc",
-      "timestamp": "2026-12-14T02:01:28.766Z"
     }
   ],
   "activity": {
@@ -6489,6 +6489,7 @@
       "pop/top of the world.abc": 2
     },
     "2026-12-19": {
+      "scottish/francis_robertson.abc": 1,
       "tv/i dream of jeannie.abc": 3
     }
   },
@@ -10261,6 +10262,14 @@
         "count": 1,
         "at": "2026-11-06T13:07:46.036Z"
       },
+      "34": {
+        "pitch": "=F",
+        "prev": "=c",
+        "pitchSeen": 2,
+        "transSeen": 1,
+        "count": 1,
+        "at": "2026-12-19T09:13:54.940Z"
+      },
       "43": {
         "pitch": "^F",
         "prev": "B",
@@ -12875,11 +12884,15 @@
       }
     },
     "tv/a-team.abc": {
-      "at": "2026-12-19T09:10:06.602Z",
+      "at": "2026-12-19T09:13:44.936Z",
       "notes": {
         "8": {
           "state": "red",
           "pitch": "^F"
+        },
+        "34": {
+          "state": "red",
+          "pitch": "=F"
         },
         "43": {
           "state": "red",
