@@ -5237,8 +5237,8 @@
       "status": "practicing",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-12-09T06:57:17.466Z",
-      "playCount": 5,
+      "lastPlayed": "2026-12-19T08:21:46.184Z",
+      "playCount": 6,
       "createdAt": "2026-11-07T03:10:49.713Z",
       "updatedAt": "2026-11-10T12:06:15.331Z"
     },
@@ -5708,6 +5708,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "tv/i dream of jeannie.abc",
+      "timestamp": "2026-12-19T08:21:46.184Z"
+    },
+    {
       "filePath": "breton/son ar chistr.abc",
       "timestamp": "2026-12-18T09:22:59.823Z"
     },
@@ -5782,10 +5786,6 @@
     {
       "filePath": "film/herbie's theme.abc",
       "timestamp": "2026-12-12T03:58:52.544Z"
-    },
-    {
-      "filePath": "japanese/hashire kotaro.abc",
-      "timestamp": "2026-12-12T03:57:09.166Z"
     }
   ],
   "activity": {
