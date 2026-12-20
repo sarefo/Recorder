@@ -2249,8 +2249,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-12-12T03:57:09.166Z",
-      "playCount": 15,
+      "lastPlayed": "2026-12-20T03:52:04.933Z",
+      "playCount": 16,
       "createdAt": "2026-08-31T18:32:58.388Z",
       "updatedAt": "2026-10-17T05:30:22.284Z"
     },
@@ -5708,6 +5708,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "japanese/hashire kotaro.abc",
+      "timestamp": "2026-12-20T03:52:04.933Z"
+    },
+    {
       "filePath": "japanese/haru no ogawa.abc",
       "timestamp": "2026-12-20T03:50:36.053Z"
     },
@@ -5782,10 +5786,6 @@
     {
       "filePath": "scottish/francis_robertson.abc",
       "timestamp": "2026-12-19T09:14:05.067Z"
-    },
-    {
-      "filePath": "tv/a-team.abc",
-      "timestamp": "2026-12-19T09:08:40.116Z"
     }
   ],
   "activity": {
@@ -6506,6 +6506,7 @@
       "irish/johnny i hardly knew ya.abc": 2,
       "japanese/hana.abc": 3,
       "japanese/haru no ogawa.abc": 2,
+      "japanese/hashire kotaro.abc": 1,
       "russian/korobeiniki.abc": 7,
       "yiddish/bei mir bist du schon.abc": 1,
       "yiddish/dos kelbl.abc": 1
