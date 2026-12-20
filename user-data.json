@@ -729,8 +729,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-12-04T11:47:55.113Z",
-      "playCount": 14,
+      "lastPlayed": "2026-12-20T06:25:35.990Z",
+      "playCount": 15,
       "createdAt": "2026-01-18T20:46:38.366Z",
       "updatedAt": "2026-10-22T05:43:21.243Z"
     },
@@ -5708,6 +5708,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "classical/bach/tiefer_not.abc",
+      "timestamp": "2026-12-20T06:25:35.990Z"
+    },
+    {
       "filePath": "french/mistral gagnant.abc",
       "timestamp": "2026-12-20T06:23:24.227Z"
     },
@@ -5782,10 +5786,6 @@
     {
       "filePath": "german/es ist ein schnitter.abc",
       "timestamp": "2026-12-20T02:45:37.712Z"
-    },
-    {
-      "filePath": "german/es geht eine dunkle wolk herein.abc",
-      "timestamp": "2026-12-20T02:43:35.814Z"
     }
   ],
   "activity": {
@@ -6497,6 +6497,7 @@
       "austrian/lieber augustin.abc": 1,
       "breton/les filles des forges de paimpont.abc": 4,
       "chinese/zou xikou.abc": 1,
+      "classical/bach/tiefer_not.abc": 1,
       "french/mistral gagnant.abc": 1,
       "german/ach bittrer winter.abc": 2,
       "german/es geht eine dunkle wolk herein.abc": 1,
@@ -11461,7 +11462,7 @@
       }
     },
     "french/mistral gagnant.abc": {
-      "at": "2026-12-20T06:23:24.341Z",
+      "at": "2026-12-20T06:25:30.082Z",
       "notes": {
         "6": {
           "state": "red",
@@ -11470,6 +11471,10 @@
         "7": {
           "state": "red",
           "pitch": "^f"
+        },
+        "20": {
+          "state": "red",
+          "pitch": "^d"
         }
       }
     },
