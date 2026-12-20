@@ -5634,8 +5634,8 @@
       "status": "practicing",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-11-12T10:24:12.652Z",
-      "playCount": 2,
+      "lastPlayed": "2026-12-20T03:37:34.009Z",
+      "playCount": 3,
       "createdAt": "2026-10-26T13:35:38.000Z",
       "updatedAt": "2026-10-29T04:31:35.722Z"
     },
@@ -5707,6 +5707,10 @@
   "collections": {},
   "deletedCollections": {},
   "recentlyPlayed": [
+    {
+      "filePath": "yiddish/bei mir bist du schon.abc",
+      "timestamp": "2026-12-20T03:37:34.009Z"
+    },
     {
       "filePath": "yiddish/dos kelbl.abc",
       "timestamp": "2026-12-20T03:10:05.921Z"
@@ -5782,10 +5786,6 @@
     {
       "filePath": "jazz/the way you look tonight.abc",
       "timestamp": "2026-12-18T09:19:06.611Z"
-    },
-    {
-      "filePath": "pop/top of the world.abc",
-      "timestamp": "2026-12-18T05:53:22.012Z"
     }
   ],
   "activity": {
