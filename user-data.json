@@ -4630,8 +4630,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-11-15T04:51:59.857Z",
-      "playCount": 17,
+      "lastPlayed": "2026-12-20T03:02:22.373Z",
+      "playCount": 18,
       "createdAt": "2026-01-18T20:46:38.367Z"
     },
     "russian/russian hymn.abc": {
@@ -5708,6 +5708,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "russian/korobeiniki.abc",
+      "timestamp": "2026-12-20T03:02:22.373Z"
+    },
+    {
       "filePath": "austrian/es wird scho gleich dumpa.abc",
       "timestamp": "2026-12-20T02:58:51.117Z"
     },
@@ -5782,10 +5786,6 @@
     {
       "filePath": "yiddish/dos kelbl.abc",
       "timestamp": "2026-12-18T03:01:28.870Z"
-    },
-    {
-      "filePath": "israeli/hevenu shalom aleichem.abc",
-      "timestamp": "2026-12-18T02:59:35.236Z"
     }
   ],
   "activity": {
