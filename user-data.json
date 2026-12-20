@@ -1730,8 +1730,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-12-01T11:28:43.768Z",
-      "playCount": 10,
+      "lastPlayed": "2026-12-20T02:49:24.395Z",
+      "playCount": 11,
       "createdAt": "2026-10-24T11:46:54.430Z",
       "updatedAt": "2026-10-26T03:48:01.463Z"
     },
@@ -5708,6 +5708,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "german/maria durch ein dornwald ging.abc",
+      "timestamp": "2026-12-20T02:49:24.395Z"
+    },
+    {
       "filePath": "german/feinsliebchen du sollst mir nicht barfuss gehn.abc",
       "timestamp": "2026-12-20T02:47:57.206Z"
     },
@@ -5782,10 +5786,6 @@
     {
       "filePath": "pop/mr sandman.abc",
       "timestamp": "2026-12-17T15:09:34.136Z"
-    },
-    {
-      "filePath": "film/hisaishi/mononoke.abc",
-      "timestamp": "2026-12-17T15:07:15.636Z"
     }
   ],
   "activity": {
@@ -6498,6 +6498,7 @@
       "german/es geht eine dunkle wolk herein.abc": 1,
       "german/es ist ein schnitter.abc": 2,
       "german/feinsliebchen du sollst mir nicht barfuss gehn.abc": 1,
+      "german/maria durch ein dornwald ging.abc": 1,
       "irish/johnny i hardly knew ya.abc": 2
     }
   },
