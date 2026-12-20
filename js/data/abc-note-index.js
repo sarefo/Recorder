@@ -192,7 +192,7 @@ class AbcNoteIndex {
         "french/la mer.abc": [62,64,66,67,69,71,72,74,76],
         "french/la vie en rose.abc": [60,62,64,65,67,69,71,72,74,76],
         "french/le temps des cerises.abc": [60,64,65,67,69,70,72,74],
-        "french/mistral gagnant.abc": [62,64,66,67,69,71,72,74,75,76,78,79,81],
+        "french/mistral gagnant.abc": [0,1,62,64,65,67,69,70,72,73,74,76,77,79,120],
         "french/non je ne regrette rien.abc": [0,1,60,62,63,64,65,67,69,71,72,74,120],
         "french/sous le ciel de paris.abc": [66,67,69,70,71,73,74,76,78,79],
         "french/tourdion.abc": [60,62,64,65,67,69,70,72],

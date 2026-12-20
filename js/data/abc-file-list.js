@@ -1322,7 +1322,7 @@ class AbcFileList {
                 "name": "Mistral Gagnant",
                 "file": "french/mistral gagnant.abc",
                 "category": "french",
-                "hash": "3ce838b55a",
+                "hash": "9777d506f7",
                 "added": "2026-10-26"
         },
         {

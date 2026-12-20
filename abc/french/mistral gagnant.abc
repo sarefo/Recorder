@@ -1,19 +1,19 @@
 X:1
 T:Mistral Gagnant
 C:Renaud, 1985
-N:Best-effort version. A piano arrangement MIDI (hamienet.com) was the source;
-N:its melody is mixed in with arpeggios, so the top line was pulled out and the
-N:rhythm rounded to eighths. Notes and rhythm are approximate in the second
-N:half. Moved down a fifth from B minor to E minor to fit the recorder.
-N:Chords come from the same arrangement. One pass is 27 bars.
-M:4/4
-Q:1/4=64
+N:Piano theme, verse and refrain in 6/8, transposed up a minor third from
+N:B minor to D minor (D4-G5) for recorder. Sourced from midisfree.com and
+N:hamienet.com MIDIs. Accompaniment uses a rolling 6/8 arpeggio instead
+N:of oom-pah. The closing refrain resolves on Dm and pays back the pickup.
+M:6/8
+Q:3/8=72
+%%MIDI gchord fGHIHG
 L:1/8
-K:Em
-"Em"z4 E2 e2 | "Am"e2 d2 A4 | "D"F2 f2 f2 g2 | "C"f2 e4 g2 |
-"Em"g2 a2"Am"c4 | "B7"Ac f2 f2 ^d2 | "Em"e3 g3 g2- | "Em"g e3 B3 e- |
-"Em"e2 g3 e3 | "Am"Bcd c4-c | "D"e f3 d3 A- | "D"A2 d3 f3 |
-"G"d3 ABc B2- | "Em"B2 G2 g3 e- | "Em"e2 B3 e3 | "Em"g3 e3 Bc |
-"Am"d c4 B2 f- | "D"f2 d3 A3 | "D"d3 f3 d2- | "G"dABc B3 D |
-"C"GF E3 EGc | "B7"e3 c3 B2- | "Em"BFGA G2 EG- | "C"Gf g3 Gcd |
-"C"ecG E3"B7"B2- | "Em"BFGA B3 G- | "D"Gf a4-a g |]
+K:Dm
+DF | "Dm"d2 d2 c2 | "Gm"G4 EG | "C"e2 e2 f2 | "Bb"e2 d2 FA |
+"Dm"f2 f2 g2 | "Gm"B4 GB | "A7"e2 e2 ^c2 | "Dm"d6 |
+|: "Dm"zAA AAG | "Dm"A2 A/A/ AGF | "Dm"A2 A/A/ AAA | "Dm"ABc "Gm"B3 |
+"Gm"z3 "C"z2 G/G/ | "C"GGG G3/2G/G | "C"GFE G2 G/G/ | "C"GGG GAB | "F"A3 z3 :|
+"Bb"zFF FFF | "Bb"F3/2F/F FF3/2E/ | "A7"E2 E/E/ EFG | "Dm"F3 z3 |
+"Bb"z2 F/F/ FFF | "Bb"F3/2F/F FFF | "A7"E3/2E/E EFG | "Dm"A3 z3 |
+"C"z E/E/E E2 E | "Bb"D3 z3 | "A7"z E/E/E E2 E | "Dm"D4 |]
