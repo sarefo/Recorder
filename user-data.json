@@ -1721,8 +1721,8 @@
       "status": "practicing",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-12-10T02:20:08.913Z",
-      "playCount": 1,
+      "lastPlayed": "2026-12-20T02:50:34.699Z",
+      "playCount": 2,
       "createdAt": "2026-12-10T02:19:52.797Z",
       "updatedAt": "2026-12-10T02:21:49.463Z"
     },
@@ -5708,6 +5708,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "german/lili marleen.abc",
+      "timestamp": "2026-12-20T02:50:34.699Z"
+    },
+    {
       "filePath": "german/maria durch ein dornwald ging.abc",
       "timestamp": "2026-12-20T02:49:24.395Z"
     },
@@ -5782,10 +5786,6 @@
     {
       "filePath": "pop/the bangles/eternal flame.abc",
       "timestamp": "2026-12-17T15:10:46.115Z"
-    },
-    {
-      "filePath": "pop/mr sandman.abc",
-      "timestamp": "2026-12-17T15:09:34.136Z"
     }
   ],
   "activity": {
