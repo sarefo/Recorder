@@ -132,8 +132,9 @@ class FileManager {
     }
 
     /**
-     * Loads the next ABC file in the same folder as the currently loaded file,
-     * wrapping back to the first file after the last.
+     * Loads the next ABC file in the same folder as the currently loaded file
+     * that matches the current filter, wrapping back to the first matching file
+     * after the last.
      * @returns {Promise<boolean>} Success status
      */
     async loadNextFileInFolder() {
@@ -149,14 +150,37 @@ class FileManager {
             return false;
         }
 
-        const folderFiles = this.categorizedFiles[currentEntry.category];
-        if (!folderFiles || folderFiles.length <= 1) {
-            Utils.showFeedback('Only one file in this folder');
+        this.applyDefaultFilter();
+        const folderFiles = this.categorizedFiles[currentEntry.category] || [];
+        const currentIndex = folderFiles.findIndex(f => f.file === activePath);
+        if (currentIndex === -1) {
             return false;
         }
 
-        const currentIndex = folderFiles.findIndex(f => f.file === activePath);
-        const nextFile = folderFiles[(currentIndex + 1) % folderFiles.length];
+        const matches = (file) => this.shouldShowFile(file.file) && this.matchesNoteFilter(file.file);
+
+        let nextFile = null;
+        for (let offset = 1; offset < folderFiles.length; offset++) {
+            const candidate = folderFiles[(currentIndex + offset) % folderFiles.length];
+            if (matches(candidate)) {
+                nextFile = candidate;
+                break;
+            }
+        }
+
+        if (!nextFile) {
+            const isFiltered = this.currentFilter !== 'all' || this.selectedNotes.size > 0;
+            if (!isFiltered) {
+                Utils.showFeedback('Only one file in this folder');
+            } else {
+                const suffix = this.currentFilter !== 'all' ? ` (${this.currentFilter})` : '';
+                Utils.showFeedback(matches(currentEntry)
+                    ? `Only one matching file in this folder${suffix}`
+                    : `No matching files in this folder${suffix}`);
+            }
+            return false;
+        }
+
         return this.loadFile(nextFile.file);
     }
 
