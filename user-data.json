@@ -139,8 +139,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-12-09T07:13:54.148Z",
-      "playCount": 18,
+      "lastPlayed": "2026-12-20T02:37:22.749Z",
+      "playCount": 19,
       "createdAt": "2026-09-22T12:46:37.240Z",
       "updatedAt": "2026-11-03T08:15:34.884Z"
     },
@@ -5708,6 +5708,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "breton/les filles des forges de paimpont.abc",
+      "timestamp": "2026-12-20T02:37:22.749Z"
+    },
+    {
       "filePath": "irish/johnny i hardly knew ya.abc",
       "timestamp": "2026-12-20T02:34:59.978Z"
     },
@@ -5782,10 +5786,6 @@
     {
       "filePath": "german/ach bittrer winter.abc",
       "timestamp": "2026-12-17T14:58:01.640Z"
-    },
-    {
-      "filePath": "australian/waltzing matilda.abc",
-      "timestamp": "2026-12-17T14:56:22.236Z"
     }
   ],
   "activity": {
