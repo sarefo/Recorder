@@ -4942,8 +4942,8 @@
       "status": "practicing",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-12-06T06:29:44.943Z",
-      "playCount": 14,
+      "lastPlayed": "2026-12-20T06:27:05.177Z",
+      "playCount": 15,
       "createdAt": "2026-08-31T03:23:32.151Z",
       "updatedAt": "2026-10-08T07:29:58.605Z"
     },
@@ -5708,6 +5708,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "trinidadian/matilda.abc",
+      "timestamp": "2026-12-20T06:27:05.177Z"
+    },
+    {
       "filePath": "classical/bach/tiefer_not.abc",
       "timestamp": "2026-12-20T06:25:35.990Z"
     },
@@ -5782,10 +5786,6 @@
     {
       "filePath": "german/feinsliebchen du sollst mir nicht barfuss gehn.abc",
       "timestamp": "2026-12-20T02:47:57.206Z"
-    },
-    {
-      "filePath": "german/es ist ein schnitter.abc",
-      "timestamp": "2026-12-20T02:45:37.712Z"
     }
   ],
   "activity": {
@@ -6514,6 +6514,7 @@
       "pop/the bangles/eternal flame.abc": 2,
       "pop/top of the world.abc": 4,
       "russian/korobeiniki.abc": 7,
+      "trinidadian/matilda.abc": 1,
       "yiddish/bei mir bist du schon.abc": 1,
       "yiddish/dos kelbl.abc": 1
     }
