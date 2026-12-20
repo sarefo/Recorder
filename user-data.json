@@ -1622,8 +1622,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-12-17T14:58:01.640Z",
-      "playCount": 10,
+      "lastPlayed": "2026-12-20T02:41:30.436Z",
+      "playCount": 11,
       "createdAt": "2026-10-24T11:46:54.430Z",
       "updatedAt": "2026-10-24T11:49:16.156Z"
     },
@@ -5708,6 +5708,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "german/ach bittrer winter.abc",
+      "timestamp": "2026-12-20T02:41:30.436Z"
+    },
+    {
       "filePath": "breton/les filles des forges de paimpont.abc",
       "timestamp": "2026-12-20T02:37:22.749Z"
     },
@@ -5782,10 +5786,6 @@
     {
       "filePath": "philippine/bahay kubo.abc",
       "timestamp": "2026-12-17T14:58:48.986Z"
-    },
-    {
-      "filePath": "german/ach bittrer winter.abc",
-      "timestamp": "2026-12-17T14:58:01.640Z"
     }
   ],
   "activity": {
@@ -6494,6 +6494,7 @@
     },
     "2026-12-20": {
       "breton/les filles des forges de paimpont.abc": 4,
+      "german/ach bittrer winter.abc": 2,
       "irish/johnny i hardly knew ya.abc": 2
     }
   },
