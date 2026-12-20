@@ -2267,8 +2267,8 @@
       "status": "practicing",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-10-25T05:20:57.465Z",
-      "playCount": 1,
+      "lastPlayed": "2026-12-20T03:53:18.839Z",
+      "playCount": 2,
       "createdAt": "2026-10-24T11:46:54.432Z",
       "updatedAt": "2026-10-25T05:22:43.771Z"
     },
@@ -5708,6 +5708,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "japanese/koinobori.abc",
+      "timestamp": "2026-12-20T03:53:18.839Z"
+    },
+    {
       "filePath": "japanese/hashire kotaro.abc",
       "timestamp": "2026-12-20T03:52:04.933Z"
     },
@@ -5782,10 +5786,6 @@
     {
       "filePath": "scottish/balquidder_lasses.abc",
       "timestamp": "2026-12-19T09:48:00.830Z"
-    },
-    {
-      "filePath": "scottish/francis_robertson.abc",
-      "timestamp": "2026-12-19T09:14:05.067Z"
     }
   ],
   "activity": {
@@ -6507,6 +6507,7 @@
       "japanese/hana.abc": 3,
       "japanese/haru no ogawa.abc": 2,
       "japanese/hashire kotaro.abc": 1,
+      "japanese/koinobori.abc": 1,
       "russian/korobeiniki.abc": 7,
       "yiddish/bei mir bist du schon.abc": 1,
       "yiddish/dos kelbl.abc": 1
@@ -11783,13 +11784,8 @@
       }
     },
     "japanese/hashire kotaro.abc": {
-      "at": "2026-10-25T05:02:23.105Z",
-      "notes": {
-        "4": {
-          "state": "red",
-          "pitch": "B"
-        }
-      }
+      "at": "2026-12-20T03:53:10.498Z",
+      "notes": {}
     },
     "japanese/kojo no tsuki.abc": {
       "at": "2026-11-17T03:12:13.535Z",
