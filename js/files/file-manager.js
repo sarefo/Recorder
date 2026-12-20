@@ -12,6 +12,8 @@ class FileManager {
         this.filterChosen = false; // True once the user picks a filter tab
         this.currentCollectionId = null; // Active collection ID when viewing collection
         this.currentFilePath = null; // Currently loaded file path (null when loaded from paste/share)
+        this._loadRequestId = 0; // Monotonic id to drop stale overlapping loads
+        this._pendingFilePath = null; // Target file while loadFile() is in flight
         this.lastOpenRegion = null; // Region left expanded, so reopening the dialog resumes there
         this.noteIndex = AbcNoteIndex.get(); // file path -> written MIDI pitches the tune uses
         this.selectedNotes = new Set(); // MIDI pitches picked in the note filter
@@ -53,6 +55,8 @@ class FileManager {
      * @returns {Promise<boolean>} Success status
      */
     async loadFile(filePath) {
+        const requestId = ++this._loadRequestId;
+        this._pendingFilePath = filePath;
         try {
             // The content hash lets the service worker answer from its cache
             // at once when that copy is current, instead of asking the network
@@ -62,6 +66,7 @@ class FileManager {
                 throw new Error(`HTTP error ${response.status}`);
             }
             const fetchedAbc = await response.text();
+            if (requestId !== this._loadRequestId) return false;
             // A tune saved from this device can take a minute or two to deploy
             const abcContent = this.player.githubSync.recentSave(filePath, fetchedAbc) ?? fetchedAbc;
 
@@ -72,6 +77,7 @@ class FileManager {
                 // drop its paused position so Play does not resume mid-tune
                 const midi = this.player.midiPlayer;
                 await midi.stopPlayback();
+                if (requestId !== this._loadRequestId) return false;
                 if (midi.midiPlayer) midi.midiPlayer.pausedTimeSec = undefined;
                 midi.autoScrollManager?.reset();
 
@@ -93,6 +99,7 @@ class FileManager {
                 // Each tune starts at its own tempo
                 if (this.player.midiPlayer.playbackSettings.tempo !== 100) {
                     await this.player.uiControls.resetTempo();
+                    if (requestId !== this._loadRequestId) return false;
                 }
 
                 // Record playback in user data
@@ -113,10 +120,44 @@ class FileManager {
                 throw new Error("Invalid ABC notation format");
             }
         } catch (error) {
+            if (requestId !== this._loadRequestId) return false;
             console.error(`Error loading ABC file ${filePath}:`, error);
-            Utils.showFeedback(`Error loading file`, true);
+            Utils.showFeedback(`Error loading file`);
+            return false;
+        } finally {
+            if (requestId === this._loadRequestId) {
+                this._pendingFilePath = null;
+            }
+        }
+    }
+
+    /**
+     * Loads the next ABC file in the same folder as the currently loaded file,
+     * wrapping back to the first file after the last.
+     * @returns {Promise<boolean>} Success status
+     */
+    async loadNextFileInFolder() {
+        const activePath = this._pendingFilePath || this.currentFilePath;
+        if (!activePath) {
+            Utils.showFeedback('No folder file loaded');
             return false;
         }
+
+        const currentEntry = this.fileList.find(f => f.file === activePath);
+        if (!currentEntry) {
+            Utils.showFeedback('Current file not found in file list');
+            return false;
+        }
+
+        const folderFiles = this.categorizedFiles[currentEntry.category];
+        if (!folderFiles || folderFiles.length <= 1) {
+            Utils.showFeedback('Only one file in this folder');
+            return false;
+        }
+
+        const currentIndex = folderFiles.findIndex(f => f.file === activePath);
+        const nextFile = folderFiles[(currentIndex + 1) % folderFiles.length];
+        return this.loadFile(nextFile.file);
     }
 
     /**

@@ -537,6 +537,16 @@ class AbcPlayer {
                     }
                     return false;
                 }
+            } else if ((event.key === 'n' || event.key === 'N') &&
+                       !event.ctrlKey && !event.shiftKey && !event.altKey && !event.metaKey) {
+                // N - load the next file in the same folder
+                if (!isTextEntry(event.target) && !isDialogOpen()) {
+                    event.preventDefault();
+                    if (event.type === 'keydown' && !event.repeat) {
+                        this.fileManager.loadNextFileInFolder();
+                    }
+                    return false;
+                }
             } else if ((event.key === 'd' || event.key === 'D') &&
                        !event.ctrlKey && !event.shiftKey && !event.altKey && !event.metaKey) {
                 // D - toggle Baroque↔German diff hints
