@@ -1127,8 +1127,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-11-15T04:47:30.154Z",
-      "playCount": 7,
+      "lastPlayed": "2026-12-20T09:17:43.224Z",
+      "playCount": 8,
       "createdAt": "2026-11-07T03:10:49.713Z",
       "updatedAt": "2026-11-13T05:17:15.543Z"
     },
@@ -1567,13 +1567,13 @@
       "createdAt": "2026-11-07T03:10:49.710Z"
     },
     "french/mistral gagnant.abc": {
-      "status": "needs-practice",
+      "status": "practicing",
       "favorite": true,
       "notes": "",
       "lastPlayed": "2026-12-20T09:06:54.922Z",
       "playCount": 3,
       "createdAt": "2026-10-26T13:35:38.000Z",
-      "updatedAt": "2026-10-26T13:36:36.628Z"
+      "updatedAt": "2026-12-20T09:17:39.385Z"
     },
     "french/non je ne regrette rien.abc": {
       "status": null,
@@ -5708,6 +5708,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "film/imperial march.abc",
+      "timestamp": "2026-12-20T09:17:43.224Z"
+    },
+    {
       "filePath": "french/mistral gagnant.abc",
       "timestamp": "2026-12-20T09:06:54.922Z"
     },
@@ -5782,10 +5786,6 @@
     {
       "filePath": "german/lili marleen.abc",
       "timestamp": "2026-12-20T02:50:34.699Z"
-    },
-    {
-      "filePath": "german/maria durch ein dornwald ging.abc",
-      "timestamp": "2026-12-20T02:49:24.395Z"
     }
   ],
   "activity": {
@@ -7425,6 +7425,11 @@
       "path": "japanese/koinobori.abc",
       "status": "good",
       "at": "2026-12-20T03:54:58.698Z"
+    },
+    {
+      "path": "french/mistral gagnant.abc",
+      "status": "practicing",
+      "at": "2026-12-20T09:17:39.385Z"
     }
   ],
   "marks": {
