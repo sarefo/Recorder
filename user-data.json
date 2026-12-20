@@ -1640,8 +1640,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-11-25T04:49:30.627Z",
-      "playCount": 11,
+      "lastPlayed": "2026-12-20T02:43:35.814Z",
+      "playCount": 12,
       "createdAt": "2026-10-24T11:46:54.430Z",
       "updatedAt": "2026-10-24T11:52:16.545Z"
     },
@@ -5708,6 +5708,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "german/es geht eine dunkle wolk herein.abc",
+      "timestamp": "2026-12-20T02:43:35.814Z"
+    },
+    {
       "filePath": "german/ach bittrer winter.abc",
       "timestamp": "2026-12-20T02:41:30.436Z"
     },
@@ -5782,10 +5786,6 @@
     {
       "filePath": "film/hisaishi/summer.abc",
       "timestamp": "2026-12-17T15:06:08.250Z"
-    },
-    {
-      "filePath": "philippine/bahay kubo.abc",
-      "timestamp": "2026-12-17T14:58:48.986Z"
     }
   ],
   "activity": {
@@ -6495,6 +6495,7 @@
     "2026-12-20": {
       "breton/les filles des forges de paimpont.abc": 4,
       "german/ach bittrer winter.abc": 2,
+      "german/es geht eine dunkle wolk herein.abc": 1,
       "irish/johnny i hardly knew ya.abc": 2
     }
   },
