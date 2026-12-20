@@ -73,8 +73,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-11-01T10:18:59.534Z",
-      "playCount": 13,
+      "lastPlayed": "2026-12-20T02:58:51.117Z",
+      "playCount": 14,
       "createdAt": "2026-01-18T20:46:38.366Z",
       "updatedAt": "2026-10-08T02:37:54.128Z"
     },
@@ -5708,6 +5708,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "austrian/es wird scho gleich dumpa.abc",
+      "timestamp": "2026-12-20T02:58:51.117Z"
+    },
+    {
       "filePath": "austrian/lieber augustin.abc",
       "timestamp": "2026-12-20T02:57:30.174Z"
     },
@@ -5782,10 +5786,6 @@
     {
       "filePath": "israeli/hevenu shalom aleichem.abc",
       "timestamp": "2026-12-18T02:59:35.236Z"
-    },
-    {
-      "filePath": "israeli/yerushalayim shel zahav.abc",
-      "timestamp": "2026-12-18T02:56:22.128Z"
     }
   ],
   "activity": {
@@ -6493,6 +6493,7 @@
       "tv/i dream of jeannie.abc": 3
     },
     "2026-12-20": {
+      "austrian/es wird scho gleich dumpa.abc": 1,
       "austrian/lieber augustin.abc": 1,
       "breton/les filles des forges de paimpont.abc": 4,
       "german/ach bittrer winter.abc": 2,
