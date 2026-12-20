@@ -1570,8 +1570,8 @@
       "status": "needs-practice",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-10-26T13:35:47.802Z",
-      "playCount": 1,
+      "lastPlayed": "2026-12-20T06:23:24.227Z",
+      "playCount": 2,
       "createdAt": "2026-10-26T13:35:38.000Z",
       "updatedAt": "2026-10-26T13:36:36.628Z"
     },
@@ -5708,6 +5708,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "french/mistral gagnant.abc",
+      "timestamp": "2026-12-20T06:23:24.227Z"
+    },
+    {
       "filePath": "pop/the bangles/eternal flame.abc",
       "timestamp": "2026-12-20T06:20:29.953Z"
     },
@@ -5782,10 +5786,6 @@
     {
       "filePath": "german/es geht eine dunkle wolk herein.abc",
       "timestamp": "2026-12-20T02:43:35.814Z"
-    },
-    {
-      "filePath": "german/ach bittrer winter.abc",
-      "timestamp": "2026-12-20T02:41:30.436Z"
     }
   ],
   "activity": {
@@ -6497,6 +6497,7 @@
       "austrian/lieber augustin.abc": 1,
       "breton/les filles des forges de paimpont.abc": 4,
       "chinese/zou xikou.abc": 1,
+      "french/mistral gagnant.abc": 1,
       "german/ach bittrer winter.abc": 2,
       "german/es geht eine dunkle wolk herein.abc": 1,
       "german/es ist ein schnitter.abc": 2,
@@ -8304,6 +8305,24 @@
         "transSeen": 0,
         "count": 1,
         "at": "2026-11-05T10:08:32.829Z"
+      }
+    },
+    "french/mistral gagnant.abc": {
+      "6": {
+        "pitch": "^F",
+        "prev": "A",
+        "pitchSeen": 4,
+        "transSeen": 1,
+        "count": 1,
+        "at": "2026-12-20T06:23:34.345Z"
+      },
+      "7": {
+        "pitch": "^f",
+        "prev": "^F",
+        "pitchSeen": 11,
+        "transSeen": 1,
+        "count": 1,
+        "at": "2026-12-20T06:23:34.347Z"
       }
     },
     "french/sous le ciel de paris.abc": {
@@ -11438,6 +11457,19 @@
         "3": {
           "state": "red",
           "pitch": "^F"
+        }
+      }
+    },
+    "french/mistral gagnant.abc": {
+      "at": "2026-12-20T06:23:24.341Z",
+      "notes": {
+        "6": {
+          "state": "red",
+          "pitch": "^F"
+        },
+        "7": {
+          "state": "red",
+          "pitch": "^f"
         }
       }
     },
