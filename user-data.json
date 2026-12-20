@@ -248,8 +248,8 @@
       "status": null,
       "favorite": false,
       "notes": "",
-      "lastPlayed": "2026-09-30T03:46:13.302Z",
-      "playCount": 1,
+      "lastPlayed": "2026-12-20T03:44:43.335Z",
+      "playCount": 2,
       "createdAt": "2026-01-18T20:46:38.366Z"
     },
     "chinese/alamuhan.abc": {
@@ -5708,6 +5708,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "chinese/670_songs.abc",
+      "timestamp": "2026-12-20T03:44:43.335Z"
+    },
+    {
       "filePath": "chinese/zou xikou.abc",
       "timestamp": "2026-12-20T03:40:52.378Z"
     },
@@ -5782,10 +5786,6 @@
     {
       "filePath": "tv/biene maja.abc",
       "timestamp": "2026-12-19T08:31:20.015Z"
-    },
-    {
-      "filePath": "breton/son ar chistr.abc",
-      "timestamp": "2026-12-18T09:22:59.823Z"
     }
   ],
   "activity": {
