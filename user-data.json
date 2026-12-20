@@ -1649,8 +1649,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-11-25T04:51:17.535Z",
-      "playCount": 10,
+      "lastPlayed": "2026-12-20T02:45:37.712Z",
+      "playCount": 11,
       "createdAt": "2026-10-24T11:46:54.430Z",
       "updatedAt": "2026-10-30T05:10:04.894Z"
     },
@@ -5708,6 +5708,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "german/es ist ein schnitter.abc",
+      "timestamp": "2026-12-20T02:45:37.712Z"
+    },
+    {
       "filePath": "german/es geht eine dunkle wolk herein.abc",
       "timestamp": "2026-12-20T02:43:35.814Z"
     },
@@ -5782,10 +5786,6 @@
     {
       "filePath": "film/hisaishi/sonatine.abc",
       "timestamp": "2026-12-17T15:06:44.439Z"
-    },
-    {
-      "filePath": "film/hisaishi/summer.abc",
-      "timestamp": "2026-12-17T15:06:08.250Z"
     }
   ],
   "activity": {
@@ -6496,6 +6496,7 @@
       "breton/les filles des forges de paimpont.abc": 4,
       "german/ach bittrer winter.abc": 2,
       "german/es geht eine dunkle wolk herein.abc": 1,
+      "german/es ist ein schnitter.abc": 1,
       "irish/johnny i hardly knew ya.abc": 2
     }
   },
