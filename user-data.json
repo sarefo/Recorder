@@ -1676,8 +1676,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-11-25T04:53:18.182Z",
-      "playCount": 11,
+      "lastPlayed": "2026-12-20T02:47:57.206Z",
+      "playCount": 12,
       "createdAt": "2026-10-24T11:46:54.430Z",
       "updatedAt": "2026-10-26T04:37:50.809Z"
     },
@@ -5708,6 +5708,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "german/feinsliebchen du sollst mir nicht barfuss gehn.abc",
+      "timestamp": "2026-12-20T02:47:57.206Z"
+    },
+    {
       "filePath": "german/es ist ein schnitter.abc",
       "timestamp": "2026-12-20T02:45:37.712Z"
     },
@@ -5782,10 +5786,6 @@
     {
       "filePath": "film/hisaishi/mononoke.abc",
       "timestamp": "2026-12-17T15:07:15.636Z"
-    },
-    {
-      "filePath": "film/hisaishi/sonatine.abc",
-      "timestamp": "2026-12-17T15:06:44.439Z"
     }
   ],
   "activity": {
@@ -6497,6 +6497,7 @@
       "german/ach bittrer winter.abc": 2,
       "german/es geht eine dunkle wolk herein.abc": 1,
       "german/es ist ein schnitter.abc": 2,
+      "german/feinsliebchen du sollst mir nicht barfuss gehn.abc": 1,
       "irish/johnny i hardly knew ya.abc": 2
     }
   },
