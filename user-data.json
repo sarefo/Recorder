@@ -394,8 +394,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-12-09T07:05:58.660Z",
-      "playCount": 27,
+      "lastPlayed": "2026-12-20T03:40:52.378Z",
+      "playCount": 28,
       "createdAt": "2026-07-31T10:42:24.803Z"
     },
     "classical/bach/adams_fall.abc": {
@@ -5708,6 +5708,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "chinese/zou xikou.abc",
+      "timestamp": "2026-12-20T03:40:52.378Z"
+    },
+    {
       "filePath": "yiddish/bei mir bist du schon.abc",
       "timestamp": "2026-12-20T03:37:34.009Z"
     },
@@ -5782,10 +5786,6 @@
     {
       "filePath": "breton/son ar chistr.abc",
       "timestamp": "2026-12-18T09:22:59.823Z"
-    },
-    {
-      "filePath": "jazz/the way you look tonight.abc",
-      "timestamp": "2026-12-18T09:19:06.611Z"
     }
   ],
   "activity": {
@@ -6496,6 +6496,7 @@
       "austrian/es wird scho gleich dumpa.abc": 2,
       "austrian/lieber augustin.abc": 1,
       "breton/les filles des forges de paimpont.abc": 4,
+      "chinese/zou xikou.abc": 1,
       "german/ach bittrer winter.abc": 2,
       "german/es geht eine dunkle wolk herein.abc": 1,
       "german/es ist ein schnitter.abc": 2,
