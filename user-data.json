@@ -1885,8 +1885,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-11-14T10:55:14.340Z",
-      "playCount": 20,
+      "lastPlayed": "2026-12-20T02:34:59.978Z",
+      "playCount": 21,
       "createdAt": "2026-07-30T09:51:53.099Z",
       "updatedAt": "2026-11-02T09:45:05.398Z"
     },
@@ -5708,6 +5708,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "irish/johnny i hardly knew ya.abc",
+      "timestamp": "2026-12-20T02:34:59.978Z"
+    },
+    {
       "filePath": "scottish/balquidder_lasses.abc",
       "timestamp": "2026-12-19T09:48:00.830Z"
     },
@@ -5782,10 +5786,6 @@
     {
       "filePath": "australian/waltzing matilda.abc",
       "timestamp": "2026-12-17T14:56:22.236Z"
-    },
-    {
-      "filePath": "jazz/all of me.abc",
-      "timestamp": "2026-12-14T02:07:00.215Z"
     }
   ],
   "activity": {
