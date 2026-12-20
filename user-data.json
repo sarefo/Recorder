@@ -5631,13 +5631,13 @@
       "createdAt": "2026-11-06T17:04:02.205Z"
     },
     "yiddish/bei mir bist du schon.abc": {
-      "status": "practicing",
+      "status": "good",
       "favorite": true,
       "notes": "",
       "lastPlayed": "2026-12-20T03:37:34.009Z",
       "playCount": 3,
       "createdAt": "2026-10-26T13:35:38.000Z",
-      "updatedAt": "2026-10-29T04:31:35.722Z"
+      "updatedAt": "2026-12-20T03:40:26.557Z"
     },
     "yiddish/chiribim.abc": {
       "status": null,
@@ -7403,6 +7403,11 @@
       "path": "jazz/comin home baby.abc",
       "status": "practicing",
       "at": "2026-12-14T02:01:15.431Z"
+    },
+    {
+      "path": "yiddish/bei mir bist du schon.abc",
+      "status": "good",
+      "at": "2026-12-20T03:40:26.557Z"
     }
   ],
   "marks": {
@@ -14470,6 +14475,24 @@
       "at": "2026-11-25T05:03:10.617Z",
       "percent": 100,
       "bpm": 108
+    },
+    {
+      "path": "yiddish/bei mir bist du schon.abc",
+      "at": "2026-12-20T03:40:28.053Z",
+      "percent": 100,
+      "bpm": 120
+    },
+    {
+      "path": "yiddish/bei mir bist du schon.abc",
+      "at": "2026-12-20T03:40:28.221Z",
+      "percent": 100,
+      "bpm": 120
+    },
+    {
+      "path": "yiddish/bei mir bist du schon.abc",
+      "at": "2026-12-20T03:40:28.334Z",
+      "percent": 100,
+      "bpm": 120
     }
   ],
   "settings": {}
