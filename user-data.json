@@ -82,8 +82,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-11-26T10:53:51.316Z",
-      "playCount": 10,
+      "lastPlayed": "2026-12-20T02:57:30.174Z",
+      "playCount": 11,
       "createdAt": "2026-01-18T20:46:38.366Z",
       "updatedAt": "2026-10-16T08:02:22.809Z"
     },
@@ -5708,6 +5708,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "austrian/lieber augustin.abc",
+      "timestamp": "2026-12-20T02:57:30.174Z"
+    },
+    {
       "filePath": "german/lili marleen.abc",
       "timestamp": "2026-12-20T02:50:34.699Z"
     },
@@ -5782,10 +5786,6 @@
     {
       "filePath": "israeli/yerushalayim shel zahav.abc",
       "timestamp": "2026-12-18T02:56:22.128Z"
-    },
-    {
-      "filePath": "pop/the bangles/eternal flame.abc",
-      "timestamp": "2026-12-17T15:10:46.115Z"
     }
   ],
   "activity": {
