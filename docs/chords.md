@@ -125,3 +125,12 @@ follows the cadence notes.
   intro. Accompaniment switched from default oom-pah to a beguine stride
   (`%%MIDI gchord fcfcfcfc`, bass/chord on every eighth), matching the
   source's bass and harp, which alternate root-fifth voicings per eighth.
+- 2026-12-22: re-chorded and cleaned up `film/imperial march.abc` from two
+  independent orchestral MIDIs (hamienet `34503` and `62597`, transposed -3
+  semitones from Gm to Em). The bitmidi chord-fitter had misread bare E-B
+  pedals as E major (`"E"`) and flattened the iconic `i - bvi` chromatic
+  mediant into C major (`"C"`), even ending the march on `"E"` major. Replaced
+  with the orchestral harmony (`Em` / `Cm` / `Bbm`, plus the genuine `C` major
+  turn in bars 8–9), switched accompaniment to a march pattern (`%%MIDI gchord
+  bzczbzcz`), restored MIDI-clipped note durations (`E2`, `E4`, `B4`, `_d/c/d z =F`),
+  and respelled flats to match `Cm`/`Bbm` with zero pitch or onset changes.

@@ -1,11 +1,13 @@
 X: 1
 T: The Imperial March
 O: John Williams, Star Wars, 1980
-N: From a bitmidi.com MIDI (imperial), track 0; rhythm snapped to sixteenths, chords fitted from the arrangement. Moved -3 semitones for range. Opening phrase only (12 bars); the source's C-vamp after it is empty bars and left out.
+N: Transposed -3 semitones to Em for recorder range (original Gm).
+N: Melody verified & chords sourced from orchestral MIDIs (hamienet 34503, 62597).
 L: 1/8
 Q: 1/4=102
 M: 4/4
+%%MIDI gchord bzczbzcz
 K: Em
-"E"Ez E2 "C"E2 C3/2G/|"Em"E2 C3/2G/ "C"E2-E/ z3/2|"E"B2 B2 "C"B2 c3/2G/|"Cm"^D2 C3/2G/ "Em"E2 z2|
-"E"e2 E3/2E/ "C"e2 ^d3/2=d/|"Bbm"^c/=c/^c/z3/2 =F ^A2 =A3/2^G/|"Cm"G/F/G/z3/2 C ^D2 C3/2D/|"C"G2 E3/2G/ "E"B2-B/ z3/2|
-"C"e2 E3/2E/ e2 ^d3/2=d/|"Bbm"^c/=c/^c/z3/2 =F ^A2 =A3/2^G/|"Cm"G/F/G/z3/2 C ^D2 C3/2G/|"C"E2 C3/2G/ "E"E2-E/ z3/2|]
+"Em"E2 E2 E2 "Cm"C3/2G/|"Em"E2 "Cm"C3/2G/ "Em"E4|"Em"B2 B2 B2 "Cm"c3/2G/|"Cm"_E2 C3/2G/ "Em"=E4|
+"Em"e2 E3/2E/ e2 "Cm"_e3/2d/|"Bbm"_d/c/d z =F _B2 A3/2_A/|"Cm"G/F/G z C _E2 C3/2E/|"Em"G2 "C"E3/2G/ "Em"B4|
+"C"e2 E3/2E/ "Em"e2 "Cm"_e3/2d/|"Bbm"_d/c/d z =F _B2 A3/2_A/|"Cm"G/F/G z C _E2 C3/2G/|"Em"E2 "Cm"C3/2G/ "Em"E4|]
