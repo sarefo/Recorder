@@ -2458,8 +2458,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-12-14T02:01:28.766Z",
-      "playCount": 19,
+      "lastPlayed": "2026-12-22T04:16:19.661Z",
+      "playCount": 20,
       "createdAt": "2026-11-03T12:52:58.238Z",
       "updatedAt": "2026-11-04T01:54:06.152Z"
     },
@@ -5708,6 +5708,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "jazz/moon river.abc",
+      "timestamp": "2026-12-22T04:16:19.661Z"
+    },
+    {
       "filePath": "film/imperial march.abc",
       "timestamp": "2026-12-22T03:35:07.163Z"
     },
@@ -5782,10 +5786,6 @@
     {
       "filePath": "austrian/es wird scho gleich dumpa.abc",
       "timestamp": "2026-12-20T02:58:51.117Z"
-    },
-    {
-      "filePath": "austrian/lieber augustin.abc",
-      "timestamp": "2026-12-20T02:57:30.174Z"
     }
   ],
   "activity": {
@@ -6521,7 +6521,8 @@
     },
     "2026-12-22": {
       "film/imperial march.abc": 3,
-      "israeli/hevenu shalom aleichem.abc": 1
+      "israeli/hevenu shalom aleichem.abc": 1,
+      "jazz/moon river.abc": 1
     }
   },
   "statusLog": [
