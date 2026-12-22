@@ -1570,8 +1570,8 @@
       "status": "practicing",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-12-20T09:06:54.922Z",
-      "playCount": 3,
+      "lastPlayed": "2026-12-22T04:22:16.960Z",
+      "playCount": 4,
       "createdAt": "2026-10-26T13:35:38.000Z",
       "updatedAt": "2026-12-20T09:17:39.385Z"
     },
@@ -5708,6 +5708,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "french/mistral gagnant.abc",
+      "timestamp": "2026-12-22T04:22:16.960Z"
+    },
+    {
       "filePath": "jazz/moon river.abc",
       "timestamp": "2026-12-22T04:16:19.661Z"
     },
@@ -5718,10 +5722,6 @@
     {
       "filePath": "israeli/hevenu shalom aleichem.abc",
       "timestamp": "2026-12-22T03:11:39.683Z"
-    },
-    {
-      "filePath": "french/mistral gagnant.abc",
-      "timestamp": "2026-12-20T09:06:54.922Z"
     },
     {
       "filePath": "french/tourdion.abc",
