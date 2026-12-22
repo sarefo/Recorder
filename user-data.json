@@ -2458,8 +2458,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-12-22T04:16:19.661Z",
-      "playCount": 20,
+      "lastPlayed": "2026-12-22T04:50:07.945Z",
+      "playCount": 21,
       "createdAt": "2026-11-03T12:52:58.238Z",
       "updatedAt": "2026-11-04T01:54:06.152Z"
     },
@@ -5708,12 +5708,12 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
-      "filePath": "french/mistral gagnant.abc",
-      "timestamp": "2026-12-22T04:22:16.960Z"
+      "filePath": "jazz/moon river.abc",
+      "timestamp": "2026-12-22T04:50:07.945Z"
     },
     {
-      "filePath": "jazz/moon river.abc",
-      "timestamp": "2026-12-22T04:16:19.661Z"
+      "filePath": "french/mistral gagnant.abc",
+      "timestamp": "2026-12-22T04:22:16.960Z"
     },
     {
       "filePath": "film/imperial march.abc",
@@ -6523,7 +6523,7 @@
       "film/imperial march.abc": 3,
       "french/mistral gagnant.abc": 1,
       "israeli/hevenu shalom aleichem.abc": 1,
-      "jazz/moon river.abc": 3
+      "jazz/moon river.abc": 4
     }
   },
   "statusLog": [
