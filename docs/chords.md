@@ -134,3 +134,11 @@ follows the cadence notes.
   turn in bars 8–9), switched accompaniment to a march pattern (`%%MIDI gchord
   bzczbzcz`), restored MIDI-clipped note durations (`E2`, `E4`, `B4`, `_d/c/d z =F`),
   and respelled flats to match `Cm`/`Bbm` with zero pitch or onset changes.
+- 2026-12-22 (second pass): improved `jazz/moon river.abc` — replaced default
+  3/4 oom-pah-pah with a rolling 8th-note arpeggio (`%%MIDI gchord fGHIJI`,
+  preserving jazz 7th tones and slash-chord roots) and fixed four harmony spots
+  against both cited MIDIs (`49241` and `16090`): bars 4 and 6 simplified to
+  plain `C` (avoiding `B` rubbing against the `C` pickup), bar 14 split to
+  `F#m7b5` -> `B7`, bar 15 moved `A7` from beat 3& to beat 2, and the second
+  ending's misplaced `F#m7b5` moved to bar 27 with `Am7/G` on bar 26 to
+  restore the `A-G-F#-F` descending bass line.
