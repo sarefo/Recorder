@@ -1,0 +1,19 @@
+X:1
+T:Entry of the Gladiators
+C:Julius Fučík, 1897
+O:Op. 68 (Einzug der Gladiatoren)
+N:Main strain (the circus march theme), transcribed from the flutetunes.com
+N:setting (id 59) and cross-checked against orchestral and piano MIDIs
+N:(hamienet.com track 29788, bitmidi.com). Transposed down from C to D major
+N:(C#4-E5) to fit the recorder; the 12-bar chromatic intro spans 25 semitones
+N:with the main strain and is omitted. Chords from the orchestral MIDI.
+M:2/2
+Q:1/2=112
+%%MIDI gchord fzczfzcz
+L:1/8
+K:D
+|: "D" d2 c2 =c^c=cB | _B2 A2 ^G2 A2 | B2 ^A2 =A^A=A^G | G2 F2 =F2 ^F2 |
+"A7" A2 EE ^D2 E2 | A2 EE ^D2 E2 | CD^DE =F^FG^G | A^ABc B2 =A2 |
+"D" d2 c2 =c^c=cB | _B2 A2 ^G2 A2 | B2 ^A2 =A^A=A^G | G2 F2 =F2 ^F2 |
+|1 "C#" =F2 FF ^G2 C2 | "F#m" ABA^G F4 | "A7" c2 cc c2 c2 | cccc cc c2 :|
+|2 "E7" E2 EE B2 E2 | "F" =F2 FF =c2 F2 | "A" ce^d=d "E7" c2 B2 | "A" A2 z2 z4 |]

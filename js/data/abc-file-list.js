@@ -731,6 +731,13 @@ class AbcFileList {
                 "added": "2025-04-23"
         },
         {
+                "name": "Entry of the Gladiators",
+                "file": "classical/fucik/entry of the gladiators.abc",
+                "category": "classical/fucik",
+                "hash": "5871147c76",
+                "added": "2026-12-23"
+        },
+        {
                 "name": "Galop Infernal",
                 "file": "classical/offenbach/galop infernal.abc",
                 "category": "classical/offenbach",

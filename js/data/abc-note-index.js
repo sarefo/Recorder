@@ -107,6 +107,7 @@ class AbcNoteIndex {
         "classical/chopin/valse in a minor.abc": [62,67,69,70,72,73,74,75,76,77,79,81],
         "classical/chopin/valse op 69 no 2.abc": [60,61,62,64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,81],
         "classical/dowland/pavane lachrimae.abc": [62,64,65,67,69,70,71,72,73,74,75,76,77],
+        "classical/fucik/entry of the gladiators.abc": [61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,76],
         "classical/offenbach/galop infernal.abc": [61,62,64,66,67,68,69,71,72,73,74,76,78,79],
         "classical/schubert/forelle.abc": [66,67,69,71,72,74,76,77],
         "classical/schubert/impromptus/impromptus 1.abc": [62,63,64,65,66,67,68,69,71,73],
