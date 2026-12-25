@@ -3622,6 +3622,13 @@ class AbcFileList {
                 "added": "2026-10-27"
         },
         {
+                "name": "Forever Young",
+                "file": "pop/forever young.abc",
+                "category": "pop",
+                "hash": "884288f143",
+                "added": "2026-12-25"
+        },
+        {
                 "name": "Mad World",
                 "file": "pop/mad world.abc",
                 "category": "pop",
