@@ -984,6 +984,22 @@
       "playCount": 0,
       "createdAt": "2026-11-07T03:10:49.712Z"
     },
+    "film/20th century fox fanfare.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-25T19:19:23.806Z"
+    },
+    "film/a summer place.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-25T19:19:23.806Z"
+    },
     "film/a whole new world.abc": {
       "status": null,
       "favorite": false,
@@ -1122,6 +1138,22 @@
       "playCount": 12,
       "createdAt": "2026-01-18T20:46:38.366Z"
     },
+    "film/herrmann/psycho.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-25T19:19:23.806Z"
+    },
+    "film/herrmann/twisted nerve.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-25T19:19:23.806Z"
+    },
     "film/hes a pirate.abc": {
       "status": null,
       "favorite": false,
@@ -1129,6 +1161,14 @@
       "lastPlayed": null,
       "playCount": 0,
       "createdAt": "2026-11-07T03:10:49.713Z"
+    },
+    "film/high noon.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-25T19:19:23.806Z"
     },
     "film/hisaishi/carrying you.abc": {
       "status": null,
@@ -1228,6 +1268,14 @@
       "lastPlayed": null,
       "playCount": 0,
       "createdAt": "2026-12-25T17:56:50.869Z"
+    },
+    "film/laura.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-25T19:19:23.806Z"
     },
     "film/lets call the whole thing off.abc": {
       "status": "needs-practice",
@@ -1469,9 +1517,33 @@
       "status": null,
       "favorite": false,
       "notes": "",
-      "lastPlayed": "2026-11-10T12:12:02.636Z",
-      "playCount": 1,
+      "lastPlayed": "2026-12-25T19:19:30.816Z",
+      "playCount": 2,
       "createdAt": "2026-11-07T03:10:49.713Z"
+    },
+    "film/poledouris/the hunt for red october.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-25T19:19:23.806Z"
+    },
+    "film/poledouris/the orgy.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-25T19:19:23.806Z"
+    },
+    "film/poledouris/theology civilization.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-25T19:19:23.806Z"
     },
     "film/raiders march.abc": {
       "status": null,
@@ -1504,6 +1576,14 @@
       "lastPlayed": null,
       "playCount": 0,
       "createdAt": "2026-12-25T17:56:50.869Z"
+    },
+    "film/taras theme.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-25T19:19:23.806Z"
     },
     "film/the entertainer.abc": {
       "status": null,
@@ -1545,6 +1625,14 @@
       "playCount": 0,
       "createdAt": "2026-12-25T17:56:50.869Z"
     },
+    "film/the shadow of your smile.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-25T19:19:23.806Z"
+    },
     "film/the third man.abc": {
       "status": null,
       "favorite": false,
@@ -1560,6 +1648,22 @@
       "lastPlayed": "2026-09-29T07:08:50.749Z",
       "playCount": 2,
       "createdAt": "2026-09-27T05:16:22.672Z"
+    },
+    "film/unchained melody.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-25T19:19:23.806Z"
+    },
+    "film/when you wish upon a star.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-25T19:19:23.806Z"
     },
     "film/yumejis theme.abc": {
       "status": null,
@@ -5870,6 +5974,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "film/poledouris/robocop.abc",
+      "timestamp": "2026-12-25T19:19:30.816Z"
+    },
+    {
       "filePath": "pop/forever young.abc",
       "timestamp": "2026-12-25T04:05:39.665Z"
     },
@@ -5944,10 +6052,6 @@
     {
       "filePath": "yiddish/bei mir bist du schon.abc",
       "timestamp": "2026-12-20T03:37:34.009Z"
-    },
-    {
-      "filePath": "yiddish/dos kelbl.abc",
-      "timestamp": "2026-12-20T03:10:05.921Z"
     }
   ],
   "activity": {
@@ -6693,6 +6797,9 @@
     },
     "2026-12-25": {
       "pop/forever young.abc": 2
+    },
+    "2026-12-26": {
+      "film/poledouris/robocop.abc": 1
     }
   },
   "statusLog": [
@@ -8472,6 +8579,14 @@
         "transSeen": 3,
         "count": 1,
         "at": "2026-11-10T12:12:12.744Z"
+      },
+      "4": {
+        "pitch": "^F",
+        "prev": "E",
+        "pitchSeen": 3,
+        "transSeen": 3,
+        "count": 1,
+        "at": "2026-12-25T19:19:40.939Z"
       }
     },
     "film/schindlers list.abc": {
@@ -11688,9 +11803,13 @@
       }
     },
     "film/poledouris/robocop.abc": {
-      "at": "2026-11-10T12:12:02.741Z",
+      "at": "2026-12-25T19:19:30.933Z",
       "notes": {
         "3": {
+          "state": "red",
+          "pitch": "^F"
+        },
+        "4": {
           "state": "red",
           "pitch": "^F"
         }
