@@ -11295,11 +11295,15 @@
       }
     },
     "classical/fucik/entry of the gladiators.abc": {
-      "at": "2026-12-23T09:52:57.386Z",
+      "at": "2026-12-25T04:05:24.968Z",
       "notes": {
         "1": {
           "state": "red",
           "pitch": "^c"
+        },
+        "16": {
+          "state": "red",
+          "pitch": "_B"
         },
         "17": {
           "state": "red",
