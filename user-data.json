@@ -1053,8 +1053,8 @@
       "status": null,
       "favorite": false,
       "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
+      "lastPlayed": "2026-12-25T19:28:58.029Z",
+      "playCount": 1,
       "createdAt": "2026-12-25T17:56:50.869Z"
     },
     "film/circle of life.abc": {
@@ -1246,12 +1246,13 @@
       "createdAt": "2026-11-07T03:10:49.713Z"
     },
     "film/james bond theme.abc": {
-      "status": null,
-      "favorite": false,
+      "status": "needs-practice",
+      "favorite": true,
       "notes": "",
       "lastPlayed": "2026-12-25T19:27:50.852Z",
       "playCount": 1,
-      "createdAt": "2026-12-25T17:56:50.869Z"
+      "createdAt": "2026-12-25T17:56:50.869Z",
+      "updatedAt": "2026-12-25T19:28:54.636Z"
     },
     "film/jurassic park.abc": {
       "status": null,
@@ -5974,6 +5975,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "film/cinema paradiso.abc",
+      "timestamp": "2026-12-25T19:28:58.029Z"
+    },
+    {
       "filePath": "film/james bond theme.abc",
       "timestamp": "2026-12-25T19:27:50.852Z"
     },
@@ -6048,10 +6053,6 @@
     {
       "filePath": "chinese/670_songs.abc",
       "timestamp": "2026-12-20T03:44:43.335Z"
-    },
-    {
-      "filePath": "chinese/zou xikou.abc",
-      "timestamp": "2026-12-20T03:40:52.378Z"
     }
   ],
   "activity": {
@@ -6799,6 +6800,7 @@
       "pop/forever young.abc": 2
     },
     "2026-12-26": {
+      "film/cinema paradiso.abc": 1,
       "film/james bond theme.abc": 1,
       "film/poledouris/robocop.abc": 1
     }
@@ -7723,6 +7725,11 @@
       "path": "pop/forever young.abc",
       "status": "needs-practice",
       "at": "2026-12-25T04:09:25.790Z"
+    },
+    {
+      "path": "film/james bond theme.abc",
+      "status": "needs-practice",
+      "at": "2026-12-25T19:28:54.636Z"
     }
   ],
   "marks": {
@@ -11673,6 +11680,23 @@
         "102": {
           "state": "green",
           "pitch": "G"
+        }
+      }
+    },
+    "film/cinema paradiso.abc": {
+      "at": "2026-12-25T19:28:58.151Z",
+      "notes": {
+        "0": {
+          "state": "red",
+          "pitch": "_B"
+        },
+        "2": {
+          "state": "red",
+          "pitch": "_E"
+        },
+        "26": {
+          "state": "red",
+          "pitch": "_e"
         }
       }
     },
