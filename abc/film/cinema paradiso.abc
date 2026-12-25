@@ -1,0 +1,13 @@
+X: 1
+T: Cinema Paradiso
+O: Ennio Morricone, Cinema Paradiso, 1988
+N: Main theme in Gm (C4-G5), from hamienet MIDI 368825827603069,
+N: cross-checked with Doug McKenzie's MIDI (hamienet 30955).
+L: 1/8
+Q: 1/4=65
+%%MIDI gchord fGHcfGHc
+M: 4/4
+K: Gm
+|: "Gm"B3 D "Cm7"EB AG | "F7"Ac FE "Bb"E2 D2 | "Bb/A"zD FA "Gm7"cB AB | "Gm/F"d3 d "Ebmaj7"G^F G=f |
+"Cm7"e4 "Am7b5"zc gf | "D7"fe dc "Gm"d3 B | "F"cB AF "Ebmaj7"G4 |1 "D7"AB A4 A2 :|
+|2 "Bb/D"AB F2- "F7"FD FE | "Bb"DC D6 |]

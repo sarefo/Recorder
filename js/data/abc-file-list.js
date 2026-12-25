@@ -857,6 +857,20 @@ class AbcFileList {
                 "added": "2026-10-31"
         },
         {
+                "name": "As Time Goes By",
+                "file": "film/as time goes by.abc",
+                "category": "film",
+                "hash": "d9b836cf16",
+                "added": "2026-12-26"
+        },
+        {
+                "name": "Axel F",
+                "file": "film/axel f.abc",
+                "category": "film",
+                "hash": "eaf37d37de",
+                "added": "2026-12-26"
+        },
+        {
                 "name": "Cantina Band",
                 "file": "film/cantina band.abc",
                 "category": "film",
@@ -869,6 +883,13 @@ class AbcFileList {
                 "category": "film",
                 "hash": "82a9535e58",
                 "added": "2026-11-07"
+        },
+        {
+                "name": "Cinema Paradiso",
+                "file": "film/cinema paradiso.abc",
+                "category": "film",
+                "hash": "9978e7630a",
+                "added": "2026-12-26"
         },
         {
                 "name": "Circle of Life",
@@ -897,6 +918,20 @@ class AbcFileList {
                 "category": "film",
                 "hash": "56c74e7768",
                 "added": "2026-11-07"
+        },
+        {
+                "name": "For the Love of a Princess",
+                "file": "film/for the love of a princess.abc",
+                "category": "film",
+                "hash": "c706c38bdc",
+                "added": "2026-12-26"
+        },
+        {
+                "name": "Gabriel's Oboe",
+                "file": "film/gabriels oboe.abc",
+                "category": "film",
+                "hash": "2c9c966751",
+                "added": "2026-12-26"
         },
         {
                 "name": "Ghostbusters",
@@ -941,11 +976,25 @@ class AbcFileList {
                 "added": "2026-11-07"
         },
         {
+                "name": "James Bond Theme",
+                "file": "film/james bond theme.abc",
+                "category": "film",
+                "hash": "9b6b542fb8",
+                "added": "2026-12-26"
+        },
+        {
                 "name": "Jurassic Park",
                 "file": "film/jurassic park.abc",
                 "category": "film",
                 "hash": "18be8bd91e",
                 "added": "2026-11-07"
+        },
+        {
+                "name": "Lara's Theme",
+                "file": "film/laras theme.abc",
+                "category": "film",
+                "hash": "8f8b494ffa",
+                "added": "2026-12-26"
         },
         {
                 "name": "Let's Call the Whole Thing Off",
@@ -960,6 +1009,27 @@ class AbcFileList {
                 "category": "film",
                 "hash": "41a9d7b187",
                 "added": "2026-11-07"
+        },
+        {
+                "name": "Married Life",
+                "file": "film/married life.abc",
+                "category": "film",
+                "hash": "8b9161dd34",
+                "added": "2026-12-26"
+        },
+        {
+                "name": "Merry Christmas, Mr. Lawrence",
+                "file": "film/merry christmas mr lawrence.abc",
+                "category": "film",
+                "hash": "adb272531c",
+                "added": "2026-12-26"
+        },
+        {
+                "name": "My Favorite Things",
+                "file": "film/my favorite things.abc",
+                "category": "film",
+                "hash": "6d8a6d5358",
+                "added": "2026-12-26"
         },
         {
                 "name": "My Heart Will Go On",
@@ -997,6 +1067,13 @@ class AbcFileList {
                 "added": "2026-11-07"
         },
         {
+                "name": "Raiders March",
+                "file": "film/raiders march.abc",
+                "category": "film",
+                "hash": "c048f38dff",
+                "added": "2026-12-26"
+        },
+        {
                 "name": "Schindler's List",
                 "file": "film/schindlers list.abc",
                 "category": "film",
@@ -1009,6 +1086,20 @@ class AbcFileList {
                 "category": "film",
                 "hash": "e8dd4200a8",
                 "added": "2026-11-01"
+        },
+        {
+                "name": "Star Wars Main Theme",
+                "file": "film/star wars main theme.abc",
+                "category": "film",
+                "hash": "0bb9143ea1",
+                "added": "2026-12-26"
+        },
+        {
+                "name": "The Entertainer",
+                "file": "film/the entertainer.abc",
+                "category": "film",
+                "hash": "954cda75b8",
+                "added": "2026-12-26"
         },
         {
                 "name": "The Godfather",
@@ -1032,6 +1123,20 @@ class AbcFileList {
                 "added": "2026-11-07"
         },
         {
+                "name": "The Lonely Shepherd",
+                "file": "film/the lonely shepherd.abc",
+                "category": "film",
+                "hash": "ea7d9ddfd9",
+                "added": "2026-12-26"
+        },
+        {
+                "name": "The Magnificent Seven",
+                "file": "film/the magnificent seven.abc",
+                "category": "film",
+                "hash": "5434cc9dc0",
+                "added": "2026-12-26"
+        },
+        {
                 "name": "The Pink Panther",
                 "file": "film/pink panther.abc",
                 "category": "film",
@@ -1046,6 +1151,13 @@ class AbcFileList {
                 "added": "2026-11-07"
         },
         {
+                "name": "Yumeji's Theme",
+                "file": "film/yumejis theme.abc",
+                "category": "film",
+                "hash": "09dee317f6",
+                "added": "2026-12-26"
+        },
+        {
                 "name": "Zorba the Greek",
                 "file": "film/zorba.abc",
                 "category": "film",
@@ -1058,6 +1170,20 @@ class AbcFileList {
                 "category": "film/hisaishi",
                 "hash": "f2549d3b24",
                 "added": "2025-07-31"
+        },
+        {
+                "name": "Carrying You",
+                "file": "film/hisaishi/carrying you.abc",
+                "category": "film/hisaishi",
+                "hash": "7e6d81ce77",
+                "added": "2026-12-26"
+        },
+        {
+                "name": "Merry-Go-Round of Life",
+                "file": "film/hisaishi/merry go round of life.abc",
+                "category": "film/hisaishi",
+                "hash": "a18db54010",
+                "added": "2026-12-26"
         },
         {
                 "name": "Mononoke Hime",

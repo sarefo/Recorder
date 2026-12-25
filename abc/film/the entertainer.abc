@@ -1,0 +1,14 @@
+X: 1
+T: The Entertainer
+O: Scott Joplin, The Sting, 1902
+N: Famous A strain in original C major (at doubled note values).
+N: Verified vs flutetunes 181, Colin Hume ABC & Joplin piano MIDIs.
+L: 1/8
+Q: 1/4=152
+M: 4/4
+%%MIDI gchord fzczfzcz
+K: C
+D^D |: "C"Ec- cE "C7"c2 Ec- | "F"c4- "C/E"cc d^d | "C/G"ec de- "G7"eB d2 | "C"c6 D^D |
+"C"Ec- cE "C7"c2 Ec- | "F"c4- "C/E"c2 AG | "D7"^FA ce- ed cA | "G7"d6 D^D |
+"C"Ec- cE "C7"c2 Ec- | "F"c4- "C/E"cc d^d | "C/G"ec de- "G7"eB d2 | "C"c6 cd |
+"C"ec de- "C7/Bb"ec dc | "F/A"ec de- "Fm/Ab"ec dc | "C/G"ec de- "G7"eB d2 |1 "C"c6 D^D :|2 "C"c6 |]

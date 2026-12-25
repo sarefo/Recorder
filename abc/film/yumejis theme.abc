@@ -1,0 +1,17 @@
+X: 1
+T: Yumeji's Theme
+O: Shigeru Umebayashi, In the Mood for Love, 2000
+N: Main 24-bar waltz theme in Gm (orig. Cm, -5st; full piece > 2 oct).
+N: From hamienet 331065550803524, cross-checked vs 368918736917101.
+L: 1/8
+Q: 1/4=126
+%%MIDI gchord fGHcHG
+M: 3/4
+K: Gm
+|: "Gm"f6- | f2 e2 d2 | "Cm/G"e6- | e4 z2 |
+e6- | e2 d3 c | "Gm"d6- | d4 z2 |
+"Cm/Eb"B6- | B6 | B6- | B2 A2 G2 |
+"D"A6- | A6- | A6 | z6 |
+"Gm/D"d3 c BA- | "D"A6- | A6 | z4 e2 |
+[1 d6- | d6 | "D7"D2 A2 c2 | "D"d6 :|
+[2 d6- | d6- | d6- | d4 z2 |]

@@ -1,0 +1,16 @@
+X: 1
+T: Merry Christmas, Mr. Lawrence
+O: Ryuichi Sakamoto, 1983
+N: Main theme and bridge in Am (D4-G5), from hamienet MIDI 64561,
+N: cross-checked with MIDI 51218; bar 4 answer uses m20 octave.
+L: 1/8
+Q: 1/4=80
+%%MIDI gchord fGHcfGHc
+M: 4/4
+K: Am
+"Fmaj7"de dA d4 |"G7"z2 de de ge |"Am"de dA c4 |"Am"z2 c2 "Em/G"BG E2 |
+"Fmaj7"de dA d4 |"G7"z2 de de ge |"Am"de dc A4- |"Am"A4 z4 |
+"Gm"AG AG- G A2 A- |"Gm"AG AG- GA GF |"Dm"ED ED- D E2 E- |"Dm"ED ED- D2 EF |
+"Gm"AG AG- G A2 A- |"Gm"AG AG- GA GF |"Bm7"ED EA- A E2 E- |"E7"ED E^G- ^G4 |
+"Fmaj7"de dA d4 |"G7"z2 de de ge |"Am"de dA c4 |"Am"z2 c2 "Em/G"BG E2 |
+"Fmaj7"de dA d4 |"G7"z2 de de ge |"Am"de dc A4- |"Am"A4 z4 |]

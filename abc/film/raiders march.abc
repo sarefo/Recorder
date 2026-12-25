@@ -1,0 +1,13 @@
+X: 1
+T: Raiders March
+O: John Williams, Raiders of the Lost Ark, 1981
+N: Main theme with reprise closing cadence, in original C major.
+N: Verified & chords sourced from bitmidi raiders-mid & hamienet 23242.
+L: 1/8
+Q: 1/4=130
+M: 4/4
+%%MIDI gchord bzczbzcz
+K: C
+E3/2F/ |: "C"Gc- c4 D3/2E/ | "F/C"F6 G3/2A/ | "G7/C"Bf- f4 A3/2B/ | "C"c2 d2 e2 E3/2F/ |
+"C"Gc- c4 d3/2e/ | "Db"f6 "G"G3/2G/ | "C/G"e2 "G"d3/2G/ "C/G"e2 "G"d3/2G/ |1 "C/G"e2 "G"d3/2G/ "C/G"ed "G7"E3/2F/ :|
+|2 "C/G"e2 "G"d3/2G/ "F"f2 "G7"e3/2d/ | "C"c6 |]

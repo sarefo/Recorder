@@ -1,0 +1,13 @@
+X: 1
+T: Axel F
+O: Harold Faltermeyer, Beverly Hills Cop, 1984
+N: Transposed +2 semitones to Gm for recorder range (original Fm).
+N: Main theme & bridge from hamienet 368093234127377 and bitmidi.
+L: 1/8
+Q: 1/4=118
+M: 4/4
+%%MIDI gchord fzczfzcz
+K: Gm
+|:"Gm"G2 B3/2G/- "F"G/G/c GF |"Gm"G2 d3/2G/- G/G/e dB |"Eb"Gd gG/F/- "F"F/F/D AG- |"Gm"G4 z4 :|
+"Gm"g3 f- "F"f2 dd- |"Gm"d3 c3 B2 |"Eb"G4- "F"G4- |"Gm"G4 z4 |
+"Gm"G2 B3/2G/- "F"G/G/c GF |"Gm"G2 d3/2G/- G/G/e dB |"Eb"Gd gG/F/- "F"F/F/D AG- |"Gm"G4 z4 |]

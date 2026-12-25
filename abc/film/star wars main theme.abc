@@ -1,0 +1,15 @@
+X: 1
+T: Star Wars Main Theme
+O: John Williams, Star Wars, 1977
+N: Transposed -5 semitones to F major for recorder range (original Bb).
+N: Verified from Star Wars MIDIs (hamienet 368096371499660, 368095111).
+L: 1/8
+Q: 1/4=108
+M: 4/4
+%%MIDI gchord bzczbzcz
+K: F
+(3CCC |: "F"F4 c4 | "Bb"(3BAG "F"f4 c2 | "Bb"(3BAG "F"f4 c2 | "Eb"(3BAB "C"G4 C2 :|
+"Gm7"D3 D BA GF | FG AG- "C"GD E2 | "Gm7"D3 D BA GF | "Ab"c3/2G/ "C"G4 C2 |
+"Bb"D3 D "Gm7"BA GF | "Gm"FG AG- "C"GD E2 | "Gm7"f2 _e_d- "Bbm"dc B2 | "C"c6 (3CCC |
+|: "F"F4 c4 | "Bb"(3BAG "F"f4 c2 | "Bb"(3BAG "F"f4 c2 |
+[1 "Eb"(3BAB "C"G4 C2 :|2 "Eb"(3BAB "C"G4 c2 | "F"f6 |]

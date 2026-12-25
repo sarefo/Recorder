@@ -1,0 +1,13 @@
+X: 1
+T: For the Love of a Princess
+O: James Horner, Braveheart, 1995
+N: Main theme in Dm (orig. Am, -7st) for recorder range (D4-F5).
+N: From hamienet 353999622300208, verified vs bitmidi & 368786272252416.
+L: 1/8
+Q: 1/4=80
+%%MIDI gchord fGHcfGHc
+M: 4/4
+K: Dm
+A2 c2 |"Bb"d4 d2 f2 |"C"e2 fe d2 c2 |"Dm"c6 dc |A4 A2 c2 |
+"Bb"d4 d2 f2 |"C"e2 fe d2 c2 |"Dm"c4 d4- |d4 A2 c2 |
+"Bb"d4 d2 c2 |"C"G4 F2 G2 |"Dm"B A3 G2 F2 |D8- |D4 |]

@@ -1,0 +1,18 @@
+X: 1
+T: Carrying You
+O: Joe Hisaishi, Castle in the Sky, 1986
+N: Transposed -5 semitones to Gm for recorder range (original Cm).
+N: Main theme (A-A'-B-A''); melody & chords from Laputa Theme MIDI.
+L: 1/8
+Q: 1/4=96
+M: 4/4
+%%MIDI gchord fGHIfGHI
+K: Gm
+GA |: "Gm"B3A B2 d2 | "Dm/F"A6 D2 | "Ebmaj7"G3F G2 B2 | "Bb/D"F6 D2 |
+|1 "Cm7"E3D EB- B2 | "Gm/Bb"D6 B2 | "A7"A3=E E2 A2 | "D"A4 z2 GA :|
+|2 "Cm7"E2 BA- A2 B2 | "Gm"c2 dB- B4 | "Cm7"BA G2 "D7"A2 ^F2 | "Gm"G4 z2 Bc |
+"Bb"d3c (3d2e2f2 | "F/A"c6 F2 | "Gm"B4- Bc- cd | "Dm/F"d8 |
+"Eb"GA B2 "F"AB c2 | "Bb/D"B3F F4 | "Cm7"e2 d2 c2 B2 |
+"F7"d2 F2 f2 e2 | "D/F#"d4- dc ^FG | "D"A4 z2 GA |
+"Gm"B3A B2 d2 | "Dm/F"A6 D2 | "Ebmaj7"G3F G2 B2 | "Bb/D"F6 D2 |
+"Cm7"E2 BA- A2 B2 | "Gm"c2 dB- B4 | "Cm7"BA G2 "D7"A2 ^F2 | "Gm"G6 |]

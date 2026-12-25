@@ -1,0 +1,17 @@
+X: 1
+T: As Time Goes By
+O: Herman Hupfeld, Casablanca, 1931
+N: Chorus (AABA) transposed -3 semitones to C (C4-D5, original Eb).
+N: From BitMidi jazz trio MIDI, cross-checked with barbershop MIDI.
+L: 1/8
+Q: 1/4=82
+%%MIDI gchord fGHcfGHc
+M: 4/4
+K: C
+E |: "Dm7"FE DC "G7"D3 E | "Dm7"GF ED "G7"F3 G | "C"cB AG "Dm7"A4- | "D#dim7"A4- "C6/E"A2 z B |
+"Am7"dc BA "D7"B2 c2 | "Dm7"G2 G2 "G7"C2 D2 |1 "C"E8- | "Em7"E4- "A7"E2 z E :|
+|2 "C"C8- | "C7"C4 z4 |
+"F"(3C2D2C2 A2 A2 | "A7"A_B A^G A4 | "Dm7"(3D2E2D2 A2 A2 | "D#dim7"AB A^G A4 |
+"Am7"(3E2F2E2 c2 c2 | "D7"cB cB d2 B2 | "Dm7"A2 A2 "A7"E2 E2 | "Dm7/G"G4- "G7"G2 z E |
+"Dm7"FE DC "G7"D3 E | "Dm7"GF ED "G7"F3 G | "C"cB AG "Dm7"A4- | "D#dim7"A4- "C6/E"A2 z B |
+"Am7"dc BA "D7"B2 c2 | "Em7"G2 G2- "A7"G2 E2 | "Dm7"G4 "G7"G4 | "C"c6 z |]

@@ -1,0 +1,15 @@
+X: 1
+T: Married Life
+O: Michael Giacchino, Up, 2009
+N: Main waltz theme in Bb (orig. F, -7st) for recorder range (D4-F5).
+N: From hamienet 88478; cross-checked vs 83219 & 368715801772644.
+L: 1/8
+Q: 1/4=168
+%%MIDI gchord fzczcz
+M: 3/4
+K: Bb
+B dB |: "Bbmaj7"A6- | "Bb/F"A2 zB dA | "Gm7"G2 zG BG | "Bb/F"F4 zG |
+"C7/E"d2 c2 zG | d2 c2 {A}B2 | G6- | G2 zB cB |
+"F/A"A6- | "F/G"A2 zA cA | "F"F2 zF AF | "F7/Eb"E2 zE FE |
+"Bb"z2 D2 E2 | F3 G A2 | "F"z2 F2 G2 |1 A3 B dB :|
+|2 A3 B dB | "Bb"f6- | f3 |]

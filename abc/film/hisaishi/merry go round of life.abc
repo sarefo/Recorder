@@ -1,0 +1,16 @@
+X: 1
+T: Merry-Go-Round of Life
+O: Joe Hisaishi, Howl's Moving Castle, 2004
+N: Main waltz theme (A1-A2) in original G minor, fitting C4-A5.
+N: Melody & chords from BitMIDI score, checked vs two other MIDIs.
+L: 1/8
+Q: 1/4=156
+%%MIDI gchord fzczcz
+M: 3/4
+K: Gm
+|: "Gm"D2 G2 B2 | "Cm7"d4 d2 | "D7"c2 B2 A2 | "Gm"B6 |
+"Gm"G2 B2 d2 | "Cm7"g4 g2 | "F7"g2 f2 e2 | "Bbmaj7"f6 |
+|1 "Dm/F"A2 d2 f2 | "Em7b5"a4 g2 | "A7"f2 =e2 f2 | "Dm"g4 f2 |
+"Dm/C"=e4 d2 | "Bb"c2 B2 c2 | "Am7"d2 c2 G2 | "D7"A6 :|
+|2 "Dm/F"A2 d2 f2 | "Em7b5"a4 g2- | "A7"g2 f=e ^de | "Dm"g4 f2- |
+"Dm/C"f2 =ed ^cd | "Bb"d3c B2 | "A7"A3=B ^c2 | "D"d6 |]

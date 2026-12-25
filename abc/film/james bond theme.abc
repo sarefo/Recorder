@@ -1,0 +1,16 @@
+X: 1
+T: James Bond Theme
+O: Monty Norman, Dr. No, 1962
+N: Transposed +3 semitones to Gm for recorder range (original Em).
+N: Melody & chords from hamienet 367972334256752, checked vs bitmidi.
+L: 1/8
+Q: 1/4=144
+M: 4/4
+%%MIDI gchord fzczfzcz
+K: Gm
+|:"Gm"D4 "Eb/G"E4 |"Gm6"=E4 "Eb/G"_E4 :|
+|:"Gm"GA/A/ AA- "Eb/G"AG GG |"Gm6"GB/B/ BB- "Eb/G"BA AA |"Gm"GA/A/ AA- "Eb/G"AG GG |"Gm6"GB/B/ BB- "Eb/G"BA AA |
+"Gm"GA/A/ AA- "Eb/G"AG GG |"Gm6"GB/B/ BB- "Eb/G"BA _AG |"Gm"^f =f3- "Eb/G"f2 dc |"Gm6"d4- "Eb/G"d4 :|
+"Gm"GB z^f "Eb/G"=f3 B |"Gm6"^c d3- "Eb/G"d3 B- |"Gm"Bc/B/ A2- "Eb/G"AD G=E- |"Gm6"=E4- "Eb/G"E2 z2 |
+"Gm"GB z^f "Eb/G"=f3 B |"Gm6"^c d3- "Eb/G"d3 B- |"Gm"Bc/B/ A2- "D7"AD ^FG- |"Gm"G4- "Eb/G"G2 z2 |
+|:"Gm"^FG zG "D7"AG A2 |"Gm"BB zB "D7"AG A2 :|

@@ -1,0 +1,14 @@
+X: 1
+T: The Magnificent Seven
+O: Elmer Bernstein, The Magnificent Seven, 1960
+N: Main theme transposed -15 st to C major (original Eb major).
+N: Verified & chords sourced from hamienet 12694 (sole source found).
+L: 1/8
+Q: 1/4=164
+M: 4/4
+%%MIDI gchord bzczbzcz
+K: C
+|: "C"E2 G6- | G4 A2 G2 | "F"F2 c6- | c8 |
+"C"E2 G6- | G4 A2 G2 | "Bb"F2 D6- | "Dm7"D4 "G7"C2 D2 |
+"C"E2 G4 A2 | "Am"G2 E2 C4 | "Dm7"z2 c2 c2 A2 | "Em"G2 A2 "G7"C2 D2 |
+[1 "C"E2 C6 | z4 "G7"z4 :|2 "C"E2 C6- | C8 |]
