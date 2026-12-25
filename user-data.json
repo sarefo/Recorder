@@ -1574,8 +1574,8 @@
       "status": null,
       "favorite": false,
       "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
+      "lastPlayed": "2026-12-25T19:30:47.279Z",
+      "playCount": 1,
       "createdAt": "2026-12-25T17:56:50.869Z"
     },
     "film/taras theme.abc": {
@@ -5975,6 +5975,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "film/star wars main theme.abc",
+      "timestamp": "2026-12-25T19:30:47.279Z"
+    },
+    {
       "filePath": "film/raiders march.abc",
       "timestamp": "2026-12-25T19:30:01.789Z"
     },
@@ -6049,10 +6053,6 @@
     {
       "filePath": "japanese/haru no ogawa.abc",
       "timestamp": "2026-12-20T03:50:36.053Z"
-    },
-    {
-      "filePath": "japanese/hana.abc",
-      "timestamp": "2026-12-20T03:45:44.161Z"
     }
   ],
   "activity": {
@@ -6803,7 +6803,8 @@
       "film/cinema paradiso.abc": 1,
       "film/james bond theme.abc": 1,
       "film/poledouris/robocop.abc": 1,
-      "film/raiders march.abc": 1
+      "film/raiders march.abc": 1,
+      "film/star wars main theme.abc": 1
     }
   },
   "statusLog": [
@@ -8650,6 +8651,16 @@
         "transSeen": 1,
         "count": 1,
         "at": "2026-11-10T12:09:28.176Z"
+      }
+    },
+    "film/star wars main theme.abc": {
+      "5": {
+        "pitch": "_B",
+        "prev": "c",
+        "pitchSeen": 14,
+        "transSeen": 7,
+        "count": 1,
+        "at": "2026-12-25T19:30:57.401Z"
       }
     },
     "french/belle qui tiens ma vie.abc": {
@@ -11902,6 +11913,15 @@
       "at": "2026-11-10T12:09:18.174Z",
       "notes": {
         "2": {
+          "state": "red",
+          "pitch": "_B"
+        }
+      }
+    },
+    "film/star wars main theme.abc": {
+      "at": "2026-12-25T19:30:47.391Z",
+      "notes": {
+        "5": {
           "state": "red",
           "pitch": "_B"
         }
