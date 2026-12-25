@@ -8369,6 +8369,32 @@
         "at": "2026-11-01T02:09:51.099Z"
       }
     },
+    "film/cinema paradiso.abc": {
+      "0": {
+        "pitch": "_B",
+        "prev": null,
+        "pitchSeen": 8,
+        "transSeen": 0,
+        "count": 1,
+        "at": "2026-12-25T19:29:08.156Z"
+      },
+      "2": {
+        "pitch": "_E",
+        "prev": "D",
+        "pitchSeen": 4,
+        "transSeen": 1,
+        "count": 1,
+        "at": "2026-12-25T19:29:08.159Z"
+      },
+      "26": {
+        "pitch": "_e",
+        "prev": "=f",
+        "pitchSeen": 2,
+        "transSeen": 1,
+        "count": 1,
+        "at": "2026-12-25T19:29:08.160Z"
+      }
+    },
     "film/herbie's theme.abc": {
       "6": {
         "pitch": "_B",
