@@ -4384,12 +4384,13 @@
       "updatedAt": "2026-10-29T07:31:46.377Z"
     },
     "pop/forever young.abc": {
-      "status": null,
-      "favorite": false,
+      "status": "needs-practice",
+      "favorite": true,
       "notes": "",
       "lastPlayed": "2026-12-25T04:05:39.665Z",
       "playCount": 1,
-      "createdAt": "2026-12-25T04:05:33.488Z"
+      "createdAt": "2026-12-25T04:05:33.488Z",
+      "updatedAt": "2026-12-25T04:09:25.790Z"
     },
     "pop/game/mario theme.abc": {
       "status": null,
@@ -7465,6 +7466,11 @@
       "path": "classical/fucik/entry of the gladiators.abc",
       "status": "needs-practice",
       "at": "2026-12-25T04:05:31.367Z"
+    },
+    {
+      "path": "pop/forever young.abc",
+      "status": "needs-practice",
+      "at": "2026-12-25T04:09:25.790Z"
     }
   ],
   "marks": {
