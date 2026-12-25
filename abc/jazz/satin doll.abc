@@ -9,6 +9,7 @@ N:the A section written out each time. Lyrics left out.
 M:4/4
 Q:1/4=120
 L:1/8
+%%MIDI gchord bzzczbzc
 K:F
 "Gm7"DCDC- "C7"CD3 | "Gm7"zD3 "C7"CD3 | "Am7"EDED- "D7"DE3 | "Am7"zE3 "D7"DE3 |
 "Dm"zG3 "G7"FG3 | "Dbm7"z_E3 "Gb7"_D2EC- | "F6"C8- | "D7"C8 ||

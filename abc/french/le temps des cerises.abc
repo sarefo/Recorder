@@ -5,6 +5,7 @@ N: From the mu-tech arrangement (track 0, LeTempsDesCerises; this track may be a
 L: 1/8
 Q: 1/4=80
 M: 3/4
+%%MIDI gchord fGHIJI
 K: F
 CF|"F"FF F2 Fz|z2 G2 GA|"F"AA Az AB|
 "C"BB B2 AA|"F"AB A3 G-|G2 Fz FB|"Bb"BB Bz BB|

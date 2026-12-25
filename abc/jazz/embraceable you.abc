@@ -7,6 +7,7 @@ N:song/Embraceable_you). Lyrics left out.
 M:4/4
 Q:1/4=108
 L:1/4
+%%MIDI gchord fGHIfGHI
 K:F
 "F6"zDEF | "Abdim7"zDEF | "Gm7"G/2z/2 z/2C/2 CC- | "C7"C2- C2 |
 "Gm7"zGAB | "Eb7"zGAB | "F6"c/2z/2 z/2F/2 FF- | "Bb7"F2- "A7"F2 ||

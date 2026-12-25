@@ -13,6 +13,7 @@ N:simplified from the left hand.
 M:4/4
 Q:1/4=56
 L:1/8
+%%MIDI gchord fGHIfGHI
 K:Dm
 A2- |"Dm" A2 G F F E z2 |"Bb" z F (3FED "A7" ^C4 |"Dm" D2 E F "Gm" G2 A B |"C7" E4- E>d (3dcB |
 "F" A2 (3AGF F E z2 |"Dm" F z/ F/ (3FED "A7" ^C2 z2 |"Bb" D2 E>F "A7" G2 A2 |"Dm" D2>D2 "C" TE4 |

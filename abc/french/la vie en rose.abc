@@ -10,6 +10,7 @@ N:The verse ("Des yeux qui font baisser les miens") is not included.
 M:4/4
 Q:1/4=76
 L:1/8
+%%MIDI gchord fGHIfGHI
 K:C
 "C"c3 B AGEc | "C"B3 A GECB | "Dm"A3 G ECCB | "Dm"A4 "G7"G4 |
 "G7"d3 c BAFc | "G7"B3 A GFDB | "G7"A3 G FEDB | "Dm"A4 "C"G4 |

@@ -15,6 +15,7 @@ N:flutetunes.com arrangement.
 M:12/8
 Q:3/8=44
 L:1/8
+%%MIDI gchord fGHIHGfGHIHG
 K:F
 C | "F" A4 G A G3 F2 C | "D7" A2 D d2 A "G7" c3 B2 A |
 "C7" G3 A2 E "Dm" F3 D3 | "C7" C e d c/B/A/B/ D/E/ "F" F3 z2 C |

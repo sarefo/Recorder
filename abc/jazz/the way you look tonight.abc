@@ -10,6 +10,7 @@ N:source continues into a coda with chord-tone dyads, left out here. Lyrics left
 M:4/4
 Q:1/4=200
 L:1/4
+%%MIDI gchord bzzczbzc
 K:F
 |: "Fmaj7"c4 | "Dm7"F4 | "Gm7"GABA | "C7"G4 |
 "Fmaj7"ABcB | "D7"A4 | "Gm7"Bcdc | "C7"Bcde |

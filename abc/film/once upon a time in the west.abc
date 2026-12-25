@@ -5,6 +5,7 @@ N: Track 3 of once-upon-a-time-in-the-west-2-mid, chords fitted from the arrange
 L: 1/8
 Q: 1/4=116
 M: 3/4
+%%MIDI gchord fGHIJI
 K: G
 ^C|"F#"^C2 ^A4-|"C#"^A4 F2-|"C#m"F3 z F2|
 "B"^d2 b4|"F#"^a ^g4-g-|"Ebm"^g6|f3 =f2 ^d|

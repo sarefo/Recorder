@@ -13,6 +13,7 @@ N:Chords derived from the bass line and piano part of the flutetunes.com arrange
 M:4/4
 Q:1/4=50
 L:1/16
+%%MIDI gchord fGHIfGHI
 K:F
 "F"A16- |A2"Bb"dB "G/B"GFEF "C"E4 DC3 |"Adim7"c8- "D7/F#"cA_ED G^FcB |
 "Gm"B8- "C7"BGDC FEBA |"F"A6 =Bc "Dm"F2F/G/A2 "G7"GGF |"C"EDD/E/F3 "G7"ED "C"C8 :|

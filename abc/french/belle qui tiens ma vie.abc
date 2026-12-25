@@ -9,6 +9,7 @@ N: harmony Arbeau's lower three voices actually sing. Transposed up a fifth.
 L: 1/8
 Q: 1/2=56
 M: 4/4
+%%MIDI gchord bzzzbzzz
 K: F
 |:"Gm"G4 G2 "D"^F2 |"Gm"G2 "F"A2 "Bb"B4 |"Bb"B2 d2 "C"c2 "Bb"B2 |"Gm"B2 "F"A2 "Bb"B4 :|
 "Bb"B4 "F"A2 "Dm"A2 |"Gm"G2 "Cm"G2 "Dm"F4 |"Bb"D4 "C"EF "Gm"G2 |"D"G2 ^F2 "G"G4 |

@@ -5,8 +5,9 @@ N: Main theme, an octave up. Rewritten from three bitmidi MIDI arrangements; cho
 L: 1/16
 Q: 1/4=120
 M: 4/4
+%%MIDI gchord bzzczbzc
 K: Em
 ^D|"B7"E7 ^FG7 ^D|"B7"E3^F G3c B3E G3B|"C7"^A8- ^A=A2G EDzE-|"C7"E12 z3^D|
 "B7"E7 ^FG7 ^D|"B7"E3^F G3c B3G B3e|"B7"^d16-|"B7"^d12 z3^D|
 "B7"E7 ^FG7 ^D|"B7"E3^F G3c B3E G3B|"C7"^A8- ^A=A2G EDzE-|"C7"E12 z3^D|
-"Em"z4 e3d B3A G3E |"Em"^A=A3 ^A=A3 ^A=A3 ^A=A3 |"Em"GEzD E12 |]
+"Em"z4 e3d B3A G3E |"Em"^A=A3 ^A=A3 ^A=A3 ^A=A3 |"Em"GEzD E11 |]

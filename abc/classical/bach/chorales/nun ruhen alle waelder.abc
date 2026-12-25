@@ -7,6 +7,7 @@ N: Transposed down a semitone from Bach's A-flat major.
 M: 4/4
 L: 1/4
 Q: 1/4=100
+%%MIDI gchord bzbzbzbz
 K: G
 B | "C" G "F#dim" A "G" B/c/ d | "Cmaj7" c2 "G" !fermata!B "Em" B/c/ |
 "G" d d "D" A "Bm" B | "Em" G2 "D" !fermata!F "D7" D |

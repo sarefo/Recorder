@@ -5,15 +5,16 @@ O:Russia
 M:C
 L:1/8
 Q:1/4=80
+%%MIDI gchord fGHIfGHI
 K:Em
-"_p dolce"B4 "_cresc."(EFGA)|(B3GB3)G|(B3E) (GECG)|"_dim."E4 z (AGF)|
-B4 "_cresc."(EFGA)|(B3GB3)G|(B3E) (GECG)|"_dim."E6E2|
-"_cresc."(F2G2A2)(Bc)|(d3cB2)(cd)|(e3d"_cresc."c2)(de)|"_f dim."(f3eB4)|
-"_mp"(F2"_cresc."G2A2)(Bc)|(d3cB2)(cd)|(e3d"_cresc."c2)(de)|
-"_f"(=f3cA2)(cf)|"_poco rit."(^f3^c)"_dim."(f3B)|
-"_a tempo"B4 "_cresc."(EFGA)|(B3GB3)G|(B3E) (GECG)|"_dim."E4 z (AGF)|
-B4 "_cresc."(EFGA)|(B3GB3)G|(B3E) (GECG)|"_dim."E4 z "_cresc."(AGF)|
-(B3E) (GECG)|"_dm."E4 z (AGF)|"_p"E4 z AGF|"_pp"E2 z2 E2E2|E2 z2 E4|]
+"Em"B4 (EFGA) | (B3G B3)G | (B3E) "C"(GECG) | "Em"E4 "B7"z (AGF) |
+"Em"B4 (EFGA) | (B3G B3)G | (B3E) "C"(GECG) | "Em"E6 E2 |
+"D"(F2G2 A2)(Bc) | "G"(d3c B2)(cd) | "Am"(e3d c2)(de) | "B7"(f3e B4) |
+"D"(F2G2 A2)(Bc) | "G"(d3c B2)(cd) | "Am"(e3d c2)(de) |
+"F"(=f3c A2)(cf) | "F#7"(^f3^c) "B7"(f3B) |
+"Em"B4 (EFGA) | (B3G B3)G | (B3E) "C"(GECG) | "Em"E4 "B7"z (AGF) |
+"Em"B4 (EFGA) | (B3G B3)G | (B3E) "C"(GECG) | "Em"E4 "B7"z (AGF) |
+"Em"(B3E) "C"(GECG) | "Em"E4 "B7"z (AGF) | "Em"E4 "B7"z AGF | "Em"E2 z2 "B7"E2E2 | "Em"E2 z2 E4 |]
 
 
 X:2

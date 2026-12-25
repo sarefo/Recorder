@@ -8,6 +8,7 @@ N:Loffet's diatonic-accordion ABC; all three agree on the theme.
 M:3/4
 L:1/8
 Q:1/4=200
+%%MIDI gchord fGHIJI
 K:Am
 "Dm"d6- |d4- dc |"Am"B6 |A6 |"Dm"d6- |de dc Bc |"Am"B6 |A6 |
 "F"c6- |c4- cB |"C"E6- |E6 |"F"c6- |cd cB cB |"C"E6- |E6 |]

@@ -6,6 +6,7 @@ N: Melody and chords derived from Bach's four-part setting (chor273.krn).
 M: 4/4
 L: 1/4
 Q: 1/4=100
+%%MIDI gchord bzbzbzbz
 K: D
 d | "Bm" d "D" d A/B/ "F#7" c | "D" d/c/ "Em" B "A" !fermata!A "Bm" d | "A" c "Em" B "F#m" A "G" B/A/ | "G" G/F/ "A" E "D" !fermata!D :|
 "D" D | "F#m" A "C#m7" B "A" A "E" ^G | "A" !fermata!A2 "Bm" D "D" A | "G" B "C#dim" c "D" !fermata!d "F#m" c |

@@ -8,6 +8,7 @@ F:http://abc.musicaviva.com/tunes/schubert-franz/schubert-forelle-1.abc
 M:C|
 L:1/8
 Q:1/2=160
+%%MIDI gchord fGHIfGHI
 K:C
 G2|"C"c2c2e2e2|"C"c4G2G2|"G"G3G dcBA|"G"G4 z2G2|
 "C"c2c2 e2e2|"C"c4G2c2|"G"B2AB "D7"c2^F2|"G"G4 z2G2|

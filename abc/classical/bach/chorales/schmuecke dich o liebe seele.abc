@@ -7,6 +7,7 @@ N: Transposed up a whole tone from Bach's E-flat major.
 M: 4/4
 L: 1/4
 Q: 1/4=100
+%%MIDI gchord bzbzbzbz
 K: F
 "F" A "C" G "Dm" F "C" G | "F" A/B/ c "C7" B2 | "F" !fermata!A2 "C" c "F" A |
 "Bb" B "F" A/G/ "Bb" F/G/ "F" A | "F" G2 !fermata!F2 :|

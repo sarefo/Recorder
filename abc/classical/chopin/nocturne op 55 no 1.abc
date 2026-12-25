@@ -12,6 +12,7 @@ N:the first note, comes in. Chords simplified from the left hand.
 M:4/4
 Q:1/4=66
 L:1/8
+%%MIDI gchord fGHIfGHI
 K:Cm
 G2- |"Cm" G2 c2 "Bb" B2 A2 |"Eb" G>^F "G7" G>A G4- |"Cm" G2 c2 "Bb" B2 A2 |"Eb" G>^F "G7" G>A G4- |
 "Cm" G2 c2 "Bb" B2 A2 |"Eb" G4 "Db" F2 G3/2 A/ |"Cm" E4 "G7" E2 D3/2 C/ |"Cm" C4 "G7" G2 G2- |

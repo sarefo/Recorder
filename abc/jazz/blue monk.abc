@@ -10,6 +10,7 @@ N:Moved up a fifth to F so the low notes fit the recorder.
 M:4/4
 Q:1/4=120
 L:1/8
+%%MIDI gchord bzzczbzc
 K:F
 "F7"AB =Bc- c4 | "Bb7"d_e =ef- f4 | "F7"cd c=B "C7"_BC ^GA- | "F7"A_A2G- G4 |
 "Bb7"d_e =ef- f4 | "Bdim7"f^f g_a- a4 | "F7"cd c=B "C7"_BC ^GA- | "F7"A6 (3ccc |

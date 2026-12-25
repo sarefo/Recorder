@@ -6,6 +6,7 @@ N: Melody and chords derived from Bach's four-part setting (chor143.krn).
 M: 3/4
 L: 1/8
 Q: 1/4=100
+%%MIDI gchord bzbzbz
 K: F
 F2 | "Dm" F4 "Bb" F2 | "Am" A4 "Edim" B2 | "F" c4 "Bb" d2 | "F" !fermata!c6 |
 "Dm" F4 "Bb" F2 | "F" A4 "Bb" B2 | "C" c4 "G" d2 | "C" !fermata!c6 |

@@ -7,6 +7,7 @@ N: Transposed down a whole tone from Bach's A major.
 M: 4/4
 L: 1/4
 Q: 1/4=100
+%%MIDI gchord bzbzbzbz
 K: G
 "G" G2 "D" A "G#+" B | "F#7" !fermata!^c2 z "F#" c | "Bm" d "D" A A "Bm" c | "G" !fermata!B3 "D" A |
 "G" B/^c/ "G#dim7" d "A" d "A7" c | "D" !fermata!d2 "G" G2 | "D" A "G7" B "C#dim" !fermata!^c2 |

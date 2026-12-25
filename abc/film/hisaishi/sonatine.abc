@@ -5,6 +5,7 @@ N: Theme from Takeshi Kitano's film. From a user-uploaded midishow.com MIDI, mov
 L: 1/8
 Q: 1/4=100
 M: 4/4
+%%MIDI gchord fGHIfGHI
 K: Dm
 dA eA fA gA|aA g/d/A fA/e3/2 A|dA eA fA/g3/2 A|aA g/d/A fA/e3/2 A|
 |:"Dm"A8|c8|"C"d8-|d4 "Dm"c2 d2|

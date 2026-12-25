@@ -8,6 +8,7 @@ N:written as half notes. Chords derived from the melody.
 M:3/4
 Q:1/4=76
 L:1/8
+%%MIDI gchord fGHIHG
 K:C
 EE |"C" G3 E E2 |"C" G4 EG |"C" c2 "G7" B3 A |"F" A2 "G7" G2 DE |
 "G7" F2 D2 DE |"G7" F4 DF |"G7" BA G2 B2 |"C" c4 CC |

@@ -9,6 +9,7 @@ N:(A B A); the last bar carries the pickup into the next pass.
 M:3/4
 Q:1/4=150
 L:1/8
+%%MIDI gchord fzczcz
 K:Em
 "Em"e4 e2 | "Em"g2 f3 e- | "Am"e2 c4 | "Am"z4 z g- |
 "D"g a2 g3 | "D7"a d2 d2 d- | "G"d4 z2 | "G"z3 B3 |

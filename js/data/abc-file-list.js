@@ -342,21 +342,21 @@ class AbcFileList {
                 "name": "10. Aus tiefer Not schrei ich zu dir",
                 "file": "classical/bach/tiefer_not.abc",
                 "category": "classical/bach",
-                "hash": "28b8d81028",
+                "hash": "5a1b427a8d",
                 "added": "2025-07-20"
         },
         {
                 "name": "100. Durch Adams Fall ist ganz verderbt",
                 "file": "classical/bach/adams_fall.abc",
                 "category": "classical/bach",
-                "hash": "47e39d7912",
+                "hash": "05a1b784e3",
                 "added": "2025-07-20"
         },
         {
                 "name": "Air (Orchestral Suite No. 3)",
                 "file": "classical/bach/air.abc",
                 "category": "classical/bach",
-                "hash": "eb46a6d072",
+                "hash": "75059d5b70",
                 "added": "2026-10-28"
         },
         {
@@ -440,182 +440,182 @@ class AbcFileList {
                 "name": "Allein Gott in der H\u00f6h sei Ehr",
                 "file": "classical/bach/chorales/allein gott in der hoeh sei ehr.abc",
                 "category": "classical/bach/chorales",
-                "hash": "fd2e11f10d",
+                "hash": "546e73d245",
                 "added": "2026-09-08"
         },
         {
                 "name": "Christ lag in Todesbanden",
                 "file": "classical/bach/chorales/christ lag in todesbanden.abc",
                 "category": "classical/bach/chorales",
-                "hash": "12907c9507",
+                "hash": "c19f09c833",
                 "added": "2026-09-08"
         },
         {
                 "name": "Ein feste Burg ist unser Gott",
                 "file": "classical/bach/chorales/ein feste burg ist unser gott.abc",
                 "category": "classical/bach/chorales",
-                "hash": "ae06d5fedd",
+                "hash": "400f02b78d",
                 "added": "2026-09-08"
         },
         {
                 "name": "Es ist das Heil uns kommen her",
                 "file": "classical/bach/chorales/es ist das heil uns kommen her.abc",
                 "category": "classical/bach/chorales",
-                "hash": "e31e00390f",
+                "hash": "7bc2627ad0",
                 "added": "2026-09-08"
         },
         {
                 "name": "Es ist genug",
                 "file": "classical/bach/chorales/es ist genug.abc",
                 "category": "classical/bach/chorales",
-                "hash": "2791bfb419",
+                "hash": "bd88b2afc0",
                 "added": "2026-09-08"
         },
         {
                 "name": "Freu dich sehr, o meine Seele (Genevan Psalm 42)",
                 "file": "classical/bach/chorales/freu dich sehr o meine seele.abc",
                 "category": "classical/bach/chorales",
-                "hash": "c01e77c722",
+                "hash": "6e041e1618",
                 "added": "2026-09-08"
         },
         {
                 "name": "Gelobet seist du, Jesu Christ",
                 "file": "classical/bach/chorales/gelobet seist du jesu christ.abc",
                 "category": "classical/bach/chorales",
-                "hash": "ab3f681faf",
+                "hash": "0f13a8aa67",
                 "added": "2026-09-08"
         },
         {
                 "name": "Herzliebster Jesu, was hast du verbrochen",
                 "file": "classical/bach/chorales/herzliebster jesu.abc",
                 "category": "classical/bach/chorales",
-                "hash": "f19630177b",
+                "hash": "d7c0eee28e",
                 "added": "2026-09-08"
         },
         {
                 "name": "In dulci jubilo",
                 "file": "classical/bach/chorales/in dulci jubilo.abc",
                 "category": "classical/bach/chorales",
-                "hash": "30405b28c1",
+                "hash": "2d1962ca4f",
                 "added": "2026-09-08"
         },
         {
                 "name": "Jesu, meine Freude",
                 "file": "classical/bach/chorales/jesu meine freude.abc",
                 "category": "classical/bach/chorales",
-                "hash": "0ff09179f8",
+                "hash": "c452798362",
                 "added": "2026-09-08"
         },
         {
                 "name": "Meine Seele erhebet den Herrn (German Magnificat)",
                 "file": "classical/bach/chorales/meine seele erhebet den herrn.abc",
                 "category": "classical/bach/chorales",
-                "hash": "98e5464b39",
+                "hash": "2f8fe644ef",
                 "added": "2026-09-08"
         },
         {
                 "name": "Nun bitten wir den heiligen Geist",
                 "file": "classical/bach/chorales/nun bitten wir den heiligen geist.abc",
                 "category": "classical/bach/chorales",
-                "hash": "9f9164fd6e",
+                "hash": "ec8a2cef39",
                 "added": "2026-09-08"
         },
         {
                 "name": "Nun danket alle Gott",
                 "file": "classical/bach/chorales/nun danket alle gott.abc",
                 "category": "classical/bach/chorales",
-                "hash": "09e679b1bf",
+                "hash": "d91bd85b27",
                 "added": "2026-09-08"
         },
         {
                 "name": "Nun komm, der Heiden Heiland",
                 "file": "classical/bach/chorales/nun komm der heiden heiland.abc",
                 "category": "classical/bach/chorales",
-                "hash": "3f96487281",
+                "hash": "0d1df3ca06",
                 "added": "2026-09-08"
         },
         {
                 "name": "Nun ruhen alle W\u00e4lder (O Welt, ich mu\u00df dich lassen)",
                 "file": "classical/bach/chorales/nun ruhen alle waelder.abc",
                 "category": "classical/bach/chorales",
-                "hash": "1d1d3adf23",
+                "hash": "add3056640",
                 "added": "2026-09-08"
         },
         {
                 "name": "O Haupt voll Blut und Wunden (Passion Chorale)",
                 "file": "classical/bach/chorales/o haupt voll blut und wunden.abc",
                 "category": "classical/bach/chorales",
-                "hash": "433c429787",
+                "hash": "51f9636609",
                 "added": "2026-09-08"
         },
         {
                 "name": "O Lamm Gottes, unschuldig",
                 "file": "classical/bach/chorales/o lamm gottes unschuldig.abc",
                 "category": "classical/bach/chorales",
-                "hash": "c8859bd394",
+                "hash": "5a47cf8d32",
                 "added": "2026-09-08"
         },
         {
                 "name": "Schm\u00fccke dich, o liebe Seele",
                 "file": "classical/bach/chorales/schmuecke dich o liebe seele.abc",
                 "category": "classical/bach/chorales",
-                "hash": "509f90ef35",
+                "hash": "67769876e6",
                 "added": "2026-09-08"
         },
         {
                 "name": "Valet will ich dir geben (All Glory, Laud and Honour)",
                 "file": "classical/bach/chorales/valet will ich dir geben.abc",
                 "category": "classical/bach/chorales",
-                "hash": "c27fafdad8",
+                "hash": "00f40de01d",
                 "added": "2026-09-08"
         },
         {
                 "name": "Vater unser im Himmelreich",
                 "file": "classical/bach/chorales/vater unser im himmelreich.abc",
                 "category": "classical/bach/chorales",
-                "hash": "e2cdd218fb",
+                "hash": "bc737ac040",
                 "added": "2026-09-08"
         },
         {
                 "name": "Vom Himmel hoch, da komm ich her",
                 "file": "classical/bach/chorales/vom himmel hoch da komm ich her.abc",
                 "category": "classical/bach/chorales",
-                "hash": "89745f3be5",
+                "hash": "aa2b8c003a",
                 "added": "2026-09-08"
         },
         {
                 "name": "Wachet auf, ruft uns die Stimme",
                 "file": "classical/bach/chorales/wachet auf.abc",
                 "category": "classical/bach/chorales",
-                "hash": "0efb2d85d9",
+                "hash": "03381e96a5",
                 "added": "2026-09-08"
         },
         {
                 "name": "Was Gott tut, das ist wohlgetan",
                 "file": "classical/bach/chorales/was gott tut das ist wohlgetan.abc",
                 "category": "classical/bach/chorales",
-                "hash": "acec279e59",
+                "hash": "4924eb0c4d",
                 "added": "2026-09-08"
         },
         {
                 "name": "Wer nur den lieben Gott l\u00e4\u00dft walten",
                 "file": "classical/bach/chorales/wer nur den lieben gott laesst walten.abc",
                 "category": "classical/bach/chorales",
-                "hash": "ccafa2e4a8",
+                "hash": "c5ad4e2e48",
                 "added": "2026-09-08"
         },
         {
                 "name": "Werde munter, mein Gem\u00fcte (Jesu, Joy of Man's Desiring)",
                 "file": "classical/bach/chorales/werde munter mein gemuete.abc",
                 "category": "classical/bach/chorales",
-                "hash": "6127c235a1",
+                "hash": "3bcece6e4f",
                 "added": "2026-09-08"
         },
         {
                 "name": "Wie sch\u00f6n leuchtet der Morgenstern",
                 "file": "classical/bach/chorales/wie schoen leuchtet der morgenstern.abc",
                 "category": "classical/bach/chorales",
-                "hash": "1bc202fbad",
+                "hash": "e5376cf1e5",
                 "added": "2026-09-08"
         },
         {
@@ -650,77 +650,77 @@ class AbcFileList {
                 "name": "Symphony No. 1, Finale Theme",
                 "file": "classical/brahms/symphony 1 finale.abc",
                 "category": "classical/brahms",
-                "hash": "c886190379",
+                "hash": "af1d623b84",
                 "added": "2026-10-04"
         },
         {
                 "name": "Waltz in A-flat major",
                 "file": "classical/brahms/waltz 15.abc",
                 "category": "classical/brahms",
-                "hash": "edf69cca05",
+                "hash": "45517cda4a",
                 "added": "2026-10-04"
         },
         {
                 "name": "Wiegenlied",
                 "file": "classical/brahms/wiegenlied.abc",
                 "category": "classical/brahms",
-                "hash": "41cdf0e51a",
+                "hash": "64587e1853",
                 "added": "2026-10-04"
         },
         {
                 "name": "Funeral March",
                 "file": "classical/chopin/funeral march.abc",
                 "category": "classical/chopin",
-                "hash": "507b769c96",
+                "hash": "d30b67a983",
                 "added": "2026-10-04"
         },
         {
                 "name": "Nocturne Op. 15 No. 1",
                 "file": "classical/chopin/nocturne op 15 no 1.abc",
                 "category": "classical/chopin",
-                "hash": "b9f4bb6ed5",
+                "hash": "83c819dd9d",
                 "added": "2026-10-04"
         },
         {
                 "name": "Nocturne Op. 15 No. 3",
                 "file": "classical/chopin/nocturne op 15 no 3.abc",
                 "category": "classical/chopin",
-                "hash": "e87d86999d",
+                "hash": "959aec7ab0",
                 "added": "2026-10-04"
         },
         {
                 "name": "Nocturne Op. 37 No. 1",
                 "file": "classical/chopin/nocturne op 37 no 1.abc",
                 "category": "classical/chopin",
-                "hash": "bc2b78b1ef",
+                "hash": "8d8768468c",
                 "added": "2026-10-04"
         },
         {
                 "name": "Nocturne Op. 55 No. 1",
                 "file": "classical/chopin/nocturne op 55 no 1.abc",
                 "category": "classical/chopin",
-                "hash": "25c77049d6",
+                "hash": "02ce5e59dd",
                 "added": "2026-10-04"
         },
         {
                 "name": "Nocturne Op. 9 No. 2",
                 "file": "classical/chopin/nocturne op 9 no 2.abc",
                 "category": "classical/chopin",
-                "hash": "c177861852",
+                "hash": "bfc4c0d5e5",
                 "added": "2026-10-04"
         },
         {
                 "name": "Valse Op. 69 No. 2",
                 "file": "classical/chopin/valse op 69 no 2.abc",
                 "category": "classical/chopin",
-                "hash": "7b3b99f57c",
+                "hash": "4d4017d0a5",
                 "added": "2026-10-04"
         },
         {
                 "name": "Valse in A minor",
                 "file": "classical/chopin/valse in a minor.abc",
                 "category": "classical/chopin",
-                "hash": "c112831ff3",
+                "hash": "0db4ef6a15",
                 "added": "2026-10-04"
         },
         {
@@ -748,7 +748,7 @@ class AbcFileList {
                 "name": "Die Forelle",
                 "file": "classical/schubert/forelle.abc",
                 "category": "classical/schubert",
-                "hash": "26e5bb190e",
+                "hash": "70e95ea146",
                 "added": "2025-04-08"
         },
         {
@@ -769,7 +769,7 @@ class AbcFileList {
                 "name": "Theme from \"Swan Lake\"",
                 "file": "classical/tchaikovsky/swan lake theme.abc",
                 "category": "classical/tchaikovsky",
-                "hash": "b5bce37902",
+                "hash": "c0c830e61e",
                 "added": "2025-04-03"
         },
         {
@@ -818,7 +818,7 @@ class AbcFileList {
                 "name": "Largo From \"The new world\"",
                 "file": "dvorak/new world/going home.abc",
                 "category": "dvorak/new world",
-                "hash": "edfd2c9965",
+                "hash": "eec11aa879",
                 "added": "2025-04-02"
         },
         {
@@ -881,7 +881,7 @@ class AbcFileList {
                 "name": "Chariots of Fire",
                 "file": "film/chariots of fire.abc",
                 "category": "film",
-                "hash": "82a9535e58",
+                "hash": "5b2a9ecd80",
                 "added": "2026-11-07"
         },
         {
@@ -909,7 +909,7 @@ class AbcFileList {
                 "name": "Concerning Hobbits",
                 "file": "film/concerning hobbits.abc",
                 "category": "film",
-                "hash": "9b510cfb2c",
+                "hash": "c24728fc39",
                 "added": "2026-11-07"
         },
         {
@@ -951,7 +951,7 @@ class AbcFileList {
                 "name": "Hedwig's Theme",
                 "file": "film/hedwigs theme.abc",
                 "category": "film",
-                "hash": "d8871a9883",
+                "hash": "3d651a37af",
                 "added": "2026-11-07"
         },
         {
@@ -965,7 +965,7 @@ class AbcFileList {
                 "name": "Here's to you",
                 "file": "film/here's to you.abc",
                 "category": "film",
-                "hash": "efa8e6fe28",
+                "hash": "0877a06f7a",
                 "added": "2025-04-02"
         },
         {
@@ -1056,7 +1056,7 @@ class AbcFileList {
                 "name": "Once Upon a Time in the West",
                 "file": "film/once upon a time in the west.abc",
                 "category": "film",
-                "hash": "9f2728e309",
+                "hash": "bd598640c0",
                 "added": "2026-11-07"
         },
         {
@@ -1077,7 +1077,7 @@ class AbcFileList {
                 "name": "Schindler's List",
                 "file": "film/schindlers list.abc",
                 "category": "film",
-                "hash": "703c348a4a",
+                "hash": "71b6fdd815",
                 "added": "2026-11-07"
         },
         {
@@ -1140,7 +1140,7 @@ class AbcFileList {
                 "name": "The Pink Panther",
                 "file": "film/pink panther.abc",
                 "category": "film",
-                "hash": "fef736eb6c",
+                "hash": "6db2f21a8d",
                 "added": "2026-11-07"
         },
         {
@@ -1168,7 +1168,7 @@ class AbcFileList {
                 "name": "A Town with an Ocean view",
                 "file": "film/hisaishi/kiki_town.abc",
                 "category": "film/hisaishi",
-                "hash": "f2549d3b24",
+                "hash": "66aa07298f",
                 "added": "2025-07-31"
         },
         {
@@ -1189,14 +1189,14 @@ class AbcFileList {
                 "name": "Mononoke Hime",
                 "file": "film/hisaishi/mononoke.abc",
                 "category": "film/hisaishi",
-                "hash": "9184ded1d1",
+                "hash": "72d1ed58e5",
                 "added": "2025-07-31"
         },
         {
                 "name": "Sonatine",
                 "file": "film/hisaishi/sonatine.abc",
                 "category": "film/hisaishi",
-                "hash": "9efcb24945",
+                "hash": "938d9bc728",
                 "added": "2026-11-07"
         },
         {
@@ -1343,7 +1343,7 @@ class AbcFileList {
                 "name": "La Valse d'Am\u00e9lie",
                 "file": "film/tiersen/la valse d'amelie.abc",
                 "category": "film/tiersen",
-                "hash": "35fb52c9ef",
+                "hash": "af502d7e1f",
                 "added": "2026-09-27"
         },
         {
@@ -1385,7 +1385,7 @@ class AbcFileList {
                 "name": "Belle qui tiens ma vie",
                 "file": "french/belle qui tiens ma vie.abc",
                 "category": "french",
-                "hash": "b9ba8be19c",
+                "hash": "22956666f8",
                 "added": "2026-09-22"
         },
         {
@@ -1406,7 +1406,7 @@ class AbcFileList {
                 "name": "Hymne a l'amour",
                 "file": "french/hymne a l'amour.abc",
                 "category": "french",
-                "hash": "6b762db974",
+                "hash": "f0330f848b",
                 "added": "2026-10-26"
         },
         {
@@ -1420,21 +1420,21 @@ class AbcFileList {
                 "name": "La Foule",
                 "file": "french/la foule.abc",
                 "category": "french",
-                "hash": "0f0b3e422c",
+                "hash": "52db56f08b",
                 "added": "2026-10-26"
         },
         {
                 "name": "La Mer",
                 "file": "french/la mer.abc",
                 "category": "french",
-                "hash": "18a154c2b3",
+                "hash": "325fc5fa7d",
                 "added": "2026-10-26"
         },
         {
                 "name": "La Vie en Rose",
                 "file": "french/la vie en rose.abc",
                 "category": "french",
-                "hash": "3a197da94f",
+                "hash": "39973cc235",
                 "added": "2026-10-26"
         },
         {
@@ -1448,7 +1448,7 @@ class AbcFileList {
                 "name": "Le Temps des Cerises",
                 "file": "french/le temps des cerises.abc",
                 "category": "french",
-                "hash": "3af12b0166",
+                "hash": "c3791a0b2a",
                 "added": "2026-11-07"
         },
         {
@@ -1476,7 +1476,7 @@ class AbcFileList {
                 "name": "Sous le ciel de Paris",
                 "file": "french/sous le ciel de paris.abc",
                 "category": "french",
-                "hash": "7322715da6",
+                "hash": "5e12985da4",
                 "added": "2026-10-26"
         },
         {
@@ -2106,77 +2106,77 @@ class AbcFileList {
                 "name": "All Of Me",
                 "file": "jazz/all of me.abc",
                 "category": "jazz",
-                "hash": "5e7c032bdd",
+                "hash": "d098a09c5e",
                 "added": "2025-04-08"
         },
         {
                 "name": "Autumn Leaves",
                 "file": "jazz/autumn leaves.abc",
                 "category": "jazz",
-                "hash": "d298854172",
+                "hash": "c6538bee1c",
                 "added": "2026-10-12"
         },
         {
                 "name": "Blue Bossa",
                 "file": "jazz/blue bossa.abc",
                 "category": "jazz",
-                "hash": "95089ea344",
+                "hash": "a6c20609ad",
                 "added": "2026-11-03"
         },
         {
                 "name": "Blue Monk",
                 "file": "jazz/blue monk.abc",
                 "category": "jazz",
-                "hash": "ffa9fa8b8f",
+                "hash": "8fe1e428c8",
                 "added": "2026-11-03"
         },
         {
                 "name": "Blue Moon",
                 "file": "jazz/blue moon.abc",
                 "category": "jazz",
-                "hash": "9e464a9591",
+                "hash": "524c231c23",
                 "added": "2026-10-12"
         },
         {
                 "name": "Bye Bye Blackbird",
                 "file": "jazz/bye bye blackbird.abc",
                 "category": "jazz",
-                "hash": "e4e08336c2",
+                "hash": "b605df9220",
                 "added": "2026-10-12"
         },
         {
                 "name": "Comin' Home Baby",
                 "file": "jazz/comin home baby.abc",
                 "category": "jazz",
-                "hash": "8260814c4b",
+                "hash": "4cae70ee0d",
                 "added": "2026-12-13"
         },
         {
                 "name": "Days of Wine and Roses",
                 "file": "jazz/days of wine and roses.abc",
                 "category": "jazz",
-                "hash": "54e3004052",
+                "hash": "dff3d0d332",
                 "added": "2026-10-12"
         },
         {
                 "name": "Embraceable You",
                 "file": "jazz/embraceable you.abc",
                 "category": "jazz",
-                "hash": "8f049ffc62",
+                "hash": "10111636cb",
                 "added": "2026-10-12"
         },
         {
                 "name": "In a Mellow Tone",
                 "file": "jazz/in a mellow tone.abc",
                 "category": "jazz",
-                "hash": "ce5444c59b",
+                "hash": "790f3a8e73",
                 "added": "2026-11-03"
         },
         {
                 "name": "Lullaby of Birdland",
                 "file": "jazz/lullaby of birdland.abc",
                 "category": "jazz",
-                "hash": "b590c6dafb",
+                "hash": "7f9e1f77cd",
                 "added": "2026-11-03"
         },
         {
@@ -2190,70 +2190,70 @@ class AbcFileList {
                 "name": "My Funny Valentine",
                 "file": "jazz/my funny valentine.abc",
                 "category": "jazz",
-                "hash": "96d0e9eb76",
+                "hash": "b0b2cf35b4",
                 "added": "2026-10-12"
         },
         {
                 "name": "Night and Day",
                 "file": "jazz/night and day.abc",
                 "category": "jazz",
-                "hash": "abd596f9d1",
+                "hash": "6bb466424c",
                 "added": "2026-10-12"
         },
         {
                 "name": "Satin Doll",
                 "file": "jazz/satin doll.abc",
                 "category": "jazz",
-                "hash": "412d2470fa",
+                "hash": "41484bbc78",
                 "added": "2026-10-12"
         },
         {
                 "name": "Someone to Watch Over Me",
                 "file": "jazz/someone to watch over me.abc",
                 "category": "jazz",
-                "hash": "bc997cac55",
+                "hash": "06915e4a0a",
                 "added": "2026-11-03"
         },
         {
                 "name": "Summertime",
                 "file": "jazz/summertime.abc",
                 "category": "jazz",
-                "hash": "8e9986d39a",
+                "hash": "a1d28b2f1c",
                 "added": "2026-10-12"
         },
         {
                 "name": "Sweet Georgia Brown",
                 "file": "jazz/sweet georgia brown.abc",
                 "category": "jazz",
-                "hash": "78e63eab61",
+                "hash": "3d45acd5c7",
                 "added": "2026-10-12"
         },
         {
                 "name": "Take the A Train",
                 "file": "jazz/take the a train.abc",
                 "category": "jazz",
-                "hash": "b0eafbfef1",
+                "hash": "d4ad422b54",
                 "added": "2026-11-03"
         },
         {
                 "name": "Tea for Two",
                 "file": "jazz/tea for two.abc",
                 "category": "jazz",
-                "hash": "26247d3b0b",
+                "hash": "fb82507299",
                 "added": "2026-10-12"
         },
         {
                 "name": "The Girl from Ipanema",
                 "file": "jazz/girl from ipanema.abc",
                 "category": "jazz",
-                "hash": "7c8ff49509",
+                "hash": "2c3f036977",
                 "added": "2026-10-12"
         },
         {
                 "name": "The Way You Look Tonight",
                 "file": "jazz/the way you look tonight.abc",
                 "category": "jazz",
-                "hash": "f90e9fdacc",
+                "hash": "67273ae8b7",
                 "added": "2026-10-12"
         },
         {

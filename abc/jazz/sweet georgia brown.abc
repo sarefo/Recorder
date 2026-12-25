@@ -8,6 +8,7 @@ N:transcription gives two chord lines that disagree; the separate chord staff is
 M:4/4
 Q:1/4=230
 L:1/8
+%%MIDI gchord bzzczbzc
 K:F
 "D7"DE2^F4D | A^F2=B4A | d4 A^F2D- | D6z2 |
 "G7"DE2=F4D | AF2=B4G | d4=BA2G- | G6z2 ||

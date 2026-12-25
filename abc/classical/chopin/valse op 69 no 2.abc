@@ -15,6 +15,7 @@ N:stops after two beats, where the pickup of the next pass comes in.
 M:3/4
 Q:1/4=132
 L:1/8
+%%MIDI gchord fzczcz
 K:Dm
 A2- |
 "Dm" ABAEFD | "A7" ^C4A2- | "A7" ABAEGF | "Dm" D4A2- |

@@ -10,6 +10,7 @@ N: fermata a beat longer and the Stollen comes round on the downbeat.
 M: 4/4
 L: 1/8
 Q: 1/4=100
+%%MIDI gchord bzbzbzbz
 K: F
 "F" F2 A2 c3 c | "F" c2 c2 "Dm7" d4 | "C" !fermata!c4 z2 c2 |
 "F" f2 c2 fg a2 | "C" g2 "G7" f2 "C" e2 d2 | "C" !fermata!c4 z2 "F" c2 |

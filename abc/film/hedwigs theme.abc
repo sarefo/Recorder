@@ -5,6 +5,7 @@ N: Setting by John Chambers, double-stops reduced to their top note, moved to Am
 L: 1/8
 Q: 1/4=120
 M: 3/4
+%%MIDI gchord fGHIJI
 K: Am
 E|"Am"A>cB A2e|"Dm"d3 B3|"Am"A>cB "Ddim7"^G2_B|"Am"E3- "E7"E2E|
 "Am"A>cB A2e|"Cm"g2_g "Bbm"f2_d|"Dm"f>e^d "B7"B2c|"Am"A3- A2c|

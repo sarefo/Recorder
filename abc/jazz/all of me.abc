@@ -3,6 +3,7 @@ T: All Of Me
 C: Seymour Simons & Gerald Marks
 N: Original
 M: 4/4
+%%MIDI gchord bzzczbzc
 K: C
 L: 1/4
 "C6" c> G E2- | E2 (3 c d c | "E7" B> ^G E2- | E4 |
