@@ -843,6 +843,13 @@ class AbcFileList {
                 "added": "2026-11-07"
         },
         {
+                "name": "20th Century Fox Fanfare",
+                "file": "film/20th century fox fanfare.abc",
+                "category": "film",
+                "hash": "c1a440d4d3",
+                "added": "2026-12-26"
+        },
+        {
                 "name": "A Whole New World",
                 "file": "film/a whole new world.abc",
                 "category": "film",
@@ -969,6 +976,13 @@ class AbcFileList {
                 "added": "2025-04-02"
         },
         {
+                "name": "High Noon (Do Not Forsake Me)",
+                "file": "film/high noon.abc",
+                "category": "film",
+                "hash": "767957d7b8",
+                "added": "2026-12-26"
+        },
+        {
                 "name": "Itsumo Nando Demo",
                 "file": "film/itsumo nando demo.abc",
                 "category": "film",
@@ -994,6 +1008,13 @@ class AbcFileList {
                 "file": "film/laras theme.abc",
                 "category": "film",
                 "hash": "8f8b494ffa",
+                "added": "2026-12-26"
+        },
+        {
+                "name": "Laura",
+                "file": "film/laura.abc",
+                "category": "film",
+                "hash": "d156f29df7",
                 "added": "2026-12-26"
         },
         {
@@ -1095,6 +1116,13 @@ class AbcFileList {
                 "added": "2026-12-26"
         },
         {
+                "name": "Tara's Theme",
+                "file": "film/taras theme.abc",
+                "category": "film",
+                "hash": "f08592390f",
+                "added": "2026-12-26"
+        },
+        {
                 "name": "The Entertainer",
                 "file": "film/the entertainer.abc",
                 "category": "film",
@@ -1144,11 +1172,39 @@ class AbcFileList {
                 "added": "2026-11-07"
         },
         {
+                "name": "The Shadow of Your Smile",
+                "file": "film/the shadow of your smile.abc",
+                "category": "film",
+                "hash": "be6e18f1bf",
+                "added": "2026-12-26"
+        },
+        {
                 "name": "The Third Man",
                 "file": "film/the third man.abc",
                 "category": "film",
                 "hash": "d45263d42a",
                 "added": "2026-11-07"
+        },
+        {
+                "name": "Theme from A Summer Place",
+                "file": "film/a summer place.abc",
+                "category": "film",
+                "hash": "175483af30",
+                "added": "2026-12-26"
+        },
+        {
+                "name": "Unchained Melody",
+                "file": "film/unchained melody.abc",
+                "category": "film",
+                "hash": "302e754a73",
+                "added": "2026-12-26"
+        },
+        {
+                "name": "When You Wish Upon a Star",
+                "file": "film/when you wish upon a star.abc",
+                "category": "film",
+                "hash": "af6b195253",
+                "added": "2026-12-26"
         },
         {
                 "name": "Yumeji's Theme",
@@ -1163,6 +1219,20 @@ class AbcFileList {
                 "category": "film",
                 "hash": "a2ff07647e",
                 "added": "2026-11-07"
+        },
+        {
+                "name": "Psycho (Prelude)",
+                "file": "film/herrmann/psycho.abc",
+                "category": "film/herrmann",
+                "hash": "f6ba704772",
+                "added": "2026-12-26"
+        },
+        {
+                "name": "Twisted Nerve",
+                "file": "film/herrmann/twisted nerve.abc",
+                "category": "film/herrmann",
+                "hash": "80da8b92af",
+                "added": "2026-12-26"
         },
         {
                 "name": "A Town with an Ocean view",
@@ -1329,15 +1399,36 @@ class AbcFileList {
                 "name": "Anvil of Crom",
                 "file": "film/poledouris/anvil of crom.abc",
                 "category": "film/poledouris",
-                "hash": "ec66c5777a",
+                "hash": "893cb4f13f",
                 "added": "2026-11-07"
+        },
+        {
+                "name": "Hymn to Red October",
+                "file": "film/poledouris/the hunt for red october.abc",
+                "category": "film/poledouris",
+                "hash": "091d4b6e29",
+                "added": "2026-12-26"
         },
         {
                 "name": "RoboCop",
                 "file": "film/poledouris/robocop.abc",
                 "category": "film/poledouris",
-                "hash": "b9f2eee401",
+                "hash": "eebdd13f9c",
                 "added": "2026-11-07"
+        },
+        {
+                "name": "The Orgy",
+                "file": "film/poledouris/the orgy.abc",
+                "category": "film/poledouris",
+                "hash": "26298aaf87",
+                "added": "2026-12-26"
+        },
+        {
+                "name": "Theology / Civilization",
+                "file": "film/poledouris/theology civilization.abc",
+                "category": "film/poledouris",
+                "hash": "04a939b4c6",
+                "added": "2026-12-26"
         },
         {
                 "name": "La Valse d'Am\u00e9lie",

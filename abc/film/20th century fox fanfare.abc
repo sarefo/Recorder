@@ -1,0 +1,13 @@
+X: 1
+T: 20th Century Fox Fanfare
+O: Alfred Newman, 1933
+N: Transposed to C major (from Bb/A) for recorder range; cut-time.
+N: Verified from hamienet_40100.mid & hamienet_368720236610135.mid.
+L: 1/8
+Q: 1/2=108
+M: 2/2
+%%MIDI gchord bzczbzcz
+K: C
+"C"G3 G/G/ G4 | "C+"(3z2^G2=G2 (3^G2=G2^G2 | "C"G3 G/G/ (3G2G2G2 | "C"(3G2G2G2 (3G2E2F2 |
+"C"G3 G/G/ G4- | G4 (3C2E2G2 | "C6"A4 "Dm7"F3 F/F/ | "Dm7"F4 (3D2F2A2 |
+"Dm7"c4 "F/G"F3 F/F/ | "Fm6"F2 D2 F2 _A2 | "C/G"c4 "G7"(3G2E2F2 | "C"G8 |]

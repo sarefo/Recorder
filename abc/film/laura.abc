@@ -1,0 +1,16 @@
+X: 1
+T: Laura
+O: David Raksin, Laura, 1944
+N: Main theme from trillian_Laura.abc, cross-checked against
+N: bitmidi_laura-mid.mid and hamienet 324506399445759 (key of C).
+L: 1/8
+Q: 1/4=76
+M: 4/4
+%%MIDI gchord fGHIfGHI
+K: C
+|: "Am7"B4 B4- | "D7"B2 ^AB (3A2^F2G2 | "Gmaj7"A3 A E4- | E8 |
+"Gm7"A4 A4- | "C7"A2 ^GA (3G2E2F2 | "Fmaj7"G8- | G8 |
+[1 "Fm7"z2 _E2 F4- | "Bb7"F2 _E2 (3F2E2F2 | "Ebmaj7"G3 G D4- | D2 _E2 G2 _B2 |
+"Am7b5"_e3 e "D7"_A4- | _A4 =A4 | "Gmaj7"d8- | "E7"d2 e2 c2 d2 :|
+[2 "Fm7"z2 F2 "Fm7/Eb"G4- | "Dm7b5"G2 E2 "G7"(3F2_A2B2 | "Am7"d3 c d4- | "D7"d4 B2 c2 |
+"Ab7"_e4 e4- | "G7"_e2 =e_e (3d2A2B2 | "C6"c8- | c8 |]

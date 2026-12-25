@@ -1,0 +1,15 @@
+X: 1
+T: Hymn to Red October
+O: Basil Poledouris, The Hunt for Red October, 1990
+N: Transposed +2 semitones to Dm for recorder range (original Cm).
+N: Melody & chords from redoctober.mod (hamienet 354503575798397).
+L: 1/8
+Q: 1/4=104
+M: 4/4
+%%MIDI gchord bzbzbzbz
+K: Dm
+A A3/2G/ | "Dm"F4-FA d3/2A/ | "Bb"B4-BB B3/2A/ | "C"G4-GG A3/2B/ | "Am"A4-AA A3/2G/ |
+"Dm"F4-FA d3/2A/ | "Bb"B4-BB B3/2A/ | "C"G3 F "Am"EF GE | "Dm"D4-Dd d3/2c/ |
+|: "Bb"d4-df e3/2d/ | "Dm"d4-dD D3/2F/ | "Bb"D4-DD F3/2B/ | "F"A4-AA A3/2G/ |
+"C"c4-cc c3/2c/ | "Dm/A"A4-AF F3/2E/ |1 "Bb"D3 D "E7"EG ^GE | "Dm/A"A4- "A"Af f3/2e/ :|
+|2 "Bb"D3 F "A"E2 ^C2 | "Dm"D4-D |]

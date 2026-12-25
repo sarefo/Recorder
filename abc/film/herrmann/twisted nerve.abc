@@ -1,0 +1,14 @@
+X: 1
+T: Twisted Nerve
+O: Bernard Herrmann, Twisted Nerve, 1968
+N: Transcribed from two hamienet MIDIs (Kill Bill whistle & Herrmann);
+N: transposed -14/-2 semitones to F major (D4-D5); chords derived.
+L: 1/8
+Q: 1/4=116
+M: 4/4
+%%MIDI gchord fzczfzcz
+K: F
+|:"F"A2 G2 AA G2 | "Gm7"G2 F2 GG F2 | "Dm"AA GG AA G2 | "Gm7"GG FF GG F2 |
+|1"Dm"F/E/D EF F/E/D EF | "Dm"F/E/D EF "A7"A4 | "Dm"FG AG FG AG | "F"FG AG "C7"FG- GF :|
+|2"F"c2 c2 cd c2 | "Dm7"c2 c2 cd c2 | "Am"c4 c4 |
+"Fm"c4 c4 | "C7"c8 |]

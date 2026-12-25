@@ -1,0 +1,17 @@
+X: 1
+T: Unchained Melody
+O: Alex North, Unchained, 1955
+N: Main theme & bridge in C (D4-G5, +5st from G lead sheet).
+N: From trillian G ABC & hamienet 325130068386524, 353939493556888.
+L: 1/8
+Q: 3/8=70
+%%MIDI gchord fGHIHGfGHIHG
+M: 12/8
+K: C
+|: "C"c6- c3 d3 | "Am"c6- c3 d3 | "Fmaj7"e3 c6 c3 | "G7"G3 B3 d3 e3 |
+|1 "C"c6- c3 d3 | "Am"c6 E3 F3 | "G"G6- G6- | "G7"G6- G6 :|
+|2 "C"c6- c3 d3 | "Am"c6- c3 c3 | "Em"g6- g6- | "G"g6- "G7"g3 f3 |
+"C"e3 c3 G6- | "G7"G6 d6 | "Am7"c3 G3 E6- | "Cmaj7"E6 B6 |
+"Dm"A3 F3 D6- | "G7"D6 d6 | "C"c6- c6- | "C7"c6- c6 ||
+|: "F"F2G A2c "G"B3- BcB | "F"A3- AFA "Eb"G6 | "F"F2G A2c "G"d3- ded |
+|1 "C"G6- "C7"G6 :|2 "C"c6- c6 |]

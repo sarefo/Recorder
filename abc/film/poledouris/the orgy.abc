@@ -1,0 +1,15 @@
+X: 1
+T: The Orgy
+O: Basil Poledouris, Conan the Barbarian, 1982
+N: Source: hamienet_20752.mid (strings A + flute B, bars 1-32).
+N: Original key (G Mixolydian), lowered 1 octave for recorder.
+L: 1/8
+Q: 1/4=170
+M: 3/4
+%%MIDI gchord bzczcz
+K: Gmix
+|: "G"z2 G2 A2 | "Dm7"F3 E DC | "G"D2 DC DE | "Dm7"FE FG AB |
+"G"z2 G2 A2 | "Dm7"F3 E DC | "Dm"D2 D2 "C"C2 | "G"D4 z2 :|
+|: "G"z2 DE FG | "Dm7"AG FE DC | "G"D2 DC DE | "Dm7"DC DE D z |
+"G"z2 DE FG | "Dm7"AG FE DC |1 "Dm"D2 DC "C"DE | "G"DC DE D z :|
+|2 "Dm"DC DE "C"FE | "G"FG AB cd |]

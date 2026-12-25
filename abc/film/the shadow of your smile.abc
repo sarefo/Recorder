@@ -1,0 +1,18 @@
+X: 1
+T: The Shadow of Your Smile
+O: Johnny Mandel, The Sandpiper, 1965
+N: Transposed +5 semitones to C (D#4-A5, original G); pickup paid back.
+N: Melody & chords from Trillian Real Book ABC; bossa nova gchord.
+L: 1/8
+Q: 1/4=108
+%%MIDI gchord fzzcfzcb
+M: 4/4
+K: C
+E AB ce | "Bm7"^F6 B2 | "E7"^G6 =F2 | "Am7"E8- | "D7"E3 E AB ce |
+"Dm7"A6 d2 | "G7"B4 G2 e2- | "Cmaj7"e8- | "Fmaj7"e2 z2 fe dc |
+"Bm7b5"d6 F2 | "E7"E6 d2 | "Am7"c8- | "Am7/G"c4 ed cB |
+"F#m7b5"c6 E2 | "B7"^D6 c2 | "Bm7"B8- | "E7"B2 z E AB ce |
+"Bm7"^F6 B2 | "E7"^G6 =F2 | "Am7"E8- | "D7"E3 E AB ce |
+"Dm7"A6 f2 | "G7"d4 B2 g2- | "Em7b5"g8- | "A7"g4 ag fe |
+"Dm7"f3 A f4- | "Fm6"f4 gf ed | "Em7"e3 G e4- | "A7"e4 fe d^c |
+"D7"d3 ^F d4- | "G7"d3 =F ed cB | "C6"c8 | z3 |]

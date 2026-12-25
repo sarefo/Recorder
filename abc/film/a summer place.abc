@@ -1,0 +1,19 @@
+X: 1
+T: Theme from A Summer Place
+O: Max Steiner, A Summer Place, 1959
+N: Transposed -5 semitones to F (C4-A5, original Bb). From Percy Faith
+N: 6/8 MIDI (bitmidi), cross-checked with Ventures & Dells MIDIs.
+L: 1/8
+Q: 3/8=66
+M: 6/8
+%%MIDI gchord fGHIHG
+K: F
+|: "F"c3- "Dm"c3- | "Gm7"c2d "C7"f2e | "F"c3- "Dm"c3- | "Gm7"c2d "C7"f2e |
+"F"a3- a2e | "Gm7"d3- "C7"deg | "F"a3- a2e | "Gm7"d3- "C7"deg :|
+"F"f3- "Dm"f3- | "Gm7"f3- "C7"feg | "F"f3- "Dm"f3- | "Gm7"f3- "C7"feg ||
+"Dm"f3- "Am/C"fea | "C7/Bb"e3 "Gm7"d3 | "F"c3- "Dm"cdf | "F/C"c3 "Bbm"B3 |
+"F"A3- "Dm7"ABc | "G7"d3 a3 | "C7"g6 | zCD EGd ||
+"F"c3- "Dm"c3- | "Gm7"c2d "C7"f2e | "F"c3- "Dm"c3- | "Gm7"c2d "C7"f2e |
+"F"a3- a2e | "Gm7"d3- "C7"deg | "F"a3- a2e | "Gm7"d3- "C7"deg |
+"F"f3- "Dm"f3- | "Gm7"f3- "C7"feg | "F"f3- "Dm"f3- | "Gm7"f3- "C7"feg |
+"F"f6- | f6 |]

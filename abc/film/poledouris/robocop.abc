@@ -1,10 +1,14 @@
 X: 1
 T: RoboCop
-O: Basil Poledouris, 1987
-N: Track 6 of robocop-mid from bitmidi.com, chords fitted from the arrangement. CHECK: rhythm from a hobby MIDI. Its opening matches the note in robocop.txt. Moved -8 semitones. 8 bars.
+O: Basil Poledouris, RoboCop, 1987
+N: From jss_-_robocop.xm (Am), cross-checked with robocop_theme.mod.
+N: Transposed +7st to Em (C4-G5); bar 14 C6 folded to C5 for recorder.
 L: 1/8
-Q: 1/4=100
+Q: 1/4=120
 M: 4/4
+%%MIDI gchord bzczbzcz
 K: Em
-e GE "Bm"F2 A2|ze Ge "C"C4|ze GE "D"F2 A2|"Bm"D4 z4|
-ze GE "D"F2 A2|zA cA "Em"e3-e/ z/|zE/E/ GE B2 G2|z|]
+|: "Em"zE GE "D"F2 A2 | "Em"zE GE "C"C4 | "Em"zE GE "D"F2 A2 | "D"D4 dA D2 |
+"Em"zE GE "D"F2 A2 | "Am"zA cA "Em"B4 | "C"zc cA "G"B2 d2 | "D"d3 A/G/ A4 :|
+"Cm"zc cd d_e e2 | "Gm"g2 d2 "G"B2 z2 | "Cm"zc cd d_e e2 | "G"B4 z4 |
+"Cm"zc cd d_e e2 | "Cm"c2 g2 "G"d2 z2 | "Cm"zg g=f "Bb"f_e fg | "G"d2 d/c/d dd Bd |]

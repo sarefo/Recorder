@@ -1,0 +1,16 @@
+X: 1
+T: When You Wish Upon a Star
+O: Leigh Harline, Pinocchio, 1940
+N: 32-bar AABA ballad in F (C4-A5, original C major, +5 semitones).
+N: From HamieNet Joe Pass & piano MIDIs, cross-checked with BitMidi.
+L: 1/8
+Q: 1/4=78
+%%MIDI gchord fGHIfGHI
+M: 4/4
+K: F
+|: "F"C2 c2 "D7"B2 A2 | "Gm7"^F2 G2 d4 | "C7"E2 e2 d2 c2 | "Fdim7"=B2 "F"c2 f4 |
+"Am7"g2 f2 "Abdim7"e2 d2 | "Gm7"c2 B2 A2 G2 | "Gm7"d4 "C7"E4 |1 "F"c4- "C7"c4 :|2 "F"F8 |
+"Gm7"G4 "C7"A4 | "F"c8 | "Gm7"G2 A2 "C7"B2 =Bd | "F"c4- "Dm7"c4 |
+"Dm"A2 =B2 "Dm7"c2 ^ce | "G7"d3 d ef f2- | "Bbm6"f8 | "C7"e8 |
+"F"C2 c2 "D7"B2 A2 | "Gm7"^F2 G2 d4 | "C7"E2 e2 d2 c2 | "Fdim7"=B2 "F"c2 f4 |
+"Am7"g2 f2 "Abdim7"e2 d2 | "Gm7"c2 B2 A2 G2 | "Gm7"d4 "C7"a4 | "F"f8 |]

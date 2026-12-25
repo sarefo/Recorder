@@ -1,0 +1,17 @@
+X: 1
+T: Tara's Theme
+O: Max Steiner, Gone with the Wind, 1939
+N: 32-bar AABA main theme in original F major (C4-F5).
+N: Melody & harmony from orchestral MIDI (bitmidi gone-with-the-wind).
+L: 1/8
+Q: 1/4=72
+%%MIDI gchord fGHIfGHI
+M: 4/4
+K: F
+|:"F"z2 C2 c3 A | "Gm7/F"G8 | "C7/E"z2 C2 c3 G | "F"F8 |
+"F/A"z2 F2 "A+"f3 e | "Bb"e4 "Bdim7"d4 |1 "F/C"z2 C2 "F/A"c3 A | "Gm7"G4- "C7"G4 :|
+|2 "F/C"z2 C2 "C7"A2 EG | "F"F8 ||
+"Bb"z2 F2 f3 e | d8 | "Am7"z2 E2 e3 d | c8 |
+"Gm7"z2 D2 d3 c | B4 d4 | "Am7"A2 c6 | "Bb/C"F2 DF "C7"E4 ||
+"F"z2 C2 c3 A | "Gm7/F"G8 | "C7/E"z2 C2 c3 G | "F"F4- "Fmaj7/E"F4 |
+"Dm"z2 F2 "F/C"f3 e | "Bb"e4 "Bdim7"d4 | "F/C"z2 C2 "C7"A2 EG | "F"F8 |]

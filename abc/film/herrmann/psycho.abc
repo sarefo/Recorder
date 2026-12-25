@@ -1,0 +1,15 @@
+X: 1
+T: Psycho (Prelude)
+O: Bernard Herrmann, Psycho, 1960
+N: Source: hamienet_53063.mid (Psycho theme, Bernard Herrmann)
+N: Recapitulation & second theme, down a M3 (orig Bbm), 2/4 as 2/2.
+L: 1/8
+Q: 1/2=132
+M: 2/2
+%%MIDI gchord bzczbzcz
+K: C
+"F#m"(3_DFE C2 (3DFE C2 | _D2 F2 E2 C2 | (3_dfe c2 (3dfe c2 | _d2 f2 e2 c2 |
+"Gmaj7"^f4 g4 | a4 g4 | ^f4 e4 | d4 ^c4 |
+"Cm"c4 d4 | _e4 f4 | g4 _e4 | d4 c4 |
+"Eb+"_e4 "D7"d4 | "Eb+"_e4 "D7"d4 | "F#m"F2 z2 F2 z2 | z2 F2 F2 z2 |
+"F#m"(3_DFE C2 (3DFE C2 | F6 z2 | (3_dfe c2 (3dfe c2 | f6 z2 |]
