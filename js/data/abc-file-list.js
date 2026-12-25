@@ -853,7 +853,7 @@ class AbcFileList {
                 "name": "A Whole New World",
                 "file": "film/a whole new world.abc",
                 "category": "film",
-                "hash": "fc6b83254e",
+                "hash": "d13922e916",
                 "added": "2026-11-07"
         },
         {
@@ -881,7 +881,7 @@ class AbcFileList {
                 "name": "Cantina Band",
                 "file": "film/cantina band.abc",
                 "category": "film",
-                "hash": "14568b7df4",
+                "hash": "d221072ebb",
                 "added": "2026-11-07"
         },
         {
@@ -902,14 +902,14 @@ class AbcFileList {
                 "name": "Circle of Life",
                 "file": "film/circle of life.abc",
                 "category": "film",
-                "hash": "77a76ccb3d",
+                "hash": "eb45d03556",
                 "added": "2026-11-07"
         },
         {
                 "name": "Colonel Bogey March",
                 "file": "film/colonel bogey.abc",
                 "category": "film",
-                "hash": "2474a3dac2",
+                "hash": "1729fc25cf",
                 "added": "2026-11-07"
         },
         {
@@ -923,7 +923,7 @@ class AbcFileList {
                 "name": "Edelweiss",
                 "file": "film/edelweiss.abc",
                 "category": "film",
-                "hash": "56c74e7768",
+                "hash": "56c707d092",
                 "added": "2026-11-07"
         },
         {
@@ -951,7 +951,7 @@ class AbcFileList {
                 "name": "He's a Pirate",
                 "file": "film/hes a pirate.abc",
                 "category": "film",
-                "hash": "f89098c6d4",
+                "hash": "8d2e4b9bb2",
                 "added": "2026-11-07"
         },
         {
@@ -986,7 +986,7 @@ class AbcFileList {
                 "name": "Itsumo Nando Demo",
                 "file": "film/itsumo nando demo.abc",
                 "category": "film",
-                "hash": "4e33f25837",
+                "hash": "f0c1ff656c",
                 "added": "2026-11-07"
         },
         {
@@ -1000,7 +1000,7 @@ class AbcFileList {
                 "name": "Jurassic Park",
                 "file": "film/jurassic park.abc",
                 "category": "film",
-                "hash": "18be8bd91e",
+                "hash": "08c0e1dac4",
                 "added": "2026-11-07"
         },
         {
@@ -1025,10 +1025,10 @@ class AbcFileList {
                 "added": "2026-11-01"
         },
         {
-                "name": "Love Story",
+                "name": "Love Story (Where Do I Begin)",
                 "file": "film/love story.abc",
                 "category": "film",
-                "hash": "41a9d7b187",
+                "hash": "4e453e9ecd",
                 "added": "2026-11-07"
         },
         {
@@ -1056,14 +1056,14 @@ class AbcFileList {
                 "name": "My Heart Will Go On",
                 "file": "film/my heart will go on.abc",
                 "category": "film",
-                "hash": "8619453c8a",
+                "hash": "4a437fa23c",
                 "added": "2026-11-07"
         },
         {
                 "name": "Nobody Does It Better",
                 "file": "film/nobody does it better.abc",
                 "category": "film",
-                "hash": "c366fc1fdf",
+                "hash": "8a3d61a19a",
                 "added": "2026-11-07"
         },
         {
@@ -1084,7 +1084,7 @@ class AbcFileList {
                 "name": "Over the Rainbow",
                 "file": "film/over the rainbow.abc",
                 "category": "film",
-                "hash": "5e6f05ea4a",
+                "hash": "f7e3591619",
                 "added": "2026-11-07"
         },
         {
@@ -1133,14 +1133,14 @@ class AbcFileList {
                 "name": "The Godfather",
                 "file": "film/the godfather.abc",
                 "category": "film",
-                "hash": "5084204069",
+                "hash": "2577968a8e",
                 "added": "2026-11-07"
         },
         {
                 "name": "The Good, the Bad and the Ugly",
                 "file": "film/the good the bad and the ugly.abc",
                 "category": "film",
-                "hash": "b6a1566bce",
+                "hash": "ef5ed3835e",
                 "added": "2026-11-07"
         },
         {
@@ -1182,7 +1182,7 @@ class AbcFileList {
                 "name": "The Third Man",
                 "file": "film/the third man.abc",
                 "category": "film",
-                "hash": "d45263d42a",
+                "hash": "ec7ad15417",
                 "added": "2026-11-07"
         },
         {
@@ -1280,7 +1280,7 @@ class AbcFileList {
                 "name": "Tonari no Totoro",
                 "file": "film/hisaishi/tonari no totoro.abc",
                 "category": "film/hisaishi",
-                "hash": "c5a179af1f",
+                "hash": "acc0858d80",
                 "added": "2026-11-07"
         },
         {

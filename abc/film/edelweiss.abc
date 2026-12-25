@@ -1,13 +1,18 @@
 X: 1
 T: Edelweiss
 O: Richard Rodgers, The Sound of Music, 1959
-N: From a bitmidi.com MIDI (edelweiss-from-the-sound-of-music), track 10; rhythm snapped to sixteenths, chords fitted from the arrangement. Opening 17 bars only.
+N: Complete 32-bar A-A'-B-A' waltz in original Bb major (D4-C5).
+N: From trillian Bb/C ABCs & Sound of Music MIDIs (bitmidi, HamieNet).
 L: 1/8
 Q: 1/4=104
 M: 3/4
-K: C
-"C"E4 G2|"G"d6|"C"c4 G2|"F"F6|
-"C"E4 E2|"Am"E2 F2 G2|"F"A6|"G"G6|
-"C"E4 G2|"G"d6|"C"c4 G2|"F"F6|
-"C"E4 G2|"G"G2 A2 B2|"C"c6|"Am"c3 B A2|
-"G"d3 G G2|]
+%%MIDI gchord fGHIJI
+K: Bb
+"Bb"D4 F2 | "F7"c6 | "Bb"B4 F2 | "Eb"E6 |
+"Bb"D4 D2 | "Gm"D2 E2 F2 | "Cm7"G6 | "F7"F6 |
+"Bb"D4 F2 | "F7"c6 | "Bb"B4 F2 | "Eb"E6 |
+"Bb"D4 F2 | "F7"F2 G2 A2 | "Bb"B6- | B6 ||
+"F7"c3 F F2 | A2 G2 F2 | "Bb"D4 F2 | "Bb7"B6 |
+"Eb"G4 B2 | "C7"c4 B2 | "F"A6 | "F7"F6 ||
+"Bb"D4 F2 | "F7"c6 | "Bb"B4 F2 | "Eb"E6 |
+"Bb"D4 F2 | "F7"F2 G2 A2 | "Bb"B6- | B6 |]

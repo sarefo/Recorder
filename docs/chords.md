@@ -142,3 +142,27 @@ follows the cadence notes.
   `F#m7b5` -> `B7`, bar 15 moved `A7` from beat 3& to beat 2, and the second
   ending's misplaced `F#m7b5` moved to bar 27 with `Am7/G` on bar 26 to
   restore the `A-G-F#-F` descending bass line.
+- 2026-12-26: library-wide accompaniment & film music expansion/overhaul:
+  - Added idiomatic `%%MIDI gchord` patterns across 82 existing tunes
+    (Chopin Nocturnes/Valses/Funeral March, all 26+2 Bach Chorales using
+    beat-level block chords `bzbzbzbz`/`bzbzbz`, 21 Jazz standards with bossa
+    nova `fzzcfzcb`, ballad arpeggios `fGHIfGHI`, and swing comping `bzzczbzc`,
+    Brahms/Bach Air/Schubert/Dvorak, French chansons, and lyrical film themes).
+  - Chorded `classical/tchaikovsky/swan lake theme.abc` (with harp arpeggio)
+    and fixed the 16th-note loop overflow in `film/pink panther.abc`.
+  - Overhauled all 16 older auto-generated bitmidi film tunes (`jurassic park`,
+    `the godfather`, `the good the bad and the ugly`, `my heart will go on`,
+    `love story`, `over the rainbow`, `edelweiss`, `a whole new world`,
+    `circle of life`, `hes a pirate`, `colonel bogey`, `cantina band`,
+    `nobody does it better`, `the third man`, `itsumo nando demo`, and
+    `hisaishi/tonari no totoro`) — removed trailing rest bars, restored full
+    melodies, sourced rich chords from independent MIDIs, and added fitting
+    `%%MIDI gchord` accompaniments.
+  - Added 31 new verified film tunes and upgraded `poledouris/robocop.abc` and
+    `poledouris/anvil of crom.abc` (fixing the 11/8 barline artifact), adding
+    more Basil Poledouris (`theology civilization`, `the orgy`, `the hunt for
+    red october`), Bernard Herrmann (`herrmann/twisted nerve`, `herrmann/psycho`),
+    Golden Age / B&W classics (`taras theme`, `a summer place`, `laura`,
+    `high noon`, `unchained melody`, `20th century fox fanfare`,
+    `when you wish upon a star`, `the shadow of your smile`), and 18 other
+    cinema classics — all with sourced chords and idiomatic `%%MIDI gchord`.

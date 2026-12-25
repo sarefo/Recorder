@@ -1,15 +1,14 @@
 X: 1
 T: Jurassic Park
-O: John Williams, 1993
-N: From a bitmidi.com MIDI (jurassic), track 3; rhythm snapped to sixteenths, chords fitted from the arrangement. Moved -2 semitones for range. Opening 25 bars only.
+O: John Williams, Jurassic Park, 1993
+N: Main theme in F (orig. Bb, -5st) for recorder range (C4-F5).
+N: From hamienet 354039390462684, cross-checked vs bitmidi jurassic.
 L: 1/8
-Q: 1/4=55
-M: 3/4
-K: C
-c/B/ cG|"F"Fc/B/ cG Fc/B/|"C"B/c3/2 GC ^A2-|^Ac/B/ cG Fc/B/|
-cG Fc/B/ B/c3/2|GC c2 B2|c6-|"F"c/ z4 z3/2|
-z6|z6|z6|z6|
-z6|z6|z6|z6|
-z6|z6|z6|z6|
-z6|z6|z6|z6|
-z3|]
+Q: 1/4=76
+M: 4/4
+%%MIDI gchord fGHIfGHI
+K: F
+FE | "F"F6 FE | "Bb"F6 FE | "F"F3 G "C/E"G3 B | "Bb/D"B6 AF |
+"C"G3 E "F/C"C2 AF | "C"G6 cF | "Bb/D"B3 A "Am/C"A3 G | "Gm/Bb"G4- "C"G2 FE ||
+"F"F6 FE | "Bb"F6 FE | "F"F2 C2 c2 BA | "Gm7/F"B6 cG |
+"Bb/F"B3 A "C"G2 cG | "Eb"B6 cG | "Bb/D"B3 A "Gm/Bb"G2 Bd | "C"e6 fe | "F"f6 |]

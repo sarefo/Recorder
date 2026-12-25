@@ -1,18 +1,17 @@
 X: 1
 T: A Whole New World
 O: Alan Menken, Aladdin, 1992
-N: From a bitmidi.com MIDI (a-whole-new-world-theme-from-aladdin), track 4; rhythm snapped to sixteenths, chords fitted from the arrangement. Moved +7 semitones for range. Opening 37 bars only.
+N: Verse and chorus in F (C4-F5), from bitmidi (a-whole-new-world),
+N: cross-checked with Menken piano MIDI (hamienet 368836106461829).
 L: 1/8
 Q: 1/4=108
 M: 4/4
+%%MIDI gchord fGHIfGHI
 K: F
-"F"A2 G B2 A FC-|C6 z2|A2 G B2 A F2|"Bb"A4 "C"G3 z|
-"Gm"G2 _G A2 =G2 E|"Dm"G2 F2 "Am"E2 F2|"Bb"D2 F G3 FC-|"F"C4 z4|
-A2 G B2 A FC-|C6 z2|A2 G B2 A F2|"Dm"A4 "C"G3 z|
-"Gm"G2 _G A2 =G2 E|"Dm"G2 F3 z EF|"Bb"D2 F G3 FA-|"F"A2 zA "Bb"B2 d2|
-"C"c8-|"F"c3/2z3/2 A B2 d2|"C"c2 G B3 AA-|"F"A2 z2 A3/2B c3/2|
-"Gm"e2 d2 "F"c2 zF|"Bb"e2 f c3 zF|"Dm"A2 G F3 DF|"F"A2 GA "Gm"B2 d2|
-"C"c8|z3 A B2 d2|"C"c2 G B3 AA-|"Dm"A2 z2 "F"A3/2B c3/2|
-"Gm"e2 d c3-c/ F3/2|"Bb"e f2 c3 zF|"Dm"A2 G F3 FB-|"Eb"B2 A G3 FF-|
-"F"F4 z4|z4 z4|"Ab"c2 B _d2 c _A_E-|_E6 z2|
-c2 B _d2 c _A2|]
+|: "F"A2 GB- BA FC- | C6 z2 | "F"A2 GB- BA F2 | "Bb/D"A4 "C/E"G4 |
+"Gm"G2 ^FA- "A7"A G2 E | "Dm"G2 F2 "Am/C"E2 F2 |1 "Bb"D2 FG- G2 FC- | "F"C4 "C7"z4 :|
+|2 "Bb"D2 FG- G2 FA- | "F"A2 zA "Bb"B2 d2 | "C"c8- | "F"c2 zA "Bb"B2 d2 |
+"C7/E"c2 GB- B2 AA- | "F"A2 z2 (3"F/A"A2B2c2 | "C/Bb"e2 d2 "F/A"c2 zF | "Bb"e2 fc- "F/A"c2 zF |
+"Dm7"A2 GF- "G7/B"F2 DF | "C"A2 GA "Gm7"B2 d2 | "C"c8- | "F"c2 zA "Bb"B2 d2 |
+"C7"c2 GB- "A7/C#"B2 AA- | "Dm"A2 z2 (3"F7"A2B2c2 | "C/Bb"e2 dc- "F/A"c2 zF | "Bb"e2 fc- "F/A"c2 zF |
+"Dm7"A2 GF- "G7/B"F2 FB- | "Eb"B2 AG- "C7"G2 FF- | "F"F6 z2 |]

@@ -1,13 +1,19 @@
 X: 1
 T: He's a Pirate
-O: Klaus Badelt, Pirates of the Caribbean, 2003
-N: From a bitmidi.com MIDI (pirates-of-the-caribbean-hes-a-pirate-1), track 3; rhythm snapped to sixteenths, chords fitted from the arrangement. Moved +5 semitones for range. Opening 17 bars only.
+O: Klaus Badelt & Hans Zimmer, Pirates of the Caribbean, 2003
+N: Main & heroic themes, +5 st to Gm for recorder range (original Dm).
+N: Verified & chords from hamienet 353579148431877 & 354065988297336.
 L: 1/8
-Q: 3/8=66
+Q: 3/8=132
 M: 6/8
+%%MIDI gchord fzcfzc
 K: Gm
-"Gm"G4 GA|"Eb"B4 Bc|"Dm"A4 GF|"G"FGz zDF|
-"Eb"G4 GA|B4 Bc|"Dm"A4 GF|"Gm"G3/2z3/2 "G"zDF|
-"Gm"G4 GB|"Cm"c4 cd|e4 dc|"Gm"dG3/2z/ "G"zGA|
-"Eb"B4 c2|"Gm"dG3/2z/ zGB|"D"A4 BG|A2-A/ z/ "Dm"zdf|
-"Gm"g4 ga|]
+DF |: "Gm"G2 G2 GA | "Eb"B2 B2 Bc | "F"A2 A2 GF | "Gm"F G2 z DF |
+"Eb"G2 G2 GA | "Bb"B2 B2 Bc | "F"A2 A2 GF | "Gm"G3 z DF |
+"Gm"G2 G2 GB | "Cm"c2 c2 cd | e2 e2 dc | "Gm"d G2 z GA |
+"Eb"B2 B2 c2 | "Gm"d G2 z GB |1 "D7"A2 A2 BG | A3 z DF :|
+|2 "F"A2 A2 GF | "Gm"G3 z GA ||
+"Gm"B3 c d2 | "F"c2 B2 A2 | "Bb"B2 c2 d2 | "F"c4 Bc |
+"Bb"d3 c B2 | "D7"A2 B2 A2 | "Gm"G3 "F"A F2 | "Gm"G3 z GA |
+"Gm"B3 A B2 | "F"c2 B2 c2 | "Bb"d2 c2 B2 | "Eb"G3 z GA |
+"Gm"B2 c2 d2 | "Cm"e2 G2 c2 | "Gm"B3 "D7"c A2 | "Gm"G4 |]

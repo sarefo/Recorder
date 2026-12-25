@@ -1,19 +1,18 @@
 X: 1
 T: Itsumo Nando Demo
 O: Youmi Kimura, Spirited Away, 2001
-N: From a bitmidi.com MIDI (spirited-away-itsumo-nando-demo), track 0; rhythm snapped to sixteenths, chords fitted from the arrangement. Moved -12 semitones for range. Opening 41 bars only.
+N: Complete 34-bar verse & chorus waltz in original F major (C4-D5).
+N: From HamieNet 56148 (3/4), cross-checked vs 23161 & 368609214718498.
 L: 1/8
-Q: 3/8=66
-M: 6/8
+Q: 1/4=132
+M: 3/4
+%%MIDI gchord fGHIJI
 K: F
-F/G/|"F"A/F/c3/2A/ GcG|"Dm"F/D/A3/2F/ E2 F/E/|"F"DEF/G/ CFG/A/|
-"Bdim"BB/A/G/F/ "F"G2 F/G/|"F"A/F/c3/2A/ GcG|"Dm"F/D/DE/F/ C3|"F"DEF/G/ CFG/A/|
-"Bdim"BB/A/G/F/ "F"F3|"F"z2 A/B/ ccc|"Dm"cc/d/c/B/ AAA|"F"AA/B/A/G/ FFF/E/|
-"Gm"DEE/F/ GG/A/G/A/|"C7"G2 A/B/ ccc|"Dm"cc/d/c/B/ AAA|"F"A/B/A/G/F/E D/D/E/F/G/|
-"C7"CFG/A/ G3/2G/G/F/|"F"F3 z3|"F"z2 F/G/ A/F/c3/2A/|"Dm"GcG F/D/A3/2F/|
-"F"E2 F/E/ DEF/G/|"F"CFG/A/ BB/A/G/F/|"Bdim"G2 F/G/ A/F/c3/2A/|"Dm"GcG F/D/DE/F/|
-"C7"C2 C DEF/G/|"F"CFG/A/ BB/A/G/F/|"F"F3 z3|"F"z2 A/B/ ccc|
-"Dm"cc/d/c/B/ AAA|"F"AA/B/A/G/ FFF/E/|"Gm"DEE/F/ GG/A/G/A/|"C7"G2 A/B/ ccc|
-"Dm"cc/d/c/B/ AAA|"F"A/B/A/G/F/E/ zD/E/F/G/|"C7"CFG/A/ G3/2G/G/F/|"F"F6-|
-"F"F3 z2 F/G/|"F"A/F/c3/2A/ GcG|"Dm"F/D/A3/2F/ E2 F/E/|"F"DEF/G/ CFG/A/|
-"Bdim"BB/A/G/F/ "F"G2|]
+FG | "F"AF c3 A | "C"G2 c2 G2 | "Dm"FD A3 F | "Am"E4 FE |
+"Bb"D2 E2 FG | "F/A"C2 F2 GA | "Gm"B2 BA GF | "C"G4 FG |
+"F"AF c3 A | "C"G2 c2 G2 | "Dm"FD D2 EF | "Am"C4 C2 |
+"Bb"D2 E2 FG | "F/A"C2 F2 GA | "Gm"B2 BA "C7"GF | "F"F6 | z4 AB |
+"F"c2 c2 c2 | "C"c2 cd cB | "Dm"A2 A2 A2 | "Am"A2 AB AG |
+"Dm"F2 F2 FE | "Bb"D2 E2 EF | "Gm"G2 GA GA | "C"G4 AB |
+"F"c2 c2 c2 | "C"c2 cd cB | "Dm"A2 A2 A2 | "Am"AB AG FE |
+"Bb"D2 DE FG | "F/A"C2 F2 GA | "Gm7"G3 G "C7"GF | "F"F6 | z4 |]

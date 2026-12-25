@@ -1,17 +1,16 @@
 X: 1
 T: Circle of Life
 O: Elton John, The Lion King, 1994
-N: From a bitmidi.com MIDI (circle-of-life-from-the-lion-king-2), track 4; rhythm snapped to sixteenths, chords fitted from the arrangement. Moved +14 semitones for range. Opening 33 bars only.
+N: From hamienet 7899 (tr 4) and bitmidi (john-circle-of-life-k);
+N: harmony cross-checked with circle-of-life-from-the-lion-king-1.
 L: 1/8
-Q: 1/4=80
+Q: 1/4=84
 M: 4/4
-K: C
-E/F/|"C"G3 E/F/ G2 G/A/G/F/-|"F"F4 z3 D|"G"FF F G3 G/A/D/E/-|
-"C"E2 z2 z3 G|"Am"cc c c4 c/c/|"Dm"cd e d2 z dd/d/-|"Bb"d3 d/e/ f3/2e c/d-|
-"G"d3 z z4|z2 EF/ G2-G/ GA/G/-|"F"G F2-F/ z/ z3 D|"G"F2 z2 GG AD/E/-|
-"C"E2-E/ z3/2 "G"z3 G|"Am"cc c c4 c/c/|"Dm"cd e d4 d/d/|"Bb"dd e f2 e cd-|
-"G"d3 G/G/ g3/2e d/c-|"C"c2-c/ z3/2 z4|z3 e/e/ f2 gf-|"Bb"fd3/2 c/ ^A3-A/ z3/2|
-z3 f/f/ "F"g2 ec-|c3-c/ z/ z4|z3 f/f/ fe dd-|"G"dB/A/ Gz z4|
-z3 G/G/ g2 e/d/e-|"C"e/d/c z2 z4|z2 e/e/ f2 g2 g-|"Dm"g f3 z4|
-z4 z2 c/c/g-|"C"g3 e/d/ c4|z3 z/ G/ f3/2e d/c-|"F"c6-c z|
-z4 z3|]
+%%MIDI gchord fGHIfGHI
+K: Bb
+DE |: "Bb"FF F F2 F GF | "Eb/Bb"E E3- E2 zC | "F/A"E E2 E E G2 F | "Bb"D6 zF |
+"Gm"B2 B B3 GA | "Cm7"Bc c c3 GB | "Ab"c2 cd e2 dB |1 "Fsus4"c4- "F"c2 DE :|2 "Fsus4"c2 FF "F"f2 dc |
+"Bb"B6- "Eb/Bb"B2- | "Bb"B2 dd e2 ff | "Ab/Bb"e8- | "Ab/Bb"e2 ee f3 d |
+"Eb"cB- B6- | "Eb"B2 zF e2 dc | "F7/Eb"c6 df- | "F7/Eb"f2 ff f3 f |
+"Bb/D"d4 c B3 | "G7"z2 dd e f2 g- | "Cm"gf e6- | "Gb"e6 gg |
+"Bb/F"f3 d cB GF- | "Fsus4"F2 zF "F"e2 dc | "Eb/Bb"B8- | "Bb"B6 |]

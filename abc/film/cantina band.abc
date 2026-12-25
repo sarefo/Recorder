@@ -1,17 +1,18 @@
 X: 1
 T: Cantina Band
 O: John Williams, Star Wars, 1977
-N: From a bitmidi.com MIDI (cantina), track 3; rhythm snapped to sixteenths, chords fitted from the arrangement. Moved +2 semitones for range. Opening 33 bars only.
+N: Main A and B strains in original D minor (D4-A5), cut-time swing.
+N: From hamienet band MIDI, cross-checked with bitmidi & guitar MIDIs.
 L: 1/8
-Q: 1/4=120
+Q: 1/2=130
 M: 4/4
-K: Em
-"Em"Bz ez Bz ez|Be z B2 ^A Bz|B^A B=A z^G A=G|"G"G3 E4-E|
-"Em"Bz ez Bz ez|Be z B2 ^A Bz|"A"Az A3 ^G Az|"C"d c2 B2 A3|
-"Em"Bz ez Bz ez|Be z B2 ^A Bz|"D"dz d3 B Az|"Gm"G3 E4-E|
-"Am"E4 "C"G4|"G"B4 "E"d4|"Am"=fz ez "Bm"^AB zG|z4 "D"z4|
-zB zG B z3|zB zG B z3|zB zG "B"^AB zG-|"Em"G3 E4-E|
-zB zG B z3|zB zG B z3|zB zG "B"^AB z=A-|"F"A4 "D"D4|
-zB zG B z3|zB zG B z3|zB zG ^AB zG-|G3 E4-E|
-"C"CE Gz "Em"^CE Gz|"G"^AB z E4-E|"Am"EG ce "G"^AB zG-|G6 z2|
-z4 "C"z4|]
+%%MIDI gchord fzczfzcz
+K: Dm
+"Dm"A2 d2 A2 d2 | A d2 A z^G A2 | A^G A=G "C7"z^F GF | "F"F3 D- D4 |
+"Dm"A2 d2 A2 d2 | A d2 A z^G A2 | "G"Gz G3 ^F G2 | "C7"c B2 A- "A7"A G3 |
+"Dm"A2 d2 A2 d2 | A d2 A z^G A2 | "C7"cz c3 A G2 | "F"F3 D- D4 |
+"Bb"D4 F4 | "F"A4 "D7"c4 | "Gm"_e2 d2 "C7"^G A2 F | "F"z4 "A7"z4 ||
+"Dm"z a2 f a z3 | z a2 f a z3 | z a2 f ^g a2 f- | f3 d- d4 |
+"Dm"z a2 f a z3 | z a2 f a z3 | z a2 f ^g a2 =g- | "Eb7"g4 "C7"c4 |
+"Dm"z a2 f a z3 | z a2 f a z3 | z a2 f ^g a2 f- | f3 d- d4 |
+"Bb"Bd f2 "Bdim"=Bd f2 | "F/C"^g a2 d- "D7"d4 | "Gm"DF Bd "C7"^G A2 F- | "F"F6 "A7"z2 |]

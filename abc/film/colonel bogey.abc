@@ -1,17 +1,16 @@
 X: 1
 T: Colonel Bogey March
 O: Kenneth Alford, The Bridge on the River Kwai, 1914
-N: From a bitmidi.com MIDI (bogey), track 0; rhythm snapped to sixteenths, chords fitted from the arrangement. Moved +5 semitones for range. Opening 33 bars only.
+N: Iconic 32-bar whistling march strain in D (C#4-F#5), cut time.
+N: From hamienet 52720 (band score), verified vs hamienet 21162.
 L: 1/8
-Q: 1/4=140
-M: 4/4
-K: F
-"F"cA z2 zA Bc|"F"a2 a2 f4|"F"cA z2 zA BA|"Bb"c2 c2 B4|
-"Bb"BG z2 zG AB|"F"cA z2 zA =BA|"C7"Gc zA =BG zd|"F"c3/2=B/ cd cB AG|
-"F"cA z2 zA Bc|"F"a2 a2 f4|"F"cA z2 zA BA|"Bb"c2 c2 B4|
-"Bb"BG z2 zd ed|"F"fc z2 zc BA|"C7"Gd zF Ec zE|"F"F6 z2|
-z4 z4|z4 z4|z4 z4|z4 z4|
-z4 z4|z4 z4|z4 z4|z4 z4|
-z4 z4|z4 z4|z4 z4|z4 z4|
-z4 z4|z4 z4|z4 z4|z4 z4|
-z4 z4|]
+Q: 1/2=120
+M: 2/2
+%%MIDI gchord bzczbzcz
+K: D
+|: "D"A2 F2 z4 | z2 F2 G2 A2 | f4 f4 | d8 |
+"D"A2 F2 z4 | z2 F2 G2 F2 | "A"A4 A4 | "A7"G8 |
+|1 "A7"G2 E2 z4 | z2 E2 F2 G2 | "D"A2 F2 z4 | z2 F2 "D#dim7"^G2 F2 |
+"A/E"E2 A2 z2 F2 | "E7"^G2 E2 z2 B2 | "A"A8- | "A7"A2 z6 :|
+|2 "A7"G2 E2 z4 | z2 B2 c2 B2 | "D"d2 A2 z4 | z2 A2 G2 F2 |
+"Em7/G"E2 B2 z2 D2 | "A7"C2 A2 z2 A2 | "D"D8- | D2 z6 |]
