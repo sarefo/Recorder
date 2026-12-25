@@ -1249,8 +1249,8 @@
       "status": null,
       "favorite": false,
       "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
+      "lastPlayed": "2026-12-25T19:27:50.852Z",
+      "playCount": 1,
       "createdAt": "2026-12-25T17:56:50.869Z"
     },
     "film/jurassic park.abc": {
@@ -5974,6 +5974,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "film/james bond theme.abc",
+      "timestamp": "2026-12-25T19:27:50.852Z"
+    },
+    {
       "filePath": "film/poledouris/robocop.abc",
       "timestamp": "2026-12-25T19:19:30.816Z"
     },
@@ -6048,10 +6052,6 @@
     {
       "filePath": "chinese/zou xikou.abc",
       "timestamp": "2026-12-20T03:40:52.378Z"
-    },
-    {
-      "filePath": "yiddish/bei mir bist du schon.abc",
-      "timestamp": "2026-12-20T03:37:34.009Z"
     }
   ],
   "activity": {
@@ -6799,6 +6799,7 @@
       "pop/forever young.abc": 2
     },
     "2026-12-26": {
+      "film/james bond theme.abc": 1,
       "film/poledouris/robocop.abc": 1
     }
   },
@@ -8515,6 +8516,24 @@
         "transSeen": 2,
         "count": 1,
         "at": "2026-12-21T06:19:02.163Z"
+      }
+    },
+    "film/james bond theme.abc": {
+      "1": {
+        "pitch": "_E",
+        "prev": "D",
+        "pitchSeen": 2,
+        "transSeen": 1,
+        "count": 1,
+        "at": "2026-12-25T19:28:01.027Z"
+      },
+      "14": {
+        "pitch": "_B",
+        "prev": "G",
+        "pitchSeen": 23,
+        "transSeen": 5,
+        "count": 1,
+        "at": "2026-12-25T19:28:01.029Z"
       }
     },
     "film/lets call the whole thing off.abc": {
@@ -11760,6 +11779,19 @@
         "65": {
           "state": "red",
           "pitch": "^F"
+        }
+      }
+    },
+    "film/james bond theme.abc": {
+      "at": "2026-12-25T19:27:51.027Z",
+      "notes": {
+        "1": {
+          "state": "red",
+          "pitch": "_E"
+        },
+        "14": {
+          "state": "red",
+          "pitch": "_B"
         }
       }
     },
