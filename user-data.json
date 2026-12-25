@@ -1550,8 +1550,8 @@
       "status": null,
       "favorite": false,
       "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
+      "lastPlayed": "2026-12-25T19:30:01.789Z",
+      "playCount": 1,
       "createdAt": "2026-12-25T17:56:50.869Z"
     },
     "film/schindlers list.abc": {
@@ -5975,6 +5975,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "film/raiders march.abc",
+      "timestamp": "2026-12-25T19:30:01.789Z"
+    },
+    {
       "filePath": "film/cinema paradiso.abc",
       "timestamp": "2026-12-25T19:28:58.029Z"
     },
@@ -6049,10 +6053,6 @@
     {
       "filePath": "japanese/hana.abc",
       "timestamp": "2026-12-20T03:45:44.161Z"
-    },
-    {
-      "filePath": "chinese/670_songs.abc",
-      "timestamp": "2026-12-20T03:44:43.335Z"
     }
   ],
   "activity": {
@@ -6802,7 +6802,8 @@
     "2026-12-26": {
       "film/cinema paradiso.abc": 1,
       "film/james bond theme.abc": 1,
-      "film/poledouris/robocop.abc": 1
+      "film/poledouris/robocop.abc": 1,
+      "film/raiders march.abc": 1
     }
   },
   "statusLog": [
