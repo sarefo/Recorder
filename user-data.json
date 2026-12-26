@@ -1116,12 +1116,13 @@
       "createdAt": "2026-11-07T03:10:49.713Z"
     },
     "film/et flying theme.abc": {
-      "status": null,
-      "favorite": false,
+      "status": "needs-practice",
+      "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-12-26T03:28:05.451Z",
-      "playCount": 1,
-      "createdAt": "2026-12-26T03:24:46.506Z"
+      "lastPlayed": "2026-12-26T03:33:09.470Z",
+      "playCount": 2,
+      "createdAt": "2026-12-26T03:24:46.506Z",
+      "updatedAt": "2026-12-26T03:33:18.883Z"
     },
     "film/for the love of a princess.abc": {
       "status": null,
@@ -6085,6 +6086,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "film/et flying theme.abc",
+      "timestamp": "2026-12-26T03:33:09.470Z"
+    },
+    {
       "filePath": "film/the force theme.abc",
       "timestamp": "2026-12-26T03:31:45.747Z"
     },
@@ -6095,10 +6100,6 @@
     {
       "filePath": "film/jaws theme.abc",
       "timestamp": "2026-12-26T03:28:45.081Z"
-    },
-    {
-      "filePath": "film/et flying theme.abc",
-      "timestamp": "2026-12-26T03:28:05.451Z"
     },
     {
       "filePath": "film/high noon.abc",
@@ -6913,7 +6914,7 @@
       "film/20th century fox fanfare.abc": 1,
       "film/axel f.abc": 1,
       "film/cinema paradiso.abc": 1,
-      "film/et flying theme.abc": 1,
+      "film/et flying theme.abc": 2,
       "film/herrmann/psycho.abc": 1,
       "film/high noon.abc": 1,
       "film/hisaishi/carrying you.abc": 1,
@@ -7891,6 +7892,11 @@
       "path": "film/my favorite things.abc",
       "status": "practicing",
       "at": "2026-12-26T03:31:39.883Z"
+    },
+    {
+      "path": "film/et flying theme.abc",
+      "status": "needs-practice",
+      "at": "2026-12-26T03:33:18.883Z"
     }
   ],
   "marks": {
