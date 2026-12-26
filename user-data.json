@@ -4855,8 +4855,8 @@
       "status": null,
       "favorite": false,
       "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
+      "lastPlayed": "2026-12-26T10:36:21.607Z",
+      "playCount": 1,
       "createdAt": "2026-12-26T10:33:53.232Z"
     },
     "medieval/saltarello.abc": {
@@ -6585,6 +6585,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "medieval/douce dame jolie.abc",
+      "timestamp": "2026-12-26T10:36:21.607Z"
+    },
+    {
       "filePath": "medieval/stella splendens.abc",
       "timestamp": "2026-12-26T10:35:33.509Z"
     },
@@ -6659,10 +6663,6 @@
     {
       "filePath": "film/zimmer/the dark knight.abc",
       "timestamp": "2026-12-26T04:25:25.238Z"
-    },
-    {
-      "filePath": "film/zimmer/rain man.abc",
-      "timestamp": "2026-12-26T04:24:16.354Z"
     }
   ],
   "activity": {
@@ -7439,6 +7439,7 @@
       "jazz/moon river.abc": 1,
       "klezmer/alter sher.abc": 1,
       "korean/arirang.abc": 1,
+      "medieval/douce dame jolie.abc": 1,
       "medieval/saltarello.abc": 1,
       "medieval/stella splendens.abc": 1,
       "medieval/trotto.abc": 1,
