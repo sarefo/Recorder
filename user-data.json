@@ -12003,15 +12003,11 @@
       }
     },
     "film/anything goes.abc": {
-      "at": "2026-11-01T02:13:08.263Z",
+      "at": "2026-12-26T03:39:20.858Z",
       "notes": {
         "31": {
           "state": "green",
           "pitch": "G"
-        },
-        "60": {
-          "state": "green",
-          "pitch": "B"
         },
         "79": {
           "state": "red",
