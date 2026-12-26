@@ -1201,8 +1201,8 @@
       "status": null,
       "favorite": false,
       "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
+      "lastPlayed": "2026-12-26T03:27:26.095Z",
+      "playCount": 1,
       "createdAt": "2026-12-25T19:19:23.806Z"
     },
     "film/hisaishi/carrying you.abc": {
@@ -1267,8 +1267,8 @@
       "status": null,
       "favorite": false,
       "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
+      "lastPlayed": "2026-12-26T03:26:53.239Z",
+      "playCount": 1,
       "createdAt": "2026-12-26T03:24:46.506Z"
     },
     "film/hymn to the fallen.abc": {
@@ -6084,6 +6084,14 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "film/high noon.abc",
+      "timestamp": "2026-12-26T03:27:26.095Z"
+    },
+    {
+      "filePath": "film/hook.abc",
+      "timestamp": "2026-12-26T03:26:53.239Z"
+    },
+    {
       "filePath": "pop/queen/who wants to live forever.abc",
       "timestamp": "2026-12-26T03:24:50.682Z"
     },
@@ -6154,14 +6162,6 @@
     {
       "filePath": "french/mistral gagnant.abc",
       "timestamp": "2026-12-22T04:22:16.960Z"
-    },
-    {
-      "filePath": "israeli/hevenu shalom aleichem.abc",
-      "timestamp": "2026-12-22T03:11:39.683Z"
-    },
-    {
-      "filePath": "french/tourdion.abc",
-      "timestamp": "2026-12-20T06:28:38.971Z"
     }
   ],
   "activity": {
@@ -6913,7 +6913,9 @@
       "film/axel f.abc": 1,
       "film/cinema paradiso.abc": 1,
       "film/herrmann/psycho.abc": 1,
+      "film/high noon.abc": 1,
       "film/hisaishi/carrying you.abc": 1,
+      "film/hook.abc": 1,
       "film/james bond theme.abc": 1,
       "film/poledouris/robocop.abc": 1,
       "film/raiders march.abc": 1,
@@ -8585,6 +8587,16 @@
         "at": "2026-10-25T10:15:19.154Z"
       }
     },
+    "film/high noon.abc": {
+      "5": {
+        "pitch": "_B",
+        "prev": "F",
+        "pitchSeen": 4,
+        "transSeen": 2,
+        "count": 1,
+        "at": "2026-12-26T03:27:36.252Z"
+      }
+    },
     "film/hisaishi/carrying you.abc": {
       "2": {
         "pitch": "_B",
@@ -8639,6 +8651,16 @@
         "transSeen": 2,
         "count": 1,
         "at": "2026-12-17T15:06:18.358Z"
+      }
+    },
+    "film/hook.abc": {
+      "2": {
+        "pitch": "_B",
+        "prev": "c",
+        "pitchSeen": 3,
+        "transSeen": 3,
+        "count": 1,
+        "at": "2026-12-26T03:27:03.352Z"
       }
     },
     "film/imperial march.abc": {
@@ -11991,6 +12013,15 @@
         }
       }
     },
+    "film/high noon.abc": {
+      "at": "2026-12-26T03:27:26.249Z",
+      "notes": {
+        "5": {
+          "state": "red",
+          "pitch": "_B"
+        }
+      }
+    },
     "film/hisaishi/carrying you.abc": {
       "at": "2026-12-26T02:53:57.450Z",
       "notes": {
@@ -12030,6 +12061,15 @@
       "at": "2026-12-17T15:06:08.356Z",
       "notes": {
         "41": {
+          "state": "red",
+          "pitch": "_B"
+        }
+      }
+    },
+    "film/hook.abc": {
+      "at": "2026-12-26T03:26:53.349Z",
+      "notes": {
+        "2": {
           "state": "red",
           "pitch": "_B"
         }
