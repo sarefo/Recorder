@@ -900,8 +900,8 @@
       "status": null,
       "favorite": false,
       "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
+      "lastPlayed": "2026-12-26T12:10:15.583Z",
+      "playCount": 1,
       "createdAt": "2026-12-26T12:09:31.486Z"
     },
     "classical/scriabin/prelude 11.04.abc": {
@@ -916,8 +916,8 @@
       "status": null,
       "favorite": false,
       "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
+      "lastPlayed": "2026-12-26T12:09:53.330Z",
+      "playCount": 1,
       "createdAt": "2026-12-26T12:09:31.486Z"
     },
     "classical/shostakovich/waltz 2.abc": {
@@ -6617,6 +6617,14 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "classical/scriabin/prelude 11.02.abc",
+      "timestamp": "2026-12-26T12:10:15.583Z"
+    },
+    {
+      "filePath": "classical/scriabin/prelude 11.15.abc",
+      "timestamp": "2026-12-26T12:09:53.330Z"
+    },
+    {
       "filePath": "renaissance/pavane belle qui tiens ma vie.abc",
       "timestamp": "2026-12-26T10:38:20.927Z"
     },
@@ -6687,14 +6695,6 @@
     {
       "filePath": "scottish/balquidder_lasses.abc",
       "timestamp": "2026-12-26T08:50:24.787Z"
-    },
-    {
-      "filePath": "korean/arirang.abc",
-      "timestamp": "2026-12-26T08:18:21.882Z"
-    },
-    {
-      "filePath": "breton/son ar chistr.abc",
-      "timestamp": "2026-12-26T05:40:48.446Z"
     }
   ],
   "activity": {
@@ -7442,6 +7442,8 @@
       "pop/forever young.abc": 2
     },
     "2026-12-26": {
+      "classical/scriabin/prelude 11.02.abc": 1,
+      "classical/scriabin/prelude 11.15.abc": 1,
       "film/20th century fox fanfare.abc": 1,
       "film/anything goes.abc": 2,
       "film/axel f.abc": 1,
@@ -12641,6 +12643,19 @@
         "46": {
           "state": "red",
           "pitch": "B"
+        }
+      }
+    },
+    "classical/scriabin/prelude 11.02.abc": {
+      "at": "2026-12-26T12:10:15.839Z",
+      "notes": {
+        "4": {
+          "state": "red",
+          "pitch": "^f"
+        },
+        "11": {
+          "state": "red",
+          "pitch": "^F"
         }
       }
     },
