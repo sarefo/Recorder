@@ -4702,8 +4702,8 @@
       "status": null,
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-10-11T05:53:12.983Z",
-      "playCount": 19,
+      "lastPlayed": "2026-12-26T08:18:21.882Z",
+      "playCount": 20,
       "createdAt": "2026-01-18T20:46:38.366Z"
     },
     "latino/chamberguito.abc": {
@@ -6479,6 +6479,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "korean/arirang.abc",
+      "timestamp": "2026-12-26T08:18:21.882Z"
+    },
+    {
       "filePath": "breton/son ar chistr.abc",
       "timestamp": "2026-12-26T05:40:48.446Z"
     },
@@ -6553,10 +6557,6 @@
     {
       "filePath": "film/20th century fox fanfare.abc",
       "timestamp": "2026-12-26T02:50:19.927Z"
-    },
-    {
-      "filePath": "film/axel f.abc",
-      "timestamp": "2026-12-26T02:48:30.587Z"
     }
   ],
   "activity": {
@@ -7327,6 +7327,7 @@
       "film/zimmer/rain man.abc": 1,
       "film/zimmer/the dark knight.abc": 2,
       "film/zimmer/this land.abc": 1,
+      "korean/arirang.abc": 1,
       "pop/queen/who wants to live forever.abc": 1
     }
   },
