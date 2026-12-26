@@ -4,18 +4,17 @@ O: Basil Poledouris, Flesh+Blood, 1985
 N: Slow prelude (0:06-0:34) and Main Title allegro (0:34-1:34) in original D modal/chromatic harmony (C4-A5).
 N: Transcribed from the Soundtrack Suite audio recording (0:06-1:34).
 L: 1/8
-Q: 3/8=152
-M: 6/8
+Q: 1/4=152
+M: 4/4
+%%MIDI gchord bzzzbzzz
 K: Ddor
-|: "D"D3 "C"C3 | "D"D3 "Em"E3 | "F"F3 "Em"E3 | "D"D3 "C"C3
-|1 "D"D6- | D6- | D6- | D6- | D6 :|2 "D"D6- | D6- | D6 |
-|: "F"F3 "Em"E3 | "F"F3 "G"G3 | "Am"A3 "G"G3 | "F"F3 "Em"E3 | "F"F6 | "C"C6
-|1 "Em"E6 | "D"D6- | D6 :|2 "Em"E6- | E6- | E6- | E6 |
-|: "D"d4 "C"c2 | "D"d4 "E"e2 | "F"f3 "E"e3 | "D"d4 "C"c2 | "D"d6- | d6- | d6- | d6 :|
-|: "F"f4 "E"e2 | "F"f4 "G"g2 | "A"a4 "G"g2- | g2 "F"f4
-|1 "E"e4 "C"c2- | c6 | "D"d6- | d6- | d6- | d6 :|2 "E"e4 "C"c2- | c2 e2 g2 |
-|: "Bb"f6 | "Am"e6 | "F"c6- | c4 "C"e2 | "D"d6- | d6- | d6- | d6 :|
-"D"d4 "C"c2 | "D"d4 "E"e2 | "D"d4 "C"c2- | c2 "D"d2 "Bb"_B2 | "C"c6 | "Gm"G4 "F"F2 |
-"Em"E3 D E2 | "C"C2 "G"D2 "C"G2 | "Am"A6 | "Eb"_B6 | "F"c6 | "C"c2 d2 e2 |
-"D"d6- | d6 | "Dm"f3 "G"g3 | "E"e3 "F"f3 | "D"d4 "C"c2 | "D"d4 "E"e2 |
-"F"f3 "E"e3 | "D"d4 "C"c2 | "D"d6 | "Ab"_e6 | "D"d6 | "Asus4"A6 | "D"d6- | d6 |]
+|: "D"D2 "C"C2 "D"D2 "Em"E2 | "F"F2 "Em"E2 "D"D2 "C"C2 | "D"D8- | D8 :|
+|: "F"F2 "Em"E2 "F"F2 "G"G2 | "Am"A2 "G"G2 "F"F2 "Em"E2 | "F"F4 "C"C4 |1 "Em"E4 "D"D4 :|
+|2 "Em"E8- | E8 |
+%%MIDI gchord bzczbzcz
+|: "D"d3 "C"c "D"d3 "E"e | "F"f3 "E"e2 "D"d2 "C"c | "D"d8- | d8 :|
+|: "F"f3 "E"e "F"f3 "G"g | (3"A"a4 "G"g4 "F"f4 |1 (3:2:2"E"e4 "C"c8 | "D"d8- | d8 :|
+|2 (3:2:4"E"e4 "C"c4 e2 g2 |: "Bb"f4 "Am"e4 | "F"c6 "C"e2 | "D"d8- | d8 :|
+"D"d3 "C"c "D"d3 "E"e | "D"d3 "C"c3 "D"d "Bb"_B | "C"c4 "Gm"G3 "F"F | "Em"E2 DE "C"C2 "G"D "C"G |
+"Am"A4 "Eb"_B4 | "F"c4 "C"c2 de | "D"d8 | "Dm"f2 "G"g2 "E"e2 "F"f2 |
+"D"d3 "C"c "D"d3 "E"e | "F"f3 "E"e2 "D"d2 "C"c | "D"d4 "Ab"_e4 | "D"d4 "Asus4"A4 | "D"d8 |]
