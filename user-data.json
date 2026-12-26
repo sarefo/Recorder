@@ -2122,12 +2122,13 @@
       "createdAt": "2026-12-26T04:23:59.343Z"
     },
     "film/zimmer/rain man.abc": {
-      "status": null,
-      "favorite": false,
+      "status": "needs-practice",
+      "favorite": true,
       "notes": "",
       "lastPlayed": "2026-12-26T04:24:16.354Z",
       "playCount": 1,
-      "createdAt": "2026-12-26T04:23:59.343Z"
+      "createdAt": "2026-12-26T04:23:59.343Z",
+      "updatedAt": "2026-12-26T04:25:11.784Z"
     },
     "film/zimmer/spirit reunion.abc": {
       "status": null,
@@ -2149,8 +2150,8 @@
       "status": null,
       "favorite": false,
       "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
+      "lastPlayed": "2026-12-26T04:25:25.238Z",
+      "playCount": 1,
       "createdAt": "2026-12-26T04:23:59.343Z"
     },
     "film/zimmer/the rock.abc": {
@@ -6478,6 +6479,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "film/zimmer/the dark knight.abc",
+      "timestamp": "2026-12-26T04:25:25.238Z"
+    },
+    {
       "filePath": "film/zimmer/rain man.abc",
       "timestamp": "2026-12-26T04:24:16.354Z"
     },
@@ -6552,10 +6557,6 @@
     {
       "filePath": "film/raiders march.abc",
       "timestamp": "2026-12-25T19:30:01.789Z"
-    },
-    {
-      "filePath": "film/cinema paradiso.abc",
-      "timestamp": "2026-12-25T19:28:58.029Z"
     }
   ],
   "activity": {
@@ -7324,6 +7325,7 @@
       "film/the third man.abc": 2,
       "film/unchained melody.abc": 1,
       "film/zimmer/rain man.abc": 1,
+      "film/zimmer/the dark knight.abc": 2,
       "pop/queen/who wants to live forever.abc": 1
     }
   },
@@ -8297,6 +8299,11 @@
       "path": "film/et flying theme.abc",
       "status": "practicing",
       "at": "2026-12-26T03:34:34.762Z"
+    },
+    {
+      "path": "film/zimmer/rain man.abc",
+      "status": "needs-practice",
+      "at": "2026-12-26T04:25:10.545Z"
     }
   ],
   "marks": {
