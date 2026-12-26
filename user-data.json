@@ -1509,13 +1509,13 @@
       "createdAt": "2026-12-25T17:56:50.869Z"
     },
     "film/my favorite things.abc": {
-      "status": "needs-practice",
+      "status": "practicing",
       "favorite": true,
       "notes": "",
       "lastPlayed": "2026-12-26T03:29:35.282Z",
       "playCount": 1,
       "createdAt": "2026-12-25T17:56:50.869Z",
-      "updatedAt": "2026-12-26T03:30:02.228Z"
+      "updatedAt": "2026-12-26T03:31:39.883Z"
     },
     "film/my heart will go on.abc": {
       "status": null,
@@ -1682,8 +1682,8 @@
       "status": null,
       "favorite": false,
       "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
+      "lastPlayed": "2026-12-26T03:31:45.747Z",
+      "playCount": 1,
       "createdAt": "2026-12-26T03:24:46.506Z"
     },
     "film/the godfather.abc": {
@@ -6085,6 +6085,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "film/the force theme.abc",
+      "timestamp": "2026-12-26T03:31:45.747Z"
+    },
+    {
       "filePath": "film/my favorite things.abc",
       "timestamp": "2026-12-26T03:29:35.282Z"
     },
@@ -6159,10 +6163,6 @@
     {
       "filePath": "pop/forever young.abc",
       "timestamp": "2026-12-25T04:05:39.665Z"
-    },
-    {
-      "filePath": "classical/fucik/entry of the gladiators.abc",
-      "timestamp": "2026-12-23T09:52:57.271Z"
     }
   ],
   "activity": {
@@ -6924,6 +6924,7 @@
       "film/poledouris/robocop.abc": 1,
       "film/raiders march.abc": 1,
       "film/star wars main theme.abc": 1,
+      "film/the force theme.abc": 1,
       "film/the good the bad and the ugly.abc": 2,
       "film/the third man.abc": 2,
       "film/unchained melody.abc": 1,
@@ -7885,6 +7886,11 @@
       "path": "film/my favorite things.abc",
       "status": "needs-practice",
       "at": "2026-12-26T03:30:02.228Z"
+    },
+    {
+      "path": "film/my favorite things.abc",
+      "status": "practicing",
+      "at": "2026-12-26T03:31:39.883Z"
     }
   ],
   "marks": {
@@ -8914,6 +8920,16 @@
         "transSeen": 7,
         "count": 1,
         "at": "2026-12-25T19:30:57.401Z"
+      }
+    },
+    "film/the force theme.abc": {
+      "3": {
+        "pitch": "_B",
+        "prev": "A",
+        "pitchSeen": 8,
+        "transSeen": 3,
+        "count": 1,
+        "at": "2026-12-26T03:31:55.870Z"
       }
     },
     "film/the good the bad and the ugly.abc": {
@@ -12277,6 +12293,15 @@
       "at": "2026-12-25T19:30:47.391Z",
       "notes": {
         "5": {
+          "state": "red",
+          "pitch": "_B"
+        }
+      }
+    },
+    "film/the force theme.abc": {
+      "at": "2026-12-26T03:31:45.867Z",
+      "notes": {
+        "3": {
           "state": "red",
           "pitch": "_B"
         }
