@@ -1029,8 +1029,8 @@
       "status": null,
       "favorite": false,
       "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
+      "lastPlayed": "2026-12-26T02:48:30.587Z",
+      "playCount": 1,
       "createdAt": "2026-12-25T17:56:50.869Z"
     },
     "film/cantina band.abc": {
@@ -1603,12 +1603,13 @@
       "createdAt": "2026-11-07T03:10:49.713Z"
     },
     "film/the good the bad and the ugly.abc": {
-      "status": null,
-      "favorite": false,
+      "status": "practicing",
+      "favorite": true,
       "notes": "",
       "lastPlayed": "2026-12-26T02:42:39.766Z",
       "playCount": 1,
-      "createdAt": "2026-11-07T03:10:49.713Z"
+      "createdAt": "2026-11-07T03:10:49.713Z",
+      "updatedAt": "2026-12-26T02:48:22.596Z"
     },
     "film/the lonely shepherd.abc": {
       "status": null,
@@ -5975,6 +5976,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "film/axel f.abc",
+      "timestamp": "2026-12-26T02:48:30.587Z"
+    },
+    {
       "filePath": "film/the good the bad and the ugly.abc",
       "timestamp": "2026-12-26T02:42:39.766Z"
     },
@@ -6049,10 +6054,6 @@
     {
       "filePath": "japanese/kojo no tsuki.abc",
       "timestamp": "2026-12-20T03:55:00.289Z"
-    },
-    {
-      "filePath": "japanese/koinobori.abc",
-      "timestamp": "2026-12-20T03:53:18.839Z"
     }
   ],
   "activity": {
@@ -6800,6 +6801,7 @@
       "pop/forever young.abc": 2
     },
     "2026-12-26": {
+      "film/axel f.abc": 1,
       "film/cinema paradiso.abc": 1,
       "film/james bond theme.abc": 1,
       "film/poledouris/robocop.abc": 1,
@@ -7734,6 +7736,11 @@
       "path": "film/james bond theme.abc",
       "status": "needs-practice",
       "at": "2026-12-25T19:28:54.636Z"
+    },
+    {
+      "path": "film/the good the bad and the ugly.abc",
+      "status": "practicing",
+      "at": "2026-12-26T02:48:20.236Z"
     }
   ],
   "marks": {
@@ -8371,6 +8378,24 @@
         "transSeen": 2,
         "count": 1,
         "at": "2026-11-01T02:09:51.099Z"
+      }
+    },
+    "film/axel f.abc": {
+      "1": {
+        "pitch": "_B",
+        "prev": "G",
+        "pitchSeen": 5,
+        "transSeen": 2,
+        "count": 1,
+        "at": "2026-12-26T02:48:40.706Z"
+      },
+      "13": {
+        "pitch": "_e",
+        "prev": "G",
+        "pitchSeen": 2,
+        "transSeen": 2,
+        "count": 1,
+        "at": "2026-12-26T02:48:40.708Z"
       }
     },
     "film/cinema paradiso.abc": {
@@ -11748,6 +11773,19 @@
         "102": {
           "state": "green",
           "pitch": "G"
+        }
+      }
+    },
+    "film/axel f.abc": {
+      "at": "2026-12-26T02:48:30.701Z",
+      "notes": {
+        "1": {
+          "state": "red",
+          "pitch": "_B"
+        },
+        "13": {
+          "state": "red",
+          "pitch": "_e"
         }
       }
     },
