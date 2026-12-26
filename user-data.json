@@ -1119,8 +1119,8 @@
       "status": null,
       "favorite": false,
       "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
+      "lastPlayed": "2026-12-26T03:28:05.451Z",
+      "playCount": 1,
       "createdAt": "2026-12-26T03:24:46.506Z"
     },
     "film/for the love of a princess.abc": {
@@ -1309,8 +1309,8 @@
       "status": null,
       "favorite": false,
       "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
+      "lastPlayed": "2026-12-26T03:28:45.081Z",
+      "playCount": 1,
       "createdAt": "2026-12-26T03:24:46.506Z"
     },
     "film/jurassic park.abc": {
@@ -6084,6 +6084,14 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "film/jaws theme.abc",
+      "timestamp": "2026-12-26T03:28:45.081Z"
+    },
+    {
+      "filePath": "film/et flying theme.abc",
+      "timestamp": "2026-12-26T03:28:05.451Z"
+    },
+    {
       "filePath": "film/high noon.abc",
       "timestamp": "2026-12-26T03:27:26.095Z"
     },
@@ -6154,14 +6162,6 @@
     {
       "filePath": "film/imperial march.abc",
       "timestamp": "2026-12-22T05:08:52.901Z"
-    },
-    {
-      "filePath": "jazz/moon river.abc",
-      "timestamp": "2026-12-22T04:50:07.945Z"
-    },
-    {
-      "filePath": "french/mistral gagnant.abc",
-      "timestamp": "2026-12-22T04:22:16.960Z"
     }
   ],
   "activity": {
@@ -6912,11 +6912,13 @@
       "film/20th century fox fanfare.abc": 1,
       "film/axel f.abc": 1,
       "film/cinema paradiso.abc": 1,
+      "film/et flying theme.abc": 1,
       "film/herrmann/psycho.abc": 1,
       "film/high noon.abc": 1,
       "film/hisaishi/carrying you.abc": 1,
       "film/hook.abc": 1,
       "film/james bond theme.abc": 1,
+      "film/jaws theme.abc": 1,
       "film/poledouris/robocop.abc": 1,
       "film/raiders march.abc": 1,
       "film/star wars main theme.abc": 1,
@@ -8557,6 +8559,16 @@
         "transSeen": 1,
         "count": 1,
         "at": "2026-12-25T19:29:08.160Z"
+      }
+    },
+    "film/et flying theme.abc": {
+      "2": {
+        "pitch": "_B",
+        "prev": "c",
+        "pitchSeen": 5,
+        "transSeen": 5,
+        "count": 1,
+        "at": "2026-12-26T03:28:15.584Z"
       }
     },
     "film/herbie's theme.abc": {
@@ -11984,6 +11996,15 @@
         "26": {
           "state": "red",
           "pitch": "_e"
+        }
+      }
+    },
+    "film/et flying theme.abc": {
+      "at": "2026-12-26T03:28:05.579Z",
+      "notes": {
+        "2": {
+          "state": "red",
+          "pitch": "_B"
         }
       }
     },
