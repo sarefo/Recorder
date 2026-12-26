@@ -1272,6 +1272,22 @@
       "playCount": 1,
       "createdAt": "2026-12-26T03:24:46.506Z"
     },
+    "film/horner/for the love of a princess.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-26T04:23:59.343Z"
+    },
+    "film/horner/my heart will go on.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-26T04:23:59.343Z"
+    },
     "film/hymn to the fallen.abc": {
       "status": null,
       "favorite": false,
@@ -1509,6 +1525,46 @@
       "playCount": 0,
       "createdAt": "2026-12-25T17:56:50.869Z"
     },
+    "film/morricone/cinema paradiso.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-26T04:23:59.343Z"
+    },
+    "film/morricone/gabriels oboe.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-26T04:23:59.343Z"
+    },
+    "film/morricone/here's to you.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-26T04:23:59.343Z"
+    },
+    "film/morricone/once upon a time in the west.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-26T04:23:59.343Z"
+    },
+    "film/morricone/the good the bad and the ugly.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-26T04:23:59.343Z"
+    },
     "film/my favorite things.abc": {
       "status": "practicing",
       "favorite": true,
@@ -1623,6 +1679,22 @@
       "playCount": 1,
       "createdAt": "2026-12-25T17:56:50.869Z"
     },
+    "film/rodgers/edelweiss.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-26T04:23:59.343Z"
+    },
+    "film/rodgers/my favorite things.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-26T04:23:59.343Z"
+    },
     "film/schindlers list.abc": {
       "status": null,
       "favorite": false,
@@ -1654,6 +1726,22 @@
       "lastPlayed": "2026-12-25T19:30:47.279Z",
       "playCount": 1,
       "createdAt": "2026-12-25T17:56:50.869Z"
+    },
+    "film/steiner/a summer place.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-26T04:23:59.343Z"
+    },
+    "film/steiner/taras theme.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-26T04:23:59.343Z"
     },
     "film/superman march.abc": {
       "status": null,
@@ -1769,6 +1857,166 @@
       "playCount": 0,
       "createdAt": "2026-12-25T19:19:23.806Z"
     },
+    "film/williams/across the stars.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-26T04:23:59.343Z"
+    },
+    "film/williams/cantina band.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-26T04:23:59.343Z"
+    },
+    "film/williams/close encounters.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-26T04:23:59.343Z"
+    },
+    "film/williams/duel of the fates.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-26T04:23:59.343Z"
+    },
+    "film/williams/et flying theme.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-26T04:23:59.343Z"
+    },
+    "film/williams/hedwigs theme.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-26T04:23:59.343Z"
+    },
+    "film/williams/hook.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-26T04:23:59.343Z"
+    },
+    "film/williams/hymn to the fallen.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-26T04:23:59.343Z"
+    },
+    "film/williams/imperial march.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-26T04:23:59.343Z"
+    },
+    "film/williams/jaws theme.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-26T04:23:59.343Z"
+    },
+    "film/williams/jurassic park.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-26T04:23:59.343Z"
+    },
+    "film/williams/princess leias theme.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-26T04:23:59.343Z"
+    },
+    "film/williams/raiders march.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-26T04:23:59.343Z"
+    },
+    "film/williams/schindlers list.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-26T04:23:59.343Z"
+    },
+    "film/williams/somewhere in my memory.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-26T04:23:59.343Z"
+    },
+    "film/williams/star wars main theme.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-26T04:23:59.343Z"
+    },
+    "film/williams/superman march.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-26T04:23:59.343Z"
+    },
+    "film/williams/the force theme.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-26T04:23:59.343Z"
+    },
+    "film/williams/the olympic spirit.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-26T04:23:59.343Z"
+    },
+    "film/williams/yodas theme.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-26T04:23:59.343Z"
+    },
     "film/yodas theme.abc": {
       "status": null,
       "favorite": false,
@@ -1784,6 +2032,150 @@
       "lastPlayed": null,
       "playCount": 0,
       "createdAt": "2026-12-25T17:56:50.869Z"
+    },
+    "film/zimmer/chevaliers de sangreal.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-26T04:23:59.343Z"
+    },
+    "film/zimmer/cornfield chase.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-26T04:23:59.343Z"
+    },
+    "film/zimmer/crimson tide.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-26T04:23:59.343Z"
+    },
+    "film/zimmer/davy jones.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-26T04:23:59.343Z"
+    },
+    "film/zimmer/discombobulate.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-26T04:23:59.343Z"
+    },
+    "film/zimmer/driving miss daisy.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-26T04:23:59.343Z"
+    },
+    "film/zimmer/hes a pirate.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-26T04:23:59.343Z"
+    },
+    "film/zimmer/jack sparrow.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-26T04:23:59.343Z"
+    },
+    "film/zimmer/man of steel.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-26T04:23:59.343Z"
+    },
+    "film/zimmer/now we are free.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-26T04:23:59.343Z"
+    },
+    "film/zimmer/oogway ascends.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-26T04:23:59.343Z"
+    },
+    "film/zimmer/rain man.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": "2026-12-26T04:24:16.354Z",
+      "playCount": 1,
+      "createdAt": "2026-12-26T04:23:59.343Z"
+    },
+    "film/zimmer/spirit reunion.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-26T04:23:59.343Z"
+    },
+    "film/zimmer/tennessee.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-26T04:23:59.343Z"
+    },
+    "film/zimmer/the dark knight.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-26T04:23:59.343Z"
+    },
+    "film/zimmer/the rock.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-26T04:23:59.343Z"
+    },
+    "film/zimmer/this land.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-26T04:23:59.343Z"
+    },
+    "film/zimmer/time.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-26T04:23:59.343Z"
     },
     "film/zorba.abc": {
       "status": null,
@@ -6086,6 +6478,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "film/zimmer/rain man.abc",
+      "timestamp": "2026-12-26T04:24:16.354Z"
+    },
+    {
       "filePath": "film/anything goes.abc",
       "timestamp": "2026-12-26T03:38:04.098Z"
     },
@@ -6160,10 +6556,6 @@
     {
       "filePath": "film/cinema paradiso.abc",
       "timestamp": "2026-12-25T19:28:58.029Z"
-    },
-    {
-      "filePath": "film/james bond theme.abc",
-      "timestamp": "2026-12-25T19:27:50.852Z"
     }
   ],
   "activity": {
@@ -6931,6 +7323,7 @@
       "film/the good the bad and the ugly.abc": 2,
       "film/the third man.abc": 2,
       "film/unchained melody.abc": 1,
+      "film/zimmer/rain man.abc": 1,
       "pop/queen/who wants to live forever.abc": 1
     }
   },
@@ -8971,6 +9364,16 @@
         "transSeen": 1,
         "count": 1,
         "at": "2026-12-26T02:41:50.174Z"
+      }
+    },
+    "film/zimmer/rain man.abc": {
+      "3": {
+        "pitch": "_B",
+        "prev": "G",
+        "pitchSeen": 5,
+        "transSeen": 5,
+        "count": 1,
+        "at": "2026-12-26T04:24:26.475Z"
       }
     },
     "french/belle qui tiens ma vie.abc": {
@@ -12333,6 +12736,15 @@
       "at": "2026-12-26T02:41:40.169Z",
       "notes": {
         "133": {
+          "state": "red",
+          "pitch": "_B"
+        }
+      }
+    },
+    "film/zimmer/rain man.abc": {
+      "at": "2026-12-26T04:24:16.468Z",
+      "notes": {
+        "3": {
           "state": "red",
           "pitch": "_B"
         }
