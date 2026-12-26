@@ -2271,8 +2271,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-12-10T04:05:40.682Z",
-      "playCount": 31,
+      "lastPlayed": "2026-12-26T10:37:10.711Z",
+      "playCount": 32,
       "createdAt": "2026-09-22T12:46:37.240Z",
       "updatedAt": "2026-10-18T03:20:14.847Z"
     },
@@ -6585,6 +6585,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "french/douce dame jolie.abc",
+      "timestamp": "2026-12-26T10:37:10.711Z"
+    },
+    {
       "filePath": "medieval/douce dame jolie.abc",
       "timestamp": "2026-12-26T10:36:21.607Z"
     },
@@ -6659,10 +6663,6 @@
     {
       "filePath": "film/zimmer/this land.abc",
       "timestamp": "2026-12-26T04:26:22.887Z"
-    },
-    {
-      "filePath": "film/zimmer/the dark knight.abc",
-      "timestamp": "2026-12-26T04:25:25.238Z"
     }
   ],
   "activity": {
