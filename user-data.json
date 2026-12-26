@@ -6809,6 +6809,7 @@
       "film/axel f.abc": 1,
       "film/cinema paradiso.abc": 1,
       "film/herrmann/psycho.abc": 1,
+      "film/hisaishi/carrying you.abc": 1,
       "film/james bond theme.abc": 1,
       "film/poledouris/robocop.abc": 1,
       "film/raiders march.abc": 1,
@@ -8477,6 +8478,32 @@
         "transSeen": 4,
         "count": 1,
         "at": "2026-10-25T10:15:19.154Z"
+      }
+    },
+    "film/hisaishi/carrying you.abc": {
+      "2": {
+        "pitch": "_B",
+        "prev": "A",
+        "pitchSeen": 22,
+        "transSeen": 8,
+        "count": 1,
+        "at": "2026-12-26T02:54:07.458Z"
+      },
+      "14": {
+        "pitch": "_E",
+        "prev": "D",
+        "pitchSeen": 4,
+        "transSeen": 3,
+        "count": 1,
+        "at": "2026-12-26T02:54:07.460Z"
+      },
+      "50": {
+        "pitch": "_e",
+        "prev": "d",
+        "pitchSeen": 3,
+        "transSeen": 1,
+        "count": 1,
+        "at": "2026-12-26T02:54:07.462Z"
       }
     },
     "film/hisaishi/kiki_town.abc": {
