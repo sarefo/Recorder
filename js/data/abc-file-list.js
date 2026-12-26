@@ -857,6 +857,13 @@ class AbcFileList {
                 "added": "2026-11-07"
         },
         {
+                "name": "Across the Stars",
+                "file": "film/across the stars.abc",
+                "category": "film",
+                "hash": "9a06d424fe",
+                "added": "2026-12-26"
+        },
+        {
                 "name": "Anything Goes",
                 "file": "film/anything goes.abc",
                 "category": "film",
@@ -906,6 +913,13 @@ class AbcFileList {
                 "added": "2026-11-07"
         },
         {
+                "name": "Close Encounters of the Third Kind",
+                "file": "film/close encounters.abc",
+                "category": "film",
+                "hash": "3395eb76a6",
+                "added": "2026-12-26"
+        },
+        {
                 "name": "Colonel Bogey March",
                 "file": "film/colonel bogey.abc",
                 "category": "film",
@@ -918,6 +932,20 @@ class AbcFileList {
                 "category": "film",
                 "hash": "c24728fc39",
                 "added": "2026-11-07"
+        },
+        {
+                "name": "Duel of the Fates",
+                "file": "film/duel of the fates.abc",
+                "category": "film",
+                "hash": "9eab5c5bce",
+                "added": "2026-12-26"
+        },
+        {
+                "name": "E.T. (Flying Theme)",
+                "file": "film/et flying theme.abc",
+                "category": "film",
+                "hash": "8e9e5be382",
+                "added": "2026-12-26"
         },
         {
                 "name": "Edelweiss",
@@ -983,6 +1011,20 @@ class AbcFileList {
                 "added": "2026-12-26"
         },
         {
+                "name": "Hook (Flight to Neverland)",
+                "file": "film/hook.abc",
+                "category": "film",
+                "hash": "108d5c4275",
+                "added": "2026-12-26"
+        },
+        {
+                "name": "Hymn to the Fallen",
+                "file": "film/hymn to the fallen.abc",
+                "category": "film",
+                "hash": "da38f2fab5",
+                "added": "2026-12-26"
+        },
+        {
                 "name": "Itsumo Nando Demo",
                 "file": "film/itsumo nando demo.abc",
                 "category": "film",
@@ -994,6 +1036,13 @@ class AbcFileList {
                 "file": "film/james bond theme.abc",
                 "category": "film",
                 "hash": "9b6b542fb8",
+                "added": "2026-12-26"
+        },
+        {
+                "name": "Jaws Theme",
+                "file": "film/jaws theme.abc",
+                "category": "film",
+                "hash": "60f640ea1f",
                 "added": "2026-12-26"
         },
         {
@@ -1088,6 +1137,13 @@ class AbcFileList {
                 "added": "2026-11-07"
         },
         {
+                "name": "Princess Leia's Theme",
+                "file": "film/princess leias theme.abc",
+                "category": "film",
+                "hash": "f36c640321",
+                "added": "2026-12-26"
+        },
+        {
                 "name": "Raiders March",
                 "file": "film/raiders march.abc",
                 "category": "film",
@@ -1109,10 +1165,24 @@ class AbcFileList {
                 "added": "2026-11-01"
         },
         {
+                "name": "Somewhere in My Memory",
+                "file": "film/somewhere in my memory.abc",
+                "category": "film",
+                "hash": "9e283e34b1",
+                "added": "2026-12-26"
+        },
+        {
                 "name": "Star Wars Main Theme",
                 "file": "film/star wars main theme.abc",
                 "category": "film",
                 "hash": "0bb9143ea1",
+                "added": "2026-12-26"
+        },
+        {
+                "name": "Superman March",
+                "file": "film/superman march.abc",
+                "category": "film",
+                "hash": "ea1d1048b5",
                 "added": "2026-12-26"
         },
         {
@@ -1127,6 +1197,13 @@ class AbcFileList {
                 "file": "film/the entertainer.abc",
                 "category": "film",
                 "hash": "954cda75b8",
+                "added": "2026-12-26"
+        },
+        {
+                "name": "The Force Theme (Binary Sunset)",
+                "file": "film/the force theme.abc",
+                "category": "film",
+                "hash": "9ea2ea79a6",
                 "added": "2026-12-26"
         },
         {
@@ -1162,6 +1239,13 @@ class AbcFileList {
                 "file": "film/the magnificent seven.abc",
                 "category": "film",
                 "hash": "5434cc9dc0",
+                "added": "2026-12-26"
+        },
+        {
+                "name": "The Olympic Spirit",
+                "file": "film/the olympic spirit.abc",
+                "category": "film",
+                "hash": "4681d0dcaa",
                 "added": "2026-12-26"
         },
         {
@@ -1204,6 +1288,13 @@ class AbcFileList {
                 "file": "film/when you wish upon a star.abc",
                 "category": "film",
                 "hash": "af6b195253",
+                "added": "2026-12-26"
+        },
+        {
+                "name": "Yoda's Theme",
+                "file": "film/yodas theme.abc",
+                "category": "film",
+                "hash": "9b7e12ddd3",
                 "added": "2026-12-26"
         },
         {

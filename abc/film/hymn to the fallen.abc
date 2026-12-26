@@ -1,0 +1,15 @@
+X: 1
+T: Hymn to the Fallen
+O: John Williams, Saving Private Ryan, 1998
+N: Main theme in F (orig. G, -2st) for recorder range (C4-F5).
+N: From hamienet 21791 (grand reprise, ch 12 melody & brass chords).
+L: 1/8
+Q: 1/4=60
+%%MIDI gchord bzbzbzbz
+M: 4/4
+K: F
+"F"A4 "C/E"A2 G2 | "Dm"A4 "C"G4 | "Bb"D2 DF "C"G4 | "Bb"DF "C"G3/2A/4G/4 "F"F4 |
+"F"A4 "C/E"A2 G2 | "Dm"A4 "C"G4 | "Bb"D2 DF "C"G3 G | "C/E"G/A/F/E/ "Bb"D4 "C"C2 ||
+"Am"c2 c2 "F/A"c2 d2 | "Gm7"d4 "F"c3 F | "Gm/E"d3 e "F/A"c3 c | "Gm7"c B2 B "Fmaj7"B A2 A |
+"Bbmaj7"A3/2G/ G/A/F/E/ D2 "C"C2 | "Bb"D6 "C"C2 | "Gm/E"d3 e "Am"c3 c | "Gm7"f3 f "Fmaj7"e3 e |
+"Bb"de "F/A"cF "Gm"Bc "F"AF | "Bbmaj7"A/G/F/E/ D4 "C"C2 | "Bb"D2 F4 "C"E2 | "F"F8 |]

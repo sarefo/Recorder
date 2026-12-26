@@ -1,0 +1,14 @@
+X: 1
+T: The Force Theme (Binary Sunset)
+O: John Williams, Star Wars, 1977
+N: Main theme in original G minor (recorder range D4-G5).
+N: Verified from hamienet 29364 & 368714614227667 (chords sourced).
+L: 1/8
+Q: 1/4=112
+M: 4/4
+%%MIDI gchord fGHIfGHI
+K: Gm
+D2 | "Gm"G8 | "F/A"A6 Bc | "Bb"B8 | "Dm"D6 D2 |
+"Gm"G6 A2 | "Gm/D"B2 D2 (3B2G2d2 | "Cm"c8- | "F"c6 "Dm"D2 |
+"Gm"G6 A2 | "Gm/F"B3 G "Ebmaj7"d3 B | "Eb"g8 | "Eb/Bb"G4 (3B2A2G2 |
+"Gm/D"d6 BG | "Gm/D"D4- "D"D4 | "Gm"G8- | G6 |]

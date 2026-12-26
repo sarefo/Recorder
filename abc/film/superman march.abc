@@ -1,0 +1,12 @@
+X: 1
+T: Superman March
+O: John Williams, Superman, 1978
+N: Main march theme in F (orig. C, -7st) for recorder range (C4-F5).
+N: From hamienet 12757, cross-checked vs 32512480 & 36878898.
+L: 1/8
+Q: 1/4=116
+M: 4/4
+%%MIDI gchord bzczbzcz
+K: F
+(3CCC |: "F"(3FzF c2- (3czc (3dcB | c6 (3CCC | (3FzF c2- (3czc (3dBG | (3:2:2 dc2- c2- (3czF (3FFF |
+"Bb"e4 "F"c2 (3FFF | "Bb"e4 "F"c2 (3FFF | (3ede "Gm7"f2 "Bb/C"(3zFF (3FFF |1 "F"F6 "C"(3CCC :|2 "F"F6 |]

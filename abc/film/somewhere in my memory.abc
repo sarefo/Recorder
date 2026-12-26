@@ -1,0 +1,17 @@
+X: 1
+T: Somewhere in My Memory
+O: John Williams, Home Alone, 1990
+N: Main theme in C major (orig. Bb, +2st) for recorder range (C4-C5).
+N: From hamienet 368787510031075 (ch 3 melody; ch 4 + derived chords).
+L: 1/8
+Q: 1/4=80
+%%MIDI gchord fGHIfGHI
+M: 4/4
+K: C
+|: "C"G2 E2 G2 E2 | "C"c4 G4 | "F"Ac F2 "C"EG C2 | "Am"E4 "G"D4 |
+[1 "C"G2 E2 G2 E2 | "C"c4 G4 | "Dm"D2 A2 "F/G"G2 CF | "Am"E4 "G"D4 :|
+[2 "C"z2 EC "Dm7"F2 D2 | "D7"z2 ^FD A2 "G"G2 | "E7"z2 ^GE B2 "Am"A2 | "F"z2 cA "G7"B4 ||
+"C"G2 E2 G2 E2 | "C"c4 G4 | "Dm"D2 A2 "F/G"G2 CF | "Am"E4 "G"D4 ||
+"C"G2 E2 G2 E2 | "C"c4 G4 | "F"z A Bc "C/E"G2 E2 | "Dm7"z A Bc "Am7"G2 E2 |
+"F"z A Bc "C/G"G2 E2 | "F/G"C2 c4 "G7"B2 | "C"c8- | "F/C"c4 "G7sus4"CD EF ||
+"C"G2 E2 G2 E2 | "C"c4 G4 | "F"z A Bc "G"G2 D2 | "Dm7"z2 FE "G7"D3 C | "C"C4 c4 |]

@@ -1,0 +1,16 @@
+X: 1
+T: Yoda's Theme
+O: John Williams, The Empire Strikes Back, 1980
+N: Main theme (A-B-A'') in original C major (C4-G5).
+N: Melody & chords sourced from hamienet 24412 (ch 1 & ch 5).
+L: 1/8
+Q: 1/4=70
+M: 4/4
+%%MIDI gchord fGHIfGHI
+K: C
+G2 | "C"G4 C2 A2 | "D/C"^F8 | "C"G2 E2 C2 B3/2A/ | "D/C"A8 |
+"C"G2 E2 C2 B2 | "Dm/C"A2 F2 D2 "G7"f2 | "Cmaj7"e8- | e4 z A (3^GAB ||
+"Am"c4 E2 A2 | "B7sus4"^F4- "B7"^F4 | "Em"B2 G2 E2 d2 | "F#7sus4"^c4- "F#7"^c4 |
+"Bm"d2 B2 ^F2 ^f2 | "Am"e2 c2 A3 g | "B7sus4"^f4- "B7"^f4- | ^f4 "G7"z2 G2 ||
+"C"c4 E2 A2 | "D/C"^F8 | "C"G2 E2 C2 B2 | "D/C"A8 |
+"C/G"G2 E2 C2 B2 | "F/G"A2 F2 "Fm6"D2 c2 | "C"c8- | c6 |]

@@ -1,0 +1,14 @@
+X: 1
+T: Close Encounters of the Third Kind
+O: John Williams, Close Encounters, 1977
+N: Main theme in D (orig. F/G, -3/-5st) for recorder range (C#4-A5).
+N: From bitmidi & hamienet 12604; chords from 12604 & 26213.
+L: 1/8
+Q: 1/4=116
+%%MIDI gchord fGHIfGHI
+M: 4/4
+K: D
+A |: "Dmaj7" e2 f2 d2 D2 | "Bm7" A8- | A6 z A :| "D" e2 f2 "G" d2 D2 |
+"F#m" Ac/A/ "Gmaj7" B4- BD | "G" Bd/B/ "Amaj7" c4- cC | "F#m" ce/c/ "Cmaj7" d4- da/f/ | "G/A" g8- | "A7" g6 z A ||
+"Dmaj7" e2 f2 d2 D2 | "Bm7" A8- | A6 z A | "Dmaj7" e2 f2 "Gmaj7" d2 D2 |
+"F#m" ce/c/ "Em7" d4- dD | "D" df/d/ "Cmaj7" e4- eE | "A7" eg/e/ "D" f6- | f6 z |]

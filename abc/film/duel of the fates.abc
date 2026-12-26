@@ -1,0 +1,18 @@
+X: 1
+T: Duel of the Fates
+O: John Williams, The Phantom Menace, 1999
+N: Transposed +5 semitones to Am for recorder range (original Em).
+N: Verified from MIDIs (hamienet 354039221699233, 335786767544861).
+L: 1/8
+Q: 1/4=152
+M: 4/4
+%%MIDI gchord fcfcfcfc
+K: Am
+"Am"z2 AB c2 d2 | E2 d2 cB A2 | "Am"z2 AB c2 d2 | E2 d2 cB A2 |
+"E7"z2 ^GA B2 c2 | D2 e2 dc B2 | "E7"z2 ^GA B2 c2 | "Dm"D2 d2 "Am"cB A2 |
+"Am"e e3- e4- | e8 | "Am"(3e2"G"d2d2- d4- | d8 |
+"Am"e e3- e4- | e8 | "Am"e2 "G"d6- | d8 |
+|: "Am"cd c/B/A cd c/B/A | "Am"cd c/B/A "E7"Bc B/A/^G :|
+"Am"z2 AB c2 d2 | E2 d2 cB A2 | "Fm"z2 FG _A2 _B2 | C2 _B2 _AG F2 |
+"Am"z2 AB c2 d2 | "E7"E2 e2 dc B2 | "Fm"z2 FG _A2 _B2 | C2 _B2 _AG F2 |
+"Am"e e3- e4- | e8 | "F"f "Am"e3- e4- | e8 |]

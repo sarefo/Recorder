@@ -1,0 +1,14 @@
+X: 1
+T: Across the Stars
+O: John Williams, Attack of the Clones, 2002
+N: Main theme in Gm (orig. Dm, -7st) for recorder range (D4-G5).
+N: From hamienet 24381 (oboe/harp/strings), checked vs 354039025189480.
+L: 1/8
+Q: 1/4=75
+M: 3/4
+%%MIDI gchord fGHIJI
+K: Gm
+D2 | "Gm"B4 G2 | "Cm/G"(3cBA "Gm"B2 G2 | "Gm"(3BAG "Dm/A"A2 F2 | "Eb/G"G4 "Dm7"F2 | "Bb"D4 "D/A"D2 |
+"Gm"B4 G2 | "Cm/Eb"(3GAB c2 A2 | "Gm/D"d2 "Ab"c4 | "Gm"d4 d2 ||
+"Fm/Ab"f3 e dc | "Cm"(3cde e2 c2 | "Fm/Ab"f3 e dc | "G"=Bd g2 G2 |
+"Bbm/Db"B3 _A GF | "Fm/C"(3FG_A A2 F2 | "Bbm/Db"B3 _A GF | "C"=EG c4- | c4 |]

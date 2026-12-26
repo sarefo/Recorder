@@ -1,0 +1,14 @@
+X: 1
+T: E.T. (Flying Theme)
+O: John Williams, E.T., 1982
+N: Transposed -7st to F major for recorder range (C4-F5, orig. C).
+N: From hamienet 12634 (grand reprise); chords from orchestral tracks.
+L: 1/8
+Q: 1/2=92
+M: 3/2
+%%MIDI gchord f2G2H2I2J2I2
+K: F
+"F"F4 c4 BAGA | "F"F4 C8 | "G/F"D4 d4 c=BAB | "Em"G4 e8 |
+"Gm7/F"G4 f4 edcB | "Db/F"_A4 F6 F/E/F/G/ | "Fdim7/G"_A4 F4 F7/2E/ | "Fmaj7"E12 ||
+"F"F4 c4 BAGA | "F"f4 c4 BAGA | "G/F"D4 d4 c=BAB | "Em"G4 e4 FEDC |
+"Gm7/F"F4 f4 edcB | "Db/F"_A4 _A4 "Eb/G"G2 F2 | "Eb"_E4 "Db"_D8 | "F"F12 |]

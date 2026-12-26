@@ -1,0 +1,15 @@
+X: 1
+T: Jaws Theme
+O: John Williams, Jaws, 1975
+N: Transposed -2st to Dm/C for recorder range (C4-A5; orig. Em/D).
+N: Verified from bitmidi jaws-mid & cross-checked vs hamienet 68483.
+L: 1/8
+Q: 1/4=124
+M: 4/4
+%%MIDI gchord fcfcfcfc
+K: C
+|: "Dm"D_E DE DE DE |1 D_E CD DE CD :|2 D_E CD D z _DF |
+"G"G6 "Db"F2- | F6 _DF | "Gm"(3G2_B2_A2 "G"G4- | G4 "G7"F2 G2 |
+"C"c2 G2 "G"d2 G2 | "C"ef ge "G"d2 G2 | "C"c2 G2 "G7"df ed | "G"ag g4 G2 |
+"C"c2 G2 "G"d2 G2 | "C"ef ge "G"d2 G2 | "C"g2 de "G7"f2 g2 | "C"e2 c6 |
+|: "Dm"D_E DE DE DE |1 D_E CD DE CD :|2 D_E CD D4 |]
