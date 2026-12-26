@@ -885,13 +885,6 @@ class AbcFileList {
                 "added": "2026-11-07"
         },
         {
-                "name": "Cinema Paradiso",
-                "file": "film/cinema paradiso.abc",
-                "category": "film",
-                "hash": "9978e7630a",
-                "added": "2026-12-26"
-        },
-        {
                 "name": "Circle of Life",
                 "file": "film/circle of life.abc",
                 "category": "film",
@@ -913,27 +906,6 @@ class AbcFileList {
                 "added": "2026-11-07"
         },
         {
-                "name": "Edelweiss",
-                "file": "film/edelweiss.abc",
-                "category": "film",
-                "hash": "56c707d092",
-                "added": "2026-11-07"
-        },
-        {
-                "name": "For the Love of a Princess",
-                "file": "film/for the love of a princess.abc",
-                "category": "film",
-                "hash": "c706c38bdc",
-                "added": "2026-12-26"
-        },
-        {
-                "name": "Gabriel's Oboe",
-                "file": "film/gabriels oboe.abc",
-                "category": "film",
-                "hash": "2c9c966751",
-                "added": "2026-12-26"
-        },
-        {
                 "name": "Ghostbusters",
                 "file": "film/ghostbusters.abc",
                 "category": "film",
@@ -946,13 +918,6 @@ class AbcFileList {
                 "category": "film",
                 "hash": "3d73d1ab53",
                 "added": "2026-08-30"
-        },
-        {
-                "name": "Here's to you",
-                "file": "film/here's to you.abc",
-                "category": "film",
-                "hash": "0877a06f7a",
-                "added": "2025-04-02"
         },
         {
                 "name": "High Noon (Do Not Forsake Me)",
@@ -1018,20 +983,6 @@ class AbcFileList {
                 "added": "2026-12-26"
         },
         {
-                "name": "My Favorite Things",
-                "file": "film/my favorite things.abc",
-                "category": "film",
-                "hash": "6d8a6d5358",
-                "added": "2026-12-26"
-        },
-        {
-                "name": "My Heart Will Go On",
-                "file": "film/my heart will go on.abc",
-                "category": "film",
-                "hash": "4a437fa23c",
-                "added": "2026-11-07"
-        },
-        {
                 "name": "Nobody Does It Better",
                 "file": "film/nobody does it better.abc",
                 "category": "film",
@@ -1043,13 +994,6 @@ class AbcFileList {
                 "file": "film/oh pretty woman.abc",
                 "category": "film",
                 "hash": "36363a4fde",
-                "added": "2026-11-07"
-        },
-        {
-                "name": "Once Upon a Time in the West",
-                "file": "film/once upon a time in the west.abc",
-                "category": "film",
-                "hash": "bd598640c0",
                 "added": "2026-11-07"
         },
         {
@@ -1067,13 +1011,6 @@ class AbcFileList {
                 "added": "2026-11-01"
         },
         {
-                "name": "Tara's Theme",
-                "file": "film/taras theme.abc",
-                "category": "film",
-                "hash": "f08592390f",
-                "added": "2026-12-26"
-        },
-        {
                 "name": "The Entertainer",
                 "file": "film/the entertainer.abc",
                 "category": "film",
@@ -1085,13 +1022,6 @@ class AbcFileList {
                 "file": "film/the godfather.abc",
                 "category": "film",
                 "hash": "2577968a8e",
-                "added": "2026-11-07"
-        },
-        {
-                "name": "The Good, the Bad and the Ugly",
-                "file": "film/the good the bad and the ugly.abc",
-                "category": "film",
-                "hash": "ef5ed3835e",
                 "added": "2026-11-07"
         },
         {
@@ -1128,13 +1058,6 @@ class AbcFileList {
                 "category": "film",
                 "hash": "ec7ad15417",
                 "added": "2026-11-07"
-        },
-        {
-                "name": "Theme from A Summer Place",
-                "file": "film/a summer place.abc",
-                "category": "film",
-                "hash": "175483af30",
-                "added": "2026-12-26"
         },
         {
                 "name": "Unchained Melody",
@@ -1226,6 +1149,20 @@ class AbcFileList {
                 "category": "film/hisaishi",
                 "hash": "acc0858d80",
                 "added": "2026-11-07"
+        },
+        {
+                "name": "For the Love of a Princess",
+                "file": "film/horner/for the love of a princess.abc",
+                "category": "film/horner",
+                "hash": "c706c38bdc",
+                "added": "2026-12-26"
+        },
+        {
+                "name": "My Heart Will Go On",
+                "file": "film/horner/my heart will go on.abc",
+                "category": "film/horner",
+                "hash": "4a437fa23c",
+                "added": "2026-12-26"
         },
         {
                 "name": "Call Back",
@@ -1340,6 +1277,41 @@ class AbcFileList {
                 "added": "2026-11-12"
         },
         {
+                "name": "Cinema Paradiso",
+                "file": "film/morricone/cinema paradiso.abc",
+                "category": "film/morricone",
+                "hash": "9978e7630a",
+                "added": "2026-12-26"
+        },
+        {
+                "name": "Gabriel's Oboe",
+                "file": "film/morricone/gabriels oboe.abc",
+                "category": "film/morricone",
+                "hash": "2c9c966751",
+                "added": "2026-12-26"
+        },
+        {
+                "name": "Here's to you",
+                "file": "film/morricone/here's to you.abc",
+                "category": "film/morricone",
+                "hash": "0877a06f7a",
+                "added": "2026-12-26"
+        },
+        {
+                "name": "Once Upon a Time in the West",
+                "file": "film/morricone/once upon a time in the west.abc",
+                "category": "film/morricone",
+                "hash": "bd598640c0",
+                "added": "2026-12-26"
+        },
+        {
+                "name": "The Good, the Bad and the Ugly",
+                "file": "film/morricone/the good the bad and the ugly.abc",
+                "category": "film/morricone",
+                "hash": "ef5ed3835e",
+                "added": "2026-12-26"
+        },
+        {
                 "name": "Anvil of Crom",
                 "file": "film/poledouris/anvil of crom.abc",
                 "category": "film/poledouris",
@@ -1372,6 +1344,34 @@ class AbcFileList {
                 "file": "film/poledouris/theology civilization.abc",
                 "category": "film/poledouris",
                 "hash": "04a939b4c6",
+                "added": "2026-12-26"
+        },
+        {
+                "name": "Edelweiss",
+                "file": "film/rodgers/edelweiss.abc",
+                "category": "film/rodgers",
+                "hash": "56c707d092",
+                "added": "2026-12-26"
+        },
+        {
+                "name": "My Favorite Things",
+                "file": "film/rodgers/my favorite things.abc",
+                "category": "film/rodgers",
+                "hash": "6d8a6d5358",
+                "added": "2026-12-26"
+        },
+        {
+                "name": "Tara's Theme",
+                "file": "film/steiner/taras theme.abc",
+                "category": "film/steiner",
+                "hash": "f08592390f",
+                "added": "2026-12-26"
+        },
+        {
+                "name": "Theme from A Summer Place",
+                "file": "film/steiner/a summer place.abc",
+                "category": "film/steiner",
+                "hash": "175483af30",
                 "added": "2026-12-26"
         },
         {
