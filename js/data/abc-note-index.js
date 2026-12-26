@@ -180,6 +180,7 @@ class AbcNoteIndex {
         "film/over the rainbow.abc": [0,15,48,62,64,65,67,69,70,71,72,74,76,77,79],
         "film/pink panther.abc": [62,63,64,66,67,69,70,71,72,74,75,76],
         "film/poledouris/anvil of crom.abc": [62,63,65,67,69,70,72,74,77,79],
+        "film/poledouris/flesh and blood.abc": [60,62,64,65,67,69,70,72,74,75,76,77,79,81],
         "film/poledouris/robocop.abc": [60,62,64,66,67,69,71,72,74,75,77,79],
         "film/poledouris/the hunt for red october.abc": [61,62,64,65,67,68,69,70,72,74,76,77],
         "film/poledouris/the orgy.abc": [60,62,64,65,67,69,71,72,74],

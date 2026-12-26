@@ -1319,6 +1319,13 @@ class AbcFileList {
                 "added": "2026-11-07"
         },
         {
+                "name": "Flesh + Blood (Main Title)",
+                "file": "film/poledouris/flesh and blood.abc",
+                "category": "film/poledouris",
+                "hash": "cc5fee520b",
+                "added": "2026-12-26"
+        },
+        {
                 "name": "Hymn to Red October",
                 "file": "film/poledouris/the hunt for red october.abc",
                 "category": "film/poledouris",
