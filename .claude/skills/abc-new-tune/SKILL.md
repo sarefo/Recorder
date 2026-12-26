@@ -38,6 +38,10 @@ In descending order of value:
 4. **Letter notes / number notation from a tab site.** Pitches only, *no
    rhythm*. Fine as a cross-check on a source you already have; not enough on
    its own. A tune where this is all you can find is a tune to skip.
+5. **An audio recording (`.mp3`, `.wav`, `.m4a`, `.flac`).** When no symbolic
+   source or score exists and the user supplies a recording, switch to the
+   `abc-audio` skill — it combines direct listening with pure-numpy spectral
+   analysis, 5 ms Viterbi alignment, and closed-loop synthesis verification.
 
 Score images and PDFs are readable: download them and open them with the Read
 tool. If the engraving is too small to tell a line from a space, crop the system
