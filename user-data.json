@@ -156,8 +156,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-12-18T09:22:59.823Z",
-      "playCount": 36,
+      "lastPlayed": "2026-12-26T05:40:48.446Z",
+      "playCount": 37,
       "createdAt": "2026-09-22T12:46:37.240Z",
       "updatedAt": "2026-11-03T08:21:15.611Z"
     },
@@ -2315,8 +2315,8 @@
       "status": "practicing",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-11-05T10:26:05.084Z",
-      "playCount": 3,
+      "lastPlayed": "2026-12-26T05:40:43.115Z",
+      "playCount": 4,
       "createdAt": "2026-10-26T13:35:38.000Z",
       "updatedAt": "2026-11-05T10:27:15.945Z"
     },
@@ -5201,8 +5201,8 @@
       "status": "needs-practice",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-11-12T07:08:09.283Z",
-      "playCount": 3,
+      "lastPlayed": "2026-12-26T05:40:45.310Z",
+      "playCount": 4,
       "createdAt": "2026-11-02T12:53:18.132Z",
       "updatedAt": "2026-11-02T13:03:37.063Z"
     },
@@ -5262,8 +5262,8 @@
       "status": "practicing",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-12-26T03:24:50.682Z",
-      "playCount": 4,
+      "lastPlayed": "2026-12-26T05:40:46.904Z",
+      "playCount": 5,
       "createdAt": "2026-11-02T13:49:53.793Z",
       "updatedAt": "2026-11-04T02:00:18.264Z"
     },
@@ -6479,6 +6479,22 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "breton/son ar chistr.abc",
+      "timestamp": "2026-12-26T05:40:48.446Z"
+    },
+    {
+      "filePath": "pop/queen/who wants to live forever.abc",
+      "timestamp": "2026-12-26T05:40:46.904Z"
+    },
+    {
+      "filePath": "pop/jamiroquai/virtual insanity.abc",
+      "timestamp": "2026-12-26T05:40:45.310Z"
+    },
+    {
+      "filePath": "french/la vie en rose.abc",
+      "timestamp": "2026-12-26T05:40:43.115Z"
+    },
+    {
       "filePath": "film/zimmer/this land.abc",
       "timestamp": "2026-12-26T04:26:22.887Z"
     },
@@ -6523,10 +6539,6 @@
       "timestamp": "2026-12-26T03:26:53.239Z"
     },
     {
-      "filePath": "pop/queen/who wants to live forever.abc",
-      "timestamp": "2026-12-26T03:24:50.682Z"
-    },
-    {
       "filePath": "film/hisaishi/carrying you.abc",
       "timestamp": "2026-12-26T02:53:57.327Z"
     },
@@ -6545,18 +6557,6 @@
     {
       "filePath": "film/axel f.abc",
       "timestamp": "2026-12-26T02:48:30.587Z"
-    },
-    {
-      "filePath": "film/the good the bad and the ugly.abc",
-      "timestamp": "2026-12-26T02:42:39.766Z"
-    },
-    {
-      "filePath": "film/the third man.abc",
-      "timestamp": "2026-12-26T02:42:22.317Z"
-    },
-    {
-      "filePath": "film/star wars main theme.abc",
-      "timestamp": "2026-12-25T19:30:47.279Z"
     }
   ],
   "activity": {
