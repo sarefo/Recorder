@@ -1509,12 +1509,13 @@
       "createdAt": "2026-12-25T17:56:50.869Z"
     },
     "film/my favorite things.abc": {
-      "status": null,
-      "favorite": false,
+      "status": "needs-practice",
+      "favorite": true,
       "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-25T17:56:50.869Z"
+      "lastPlayed": "2026-12-26T03:29:35.282Z",
+      "playCount": 1,
+      "createdAt": "2026-12-25T17:56:50.869Z",
+      "updatedAt": "2026-12-26T03:30:02.228Z"
     },
     "film/my heart will go on.abc": {
       "status": null,
@@ -6084,6 +6085,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "film/my favorite things.abc",
+      "timestamp": "2026-12-26T03:29:35.282Z"
+    },
+    {
       "filePath": "film/jaws theme.abc",
       "timestamp": "2026-12-26T03:28:45.081Z"
     },
@@ -6158,10 +6163,6 @@
     {
       "filePath": "classical/fucik/entry of the gladiators.abc",
       "timestamp": "2026-12-23T09:52:57.271Z"
-    },
-    {
-      "filePath": "film/imperial march.abc",
-      "timestamp": "2026-12-22T05:08:52.901Z"
     }
   ],
   "activity": {
@@ -6919,6 +6920,7 @@
       "film/hook.abc": 1,
       "film/james bond theme.abc": 1,
       "film/jaws theme.abc": 1,
+      "film/my favorite things.abc": 1,
       "film/poledouris/robocop.abc": 1,
       "film/raiders march.abc": 1,
       "film/star wars main theme.abc": 1,
@@ -7878,6 +7880,11 @@
       "path": "film/herrmann/psycho.abc",
       "status": "needs-practice",
       "at": "2026-12-26T02:53:32.811Z"
+    },
+    {
+      "path": "film/my favorite things.abc",
+      "status": "needs-practice",
+      "at": "2026-12-26T03:30:02.228Z"
     }
   ],
   "marks": {
@@ -8843,6 +8850,32 @@
         "transSeen": 1,
         "count": 1,
         "at": "2026-11-12T15:57:02.959Z"
+      }
+    },
+    "film/my favorite things.abc": {
+      "30": {
+        "pitch": "_B",
+        "prev": "c",
+        "pitchSeen": 11,
+        "transSeen": 4,
+        "count": 1,
+        "at": "2026-12-26T03:29:45.403Z"
+      },
+      "31": {
+        "pitch": "_E",
+        "prev": "_B",
+        "pitchSeen": 4,
+        "transSeen": 2,
+        "count": 1,
+        "at": "2026-12-26T03:29:45.407Z"
+      },
+      "83": {
+        "pitch": "_e",
+        "prev": "d",
+        "pitchSeen": 3,
+        "transSeen": 3,
+        "count": 1,
+        "at": "2026-12-26T03:29:45.408Z"
       }
     },
     "film/poledouris/robocop.abc": {
@@ -12198,6 +12231,23 @@
         "8": {
           "state": "red",
           "pitch": "_B"
+        }
+      }
+    },
+    "film/my favorite things.abc": {
+      "at": "2026-12-26T03:29:35.406Z",
+      "notes": {
+        "30": {
+          "state": "red",
+          "pitch": "_B"
+        },
+        "31": {
+          "state": "red",
+          "pitch": "_E"
+        },
+        "83": {
+          "state": "red",
+          "pitch": "_e"
         }
       }
     },
