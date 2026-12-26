@@ -1638,8 +1638,8 @@
       "status": null,
       "favorite": false,
       "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
+      "lastPlayed": "2026-12-26T02:42:12.356Z",
+      "playCount": 2,
       "createdAt": "2026-11-07T03:10:49.713Z"
     },
     "film/tiersen/la valse d'amelie.abc": {
@@ -5975,6 +5975,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "film/the third man.abc",
+      "timestamp": "2026-12-26T02:42:12.356Z"
+    },
+    {
       "filePath": "film/star wars main theme.abc",
       "timestamp": "2026-12-25T19:30:47.279Z"
     },
@@ -6049,10 +6053,6 @@
     {
       "filePath": "japanese/hashire kotaro.abc",
       "timestamp": "2026-12-20T03:52:04.933Z"
-    },
-    {
-      "filePath": "japanese/haru no ogawa.abc",
-      "timestamp": "2026-12-20T03:50:36.053Z"
     }
   ],
   "activity": {
@@ -6804,7 +6804,8 @@
       "film/james bond theme.abc": 1,
       "film/poledouris/robocop.abc": 1,
       "film/raiders march.abc": 1,
-      "film/star wars main theme.abc": 1
+      "film/star wars main theme.abc": 1,
+      "film/the third man.abc": 1
     }
   },
   "statusLog": [
@@ -8661,6 +8662,16 @@
         "transSeen": 7,
         "count": 1,
         "at": "2026-12-25T19:30:57.401Z"
+      }
+    },
+    "film/the third man.abc": {
+      "133": {
+        "pitch": "_B",
+        "prev": "c",
+        "pitchSeen": 2,
+        "transSeen": 1,
+        "count": 1,
+        "at": "2026-12-26T02:41:50.174Z"
       }
     },
     "french/belle qui tiens ma vie.abc": {
@@ -11922,6 +11933,15 @@
       "at": "2026-12-25T19:30:47.391Z",
       "notes": {
         "5": {
+          "state": "red",
+          "pitch": "_B"
+        }
+      }
+    },
+    "film/the third man.abc": {
+      "at": "2026-12-26T02:41:40.169Z",
+      "notes": {
+        "133": {
           "state": "red",
           "pitch": "_B"
         }
