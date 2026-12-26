@@ -4871,17 +4871,18 @@
       "status": null,
       "favorite": false,
       "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
+      "lastPlayed": "2026-12-26T10:35:33.509Z",
+      "playCount": 1,
       "createdAt": "2026-12-26T10:33:53.232Z"
     },
     "medieval/trotto.abc": {
-      "status": null,
-      "favorite": false,
+      "status": "needs-practice",
+      "favorite": true,
       "notes": "",
       "lastPlayed": "2026-12-26T10:34:59.220Z",
       "playCount": 1,
-      "createdAt": "2026-12-26T10:33:53.232Z"
+      "createdAt": "2026-12-26T10:33:53.232Z",
+      "updatedAt": "2026-12-26T10:35:30.168Z"
     },
     "mexican/cielito lindo.abc": {
       "status": null,
@@ -6584,6 +6585,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "medieval/stella splendens.abc",
+      "timestamp": "2026-12-26T10:35:33.509Z"
+    },
+    {
       "filePath": "medieval/trotto.abc",
       "timestamp": "2026-12-26T10:34:59.220Z"
     },
@@ -6658,10 +6663,6 @@
     {
       "filePath": "film/zimmer/rain man.abc",
       "timestamp": "2026-12-26T04:24:16.354Z"
-    },
-    {
-      "filePath": "film/anything goes.abc",
-      "timestamp": "2026-12-26T03:38:04.098Z"
     }
   ],
   "activity": {
@@ -7439,6 +7440,8 @@
       "klezmer/alter sher.abc": 1,
       "korean/arirang.abc": 1,
       "medieval/saltarello.abc": 1,
+      "medieval/stella splendens.abc": 1,
+      "medieval/trotto.abc": 1,
       "pop/queen/who wants to live forever.abc": 1,
       "scottish/balquidder_lasses.abc": 2,
       "yiddish/bei mir bist du schon.abc": 2
@@ -8424,6 +8427,11 @@
       "path": "korean/arirang.abc",
       "status": "good",
       "at": "2026-12-26T08:19:44.485Z"
+    },
+    {
+      "path": "medieval/trotto.abc",
+      "status": "needs-practice",
+      "at": "2026-12-26T10:35:30.168Z"
     }
   ],
   "marks": {
@@ -10797,6 +10805,16 @@
         "transSeen": 1,
         "count": 1,
         "at": "2026-10-25T09:41:45.489Z"
+      }
+    },
+    "medieval/trotto.abc": {
+      "7": {
+        "pitch": "_B",
+        "prev": "c",
+        "pitchSeen": 22,
+        "transSeen": 11,
+        "count": 1,
+        "at": "2026-12-26T10:35:09.348Z"
       }
     },
     "norwegian/bortkomne.abc": {
