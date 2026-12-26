@@ -1,0 +1,16 @@
+X: 1
+T: Spirit: Stallion of the Cimarron (Reunion)
+O: Hans Zimmer, Spirit, 2002
+N: Sweeping main theme in original Bb major (range C4-F5).
+N: From hamienet 369019684131498; chords from bass & rhythm tracks.
+L: 1/8
+Q: 1/4=120
+%%MIDI gchord fGHIfGHI
+M: 4/4
+K: Bb
+D BA | "Gm"B4- BD BA | "Cm7"B4- BE BA | "Cm7"B4 "F/A"c2 F2 | "Bb"d4- dF dc |
+"Bb"d4- dF dc | "Dm/A"d4- dF dc | "Gm"d4 "Cm"e4 | "F"c4- cF fe |
+"Dm"f4 A4 | "Gm"B4- BB cd | "Cm"e4 "F7/A"f2 e2 | "Bbsus4"e4 "Bb"d2 BA |
+"Gm"B4- BD BA | "C7/E"B4- BC Bc | "Ebmaj7"d3 c3 B2 | "Eb"d3 c- cG Bc |
+"Bb/F"d6 dc | d6 de | "F"c6 cB | c6 dc |
+"Eb"B6 BA | "Eb"B4 "F"c4 | "Bb"B8- | B4 z |]

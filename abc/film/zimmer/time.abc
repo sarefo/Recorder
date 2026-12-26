@@ -1,0 +1,14 @@
+X: 1
+T: Time
+O: Hans Zimmer, Inception, 2010
+N: Soaring theme & piano outro, +3 st to Cdor for range (original Am).
+N: From hamienet 368591060181531; harmony cross-checked w/ bitmidi.
+L: 1/8
+Q: 1/4=67
+M: 4/4
+%%MIDI gchord fGHIfGHI
+K: Cdor
+"Cm"E4 G2 C2 | "Gm"B4 A2 G2 | "Bb"d4 c2 f2 | "F"a4 g2 c2 |
+"Cm"E4 G2 C2 | "Ebmaj7"d4 c2 B2 | "Bb"d4 c2 f2 | "F"a4 g2 c2 |
+"Cm"E8 | "Gm"B8 | "Bb"d8 | "F"a8 |
+"Cm"E8 | "Ebmaj7"d8 | "Bb"d8 | "F"a8 |]

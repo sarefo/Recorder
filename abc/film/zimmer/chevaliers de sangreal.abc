@@ -1,0 +1,15 @@
+X: 1
+T: Chevaliers de Sangreal
+O: Hans Zimmer, The Da Vinci Code, 2006
+N: Main soaring theme & climax in Gm (orig. Dm, -7 st) for recorder.
+N: Verified & chords from hamienet 369010973381333 & 35975 (503).
+L: 1/8
+Q: 1/4=60
+%%MIDI gchord fGHIfGHI
+M: 4/4
+K: Gm
+D2 | "Gm"B6 D2 | G6 A2 | "Bb/F"B6 D2 | F6 B2 |
+"F/C"c6 F2 | A6 c2 | "Dm"d6 F2 | A6 d2 ||
+|: "Cm"e6 G2 | c6 d2 | "Eb/Bb"e6 G2 | B6 e2 |
+"Bb/F"f6 B2 |1 d6 f2 | "Gm"g6 B2 | d6 g2 :|
+|2 d6 Bd | "Cm"c6 |]

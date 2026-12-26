@@ -1,0 +1,15 @@
+X: 1
+T: Driving Miss Daisy
+O: Hans Zimmer, Driving Miss Daisy, 1989
+N: Jaunty clarinet main theme & syncopated B theme in F (orig. C/Am).
+N: From hamienet 12627 (ch1 +5st, ch4 -7st for recorder range D4-F5).
+L: 1/8
+Q: 1/4=132
+%%MIDI gchord bzzczbzc
+M: 4/4
+K: F
+|: "F"fc dA c2 df- | "F6"fc dA "F"c4 | "F"fc dA c2 d_A- |1 "Bb7/F"_AG FD "F"F4 :|2 "Bb7/F"_AG FD "F"F2 GA ||
+"Gm"B2 G "C7"E2 B2 A- | "F"A F2 "Bb"D2 z DF | "Em7b5"G2 F "A7"A2 G2 G- | "D"G ^F2 "D7"G2 A2 z |
+"Gm"B2 z "C7"c2 G2 A- | "F"A c2 "Bb"d2 f2 c- | "F/A"c F2 "Gm"B2 c2 A- | "A7"A G2 G "Dm"F2 GA |
+"Gm"B2 G "C7"E2 B2 A- | "F"A F2 "Bb"D2 z DF | "Em7b5"G2 F "A7"A2 G2 G- | "Dm"G F2 "Am/C"E2 F2 D- | "Bb"D6 z2 ||
+"F"fc dA c2 df- | "F6"fc dA "F"c4 | "F"fc dA c2 d_A- | "Bb7/F"_AG FD "F"F4 |]

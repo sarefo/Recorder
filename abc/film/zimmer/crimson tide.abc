@@ -1,0 +1,15 @@
+X: 1
+T: Crimson Tide (Roll Tide)
+O: Hans Zimmer, Crimson Tide, 1995
+N: Main choral & brass naval theme in Gm (orig. Dm, +5st) for D4-G5.
+N: Melody & chords from hamienet 12611 (brass, horn, choir & strings).
+L: 1/8
+Q: 1/4=79
+%%MIDI gchord bzczbzcz
+M: 4/4
+K: Gm
+D2 | "Gm"G6 A2 | B4 d4 | "Eb"e8 | G4 e3 d |
+"Cm"c6 G2 | "F"F3 D A3 G | "Gm"G6 D2 |
+G3 B AG Bd | "Eb"g4 G2 A2 | "Bb/D"B4 "Cm/Eb"c4 | "D"d6 D2 ||
+"Gm"G3 B AG Bd | "Eb"e4 G2 e3/2d/ | "Cm"c3 c/B/ "F"A2 F2 | "Gm"G6 D2 |
+G3 B AG Bd | "Eb"g4 G2 A2 | "Bb"B4 "Cm"c4 | "D"d8 | "Gm"G6 |]

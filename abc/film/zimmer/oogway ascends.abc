@@ -1,0 +1,14 @@
+X: 1
+T: Oogway Ascends
+O: Hans Zimmer & John Powell, Kung Fu Panda, 2008
+N: Main theme in original Dm (C4-A5); high climax adapted for range.
+N: From hamienet 368780289004081, cross-checked vs hamienet 49466.
+L: 1/8
+Q: 1/4=80
+%%MIDI gchord fGHIfGHI
+M: 4/4
+K: Dm
+"Dm"D4 F2 d2 | "F"c4 A4 | "Gm"G3 A G2 F2 | "Bb"D6 z2 |
+"F"F4 A2 f2 | "Am"e4 c2 A2 | "Gm/Bb"G2 A2 c3 A | "C"G8 | "C"z4 "Am/C"A2 c2 |
+"Bb"d4 a3 f- | "Fsus4"f4 "F"A2 c2 | "Gm"d4 g3 f- | "Dm"f4 A2 c2 |
+"Bb"d2 f2 d2 c2 | "Am/C"A2 c2 "C"G2 F2 | "Bb"D2 F2 D2 C2 | "Am/C"A2 c2 "C"G3 F | "Dm"D8 |]

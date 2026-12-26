@@ -1,0 +1,16 @@
+X: 1
+T: This Land
+O: Hans Zimmer, The Lion King, 1994
+N: Opening & grand climax in original C & G major (range D4-G5).
+N: From hamienet 7916 (1287 identical), verified vs 368798157603505.
+L: 1/8
+Q: 1/4=62
+%%MIDI gchord bzbzbzbz
+M: 4/4
+K: C
+G2 | "C"c2 B2 A3 G | "F/C"A2 G2 A2 c2 | "C/E"c2 B2 A3 G | "F"A6 "G/B"B2 |
+"C/G"c2 B2 c3 g | "F"g2 f2 e2 d2 | "C"f2 e2 "Am"c3 e | "G"d8 ||
+[K:G] "G/D"G2 A2 G3 D | "C"E2 D2 E2 G2 | "G/B"G2 A2 G3 D | "C"E4- "Am"E2 F2 |
+"G/D"G2 F2 G3 d | "C"d2 c2 B2 A2 | "G"c2 B2 "Em"G3 B | "D"A6 D2 |
+"G"G2 F2 E3 D | "C"E2 D2 E2 F2 | "G/B"G2 F2 E3 D | "C"E8 |
+"C"E2 "D"F2 "Am7"G2 "D/F#"d2 | "G"d8 | "G"g6 |]

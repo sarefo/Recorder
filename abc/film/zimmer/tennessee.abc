@@ -1,0 +1,13 @@
+X: 1
+T: Tennessee
+O: Hans Zimmer, Pearl Harbor, 2001
+N: Main soaring theme in original C major (range C4-C5).
+N: From hamienet 368734635811578, verified vs 34859 & 354066310820607.
+L: 1/8
+Q: 1/4=80
+%%MIDI gchord fGHIfGHI
+M: 4/4
+K: C
+B2 |: "C"c2 B2 c2 E2 | "Em"G6 G2 | "F"A2 G2 A2 C2 | "C"E4 "G/B"D2 B2 |
+"Am"c2 B2 c2 E2 | "Em"G6 G2 | "Dm7"F2 E2 D2 C2 |1 "C/G"E4 "G"D2 B2 :|
+|2 "F"F2 E2 D2 C2 | "F/G"F2 E2 "G"D3 C | "C"C6 |]

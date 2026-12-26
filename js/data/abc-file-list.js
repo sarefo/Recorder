@@ -1522,10 +1522,129 @@ class AbcFileList {
                 "added": "2026-12-26"
         },
         {
+                "name": "Chevaliers de Sangreal",
+                "file": "film/zimmer/chevaliers de sangreal.abc",
+                "category": "film/zimmer",
+                "hash": "22f6a627ec",
+                "added": "2026-12-26"
+        },
+        {
+                "name": "Cornfield Chase",
+                "file": "film/zimmer/cornfield chase.abc",
+                "category": "film/zimmer",
+                "hash": "1767eddde6",
+                "added": "2026-12-26"
+        },
+        {
+                "name": "Crimson Tide (Roll Tide)",
+                "file": "film/zimmer/crimson tide.abc",
+                "category": "film/zimmer",
+                "hash": "356e6cd5c6",
+                "added": "2026-12-26"
+        },
+        {
+                "name": "Davy Jones",
+                "file": "film/zimmer/davy jones.abc",
+                "category": "film/zimmer",
+                "hash": "31c35a8fc6",
+                "added": "2026-12-26"
+        },
+        {
+                "name": "Discombobulate",
+                "file": "film/zimmer/discombobulate.abc",
+                "category": "film/zimmer",
+                "hash": "5ae1272783",
+                "added": "2026-12-26"
+        },
+        {
+                "name": "Driving Miss Daisy",
+                "file": "film/zimmer/driving miss daisy.abc",
+                "category": "film/zimmer",
+                "hash": "ef9d2e36a4",
+                "added": "2026-12-26"
+        },
+        {
                 "name": "He's a Pirate",
                 "file": "film/zimmer/hes a pirate.abc",
                 "category": "film/zimmer",
                 "hash": "8d2e4b9bb2",
+                "added": "2026-12-26"
+        },
+        {
+                "name": "Jack Sparrow",
+                "file": "film/zimmer/jack sparrow.abc",
+                "category": "film/zimmer",
+                "hash": "417e074f07",
+                "added": "2026-12-26"
+        },
+        {
+                "name": "Man of Steel (Flight)",
+                "file": "film/zimmer/man of steel.abc",
+                "category": "film/zimmer",
+                "hash": "ce2d8fb874",
+                "added": "2026-12-26"
+        },
+        {
+                "name": "Now We Are Free",
+                "file": "film/zimmer/now we are free.abc",
+                "category": "film/zimmer",
+                "hash": "69b5f158e9",
+                "added": "2026-12-26"
+        },
+        {
+                "name": "Oogway Ascends",
+                "file": "film/zimmer/oogway ascends.abc",
+                "category": "film/zimmer",
+                "hash": "1c0a73e992",
+                "added": "2026-12-26"
+        },
+        {
+                "name": "Rain Man",
+                "file": "film/zimmer/rain man.abc",
+                "category": "film/zimmer",
+                "hash": "1a92466d77",
+                "added": "2026-12-26"
+        },
+        {
+                "name": "Spirit: Stallion of the Cimarron (Reunion)",
+                "file": "film/zimmer/spirit reunion.abc",
+                "category": "film/zimmer",
+                "hash": "317e6e6fe0",
+                "added": "2026-12-26"
+        },
+        {
+                "name": "Tennessee",
+                "file": "film/zimmer/tennessee.abc",
+                "category": "film/zimmer",
+                "hash": "7e03ef1ad1",
+                "added": "2026-12-26"
+        },
+        {
+                "name": "The Dark Knight",
+                "file": "film/zimmer/the dark knight.abc",
+                "category": "film/zimmer",
+                "hash": "e40aba2e17",
+                "added": "2026-12-26"
+        },
+        {
+                "name": "The Rock (Hummell Gets the Rockets)",
+                "file": "film/zimmer/the rock.abc",
+                "category": "film/zimmer",
+                "hash": "0a3fb78946",
+                "added": "2026-12-26"
+        },
+        {
+                "name": "This Land",
+                "file": "film/zimmer/this land.abc",
+                "category": "film/zimmer",
+                "hash": "aa7b58a7c1",
+                "added": "2026-12-26"
+        },
+        {
+                "name": "Time",
+                "file": "film/zimmer/time.abc",
+                "category": "film/zimmer",
+                "hash": "8bff16a862",
                 "added": "2026-12-26"
         },
         {

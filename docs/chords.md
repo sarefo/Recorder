@@ -182,3 +182,14 @@ follows the cadence notes.
   - Fixed all 70 `abc/klezmer/` loop, repeat-join, and over-full bar errors
     (172/172 klezmer tunes now pass `abc_loop_check.mjs --bad --bars`, leaving
     only the deferred `chamberguito.abc` across the entire 785-tune repo).
+- 2026-12-26 (third pass):
+  - Organized multi-tune film composers into subdirectories under `abc/film/`:
+    `williams/` (20), `zimmer/` (18), `hisaishi/` (7), `morricone/` (5),
+    `poledouris/` (5), `herrmann/` (2), `horner/` (2), `steiner/` (2),
+    `rodgers/` (2).
+  - Added 17 Hans Zimmer film classics into `abc/film/zimmer/` (`time`,
+    `cornfield chase`, `now we are free`, `this land`, `davy jones`,
+    `jack sparrow`, `chevaliers de sangreal`, `oogway ascends`,
+    `discombobulate`, `crimson tide`, `the rock`, `tennessee`,
+    `driving miss daisy`, `rain man`, `the dark knight`, `man of steel`,
+    `spirit reunion`) — all with sourced chords and idiomatic `%%MIDI gchord`.

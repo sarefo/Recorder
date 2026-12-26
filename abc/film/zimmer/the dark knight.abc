@@ -1,0 +1,16 @@
+X: 1
+T: The Dark Knight
+O: Hans Zimmer & James Newton Howard, The Dark Knight, 2008
+N: Heroic brass theme in original Dm (+12 st, D4-A5 for recorder).
+N: From hamienet 369020469535441 (Dark Knight Suite: Part 1).
+L: 1/8
+M: 4/4
+Q: 1/4=104
+%%MIDI gchord fcfcfcfc
+K: Dm
+"F"a8 | "Bb"d8 | "Gm"g8 | "A"^c8 |
+"Dm"d4 A2 d2- | "Bb"d8- | "Dm/C"d4 "C"G2 c2- | "Am"c8 ||
+"Gm"g6 e2 | "Dm"f4 d4- | d4 A2 d2 | "Bb"d6 d2- |
+"Gm"d6 e2 | "Dm"f8- | f4 A2 d2- | "Bb"d8- |
+"Dm/C"d4 "C"G2 c2- | "Am"c8- | "C/Bb"c4 "Bb"D2 d2- | "Dm"d8 |
+"C"c2 c2 c2 c2 | "Dm"d8- | d8- | d8 |]

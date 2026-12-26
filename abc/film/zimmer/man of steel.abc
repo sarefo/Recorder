@@ -1,0 +1,14 @@
+X: 1
+T: Man of Steel (Flight)
+O: Hans Zimmer, Man of Steel, 2013
+N: Main piano/brass theme & driving string ostinato in C (C4-G5).
+N: From hamienet 353353747309088 (+12 st from solo guitar pitch).
+L: 1/8
+Q: 1/4=100
+%%MIDI gchord fGHIfGHI
+M: 4/4
+K: C
+Gc |: "C"g8- | g4 f2 c2 | "C"e6 c2 | "F"g4 "Dm/F"d4 |
+"Am"e6 c2 | "F"f4 f2 e2 | "Gsus4"d4- "G"d4 |1 "C"c6 Gc :|2 "C"c8 ||
+"F"C3 D EF ED | EF GF ED ED | "G"C3 D EF ED | EF GF ED ED |
+"Am"C3 D EF ED | EF GF ED EC- | "G/B"C3 E "C"FE DE | FG FE DE DC- | "C"C6 |]
