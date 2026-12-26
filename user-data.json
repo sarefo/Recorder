@@ -1009,6 +1009,14 @@
       "playCount": 0,
       "createdAt": "2026-11-07T03:10:49.713Z"
     },
+    "film/across the stars.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-26T03:24:46.506Z"
+    },
     "film/anything goes.abc": {
       "status": "good",
       "favorite": true,
@@ -1067,6 +1075,14 @@
       "playCount": 0,
       "createdAt": "2026-11-07T03:10:49.713Z"
     },
+    "film/close encounters.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-26T03:24:46.506Z"
+    },
     "film/colonel bogey.abc": {
       "status": null,
       "favorite": false,
@@ -1083,6 +1099,14 @@
       "playCount": 0,
       "createdAt": "2026-11-06T17:04:02.205Z"
     },
+    "film/duel of the fates.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-26T03:24:46.506Z"
+    },
     "film/edelweiss.abc": {
       "status": null,
       "favorite": false,
@@ -1090,6 +1114,14 @@
       "lastPlayed": null,
       "playCount": 0,
       "createdAt": "2026-11-07T03:10:49.713Z"
+    },
+    "film/et flying theme.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-26T03:24:46.506Z"
     },
     "film/for the love of a princess.abc": {
       "status": null,
@@ -1231,6 +1263,22 @@
       "playCount": 0,
       "createdAt": "2026-11-07T03:10:49.713Z"
     },
+    "film/hook.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-26T03:24:46.506Z"
+    },
+    "film/hymn to the fallen.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-26T03:24:46.506Z"
+    },
     "film/imperial march.abc": {
       "status": "good",
       "favorite": true,
@@ -1256,6 +1304,14 @@
       "playCount": 1,
       "createdAt": "2026-12-25T17:56:50.869Z",
       "updatedAt": "2026-12-25T19:28:54.636Z"
+    },
+    "film/jaws theme.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-26T03:24:46.506Z"
     },
     "film/jurassic park.abc": {
       "status": null,
@@ -1549,6 +1605,14 @@
       "playCount": 0,
       "createdAt": "2026-12-25T19:19:23.806Z"
     },
+    "film/princess leias theme.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-26T03:24:46.506Z"
+    },
     "film/raiders march.abc": {
       "status": null,
       "favorite": false,
@@ -1573,6 +1637,14 @@
       "playCount": 1,
       "createdAt": "2026-11-01T03:17:30.923Z"
     },
+    "film/somewhere in my memory.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-26T03:24:46.506Z"
+    },
     "film/star wars main theme.abc": {
       "status": null,
       "favorite": false,
@@ -1580,6 +1652,14 @@
       "lastPlayed": "2026-12-25T19:30:47.279Z",
       "playCount": 1,
       "createdAt": "2026-12-25T17:56:50.869Z"
+    },
+    "film/superman march.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-26T03:24:46.506Z"
     },
     "film/taras theme.abc": {
       "status": null,
@@ -1596,6 +1676,14 @@
       "lastPlayed": null,
       "playCount": 0,
       "createdAt": "2026-12-25T17:56:50.869Z"
+    },
+    "film/the force theme.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-26T03:24:46.506Z"
     },
     "film/the godfather.abc": {
       "status": null,
@@ -1629,6 +1717,14 @@
       "lastPlayed": null,
       "playCount": 0,
       "createdAt": "2026-12-25T17:56:50.869Z"
+    },
+    "film/the olympic spirit.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-26T03:24:46.506Z"
     },
     "film/the shadow of your smile.abc": {
       "status": null,
@@ -1670,6 +1766,14 @@
       "lastPlayed": null,
       "playCount": 0,
       "createdAt": "2026-12-25T19:19:23.806Z"
+    },
+    "film/yodas theme.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-26T03:24:46.506Z"
     },
     "film/yumejis theme.abc": {
       "status": null,
@@ -4763,8 +4867,8 @@
       "status": "practicing",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-11-04T01:58:12.388Z",
-      "playCount": 3,
+      "lastPlayed": "2026-12-26T03:24:50.682Z",
+      "playCount": 4,
       "createdAt": "2026-11-02T13:49:53.793Z",
       "updatedAt": "2026-11-04T02:00:18.264Z"
     },
@@ -5980,6 +6084,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "pop/queen/who wants to live forever.abc",
+      "timestamp": "2026-12-26T03:24:50.682Z"
+    },
+    {
       "filePath": "film/hisaishi/carrying you.abc",
       "timestamp": "2026-12-26T02:53:57.327Z"
     },
@@ -6054,10 +6162,6 @@
     {
       "filePath": "french/tourdion.abc",
       "timestamp": "2026-12-20T06:28:38.971Z"
-    },
-    {
-      "filePath": "trinidadian/matilda.abc",
-      "timestamp": "2026-12-20T06:27:05.177Z"
     }
   ],
   "activity": {
@@ -6816,7 +6920,8 @@
       "film/star wars main theme.abc": 1,
       "film/the good the bad and the ugly.abc": 2,
       "film/the third man.abc": 2,
-      "film/unchained melody.abc": 1
+      "film/unchained melody.abc": 1,
+      "pop/queen/who wants to live forever.abc": 1
     }
   },
   "statusLog": [
