@@ -1606,8 +1606,8 @@
       "status": null,
       "favorite": false,
       "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
+      "lastPlayed": "2026-12-26T02:42:39.766Z",
+      "playCount": 1,
       "createdAt": "2026-11-07T03:10:49.713Z"
     },
     "film/the lonely shepherd.abc": {
@@ -5975,6 +5975,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "film/the good the bad and the ugly.abc",
+      "timestamp": "2026-12-26T02:42:39.766Z"
+    },
+    {
       "filePath": "film/the third man.abc",
       "timestamp": "2026-12-26T02:42:22.317Z"
     },
@@ -6049,10 +6053,6 @@
     {
       "filePath": "japanese/koinobori.abc",
       "timestamp": "2026-12-20T03:53:18.839Z"
-    },
-    {
-      "filePath": "japanese/hashire kotaro.abc",
-      "timestamp": "2026-12-20T03:52:04.933Z"
     }
   ],
   "activity": {
@@ -6805,6 +6805,7 @@
       "film/poledouris/robocop.abc": 1,
       "film/raiders march.abc": 1,
       "film/star wars main theme.abc": 1,
+      "film/the good the bad and the ugly.abc": 1,
       "film/the third man.abc": 2
     }
   },
