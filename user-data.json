@@ -1141,12 +1141,13 @@
       "createdAt": "2026-01-18T20:46:38.366Z"
     },
     "film/herrmann/psycho.abc": {
-      "status": null,
-      "favorite": false,
+      "status": "needs-practice",
+      "favorite": true,
       "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-25T19:19:23.806Z"
+      "lastPlayed": "2026-12-26T02:53:03.274Z",
+      "playCount": 1,
+      "createdAt": "2026-12-25T19:19:23.806Z",
+      "updatedAt": "2026-12-26T02:53:32.811Z"
     },
     "film/herrmann/twisted nerve.abc": {
       "status": null,
@@ -1176,8 +1177,8 @@
       "status": null,
       "favorite": false,
       "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
+      "lastPlayed": "2026-12-26T02:53:57.327Z",
+      "playCount": 1,
       "createdAt": "2026-12-25T17:56:50.869Z"
     },
     "film/hisaishi/kiki_town.abc": {
@@ -5979,6 +5980,14 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "film/hisaishi/carrying you.abc",
+      "timestamp": "2026-12-26T02:53:57.327Z"
+    },
+    {
+      "filePath": "film/herrmann/psycho.abc",
+      "timestamp": "2026-12-26T02:53:03.274Z"
+    },
+    {
       "filePath": "film/unchained melody.abc",
       "timestamp": "2026-12-26T02:51:25.897Z"
     },
@@ -6049,14 +6058,6 @@
     {
       "filePath": "trinidadian/matilda.abc",
       "timestamp": "2026-12-20T06:27:05.177Z"
-    },
-    {
-      "filePath": "classical/bach/tiefer_not.abc",
-      "timestamp": "2026-12-20T06:25:35.990Z"
-    },
-    {
-      "filePath": "pop/the bangles/eternal flame.abc",
-      "timestamp": "2026-12-20T06:20:29.953Z"
     }
   ],
   "activity": {
@@ -6807,6 +6808,7 @@
       "film/20th century fox fanfare.abc": 1,
       "film/axel f.abc": 1,
       "film/cinema paradiso.abc": 1,
+      "film/herrmann/psycho.abc": 1,
       "film/james bond theme.abc": 1,
       "film/poledouris/robocop.abc": 1,
       "film/raiders march.abc": 1,
@@ -7761,6 +7763,11 @@
       "path": "film/unchained melody.abc",
       "status": "practicing",
       "at": "2026-12-26T02:51:36.619Z"
+    },
+    {
+      "path": "film/herrmann/psycho.abc",
+      "status": "needs-practice",
+      "at": "2026-12-26T02:53:32.811Z"
     }
   ],
   "marks": {
@@ -11849,6 +11856,23 @@
         "28": {
           "state": "red",
           "pitch": "F"
+        }
+      }
+    },
+    "film/hisaishi/carrying you.abc": {
+      "at": "2026-12-26T02:53:57.450Z",
+      "notes": {
+        "2": {
+          "state": "red",
+          "pitch": "_B"
+        },
+        "14": {
+          "state": "red",
+          "pitch": "_E"
+        },
+        "50": {
+          "state": "red",
+          "pitch": "_e"
         }
       }
     },
