@@ -3228,8 +3228,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-12-22T04:50:07.945Z",
-      "playCount": 21,
+      "lastPlayed": "2026-12-26T09:51:37.976Z",
+      "playCount": 22,
       "createdAt": "2026-11-03T12:52:58.238Z",
       "updatedAt": "2026-11-04T01:54:06.152Z"
     },
@@ -6488,6 +6488,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "jazz/moon river.abc",
+      "timestamp": "2026-12-26T09:51:37.976Z"
+    },
+    {
       "filePath": "jazz/autumn leaves.abc",
       "timestamp": "2026-12-26T09:48:51.715Z"
     },
@@ -6562,10 +6566,6 @@
     {
       "filePath": "film/the force theme.abc",
       "timestamp": "2026-12-26T03:31:45.747Z"
-    },
-    {
-      "filePath": "film/my favorite things.abc",
-      "timestamp": "2026-12-26T03:29:35.282Z"
     }
   ],
   "activity": {
@@ -7339,6 +7339,7 @@
       "film/zimmer/this land.abc": 1,
       "jazz/autumn leaves.abc": 1,
       "jazz/blue bossa.abc": 1,
+      "jazz/moon river.abc": 1,
       "klezmer/alter sher.abc": 1,
       "korean/arirang.abc": 1,
       "pop/queen/who wants to live forever.abc": 1,
