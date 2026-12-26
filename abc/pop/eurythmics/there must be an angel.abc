@@ -7,6 +7,7 @@ N:Second verse and first chorus. Melody from the lead-vocal channel of a MIDI ar
 N:Notated at double note values (quarters/eighths instead of eighths/sixteenths); the sounding tempo is unchanged
 Q:1/2=110
 L:1/8
+%%MIDI gchord fcfcfcfc
 K:Bb
 "F"z2 A2 A2 BB- |"F"B2 c c2 B3- |"Gm"B2 d2 f2 g2 |"Gm"d2 f6 |
 "C"z4 =ed zd |"C"z c2 d3 A2- |"Dm"A2 A2 A2 c2 |"Dm"A2 GD G2 F2- |

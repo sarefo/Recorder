@@ -11,6 +11,7 @@ N: bars 11-30); the Eb5 and F#4 of the lift are the source's chromatics.
 L: 1/8
 Q: 1/4=120
 M: 4/4
+%%MIDI gchord fcfcfcfc
 K: C
 "C7"z C G "G7"c B G D G |"C7"z C G c B G E G |"Em7"z E B "B7"e _e B ^F B |"Em7"z E B e _e B G B |
 "F7"z F c "C7"f e c G c |"F7"z F c "Dm7"f e c A c |"Am7"z A e a g e c A |"Am7"G8 |

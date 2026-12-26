@@ -10,6 +10,7 @@ R: Shange, Xintianyou
 M: 2/4
 L: 1/16
 Q: 1/4=66
+%%MIDI gchord fGHI
 K: C
 "C"G4G2c2 | "Am"A3GE2D2 | "G"D4c4 | d8- | d8 |
 "Am"A4G4 | "Dm"d3dc2A2 | "G"G8- | G4d2d2 |

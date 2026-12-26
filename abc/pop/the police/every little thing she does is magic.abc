@@ -7,6 +7,7 @@ N:Opening section and first verse. Melody from channel 3 (the vocal line) of a h
 N:Notated at double note values (quarters/eighths instead of eighths/sixteenths); the sounding tempo is unchanged
 Q:1/2=82
 L:1/8
+%%MIDI gchord fcfcfcfc
 K:F
 C D2 |"Bb6"F2 E F2 E2 F- |"Bb6"F "C7sus4"A4 D EF- |"Bb/D"F E2 F E2 F2 |"Em7b5"A3 D2 E3- |
 "Bb6"E C7- |"Bb6"C- "C7sus4"C4 z3 |"Bb/D"z8 |"Em7b5"z4 zC DF- |

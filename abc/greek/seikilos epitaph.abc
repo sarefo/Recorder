@@ -5,6 +5,7 @@ N: The oldest complete surviving song, carved on a tombstone near Aidin. Jack Ca
 L: 1/8
 Q: 3/8=44
 M: 6/8
+%%MIDI gchord fGHIHG
 K: Gmix
 "G"Gd2 d3|"C"(Bcd) c3|"G"B2c d(cB)|"Dm"BG2 (AF2)|
 "G"GBd c(Bc)|"Dm"BG2 (AF2)|"G"GBA cdB|"G"GG2 G(ED)|]

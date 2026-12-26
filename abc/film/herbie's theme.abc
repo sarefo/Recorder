@@ -7,6 +7,7 @@ N:Decoded from the vector data of a piano arrangement; the riff is written as th
 M:4/4
 Q:1/4=160
 L:1/8
+%%MIDI gchord bzczbzcz
 K:F
 "F" c3 A- A2 F2 |"Bb" E2 DB- B G2 F |"C" E3 E D E2 C- |"F" C4 z4 |
 "F" c3 A- A3 c |"Bb" c2 BD- D G2 F |"C" E2 E2 D E2 F- |"F" F4 z4 |

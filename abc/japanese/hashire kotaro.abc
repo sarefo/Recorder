@@ -11,6 +11,7 @@ Z: https://www.at-elise.com/elise/JPDPZO04238/ https://www.at-elise.com/elise/JP
 M: 4/4
 L: 1/8
 Q: 1/4=150
+%%MIDI gchord fcfcfcfc
 K: G
 % verse
 "G"GGGA BAGG | "C"EGGE "G"D3 z | "G"GGGA BAGG | "C"eeee "G"d3 z |

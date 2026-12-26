@@ -8,6 +8,7 @@ R: Xiaodiao
 M: 2/4
 L: 1/16
 Q: 1/4=72
+%%MIDI gchord fGHI
 K: F
 "Dm"d2c2c4- | "F"c4c2c2 | "F"f4a2g2 | "F"f2d2c4 |
 "F"f4A2c2 | "Dm"d2c2A2G2 | "F"F4F4 | "C"G2A2c2f2 |

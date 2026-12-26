@@ -9,6 +9,7 @@ N: folded down an octave. CHECK: only one arrangement compared. Chords are fitte
 L: 1/8
 Q: 1/4=120
 M: 4/4
+%%MIDI gchord bzzczbzc
 K: C
 |:"C"E2 G c4- c |"Am"B3 ^A4- A :|"C"AG/2e/2-e2 AG/2E/2-E2 |"C"AG/2e/2-e2 AG/2E/2-E2 |
 "C"AG/2e/2-e2 AG/2E/2-E2 |"C"ed/2B/2 A/2B/2A/2B/2 A/2G/2A/2G/2 E/2D-D/2 |

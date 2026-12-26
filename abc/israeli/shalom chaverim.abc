@@ -6,6 +6,7 @@ N:The mu-tech MIDI ends on the tonic, as does the choir setting, so that ending 
 M:4/4
 Q:1/4=120
 L:1/8
+%%MIDI gchord fGHIfGHI
 K:Am
 E2 |"Am" A2 AB c2 A2 |"F" c2 cd e2 e2 |"G" a6 g2 |"C" e6 e2 |
 "Dm" a2 ed c2 d2 |"Am" e2 cB A2 E2 |"F" A6 Bc |"Am" A6 |]

@@ -9,6 +9,7 @@ N: Transposed down a major third from A; transcribed from the jianpu.net Guo Son
 M: 2/4
 L: 1/16
 Q: 1/4=66
+%%MIDI gchord fGHI
 K: F
 "F"c3fAcg2 | f2A2C4 | "Dm"d3cAcGA | "C"c8 |
 "F"c2dfA2c2 | "Dm"F2A2D2C2 | "F"F3AC2DC | "C"C6z2 |

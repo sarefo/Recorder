@@ -4,6 +4,7 @@ N: Transposed to F
 M: 3/4
 Q: 1/4=88
 L: 1/8
+%%MIDI gchord fGHIJI
 K:F
 "Dm"D3E DE|"Gm"GF E2 Dz|"C7"EF G4-|"C7"G4- Gz|
 "Dm"E3F EF|"Gm"GB AG FE/2z/2|"Dm"FG A4-|"Dm"A4- Az|

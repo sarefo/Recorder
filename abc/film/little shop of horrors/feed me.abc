@@ -11,6 +11,7 @@ N: back to; the chromatic Eb against the Am7 is the source's blues colour.
 L: 1/8
 Q: 1/4=120
 M: 4/4
+%%MIDI gchord fcfcfcfc
 K: C
 "Cm7"_B C z2 "C7"c2 d2 |"Am7"e _e =e6 |"Am7"z3 a2 z g2 |
 "C7"a2 g2 e d e2 |"C7"z6 e e |"G7"f e6 d |

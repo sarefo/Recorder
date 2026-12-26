@@ -6,5 +6,6 @@ N: The same riff opens a second MIDI (id 12702). Chords are fitted.
 L: 1/8
 Q: 1/4=170
 M: 5/4
+%%MIDI gchord bzzbzzczcz
 K: Gm
 |:"G"G3 G3 B2 c2|"G"G3 G3 F2 ^F2:|

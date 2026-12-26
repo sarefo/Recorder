@@ -6,28 +6,28 @@ class AbcFileList {
                 "name": "Kafir Song",
                 "file": "afghan/kafir song.abc",
                 "category": "afghan",
-                "hash": "8478dbb1bf",
+                "hash": "b920e5954e",
                 "added": "2026-10-24"
         },
         {
                 "name": "Jarnana",
                 "file": "albanian/jarnana.abc",
                 "category": "albanian",
-                "hash": "a69c7cf1d1",
+                "hash": "7201e4a2a5",
                 "added": "2026-10-24"
         },
         {
                 "name": "Plouf Tizen Tizen",
                 "file": "algerian/plouf tizen tizen.abc",
                 "category": "algerian",
-                "hash": "15fa681766",
+                "hash": "1529feda45",
                 "added": "2026-10-24"
         },
         {
                 "name": "When Johnny Comes Marching Home",
                 "file": "american/when johnny comes marching home.abc",
                 "category": "american",
-                "hash": "afc9c28e47",
+                "hash": "a75a6eadfd",
                 "added": "2026-07-28"
         },
         {
@@ -48,7 +48,7 @@ class AbcFileList {
                 "name": "Little Partridge",
                 "file": "armenian/little partridge.abc",
                 "category": "armenian",
-                "hash": "6a26f27d5e",
+                "hash": "3068685f9f",
                 "added": "2026-11-07"
         },
         {
@@ -69,14 +69,14 @@ class AbcFileList {
                 "name": "Es wird scho gleich dumpa",
                 "file": "austrian/es wird scho gleich dumpa.abc",
                 "category": "austrian",
-                "hash": "446fc19f7f",
+                "hash": "f08cfaad1e",
                 "added": "2025-04-02"
         },
         {
                 "name": "Amar Shonar Bangla",
                 "file": "bangladeshi/amar shonar bangla.abc",
                 "category": "bangladeshi",
-                "hash": "9b42ec64bf",
+                "hash": "1f3159ffd4",
                 "added": "2026-11-07"
         },
         {
@@ -111,7 +111,7 @@ class AbcFileList {
                 "name": "Atirei o Pau no Gato",
                 "file": "brazilian/atirei o pau no gato.abc",
                 "category": "brazilian",
-                "hash": "6bef0f47e5",
+                "hash": "b766f6c046",
                 "added": "2026-08-01"
         },
         {
@@ -139,21 +139,21 @@ class AbcFileList {
                 "name": "Toutouic",
                 "file": "breton/toutouic.abc",
                 "category": "breton",
-                "hash": "bd038e32ec",
+                "hash": "dcbbf76955",
                 "added": "2026-09-22"
         },
         {
                 "name": "Tri Martolod",
                 "file": "breton/tri martolod.abc",
                 "category": "breton",
-                "hash": "17d996d0e3",
+                "hash": "5d9be536ca",
                 "added": "2026-09-22"
         },
         {
                 "name": "Rusi Kosi Imam",
                 "file": "bulgarian/rusi kosi imam.abc",
                 "category": "bulgarian",
-                "hash": "e73e6d9b4c",
+                "hash": "f32a8bbb9a",
                 "added": "2026-10-24"
         },
         {
@@ -202,7 +202,7 @@ class AbcFileList {
                 "name": "El Cant dels Ocells",
                 "file": "catalan/el cant dels ocells.abc",
                 "category": "catalan",
-                "hash": "3eaa99194e",
+                "hash": "85cdc240ad",
                 "added": "2026-11-07"
         },
         {
@@ -223,7 +223,7 @@ class AbcFileList {
                 "name": "Baobao Yao Shuijiao \u5bf6\u5bf6\u7761\u89ba",
                 "file": "chinese/baobao yao shuijiao.abc",
                 "category": "chinese",
-                "hash": "c7612666ec",
+                "hash": "a50a885819",
                 "added": "2026-07-31"
         },
         {
@@ -237,7 +237,7 @@ class AbcFileList {
                 "name": "Gan Shengling \u8d76\u7272\u7075",
                 "file": "chinese/gan shengling.abc",
                 "category": "chinese",
-                "hash": "6617e5f3e6",
+                "hash": "028d432ec8",
                 "added": "2026-08-03"
         },
         {
@@ -258,70 +258,70 @@ class AbcFileList {
                 "name": "Liangshanbo",
                 "file": "chinese/liangshanbo.abc",
                 "category": "chinese",
-                "hash": "b5ddd10e2f",
+                "hash": "19e8621c15",
                 "added": "2026-07-31"
         },
         {
                 "name": "Meili de Caoyuan Wo de Jia \u7f8e\u4e3d\u7684\u8349\u539f\u6211\u7684\u5bb6",
                 "file": "chinese/meili de caoyuan.abc",
                 "category": "chinese",
-                "hash": "e93fbcb327",
+                "hash": "4b0ace24e4",
                 "added": "2026-08-03"
         },
         {
                 "name": "Molihua \u8309\u8389\u82b1",
                 "file": "chinese/molihua.abc",
                 "category": "chinese",
-                "hash": "e905563c29",
+                "hash": "b2dc6cc522",
                 "added": "2026-07-31"
         },
         {
                 "name": "Na Jiushi Wo \u90a3\u5c31\u662f\u6211",
                 "file": "chinese/na jiushi wo.abc",
                 "category": "chinese",
-                "hash": "ff06c44110",
+                "hash": "e46f8e8163",
                 "added": "2026-08-03"
         },
         {
                 "name": "Nianqing de Pengyou Lai Xianghui \u5e74\u8f7b\u7684\u670b\u53cb\u6765\u76f8\u4f1a",
                 "file": "chinese/nianqing de pengyou.abc",
                 "category": "chinese",
-                "hash": "e35165131e",
+                "hash": "0aa49920e5",
                 "added": "2026-08-03"
         },
         {
                 "name": "Nigu Sifan",
                 "file": "chinese/nigu sifan.abc",
                 "category": "chinese",
-                "hash": "9abf25e130",
+                "hash": "da3dea8cd7",
                 "added": "2026-07-31"
         },
         {
                 "name": "Women de Shenghuo Chongman Yangguang \u6211\u4eec\u7684\u751f\u6d3b\u5145\u6ee1\u9633\u5149",
                 "file": "chinese/chongman yangguang.abc",
                 "category": "chinese",
-                "hash": "1f60ca6b30",
+                "hash": "a5c4f4ec4f",
                 "added": "2026-08-03"
         },
         {
                 "name": "Wusuli Chuan'ge \u4e4c\u82cf\u91cc\u8239\u6b4c",
                 "file": "chinese/wusuli chuange.abc",
                 "category": "chinese",
-                "hash": "0c3390ba9c",
+                "hash": "05d14c1ba5",
                 "added": "2026-08-03"
         },
         {
                 "name": "Yue'er Ming \u6708\u513f\u660e",
                 "file": "chinese/yue er ming.abc",
                 "category": "chinese",
-                "hash": "18207747c8",
+                "hash": "c3c1fd692a",
                 "added": "2026-08-03"
         },
         {
                 "name": "Yueguang Ge",
                 "file": "chinese/yueguang ge.abc",
                 "category": "chinese",
-                "hash": "a57e504237",
+                "hash": "0d6db5cbfc",
                 "added": "2026-07-31"
         },
         {
@@ -335,7 +335,7 @@ class AbcFileList {
                 "name": "Zou Xikou \u8d70\u897f\u53e3",
                 "file": "chinese/zou xikou.abc",
                 "category": "chinese",
-                "hash": "ebe434d980",
+                "hash": "c62faa4327",
                 "added": "2026-07-31"
         },
         {
@@ -370,21 +370,21 @@ class AbcFileList {
                 "name": "Minuet in G Major",
                 "file": "classical/bach/minuet_in_g_major.abc",
                 "category": "classical/bach",
-                "hash": "147ea44351",
+                "hash": "ef011cb106",
                 "added": "2026-10-02"
         },
         {
                 "name": "Minuet in G Minor",
                 "file": "classical/bach/minuet_in_g_minor.abc",
                 "category": "classical/bach",
-                "hash": "3700bf744a",
+                "hash": "82bcb5b86f",
                 "added": "2026-10-02"
         },
         {
                 "name": "Brandenburg Concerto No. 1 (Menuet)",
                 "file": "classical/bach/brandenburg/brandenburg 1 menuet.abc",
                 "category": "classical/bach/brandenburg",
-                "hash": "9b119530d4",
+                "hash": "b208d6b5b4",
                 "added": "2026-11-04"
         },
         {
@@ -398,14 +398,14 @@ class AbcFileList {
                 "name": "Brandenburg Concerto No. 2 (Allegro)",
                 "file": "classical/bach/brandenburg/brandenburg 2 allegro.abc",
                 "category": "classical/bach/brandenburg",
-                "hash": "8c8015e7f2",
+                "hash": "9b838e0bcc",
                 "added": "2026-11-04"
         },
         {
                 "name": "Brandenburg Concerto No. 3 (Allegro)",
                 "file": "classical/bach/brandenburg/brandenburg 3 allegro.abc",
                 "category": "classical/bach/brandenburg",
-                "hash": "7ffe621b5e",
+                "hash": "2cbafcddfd",
                 "added": "2026-11-04"
         },
         {
@@ -419,21 +419,21 @@ class AbcFileList {
                 "name": "Brandenburg Concerto No. 4 (Andante)",
                 "file": "classical/bach/brandenburg/brandenburg 4 andante.abc",
                 "category": "classical/bach/brandenburg",
-                "hash": "d37070f7b4",
+                "hash": "e958fda8ac",
                 "added": "2026-11-04"
         },
         {
                 "name": "Brandenburg Concerto No. 5 (Allegro)",
                 "file": "classical/bach/brandenburg/brandenburg 5 allegro.abc",
                 "category": "classical/bach/brandenburg",
-                "hash": "c2b5d5f38a",
+                "hash": "73eb8d1cfa",
                 "added": "2026-11-04"
         },
         {
                 "name": "Brandenburg Concerto No. 6 (Allegro)",
                 "file": "classical/bach/brandenburg/brandenburg 6 allegro.abc",
                 "category": "classical/bach/brandenburg",
-                "hash": "321a08df7c",
+                "hash": "34f0ac18a9",
                 "added": "2026-11-04"
         },
         {
@@ -762,7 +762,7 @@ class AbcFileList {
                 "name": "Waltz No.2",
                 "file": "classical/shostakovich/waltz 2.abc",
                 "category": "classical/shostakovich",
-                "hash": "f4efe13587",
+                "hash": "25dea94aba",
                 "added": "2025-04-23"
         },
         {
@@ -790,7 +790,7 @@ class AbcFileList {
                 "name": "Guantanamera",
                 "file": "cuban/guantanamera.abc",
                 "category": "cuban",
-                "hash": "16f2f451ac",
+                "hash": "478e60c199",
                 "added": "2026-10-24"
         },
         {
@@ -804,7 +804,7 @@ class AbcFileList {
                 "name": "Der er et yndigt land",
                 "file": "danish/er et yndigt land.abc",
                 "category": "danish",
-                "hash": "c9ed0db018",
+                "hash": "fda0c25596",
                 "added": "2026-10-06"
         },
         {
@@ -825,21 +825,21 @@ class AbcFileList {
                 "name": "A Ya Zein",
                 "file": "egyptian/a ya zein.abc",
                 "category": "egyptian",
-                "hash": "14722f7c6e",
+                "hash": "ce061a8e42",
                 "added": "2026-08-01"
         },
         {
                 "name": "Early One Morning",
                 "file": "english/early one morning.abc",
                 "category": "english",
-                "hash": "72b60af132",
+                "hash": "acf8761245",
                 "added": "2026-10-24"
         },
         {
                 "name": "Isa Lei",
                 "file": "fijian/isa lei.abc",
                 "category": "fijian",
-                "hash": "f599450526",
+                "hash": "44b851de2b",
                 "added": "2026-11-07"
         },
         {
@@ -860,7 +860,7 @@ class AbcFileList {
                 "name": "Anything Goes",
                 "file": "film/anything goes.abc",
                 "category": "film",
-                "hash": "e9c952a23d",
+                "hash": "ecf93b10ff",
                 "added": "2026-10-31"
         },
         {
@@ -944,7 +944,7 @@ class AbcFileList {
                 "name": "Ghostbusters",
                 "file": "film/ghostbusters.abc",
                 "category": "film",
-                "hash": "736c635f8e",
+                "hash": "cdae05ca44",
                 "added": "2026-11-07"
         },
         {
@@ -965,7 +965,7 @@ class AbcFileList {
                 "name": "Herbie's Theme",
                 "file": "film/herbie's theme.abc",
                 "category": "film",
-                "hash": "180286b324",
+                "hash": "3d73d1ab53",
                 "added": "2026-08-30"
         },
         {
@@ -1021,7 +1021,7 @@ class AbcFileList {
                 "name": "Let's Call the Whole Thing Off",
                 "file": "film/lets call the whole thing off.abc",
                 "category": "film",
-                "hash": "d62ea20e35",
+                "hash": "4e91130d31",
                 "added": "2026-11-01"
         },
         {
@@ -1070,7 +1070,7 @@ class AbcFileList {
                 "name": "Oh, Pretty Woman",
                 "file": "film/oh pretty woman.abc",
                 "category": "film",
-                "hash": "a813b40913",
+                "hash": "36363a4fde",
                 "added": "2026-11-07"
         },
         {
@@ -1105,7 +1105,7 @@ class AbcFileList {
                 "name": "Singin' in the Rain",
                 "file": "film/singin in the rain.abc",
                 "category": "film",
-                "hash": "e8dd4200a8",
+                "hash": "ddcb306b02",
                 "added": "2026-11-01"
         },
         {
@@ -1217,7 +1217,7 @@ class AbcFileList {
                 "name": "Zorba the Greek",
                 "file": "film/zorba.abc",
                 "category": "film",
-                "hash": "a2ff07647e",
+                "hash": "d1f663bafc",
                 "added": "2026-11-07"
         },
         {
@@ -1273,7 +1273,7 @@ class AbcFileList {
                 "name": "Summer",
                 "file": "film/hisaishi/summer.abc",
                 "category": "film/hisaishi",
-                "hash": "acbd8e0e83",
+                "hash": "4cca3f5c7b",
                 "added": "2025-07-31"
         },
         {
@@ -1287,112 +1287,112 @@ class AbcFileList {
                 "name": "Call Back",
                 "file": "film/little shop of horrors/call back.abc",
                 "category": "film/little shop of horrors",
-                "hash": "3f8945dc0b",
+                "hash": "0212e9bc8a",
                 "added": "2026-11-12"
         },
         {
                 "name": "Da-Doo",
                 "file": "film/little shop of horrors/da-doo.abc",
                 "category": "film/little shop of horrors",
-                "hash": "5679d62013",
+                "hash": "28738e5d5c",
                 "added": "2026-11-12"
         },
         {
                 "name": "Dentist Chair Intro",
                 "file": "film/little shop of horrors/dentist chair intro.abc",
                 "category": "film/little shop of horrors",
-                "hash": "c78227cb3b",
+                "hash": "0562008d26",
                 "added": "2026-11-12"
         },
         {
                 "name": "Dentist!",
                 "file": "film/little shop of horrors/dentist.abc",
                 "category": "film/little shop of horrors",
-                "hash": "8d34f927ea",
+                "hash": "a528de73cd",
                 "added": "2026-11-12"
         },
         {
                 "name": "Feed Me (Git It!)",
                 "file": "film/little shop of horrors/feed me.abc",
                 "category": "film/little shop of horrors",
-                "hash": "d934384985",
+                "hash": "13efa4e211",
                 "added": "2026-11-12"
         },
         {
                 "name": "Gas",
                 "file": "film/little shop of horrors/gas.abc",
                 "category": "film/little shop of horrors",
-                "hash": "cc866a3d2a",
+                "hash": "5916524c90",
                 "added": "2026-11-12"
         },
         {
                 "name": "Grow for Me",
                 "file": "film/little shop of horrors/grow for me.abc",
                 "category": "film/little shop of horrors",
-                "hash": "3e2113afe9",
+                "hash": "6efe2bc2d1",
                 "added": "2026-11-12"
         },
         {
                 "name": "Little Shop of Horrors",
                 "file": "film/little shop of horrors/prologue.abc",
                 "category": "film/little shop of horrors",
-                "hash": "6c415515b4",
+                "hash": "94dec18bfa",
                 "added": "2026-11-12"
         },
         {
                 "name": "Mushnik and Son",
                 "file": "film/little shop of horrors/mushnik and son.abc",
                 "category": "film/little shop of horrors",
-                "hash": "d547acf0ff",
+                "hash": "0ed0943520",
                 "added": "2026-11-12"
         },
         {
                 "name": "Skid Row",
                 "file": "film/little shop of horrors/skid row.abc",
                 "category": "film/little shop of horrors",
-                "hash": "0241368305",
+                "hash": "430603ad28",
                 "added": "2026-11-12"
         },
         {
                 "name": "Somewhere That's Green",
                 "file": "film/little shop of horrors/somewhere thats green.abc",
                 "category": "film/little shop of horrors",
-                "hash": "87c0568633",
+                "hash": "01e3349d3a",
                 "added": "2026-11-12"
         },
         {
                 "name": "Sominex",
                 "file": "film/little shop of horrors/sominex.abc",
                 "category": "film/little shop of horrors",
-                "hash": "2e939f3433",
+                "hash": "7e41450cd1",
                 "added": "2026-11-12"
         },
         {
                 "name": "Suddenly Seymour",
                 "file": "film/little shop of horrors/suddenly seymour.abc",
                 "category": "film/little shop of horrors",
-                "hash": "ea938c35ac",
+                "hash": "673cdb9646",
                 "added": "2026-11-12"
         },
         {
                 "name": "Suppertime",
                 "file": "film/little shop of horrors/suppertime.abc",
                 "category": "film/little shop of horrors",
-                "hash": "ae2711be20",
+                "hash": "a92c24e220",
                 "added": "2026-11-12"
         },
         {
                 "name": "The Meek Shall Inherit",
                 "file": "film/little shop of horrors/meek shall inherit.abc",
                 "category": "film/little shop of horrors",
-                "hash": "432aa2f2e2",
+                "hash": "de56932c69",
                 "added": "2026-11-12"
         },
         {
                 "name": "Ya Never Know",
                 "file": "film/little shop of horrors/ya never know.abc",
                 "category": "film/little shop of horrors",
-                "hash": "3a0fb7a1b3",
+                "hash": "70d9159416",
                 "added": "2026-11-12"
         },
         {
@@ -1448,7 +1448,7 @@ class AbcFileList {
                 "name": "Maamme",
                 "file": "finnish/maamme.abc",
                 "category": "finnish",
-                "hash": "082d06cd2b",
+                "hash": "43d50d983a",
                 "added": "2026-10-06"
         },
         {
@@ -1462,14 +1462,14 @@ class AbcFileList {
                 "name": "Ol' Kaunis Kes\u00e4ilta",
                 "file": "finnish/ol kaunis kesailta.abc",
                 "category": "finnish",
-                "hash": "0c7dd5441c",
+                "hash": "5fe0107625",
                 "added": "2026-10-02"
         },
         {
                 "name": "Tuu, Tuu, Tupakkarulla",
                 "file": "finnish/tuu tuu tupakkarulla.abc",
                 "category": "finnish",
-                "hash": "74a6a1c0b5",
+                "hash": "0800932c18",
                 "added": "2026-10-02"
         },
         {
@@ -1595,91 +1595,91 @@ class AbcFileList {
                 "name": "Ach bittrer Winter",
                 "file": "german/ach bittrer winter.abc",
                 "category": "german",
-                "hash": "469a9bcccb",
+                "hash": "3642a86636",
                 "added": "2026-10-24"
         },
         {
                 "name": "Es freit ein wilder Wassermann",
                 "file": "german/es freit ein wilder wassermann.abc",
                 "category": "german",
-                "hash": "1586aee076",
+                "hash": "0d7cef3285",
                 "added": "2026-10-24"
         },
         {
                 "name": "Es geht eine dunkle Wolk herein",
                 "file": "german/es geht eine dunkle wolk herein.abc",
                 "category": "german",
-                "hash": "4a45dfe152",
+                "hash": "661e5d9eb9",
                 "added": "2026-10-24"
         },
         {
                 "name": "Es ist ein Schnitter",
                 "file": "german/es ist ein schnitter.abc",
                 "category": "german",
-                "hash": "04f350056e",
+                "hash": "8248c91c6b",
                 "added": "2026-10-24"
         },
         {
                 "name": "Es waren zwei K\u00f6nigskinder",
                 "file": "german/es waren zwei koenigskinder.abc",
                 "category": "german",
-                "hash": "e1003b0603",
+                "hash": "de0e1bba66",
                 "added": "2026-10-24"
         },
         {
                 "name": "Es zogen drei Burschen",
                 "file": "german/es zogen drei burschen.abc",
                 "category": "german",
-                "hash": "f54f35b5a7",
+                "hash": "2704e0b66a",
                 "added": "2026-10-24"
         },
         {
                 "name": "Feinsliebchen, du sollst mir nicht barfu\u00df gehn",
                 "file": "german/feinsliebchen du sollst mir nicht barfuss gehn.abc",
                 "category": "german",
-                "hash": "dde0f9979e",
+                "hash": "c7dde770b4",
                 "added": "2026-10-24"
         },
         {
                 "name": "Ich fahr dahin",
                 "file": "german/ich fahr dahin.abc",
                 "category": "german",
-                "hash": "52298f87e8",
+                "hash": "d66a191d53",
                 "added": "2026-10-24"
         },
         {
                 "name": "Ich hab die Nacht getr\u00e4umet",
                 "file": "german/ich hab die nacht getraeumet.abc",
                 "category": "german",
-                "hash": "151e62b0d1",
+                "hash": "e1388ebfe2",
                 "added": "2026-10-24"
         },
         {
                 "name": "Innsbruck, ich muss dich lassen",
                 "file": "german/innsbruck ich muss dich lassen.abc",
                 "category": "german",
-                "hash": "fbed3e45b9",
+                "hash": "3325029d6a",
                 "added": "2026-10-24"
         },
         {
                 "name": "Kein sch\u00f6ner Land",
                 "file": "german/kein schoener land.abc",
                 "category": "german",
-                "hash": "501e4ee276",
+                "hash": "a63655bb58",
                 "added": "2026-10-24"
         },
         {
                 "name": "Lili Marleen",
                 "file": "german/lili marleen.abc",
                 "category": "german",
-                "hash": "0893ac0af7",
+                "hash": "bf7e39d93c",
                 "added": "2026-12-10"
         },
         {
                 "name": "Maria durch ein Dornwald ging",
                 "file": "german/maria durch ein dornwald ging.abc",
                 "category": "german",
-                "hash": "5446bf07ed",
+                "hash": "db64cd0935",
                 "added": "2026-10-24"
         },
         {
@@ -1693,14 +1693,14 @@ class AbcFileList {
                 "name": "O Stra\u00dfburg, o Stra\u00dfburg",
                 "file": "german/o strassburg o strassburg.abc",
                 "category": "german",
-                "hash": "8d955b3d1b",
+                "hash": "9a0bb35dd3",
                 "added": "2026-10-24"
         },
         {
                 "name": "Verstohlen geht der Mond auf",
                 "file": "german/verstohlen geht der mond auf.abc",
                 "category": "german",
-                "hash": "c8b9173943",
+                "hash": "433e8f9d68",
                 "added": "2026-10-24"
         },
         {
@@ -1714,35 +1714,35 @@ class AbcFileList {
                 "name": "Kritikos Syrtos",
                 "file": "greek/kritikos syrtos.abc",
                 "category": "greek",
-                "hash": "14d7121ad6",
+                "hash": "6fbc9134c6",
                 "added": "2026-10-24"
         },
         {
                 "name": "Misirlou",
                 "file": "greek/misirlou.abc",
                 "category": "greek",
-                "hash": "d1089c5131",
+                "hash": "fd11ed00c1",
                 "added": "2026-11-07"
         },
         {
                 "name": "Seikilos Epitaph",
                 "file": "greek/seikilos epitaph.abc",
                 "category": "greek",
-                "hash": "c962c10c0c",
+                "hash": "925688a467",
                 "added": "2026-11-07"
         },
         {
                 "name": "Aloha \u02bbOe",
                 "file": "hawaiian/aloha oe.abc",
                 "category": "hawaiian",
-                "hash": "b9d4da1fa2",
+                "hash": "c8855a425b",
                 "added": "2026-08-01"
         },
         {
                 "name": "B\u00fajj, B\u00fajj, Z\u00f6ld \u00c1g",
                 "file": "hungarian/bujj bujj zold ag.abc",
                 "category": "hungarian",
-                "hash": "8475c6f48e",
+                "hash": "7c088d7383",
                 "added": "2026-08-01"
         },
         {
@@ -1756,14 +1756,14 @@ class AbcFileList {
                 "name": "Tavaszi Sz\u00e9l Vizet \u00c1raszt",
                 "file": "hungarian/tavaszi szel vizet araszt.abc",
                 "category": "hungarian",
-                "hash": "9a741a0197",
+                "hash": "37e60e2c78",
                 "added": "2026-10-02"
         },
         {
                 "name": "Vande Mataram",
                 "file": "indian/vande mataram.abc",
                 "category": "indian",
-                "hash": "6f80467116",
+                "hash": "5739cd2fa0",
                 "added": "2026-08-01"
         },
         {
@@ -1777,14 +1777,14 @@ class AbcFileList {
                 "name": "The Returning Hunter",
                 "file": "inuit/the returning hunter.abc",
                 "category": "inuit",
-                "hash": "c3b4e06bba",
+                "hash": "94e0431c93",
                 "added": "2026-10-24"
         },
         {
                 "name": "Mamasani",
                 "file": "iranian/mamasani.abc",
                 "category": "iranian",
-                "hash": "44016db825",
+                "hash": "0470bf4c84",
                 "added": "2026-10-24"
         },
         {
@@ -1805,56 +1805,56 @@ class AbcFileList {
                 "name": "Fanny Power",
                 "file": "irish/fanny power.abc",
                 "category": "irish",
-                "hash": "1538e7c574",
+                "hash": "3a9cc9769f",
                 "added": "2026-11-07"
         },
         {
                 "name": "Johnny I Hardly Knew Ya",
                 "file": "irish/johnny i hardly knew ya.abc",
                 "category": "irish",
-                "hash": "d04f8a2d69",
+                "hash": "5bd3dfb5d1",
                 "added": "2026-07-29"
         },
         {
                 "name": "Londonderry Air",
                 "file": "irish/londonderry air.abc",
                 "category": "irish",
-                "hash": "17bc90e45e",
+                "hash": "997dca2490",
                 "added": "2026-11-07"
         },
         {
                 "name": "Morrison's Jig",
                 "file": "irish/morrisons jig.abc",
                 "category": "irish",
-                "hash": "f1957b1ed8",
+                "hash": "6d76c799ba",
                 "added": "2026-11-07"
         },
         {
                 "name": "Planxty Irwin",
                 "file": "irish/planxty irwin.abc",
                 "category": "irish",
-                "hash": "8a97d95263",
+                "hash": "2bfa392ecc",
                 "added": "2026-11-07"
         },
         {
                 "name": "She Moved Through the Fair",
                 "file": "irish/she moved through the fair.abc",
                 "category": "irish",
-                "hash": "9011d4b082",
+                "hash": "398323af00",
                 "added": "2026-11-07"
         },
         {
                 "name": "S\u00ed Bheag, S\u00ed Mh\u00f3r",
                 "file": "irish/si bheag si mhor.abc",
                 "category": "irish",
-                "hash": "1adce0138b",
+                "hash": "294871da64",
                 "added": "2026-11-07"
         },
         {
                 "name": "Tabhair Dom Do L\u00e1mh",
                 "file": "irish/tabhair dom do lamh.abc",
                 "category": "irish",
-                "hash": "32312e033d",
+                "hash": "7f3e7d183b",
                 "added": "2026-11-07"
         },
         {
@@ -1875,21 +1875,21 @@ class AbcFileList {
                 "name": "The Coolin",
                 "file": "irish/the coolin.abc",
                 "category": "irish",
-                "hash": "c7ae9c9bc1",
+                "hash": "7a873f283d",
                 "added": "2026-11-07"
         },
         {
                 "name": "The Foggy Dew",
                 "file": "irish/the foggy dew.abc",
                 "category": "irish",
-                "hash": "66c118c991",
+                "hash": "28b28c45dc",
                 "added": "2026-11-07"
         },
         {
                 "name": "The South Wind",
                 "file": "irish/the south wind.abc",
                 "category": "irish",
-                "hash": "9dedc99eae",
+                "hash": "9927450f05",
                 "added": "2026-11-07"
         },
         {
@@ -1917,21 +1917,21 @@ class AbcFileList {
                 "name": "Dodi Li",
                 "file": "israeli/dodi li.abc",
                 "category": "israeli",
-                "hash": "612a0fe09a",
+                "hash": "fef6c381f0",
                 "added": "2026-10-18"
         },
         {
                 "name": "Erev Shel Shoshanim",
                 "file": "israeli/erev shel shoshanim.abc",
                 "category": "israeli",
-                "hash": "f479f72737",
+                "hash": "c6bc4b8968",
                 "added": "2026-10-18"
         },
         {
                 "name": "Hatikvah",
                 "file": "israeli/hatikvah.abc",
                 "category": "israeli",
-                "hash": "55c2097221",
+                "hash": "b0cb4783a3",
                 "added": "2026-10-18"
         },
         {
@@ -1973,7 +1973,7 @@ class AbcFileList {
                 "name": "Shalom Chaverim",
                 "file": "israeli/shalom chaverim.abc",
                 "category": "israeli",
-                "hash": "d988c8fc71",
+                "hash": "4ee3513f75",
                 "added": "2026-10-18"
         },
         {
@@ -1987,7 +1987,7 @@ class AbcFileList {
                 "name": "Yerushalayim shel Zahav",
                 "file": "israeli/yerushalayim shel zahav.abc",
                 "category": "israeli",
-                "hash": "adb5908056",
+                "hash": "6fc1358b50",
                 "added": "2026-10-18"
         },
         {
@@ -2001,21 +2001,21 @@ class AbcFileList {
                 "name": "Bandiera Rossa",
                 "file": "italian/bandiera_rossa.abc",
                 "category": "italian",
-                "hash": "36e708b5a7",
+                "hash": "be074a9b4f",
                 "added": "2025-06-30"
         },
         {
                 "name": "Bella Ciao",
                 "file": "italian/bella ciao.abc",
                 "category": "italian",
-                "hash": "9a72ad5f93",
+                "hash": "9ee76b746b",
                 "added": "2025-04-26"
         },
         {
                 "name": "Tarantella Napoletana",
                 "file": "italian/tarantella napoletana.abc",
                 "category": "italian",
-                "hash": "e3d69a1209",
+                "hash": "279f2d7efd",
                 "added": "2025-04-03"
         },
         {
@@ -2036,161 +2036,161 @@ class AbcFileList {
                 "name": "Akai Kutsu",
                 "file": "japanese/akai kutsu.abc",
                 "category": "japanese",
-                "hash": "6aac42c392",
+                "hash": "0f70a43eb3",
                 "added": "2026-10-24"
         },
         {
                 "name": "Akatombo",
                 "file": "japanese/akatombo.abc",
                 "category": "japanese",
-                "hash": "ccd093a0dd",
+                "hash": "2d51c35cd1",
                 "added": "2026-10-24"
         },
         {
                 "name": "Doko ka de Haru ga",
                 "file": "japanese/doko ka de haru ga.abc",
                 "category": "japanese",
-                "hash": "6a58ce8790",
+                "hash": "2b95fd077b",
                 "added": "2026-10-24"
         },
         {
                 "name": "Edo Komoriuta",
                 "file": "japanese/edo komoriuta.abc",
                 "category": "japanese",
-                "hash": "e6a50d75c9",
+                "hash": "7571b382ff",
                 "added": "2026-10-24"
         },
         {
                 "name": "Furusato",
                 "file": "japanese/furusato.abc",
                 "category": "japanese",
-                "hash": "43628b6883",
+                "hash": "ce8d9d06e9",
                 "added": "2026-10-24"
         },
         {
                 "name": "Fuyu Keshiki",
                 "file": "japanese/fuyu keshiki.abc",
                 "category": "japanese",
-                "hash": "2a2475292f",
+                "hash": "011e946ee5",
                 "added": "2026-10-24"
         },
         {
                 "name": "Hama Chidori",
                 "file": "japanese/hama chidori.abc",
                 "category": "japanese",
-                "hash": "b7af696e47",
+                "hash": "01c7e653d1",
                 "added": "2026-10-24"
         },
         {
                 "name": "Hamabe no Uta",
                 "file": "japanese/hamabe no uta.abc",
                 "category": "japanese",
-                "hash": "945a9ffda2",
+                "hash": "f0f9d61580",
                 "added": "2026-10-24"
         },
         {
                 "name": "Hana",
                 "file": "japanese/hana.abc",
                 "category": "japanese",
-                "hash": "9d897b4ea6",
+                "hash": "b588a376be",
                 "added": "2025-04-23"
         },
         {
                 "name": "Hanagasa Ondo",
                 "file": "japanese/hanagasa ondo.abc",
                 "category": "japanese",
-                "hash": "aab4161431",
+                "hash": "4769283c16",
                 "added": "2026-10-24"
         },
         {
                 "name": "Haru no Ogawa",
                 "file": "japanese/haru no ogawa.abc",
                 "category": "japanese",
-                "hash": "da202d8c8f",
+                "hash": "c094bf2681",
                 "added": "2026-10-24"
         },
         {
                 "name": "Hashire Kotaro",
                 "file": "japanese/hashire kotaro.abc",
                 "category": "japanese",
-                "hash": "3a5b0cfd66",
+                "hash": "8bd1b7b47e",
                 "added": "2026-09-01"
         },
         {
                 "name": "Kagome Kagome",
                 "file": "japanese/kagome kagome.abc",
                 "category": "japanese",
-                "hash": "8ffa4d6bd5",
+                "hash": "7b332d1fa3",
                 "added": "2026-10-24"
         },
         {
                 "name": "Koinobori",
                 "file": "japanese/koinobori.abc",
                 "category": "japanese",
-                "hash": "13f6c05be1",
+                "hash": "7db57671a5",
                 "added": "2026-10-24"
         },
         {
                 "name": "Kojo no Tsuki",
                 "file": "japanese/kojo no tsuki.abc",
                 "category": "japanese",
-                "hash": "b70aa9b3b8",
+                "hash": "c7d7ee9836",
                 "added": "2025-04-03"
         },
         {
                 "name": "Momiji",
                 "file": "japanese/momiji.abc",
                 "category": "japanese",
-                "hash": "7affcd944f",
+                "hash": "20ce26cf1c",
                 "added": "2026-10-24"
         },
         {
                 "name": "Oborozukiyo",
                 "file": "japanese/oborozukiyo.abc",
                 "category": "japanese",
-                "hash": "f9253105df",
+                "hash": "05d8b020ca",
                 "added": "2026-10-24"
         },
         {
                 "name": "Sakura",
                 "file": "japanese/sakura.abc",
                 "category": "japanese",
-                "hash": "1935ad5464",
+                "hash": "5b93ee7961",
                 "added": "2025-04-03"
         },
         {
                 "name": "Tinsagu nu Hana",
                 "file": "japanese/tinsagu nu hana.abc",
                 "category": "japanese",
-                "hash": "b887c3bb13",
+                "hash": "9c87a03f16",
                 "added": "2026-10-24"
         },
         {
                 "name": "Tooryanse",
                 "file": "japanese/tooryanse.abc",
                 "category": "japanese",
-                "hash": "30bf28ccb0",
+                "hash": "e62b1d8e2f",
                 "added": "2026-10-24"
         },
         {
                 "name": "Umi",
                 "file": "japanese/umi.abc",
                 "category": "japanese",
-                "hash": "5b4bb4331e",
+                "hash": "efe5c7aeff",
                 "added": "2026-10-24"
         },
         {
                 "name": "Ureshii Hinamatsuri",
                 "file": "japanese/ureshii hinamatsuri.abc",
                 "category": "japanese",
-                "hash": "000ede5446",
+                "hash": "ac292c7fa9",
                 "added": "2026-10-24"
         },
         {
                 "name": "Yuuhi",
                 "file": "japanese/yuuhi.abc",
                 "category": "japanese",
-                "hash": "6e840fd8a1",
+                "hash": "6759c601c4",
                 "added": "2026-10-24"
         },
         {
@@ -2351,7 +2351,7 @@ class AbcFileList {
                 "name": "Mayila",
                 "file": "kazakh/mayila.abc",
                 "category": "kazakh",
-                "hash": "72e26fd4ea",
+                "hash": "04e55ac419",
                 "added": "2026-08-01"
         },
         {
@@ -3569,7 +3569,7 @@ class AbcFileList {
                 "name": "Arirang",
                 "file": "korean/arirang.abc",
                 "category": "korean",
-                "hash": "0396d3450b",
+                "hash": "7b24a7ed3e",
                 "added": "2025-04-02"
         },
         {
@@ -3618,7 +3618,7 @@ class AbcFileList {
                 "name": "A A Vaikuci",
                 "file": "lithuanian/a a vaikuci.abc",
                 "category": "lithuanian",
-                "hash": "736ae8fed7",
+                "hash": "6e9dc499d3",
                 "added": "2026-10-24"
         },
         {
@@ -3639,28 +3639,28 @@ class AbcFileList {
                 "name": "Mylecharaine",
                 "file": "manx/mylecharaine.abc",
                 "category": "manx",
-                "hash": "ad589f996d",
+                "hash": "b3602f1b3c",
                 "added": "2026-11-07"
         },
         {
                 "name": "Ny Kirree fo Niaghtey",
                 "file": "manx/ny kirree fo niaghtey.abc",
                 "category": "manx",
-                "hash": "9f7cefbed4",
+                "hash": "f2a3e70721",
                 "added": "2026-11-07"
         },
         {
                 "name": "P\u014dkarekare Ana",
                 "file": "maori/pokarekare ana.abc",
                 "category": "maori",
-                "hash": "53172159a8",
+                "hash": "dc92fdebd8",
                 "added": "2026-11-07"
         },
         {
                 "name": "Te Hokinga Mai",
                 "file": "maori/te hokinga mai.abc",
                 "category": "maori",
-                "hash": "0f03f8a328",
+                "hash": "7f1fd1404b",
                 "added": "2025-04-10"
         },
         {
@@ -3681,7 +3681,7 @@ class AbcFileList {
                 "name": "Dagula",
                 "file": "mongolian/dagula.abc",
                 "category": "mongolian",
-                "hash": "2ed3212311",
+                "hash": "34ff323bcc",
                 "added": "2026-10-24"
         },
         {
@@ -3709,14 +3709,14 @@ class AbcFileList {
                 "name": "Bruremarsj fra Vals\u00f8yfjord",
                 "file": "norwegian/bruremarsj fra vals\u00f8yfjord.abc",
                 "category": "norwegian",
-                "hash": "b03ee5f418",
+                "hash": "6035f99989",
                 "added": "2026-10-06"
         },
         {
                 "name": "Ja, vi elsker dette landet",
                 "file": "norwegian/ja vi elsker dette landet.abc",
                 "category": "norwegian",
-                "hash": "1a9e1ac42a",
+                "hash": "00066b7b72",
                 "added": "2026-10-06"
         },
         {
@@ -3744,14 +3744,14 @@ class AbcFileList {
                 "name": "O Magali",
                 "file": "occitan/o magali.abc",
                 "category": "occitan",
-                "hash": "21c9fa6320",
+                "hash": "62cdd0872b",
                 "added": "2026-09-22"
         },
         {
                 "name": "Se Canta",
                 "file": "occitan/se canta.abc",
                 "category": "occitan",
-                "hash": "0e88939dba",
+                "hash": "5766e8319f",
                 "added": "2026-09-22"
         },
         {
@@ -3765,7 +3765,7 @@ class AbcFileList {
                 "name": "El Condor Pasa",
                 "file": "peruvian/el condor pasa.abc",
                 "category": "peruvian",
-                "hash": "f46f6f615e",
+                "hash": "743142286a",
                 "added": "2025-04-02"
         },
         {
@@ -3779,14 +3779,14 @@ class AbcFileList {
                 "name": "Dandansoy",
                 "file": "philippine/dandansoy.abc",
                 "category": "philippine",
-                "hash": "3711e2dc26",
+                "hash": "da96c3d6f0",
                 "added": "2026-08-01"
         },
         {
                 "name": "Ili-Ili Tulog Anay",
                 "file": "philippine/ili-ili tulog anay.abc",
                 "category": "philippine",
-                "hash": "2aafc29c96",
+                "hash": "eb4abb3d28",
                 "added": "2026-08-01"
         },
         {
@@ -3814,294 +3814,294 @@ class AbcFileList {
                 "name": "Dwa serduszka",
                 "file": "polish/dwa serduszka.abc",
                 "category": "polish",
-                "hash": "9db8304722",
+                "hash": "db54d81619",
                 "added": "2025-04-03"
         },
         {
                 "name": "Derni\u00e8re Danse",
                 "file": "pop/derniere danse.abc",
                 "category": "pop",
-                "hash": "f953de05bd",
+                "hash": "0485d81f4d",
                 "added": "2026-10-15"
         },
         {
                 "name": "Earth Angel",
                 "file": "pop/earth angel.abc",
                 "category": "pop",
-                "hash": "9c09e1c753",
+                "hash": "00fb4d9ab1",
                 "added": "2026-10-26"
         },
         {
                 "name": "Enjoy the Silence",
                 "file": "pop/enjoy the silence.abc",
                 "category": "pop",
-                "hash": "52e26f9bbd",
+                "hash": "8d43f6480d",
                 "added": "2026-10-27"
         },
         {
                 "name": "Forever Young",
                 "file": "pop/forever young.abc",
                 "category": "pop",
-                "hash": "884288f143",
+                "hash": "58ff5ba48f",
                 "added": "2026-12-25"
         },
         {
                 "name": "Mad World",
                 "file": "pop/mad world.abc",
                 "category": "pop",
-                "hash": "e99d86db00",
+                "hash": "240b9adc9e",
                 "added": "2026-10-27"
         },
         {
                 "name": "Mr. Sandman",
                 "file": "pop/mr sandman.abc",
                 "category": "pop",
-                "hash": "fdc62f7324",
+                "hash": "42bcddddd3",
                 "added": "2026-10-26"
         },
         {
                 "name": "Personal Jesus",
                 "file": "pop/personal jesus.abc",
                 "category": "pop",
-                "hash": "a2ca5d2f9d",
+                "hash": "2534665749",
                 "added": "2026-10-27"
         },
         {
                 "name": "Popcorn",
                 "file": "pop/popcorn.abc",
                 "category": "pop",
-                "hash": "bf7b273dfc",
+                "hash": "aa65b52a6c",
                 "added": "2025-07-20"
         },
         {
                 "name": "Que Sera, Sera",
                 "file": "pop/que sera sera.abc",
                 "category": "pop",
-                "hash": "a7c0763fe2",
+                "hash": "0761d2dcfc",
                 "added": "2026-10-26"
         },
         {
                 "name": "Somebody I Used to Know",
                 "file": "pop/used to know.abc",
                 "category": "pop",
-                "hash": "303fb9f737",
+                "hash": "03ec922d4d",
                 "added": "2025-04-17"
         },
         {
                 "name": "Tequila",
                 "file": "pop/tequila.abc",
                 "category": "pop",
-                "hash": "6e5ba5446f",
+                "hash": "a7ba0b23d5",
                 "added": "2025-04-03"
         },
         {
                 "name": "The Final Countdown",
                 "file": "pop/final_countdown.abc",
                 "category": "pop",
-                "hash": "07ea84bc5a",
+                "hash": "f98b28c636",
                 "added": "2025-07-26"
         },
         {
                 "name": "Top of the world",
                 "file": "pop/top of the world.abc",
                 "category": "pop",
-                "hash": "7d0b1bb8de",
+                "hash": "88519b3bc7",
                 "added": "2025-04-24"
         },
         {
                 "name": "Yakety Sax",
                 "file": "pop/yakety sax.abc",
                 "category": "pop",
-                "hash": "4d82fb8d10",
+                "hash": "a56b03614a",
                 "added": "2025-04-22"
         },
         {
                 "name": "A Swingin' Safari",
                 "file": "pop/bert kaempfert/a swingin safari.abc",
                 "category": "pop/bert kaempfert",
-                "hash": "d86e4aea16",
+                "hash": "621216f4e7",
                 "added": "2025-04-24"
         },
         {
                 "name": "Tootie Flutie",
                 "file": "pop/bert kaempfert/tootie flutie.abc",
                 "category": "pop/bert kaempfert",
-                "hash": "ed72f42dc9",
+                "hash": "14c38329d0",
                 "added": "2025-04-25"
         },
         {
                 "name": "Layla",
                 "file": "pop/eric clapton/layla.abc",
                 "category": "pop/eric clapton",
-                "hash": "d094ad848b",
+                "hash": "050ee601f1",
                 "added": "2026-11-02"
         },
         {
                 "name": "Tears in Heaven",
                 "file": "pop/eric clapton/tears in heaven.abc",
                 "category": "pop/eric clapton",
-                "hash": "f144b06370",
+                "hash": "1449534b2b",
                 "added": "2026-11-02"
         },
         {
                 "name": "Here Comes the Rain Again",
                 "file": "pop/eurythmics/here comes the rain again.abc",
                 "category": "pop/eurythmics",
-                "hash": "1b87b003d1",
+                "hash": "6380398298",
                 "added": "2026-10-15"
         },
         {
                 "name": "Love Is a Stranger",
                 "file": "pop/eurythmics/love is a stranger.abc",
                 "category": "pop/eurythmics",
-                "hash": "d5f61a96aa",
+                "hash": "0e32fb934c",
                 "added": "2026-10-15"
         },
         {
                 "name": "Sisters Are Doin' It for Themselves",
                 "file": "pop/eurythmics/sisters are doin it for themselves.abc",
                 "category": "pop/eurythmics",
-                "hash": "b7d5d6621c",
+                "hash": "2de8a0b2bb",
                 "added": "2026-10-15"
         },
         {
                 "name": "Sweet Dreams (Are Made of This)",
                 "file": "pop/eurythmics/sweet dreams.abc",
                 "category": "pop/eurythmics",
-                "hash": "4e57b4e6a4",
+                "hash": "cc03fe834b",
                 "added": "2026-10-15"
         },
         {
                 "name": "There Must Be an Angel (Playing with My Heart)",
                 "file": "pop/eurythmics/there must be an angel.abc",
                 "category": "pop/eurythmics",
-                "hash": "b6eaf9f16e",
+                "hash": "3e442e5bda",
                 "added": "2026-10-15"
         },
         {
                 "name": "Would I Lie to You?",
                 "file": "pop/eurythmics/would i lie to you.abc",
                 "category": "pop/eurythmics",
-                "hash": "5db171fca2",
+                "hash": "fc5c7364ae",
                 "added": "2026-10-15"
         },
         {
                 "name": "Mario Theme",
                 "file": "pop/game/mario theme.abc",
                 "category": "pop/game",
-                "hash": "7555ea5831",
+                "hash": "7ebda0c9d1",
                 "added": "2025-05-03"
         },
         {
                 "name": "Monkey Island Theme",
                 "file": "pop/game/monkey island.abc",
                 "category": "pop/game",
-                "hash": "7b0d366eb1",
+                "hash": "55d63fd90e",
                 "added": "2026-08-21"
         },
         {
                 "name": "Canned Heat",
                 "file": "pop/jamiroquai/canned heat.abc",
                 "category": "pop/jamiroquai",
-                "hash": "9c05975982",
+                "hash": "2a8881d237",
                 "added": "2026-11-02"
         },
         {
                 "name": "Deeper Underground",
                 "file": "pop/jamiroquai/deeper underground.abc",
                 "category": "pop/jamiroquai",
-                "hash": "2b619e532b",
+                "hash": "40677c7e90",
                 "added": "2026-11-02"
         },
         {
                 "name": "Love Foolosophy",
                 "file": "pop/jamiroquai/love foolosophy.abc",
                 "category": "pop/jamiroquai",
-                "hash": "811667c3b3",
+                "hash": "110f6db523",
                 "added": "2026-11-02"
         },
         {
                 "name": "Space Cowboy",
                 "file": "pop/jamiroquai/space cowboy.abc",
                 "category": "pop/jamiroquai",
-                "hash": "299fd7537d",
+                "hash": "7f194ea5d0",
                 "added": "2026-11-02"
         },
         {
                 "name": "Virtual Insanity",
                 "file": "pop/jamiroquai/virtual insanity.abc",
                 "category": "pop/jamiroquai",
-                "hash": "6a040ee60c",
+                "hash": "2f252f899f",
                 "added": "2026-11-02"
         },
         {
                 "name": "Don't Speak",
                 "file": "pop/no doubt/don't speak.abc",
                 "category": "pop/no doubt",
-                "hash": "88ef719473",
+                "hash": "b0d6d390a2",
                 "added": "2026-11-02"
         },
         {
                 "name": "Who Wants to Live Forever",
                 "file": "pop/queen/who wants to live forever.abc",
                 "category": "pop/queen",
-                "hash": "679cdc1615",
+                "hash": "a56b1d4854",
                 "added": "2026-11-02"
         },
         {
                 "name": "Eternal Flame",
                 "file": "pop/the bangles/eternal flame.abc",
                 "category": "pop/the bangles",
-                "hash": "b0015a95b3",
+                "hash": "822a2d3fc1",
                 "added": "2026-11-02"
         },
         {
                 "name": "Don't Stand So Close to Me",
                 "file": "pop/the police/don't stand so close to me.abc",
                 "category": "pop/the police",
-                "hash": "a1e705bf9c",
+                "hash": "3cfbea6167",
                 "added": "2026-10-15"
         },
         {
                 "name": "Every Breath You Take",
                 "file": "pop/the police/every breath you take.abc",
                 "category": "pop/the police",
-                "hash": "b015710b49",
+                "hash": "5333b9cd65",
                 "added": "2026-10-15"
         },
         {
                 "name": "Every Little Thing She Does Is Magic",
                 "file": "pop/the police/every little thing she does is magic.abc",
                 "category": "pop/the police",
-                "hash": "f26e86c82b",
+                "hash": "d2a7c1effb",
                 "added": "2026-10-15"
         },
         {
                 "name": "Message in a Bottle",
                 "file": "pop/the police/message in a bottle.abc",
                 "category": "pop/the police",
-                "hash": "93a0dbc76c",
+                "hash": "3d45e14b58",
                 "added": "2026-10-15"
         },
         {
                 "name": "Roxanne",
                 "file": "pop/the police/roxanne.abc",
                 "category": "pop/the police",
-                "hash": "9d80d252b5",
+                "hash": "68771b7bbe",
                 "added": "2026-10-15"
         },
         {
                 "name": "Walking on the Moon",
                 "file": "pop/the police/walking on the moon.abc",
                 "category": "pop/the police",
-                "hash": "b836f062bc",
+                "hash": "272bcf56bc",
                 "added": "2026-10-15"
         },
         {
                 "name": "Dorme, Dorme, Meu Menino",
                 "file": "portuguese/dorme dorme meu menino.abc",
                 "category": "portuguese",
-                "hash": "5ad00e26a5",
+                "hash": "39390d194c",
                 "added": "2026-08-01"
         },
         {
@@ -4115,14 +4115,14 @@ class AbcFileList {
                 "name": "Duerme Mi Tesoro",
                 "file": "puerto rican/duerme mi tesoro.abc",
                 "category": "puerto rican",
-                "hash": "9f87935368",
+                "hash": "582256cb9c",
                 "added": "2026-10-24"
         },
         {
                 "name": "\u021a\u0103r\u0103ncu\u021ba",
                 "file": "romanian/tarancuta.abc",
                 "category": "romanian",
-                "hash": "0760844902",
+                "hash": "c32ebcceae",
                 "added": "2026-10-24"
         },
         {
@@ -4143,7 +4143,7 @@ class AbcFileList {
                 "name": "Russian hymn",
                 "file": "russian/russian hymn.abc",
                 "category": "russian",
-                "hash": "dd3daaa8ff",
+                "hash": "423bc95d7c",
                 "added": "2026-06-01"
         },
         {
@@ -4157,14 +4157,14 @@ class AbcFileList {
                 "name": "Ae Fond Kiss",
                 "file": "scottish/ae fond kiss.abc",
                 "category": "scottish",
-                "hash": "162fbb816c",
+                "hash": "4b84a24ad9",
                 "added": "2026-11-07"
         },
         {
                 "name": "An Fhideag Airgid",
                 "file": "scottish/an fhideag airgid.abc",
                 "category": "scottish",
-                "hash": "30568bcd74",
+                "hash": "027e04d949",
                 "added": "2026-11-07"
         },
         {
@@ -4178,7 +4178,7 @@ class AbcFileList {
                 "name": "Aye Waukin, O",
                 "file": "scottish/aye waukin o.abc",
                 "category": "scottish",
-                "hash": "a1cb84a597",
+                "hash": "d5d7219a7d",
                 "added": "2026-11-07"
         },
         {
@@ -4248,7 +4248,7 @@ class AbcFileList {
                 "name": "Hector the Hero",
                 "file": "scottish/hector the hero.abc",
                 "category": "scottish",
-                "hash": "1ef9942a9b",
+                "hash": "a7eed4dc21",
                 "added": "2026-11-07"
         },
         {
@@ -4276,7 +4276,7 @@ class AbcFileList {
                 "name": "Loch Lomond",
                 "file": "scottish/loch lomond.abc",
                 "category": "scottish",
-                "hash": "68e663f518",
+                "hash": "6645d83286",
                 "added": "2026-11-07"
         },
         {
@@ -4290,14 +4290,14 @@ class AbcFileList {
                 "name": "The Skye Boat Song",
                 "file": "scottish/the skye boat song.abc",
                 "category": "scottish",
-                "hash": "0995dd2628",
+                "hash": "838d9c6388",
                 "added": "2026-11-07"
         },
         {
                 "name": "Ljulja Ljulja Ljuska",
                 "file": "serbian/ljulja ljulja ljuska.abc",
                 "category": "serbian",
-                "hash": "9cfece8151",
+                "hash": "a924f9dc14",
                 "added": "2026-10-24"
         },
         {
@@ -4318,21 +4318,21 @@ class AbcFileList {
                 "name": "Shosholoza",
                 "file": "south african/shosholoza.abc",
                 "category": "south african",
-                "hash": "8e917a8c76",
+                "hash": "a65af2d113",
                 "added": "2026-08-01"
         },
         {
                 "name": "Nanita Nana",
                 "file": "spanish/nanita nana.abc",
                 "category": "spanish",
-                "hash": "f4efb5c962",
+                "hash": "49de05440c",
                 "added": "2025-04-02"
         },
         {
                 "name": "Ack V\u00e4rmeland, du sk\u00f6na",
                 "file": "swedish/ack v\u00e4rmeland du sk\u00f6na.abc",
                 "category": "swedish",
-                "hash": "e6750b446d",
+                "hash": "46a02c5008",
                 "added": "2026-10-06"
         },
         {
@@ -4346,7 +4346,7 @@ class AbcFileList {
                 "name": "Du gamla, du fria",
                 "file": "swedish/du gamla du fria.abc",
                 "category": "swedish",
-                "hash": "40141d0a93",
+                "hash": "161b4bc5ca",
                 "added": "2026-10-06"
         },
         {
@@ -4381,105 +4381,105 @@ class AbcFileList {
                 "name": "Bua Kao \u0e1a\u0e31\u0e27\u0e02\u0e32\u0e27",
                 "file": "thai/bua kao.abc",
                 "category": "thai",
-                "hash": "9fafe432fa",
+                "hash": "88bd5ad647",
                 "added": "2026-08-03"
         },
         {
                 "name": "Jump in the Line (Shake, Senora)",
                 "file": "trinidadian/jump in the line.abc",
                 "category": "trinidadian",
-                "hash": "d4824b49e4",
+                "hash": "3a0ac2357d",
                 "added": "2026-08-30"
         },
         {
                 "name": "Matilda",
                 "file": "trinidadian/matilda.abc",
                 "category": "trinidadian",
-                "hash": "f06d52919c",
+                "hash": "4640cbb6d9",
                 "added": "2026-08-30"
         },
         {
                 "name": "Dandini Dandini Dastana",
                 "file": "turkish/dandini dandini dastana.abc",
                 "category": "turkish",
-                "hash": "ae008f4b7c",
+                "hash": "100c00f6b0",
                 "added": "2026-10-02"
         },
         {
                 "name": "Tin Tin Tinimini Han\u0131m",
                 "file": "turkish/tin tin tinimini hanim.abc",
                 "category": "turkish",
-                "hash": "472d21b977",
+                "hash": "c3dff3ce99",
                 "added": "2026-10-02"
         },
         {
                 "name": "\u00dcsk\u00fcdar'a Gider \u0130ken",
                 "file": "turkish/uskudara gider iken.abc",
                 "category": "turkish",
-                "hash": "c5c6fd3c89",
+                "hash": "46c8e45205",
                 "added": "2026-08-01"
         },
         {
                 "name": "A Cruel Angel's Thesis (Neon Genesis Evangelion)",
                 "file": "tv/cruel angels thesis.abc",
                 "category": "tv",
-                "hash": "7bfc703f2e",
+                "hash": "037a19e5f5",
                 "added": "2026-11-07"
         },
         {
                 "name": "A-Team Theme",
                 "file": "tv/a-team.abc",
                 "category": "tv",
-                "hash": "abc2bafcc5",
+                "hash": "e9af7c98f1",
                 "added": "2025-04-07"
         },
         {
                 "name": "Adventures of the Gummi Bears",
                 "file": "tv/gummi bears.abc",
                 "category": "tv",
-                "hash": "32df5d718d",
+                "hash": "cc821e32c1",
                 "added": "2026-11-07"
         },
         {
                 "name": "Airwolf",
                 "file": "tv/airwolf.abc",
                 "category": "tv",
-                "hash": "864c2c4a4a",
+                "hash": "024311f29d",
                 "added": "2026-11-07"
         },
         {
                 "name": "Alfred Hitchcock Presents (Funeral March of a Marionette)",
                 "file": "tv/alfred hitchcock presents.abc",
                 "category": "tv",
-                "hash": "f6e3d3e075",
+                "hash": "d81a8b7567",
                 "added": "2026-11-07"
         },
         {
                 "name": "Angela (Theme from Taxi)",
                 "file": "tv/taxi.abc",
                 "category": "tv",
-                "hash": "4c72acb540",
+                "hash": "c94638bec1",
                 "added": "2026-11-07"
         },
         {
                 "name": "Bewitched",
                 "file": "tv/bewitched.abc",
                 "category": "tv",
-                "hash": "5221be4f00",
+                "hash": "f5f71c3422",
                 "added": "2026-11-07"
         },
         {
                 "name": "Biene Maja",
                 "file": "tv/biene maja.abc",
                 "category": "tv",
-                "hash": "ae12328dc9",
+                "hash": "881c731d2b",
                 "added": "2026-11-12"
         },
         {
                 "name": "Blackadder",
                 "file": "tv/blackadder.abc",
                 "category": "tv",
-                "hash": "3a173a83e1",
+                "hash": "a612a2ef5f",
                 "added": "2026-11-07"
         },
         {
@@ -4493,42 +4493,42 @@ class AbcFileList {
                 "name": "Coronation Street",
                 "file": "tv/coronation street.abc",
                 "category": "tv",
-                "hash": "40d461d44b",
+                "hash": "3b2793c22a",
                 "added": "2026-11-07"
         },
         {
                 "name": "Dallas",
                 "file": "tv/dallas.abc",
                 "category": "tv",
-                "hash": "bc9c0a8783",
+                "hash": "7da1e1808b",
                 "added": "2026-11-07"
         },
         {
                 "name": "Daniel Boone",
                 "file": "tv/daniel boone.abc",
                 "category": "tv",
-                "hash": "7b92261df3",
+                "hash": "98c8d2cd32",
                 "added": "2026-11-07"
         },
         {
                 "name": "Detective Conan Theme",
                 "file": "tv/detective_conan.abc",
                 "category": "tv",
-                "hash": "3403bf5834",
+                "hash": "02b9dfafce",
                 "added": "2025-07-29"
         },
         {
                 "name": "Diff'rent Strokes",
                 "file": "tv/diffrent strokes.abc",
                 "category": "tv",
-                "hash": "957d983898",
+                "hash": "13b3ce21fa",
                 "added": "2026-11-07"
         },
         {
                 "name": "Doctor Who",
                 "file": "tv/doctor who.abc",
                 "category": "tv",
-                "hash": "24c5e2c056",
+                "hash": "b8225947c4",
                 "added": "2026-11-07"
         },
         {
@@ -4542,21 +4542,21 @@ class AbcFileList {
                 "name": "EastEnders",
                 "file": "tv/eastenders.abc",
                 "category": "tv",
-                "hash": "79509eccd1",
+                "hash": "c5664982a9",
                 "added": "2026-11-07"
         },
         {
                 "name": "Fame",
                 "file": "tv/fame.abc",
                 "category": "tv",
-                "hash": "05440dcdb1",
+                "hash": "2055412a40",
                 "added": "2026-11-07"
         },
         {
                 "name": "Fawlty Towers",
                 "file": "tv/fawlty towers.abc",
                 "category": "tv",
-                "hash": "d2fc17670a",
+                "hash": "823785fb06",
                 "added": "2026-11-07"
         },
         {
@@ -4570,42 +4570,42 @@ class AbcFileList {
                 "name": "Fraggle Rock Theme",
                 "file": "tv/fraggle rock.abc",
                 "category": "tv",
-                "hash": "514c92b096",
+                "hash": "99d8e8dfcd",
                 "added": "2025-04-07"
         },
         {
                 "name": "Futurama",
                 "file": "tv/futurama.abc",
                 "category": "tv",
-                "hash": "e2ac9ee3c6",
+                "hash": "59e5390be4",
                 "added": "2026-11-07"
         },
         {
                 "name": "Game of Thrones",
                 "file": "tv/game of thrones.abc",
                 "category": "tv",
-                "hash": "778d47afc7",
+                "hash": "a8406a20df",
                 "added": "2026-11-07"
         },
         {
                 "name": "Get Smart",
                 "file": "tv/get smart.abc",
                 "category": "tv",
-                "hash": "9eecba39cd",
+                "hash": "1b2727f84b",
                 "added": "2026-11-07"
         },
         {
                 "name": "Happy Days",
                 "file": "tv/happy days.abc",
                 "category": "tv",
-                "hash": "e438a80056",
+                "hash": "d17cce4210",
                 "added": "2026-11-07"
         },
         {
                 "name": "Hawaii Five-O",
                 "file": "tv/hawaii five-o.abc",
                 "category": "tv",
-                "hash": "4184aac116",
+                "hash": "2b118e6876",
                 "added": "2026-11-07"
         },
         {
@@ -4619,7 +4619,7 @@ class AbcFileList {
                 "name": "Hogan's Heroes March",
                 "file": "tv/hogans heroes.abc",
                 "category": "tv",
-                "hash": "5c69c86b98",
+                "hash": "df51717158",
                 "added": "2026-11-07"
         },
         {
@@ -4633,112 +4633,112 @@ class AbcFileList {
                 "name": "I Dream of Jeannie",
                 "file": "tv/i dream of jeannie.abc",
                 "category": "tv",
-                "hash": "e1adc4a5ce",
+                "hash": "5ed5936584",
                 "added": "2026-11-07"
         },
         {
                 "name": "I'll Be There for You (Friends)",
                 "file": "tv/friends.abc",
                 "category": "tv",
-                "hash": "1566c6d9be",
+                "hash": "e2596aa852",
                 "added": "2026-11-07"
         },
         {
                 "name": "I'm Popeye the Sailor Man",
                 "file": "tv/popeye.abc",
                 "category": "tv",
-                "hash": "31e4f0c510",
+                "hash": "c8d5950788",
                 "added": "2026-11-07"
         },
         {
                 "name": "Knight Rider",
                 "file": "tv/knight rider.abc",
                 "category": "tv",
-                "hash": "fc29a231f3",
+                "hash": "bd6eccd6c3",
                 "added": "2026-11-07"
         },
         {
                 "name": "Last of the Summer Wine",
                 "file": "tv/last of the summer wine.abc",
                 "category": "tv",
-                "hash": "61b357b8c4",
+                "hash": "4356f61063",
                 "added": "2026-11-07"
         },
         {
                 "name": "Magnum, P.I.",
                 "file": "tv/magnum pi.abc",
                 "category": "tv",
-                "hash": "d6d45f39c3",
+                "hash": "81d19c1121",
                 "added": "2026-11-07"
         },
         {
                 "name": "Making Our Dreams Come True (Laverne & Shirley)",
                 "file": "tv/laverne and shirley.abc",
                 "category": "tv",
-                "hash": "6691f0e04c",
+                "hash": "91de2e2fc7",
                 "added": "2026-11-07"
         },
         {
                 "name": "Meet the Flintstones",
                 "file": "tv/the flintstones.abc",
                 "category": "tv",
-                "hash": "4b8f1bd10b",
+                "hash": "75c50cca66",
                 "added": "2026-11-07"
         },
         {
                 "name": "Mission: Impossible",
                 "file": "tv/mission impossible.abc",
                 "category": "tv",
-                "hash": "8c23f83234",
+                "hash": "422b564296",
                 "added": "2026-11-07"
         },
         {
                 "name": "Mr. Bean",
                 "file": "tv/mr bean.abc",
                 "category": "tv",
-                "hash": "8f31a83053",
+                "hash": "f77dfee4b7",
                 "added": "2026-11-07"
         },
         {
                 "name": "Pinky and the Brain",
                 "file": "tv/pinky and the brain.abc",
                 "category": "tv",
-                "hash": "91e5b07180",
+                "hash": "7cf4659260",
                 "added": "2026-11-07"
         },
         {
                 "name": "Rawhide",
                 "file": "tv/rawhide.abc",
                 "category": "tv",
-                "hash": "55db98fde7",
+                "hash": "ea92bf91d6",
                 "added": "2026-11-07"
         },
         {
                 "name": "Scooby-Doo, Where Are You!",
                 "file": "tv/scooby doo.abc",
                 "category": "tv",
-                "hash": "20ed2625c3",
+                "hash": "37d1c63abf",
                 "added": "2026-11-07"
         },
         {
                 "name": "Sesame Street",
                 "file": "tv/sesame street.abc",
                 "category": "tv",
-                "hash": "c428081483",
+                "hash": "8e5dad1aec",
                 "added": "2026-11-07"
         },
         {
                 "name": "Sherlock",
                 "file": "tv/sherlock.abc",
                 "category": "tv",
-                "hash": "b7c399cae0",
+                "hash": "dd6bf8fa57",
                 "added": "2026-11-07"
         },
         {
                 "name": "Spider-Man",
                 "file": "tv/spider-man.abc",
                 "category": "tv",
-                "hash": "9fcfd50b65",
+                "hash": "203fe401ec",
                 "added": "2026-11-07"
         },
         {
@@ -4752,21 +4752,21 @@ class AbcFileList {
                 "name": "Suicide Is Painless (M*A*S*H)",
                 "file": "tv/mash.abc",
                 "category": "tv",
-                "hash": "5e910d84f8",
+                "hash": "e5df258fc6",
                 "added": "2026-11-07"
         },
         {
                 "name": "The Addams Family",
                 "file": "tv/the addams family.abc",
                 "category": "tv",
-                "hash": "a7c7642068",
+                "hash": "af8ac9a766",
                 "added": "2026-11-07"
         },
         {
                 "name": "The Andy Griffith Show (The Fishin' Hole)",
                 "file": "tv/the andy griffith show.abc",
                 "category": "tv",
-                "hash": "cf312325ff",
+                "hash": "c0bcf4b036",
                 "added": "2026-11-07"
         },
         {
@@ -4787,35 +4787,35 @@ class AbcFileList {
                 "name": "The Munsters",
                 "file": "tv/the munsters.abc",
                 "category": "tv",
-                "hash": "abee7e0ac6",
+                "hash": "856edefd06",
                 "added": "2026-11-07"
         },
         {
                 "name": "The Muppet Show Theme",
                 "file": "tv/the muppet show.abc",
                 "category": "tv",
-                "hash": "61abeba33e",
+                "hash": "8bfadbd575",
                 "added": "2026-11-07"
         },
         {
                 "name": "The Odd Couple",
                 "file": "tv/the odd couple.abc",
                 "category": "tv",
-                "hash": "7a8df3f8e0",
+                "hash": "dda1918242",
                 "added": "2026-11-07"
         },
         {
                 "name": "The Office Theme",
                 "file": "tv/the office.abc",
                 "category": "tv",
-                "hash": "2359a1815e",
+                "hash": "acb386cac6",
                 "added": "2026-11-07"
         },
         {
                 "name": "The Simpsons",
                 "file": "tv/the simpsons.abc",
                 "category": "tv",
-                "hash": "f964cce99a",
+                "hash": "ca3bb4e38c",
                 "added": "2026-11-07"
         },
         {
@@ -4829,14 +4829,14 @@ class AbcFileList {
                 "name": "The Vicar of Dibley (Psalm 23)",
                 "file": "tv/the vicar of dibley.abc",
                 "category": "tv",
-                "hash": "33f6df9b08",
+                "hash": "7400a2ba6e",
                 "added": "2026-11-07"
         },
         {
                 "name": "The Waltons",
                 "file": "tv/the waltons.abc",
                 "category": "tv",
-                "hash": "c2138db775",
+                "hash": "530fa99871",
                 "added": "2026-11-07"
         },
         {
@@ -4850,56 +4850,56 @@ class AbcFileList {
                 "name": "The Woody Woodpecker Song",
                 "file": "tv/woody woodpecker.abc",
                 "category": "tv",
-                "hash": "e3bd00ce73",
+                "hash": "8e2a34bcb8",
                 "added": "2026-11-07"
         },
         {
                 "name": "The X-Files",
                 "file": "tv/the x-files.abc",
                 "category": "tv",
-                "hash": "581f4ed0a9",
+                "hash": "764bd9bea8",
                 "added": "2026-11-07"
         },
         {
                 "name": "Wallace and Gromit",
                 "file": "tv/wallace and gromit.abc",
                 "category": "tv",
-                "hash": "d6cae57ceb",
+                "hash": "eeaeefecca",
                 "added": "2026-11-07"
         },
         {
                 "name": "Where Everybody Knows Your Name (Cheers)",
                 "file": "tv/cheers.abc",
                 "category": "tv",
-                "hash": "b7dc0e749e",
+                "hash": "dd8638b467",
                 "added": "2026-11-07"
         },
         {
                 "name": "Yakety Sax (The Benny Hill Show)",
                 "file": "tv/yakety sax.abc",
                 "category": "tv",
-                "hash": "450ac17c5f",
+                "hash": "228947ce01",
                 "added": "2026-11-07"
         },
         {
                 "name": "Yu-Gi-Oh!",
                 "file": "tv/yu-gi-oh.abc",
                 "category": "tv",
-                "hash": "3cff55db67",
+                "hash": "15d9afe6c9",
                 "added": "2026-11-07"
         },
         {
                 "name": "Mwana Wa Nnyabo",
                 "file": "ugandan/mwana wa nnyabo.abc",
                 "category": "ugandan",
-                "hash": "f3c18b4b7e",
+                "hash": "5291166290",
                 "added": "2026-08-01"
         },
         {
                 "name": "Nich Yaka Misyachna",
                 "file": "ukrainian/nich yaka misyachna.abc",
                 "category": "ukrainian",
-                "hash": "d96445ff5c",
+                "hash": "422d700276",
                 "added": "2026-08-01"
         },
         {
@@ -4920,14 +4920,14 @@ class AbcFileList {
                 "name": "The People United",
                 "file": "unsorted/people united.abc",
                 "category": "unsorted",
-                "hash": "9b2e4b4996",
+                "hash": "19794051cf",
                 "added": "2025-04-02"
         },
         {
                 "name": "Ch\u00edu Ch\u00edu Ch\u00edu",
                 "file": "uruguayan/chiu chiu chiu.abc",
                 "category": "uruguayan",
-                "hash": "ccb3c94742",
+                "hash": "d720a44e37",
                 "added": "2026-10-24"
         },
         {
@@ -4941,42 +4941,42 @@ class AbcFileList {
                 "name": "B\u00e8o D\u1ea1t M\u00e2y Tr\u00f4i",
                 "file": "vietnamese/beo dat may troi.abc",
                 "category": "vietnamese",
-                "hash": "fa7d816f10",
+                "hash": "a3db2e6fb7",
                 "added": "2026-08-01"
         },
         {
                 "name": "Ar Hyd y Nos",
                 "file": "welsh/ar hyd y nos.abc",
                 "category": "welsh",
-                "hash": "2aa4a3c482",
+                "hash": "f32ea471c4",
                 "added": "2026-11-07"
         },
         {
                 "name": "Llwyn Onn",
                 "file": "welsh/llwyn onn.abc",
                 "category": "welsh",
-                "hash": "a149788585",
+                "hash": "5972833a5c",
                 "added": "2026-11-07"
         },
         {
                 "name": "Suo G\u00e2n",
                 "file": "welsh/suo gan.abc",
                 "category": "welsh",
-                "hash": "3d87f3f778",
+                "hash": "6fead49605",
                 "added": "2026-11-07"
         },
         {
                 "name": "Tros y Garreg",
                 "file": "welsh/tros y garreg.abc",
                 "category": "welsh",
-                "hash": "e403e24035",
+                "hash": "40f65626a0",
                 "added": "2026-11-07"
         },
         {
                 "name": "Bei Mir Bist Du Sch\u00f6n",
                 "file": "yiddish/bei mir bist du schon.abc",
                 "category": "yiddish",
-                "hash": "e5318bd4f2",
+                "hash": "ba3411559b",
                 "added": "2026-10-26"
         },
         {
@@ -4997,7 +4997,7 @@ class AbcFileList {
                 "name": "Dos Kelbl",
                 "file": "yiddish/dos kelbl.abc",
                 "category": "yiddish",
-                "hash": "66fbef5fde",
+                "hash": "ba616c0e57",
                 "added": "2025-04-02"
         },
         {
@@ -5011,28 +5011,28 @@ class AbcFileList {
                 "name": "Papirossen",
                 "file": "yiddish/papirossen.abc",
                 "category": "yiddish",
-                "hash": "251dee53a0",
+                "hash": "de088f8ec6",
                 "added": "2026-11-07"
         },
         {
                 "name": "Sheyn Vi Di Levone",
                 "file": "yiddish/sheyn vi di levone.abc",
                 "category": "yiddish",
-                "hash": "15dc43c333",
+                "hash": "dfafa6a4c1",
                 "added": "2026-11-07"
         },
         {
                 "name": "Kankuluwe",
                 "file": "zambian/kankuluwe.abc",
                 "category": "zambian",
-                "hash": "896de3f1ce",
+                "hash": "96047248fa",
                 "added": "2026-08-01"
         },
         {
                 "name": "Walk with Him",
                 "file": "zimbabwean/walk with him.abc",
                 "category": "zimbabwean",
-                "hash": "dbaf2d53d4",
+                "hash": "b68682d154",
                 "added": "2026-10-24"
         }
 ];

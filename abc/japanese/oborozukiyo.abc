@@ -6,6 +6,7 @@ N:Melody from the mu-tech.org WorldTrad MIDI (hazy_moon_xf), chords from its gen
 M:3/4
 Q:1/4=100
 L:1/8
+%%MIDI gchord fGHIJI
 K:C
 EE |"C"C3 D EG |"C"GA G2 "G7"D2 |"Am7"E3 C "G7"DG |
 "C"E4 GG |"C"E3 F Gc |"F"cd c2 "C"G2 |"Am"A3 E "G7"DD |

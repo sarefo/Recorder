@@ -6,6 +6,7 @@ N: Source: thesession.org tune #4735, setting 1.
 L: 1/8
 Q: 1/4=80
 M: 3/4
+%%MIDI gchord fGHIJI
 K: Dmix
 (3DEF|"G"G4 FG|"D"A2 A4-|"C"A4 GE|
 "C"C2 D2 D2-|{EDC}"D"D6-|"D"D2 z2 AB|

@@ -5,6 +5,7 @@ N:Inuit social song. The mu-tech.org WorldTrad page gives it as an Eskimo folk s
 M:4/4
 Q:1/4=70
 L:1/8
+%%MIDI gchord fGHIfGHI
 K:G
 "G" dd BG A2 G2 |"C" E2 DD E2 D2 |"C" E2 DD EE D2 |"C" EE DD EE D2 |
 "C" EE DD EE D D/E/ |"G" GG A"D"D GG AA |"Bm" B2 A2"G" G4 |]

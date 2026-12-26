@@ -10,6 +10,7 @@ M: 4/4
 L: 1/8
 R: 
 Q:1/4=145
+%%MIDI gchord fcfcfcfc
 K: G
 "Em" B>A- AG- GF E2|"G" A>G- GF- FE D2|"C" G>F- FE- EDCD|"B7" FGAB zA3|
 "Em" B>A- AG- GF E2|"G" A>G- GF- FE D2|"C" G>F- FE- EDCD|"B7" FGAB z2 GF|

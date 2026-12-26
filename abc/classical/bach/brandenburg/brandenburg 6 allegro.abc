@@ -11,6 +11,7 @@ N:the tonic. Chords read from the lower parts of the score.
 M:12/8
 Q:3/8=76
 L:1/8
+%%MIDI gchord fGHIHGfGHIHG
 K:C
 "C"GcB cEG ccB cEG |"G7"cdc dGB "C"ded e c2 |
 "D7"e2 A c2 ^F "Em"d2 G B2 E |"D7"c2 ^F A2 D "G"cBA BGB |

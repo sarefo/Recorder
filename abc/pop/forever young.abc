@@ -11,6 +11,7 @@ N:3-source consensus (GFGF over GGGF); bar 16 drops a 16th-note slide.
 M:4/4
 Q:1/4=138
 L:1/8
+%%MIDI gchord fGHIfGHI
 K:F
 |:"F"z4 cc cc- |"C"c2 BA2 A GA- |"Dm"A2 z2 AA cB- |"Bb"BB AA FF GG- |
 "C"G2 z2 GF GF |"Gm"A2 GF FF DF- |"Bb"F z FD FD FD |"Dm"GD D2 z2 "C"z2 :|

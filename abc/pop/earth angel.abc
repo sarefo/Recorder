@@ -10,6 +10,7 @@ N:arrangement's piano. One pass is the 32-bar chorus (A A B A).
 M:12/8
 Q:3/8=80
 L:1/8
+%%MIDI gchord fGHIHGfGHIHG
 K:G
 "G"G2 G3 D "Em"B2 B2 z2 | "C"z3 CCB "D"B2 A4- | "G"Az2 GAB "Em"BA G4 | "C"C2 C2 CB "D"B2 A4- |
 "G"Az2 GAB "Em"BA G4 | "C"z2C C2B "D"A3- A2B | "G"BA G4- "Em"G6 | "C"z6 "D"z3 DEF |

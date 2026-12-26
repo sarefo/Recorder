@@ -11,6 +11,7 @@ N: =B, _G and =E over the Ab key.
 L: 1/8
 Q: 1/4=120
 M: 4/4
+%%MIDI gchord bzzczbzc
 K: Ab
 "Ab"A4 z3 A |"Db7"A2 F4- F z |"Eb7"z4 G A2 B |"Db7"A2 F4- F z |
 "Eb7"z2 G2 A2 B2 |"Eb7"=B2 =B2 _B2 _B2 |"Ab7"A2 A _G3 =E _E |

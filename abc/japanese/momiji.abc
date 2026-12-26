@@ -6,6 +6,7 @@ N:Melody from the mu-tech.org WorldTrad MIDI (maple_xf), chords from its generat
 M:4/4
 Q:1/4=92
 L:1/8
+%%MIDI gchord fGHIfGHI
 K:F
 "F"A2 GF "C7"G2 A2 |"Bb"F4 "C7"C2 z2 |"F"F2 EF "C7"G2 c2 |"F"A2 "G7"GF "C7"G2 z2 |
 "F"A2 GF "Em7b5"G2 "A7"A2 |"Dm7"F4 "Cm7"C2 "F7"z2 |"Bb"F2 EF "Am7"G2 "Dm7"c2 |"Gm7"A2 "C7"G2 "F"F2 z2 |

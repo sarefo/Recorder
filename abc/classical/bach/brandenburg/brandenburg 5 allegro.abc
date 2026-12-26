@@ -12,6 +12,7 @@ N:Chords read from the lower parts of the score.
 M:2/2
 Q:1/4=100
 L:1/16
+%%MIDI gchord bzbzbzbz
 K:C
 "C"CCEE GGcc "G"BcBA GFED |"C"CCEE GGcc "G"d2G2 z2 d2 |
 "C"eedd ffee "F"aagg BBcc |"G7"FFEE AAGG BBcc GGFF |

@@ -6,6 +6,7 @@ N: CHECK: 67% of pitches match a second MIDI (id 49163).
 L: 1/8
 Q: 1/4=72
 M: 4/4
+%%MIDI gchord bzbzbzbz
 K: C
 "C"c3 c c2 B2 |"Am"c3 B B2 A2 |"G"AB dA A2 G2 |"C"e3 d d2 c2 |
 "Dm"de gf f2 e2 |"G7"DE GF F4- |"C"F2 E6 |]

@@ -10,6 +10,7 @@ N: of the last bar is the source's leading tone.
 L: 1/8
 Q: 1/4=120
 M: 4/4
+%%MIDI gchord fGHIfGHI
 K: Gm
 "Gm7"z4 z D G A |"Gm7"B3 z2 D G A |"Gm7"B A G2 z3 G |"Gm7"B A G A G A G A |
 "Cm7"B2 A G2 B2 z |"Cm7"B2 A G2 B2 z |"Gm7"z4 z D G A |"Gm7"B3 z2 G G A |

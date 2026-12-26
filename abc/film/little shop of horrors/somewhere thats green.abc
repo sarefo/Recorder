@@ -11,6 +11,7 @@ N: bVI-bVII lift.
 L: 1/8
 Q: 1/4=120
 M: 4/4
+%%MIDI gchord fGHIfGHI
 K: C
 |: z7 G |"C"G2 e2 d c2 F- |"F"F7 E |"G7"F2 d2 c2 B2 |"C"E7 E |
 "Am"E2 c2 B2 cE- |"C"E c2 B3 z c |"D7"A2 B2 c2 A d- |"G7"d6 z G |

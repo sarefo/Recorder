@@ -12,6 +12,7 @@ N: last bar are the source's chromatics.
 L: 1/8
 Q: 1/4=120
 M: 4/4
+%%MIDI gchord fcfcfcfc
 K: Ab
 "Ab7"z4 a2 =D E |"Ab7"z f e3 c3 |"Fm7"z3 g a2 =E F |"Fm7"z f e3 c3 |
 "Fm7"z2 C2 z2 D D |"Eb7"z3 e d2 =E F |"Db7"z F A3 B3 |"Eb7"z3 =d e2 =D E |

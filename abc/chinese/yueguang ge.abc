@@ -8,6 +8,7 @@ R: Xiaodiao, Erge
 M: 2/4
 L: 1/16
 Q: 1/4=72
+%%MIDI gchord fGHI
 K: G
 "Em"e4d4 | "D"A4d4 | "G"e2d6 | "G"d2B2d2c2 |
 "G"B2A2G4 | "Em"B4G2E2 | "G"d8 | "D"d4A4 |

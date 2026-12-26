@@ -10,6 +10,7 @@ N: bridge that follows modulates chromatically and is left out.
 L: 1/8
 Q: 1/4=120
 M: 4/4
+%%MIDI gchord fGHIfGHI
 K: C
 z7 C |"C7"z C FG A2 F2 |"C7"z4 CC FA |"F7"c8 |
 "Am7"FF _Bc d2 _B2 |"F7"z4 FF _Bd |"G7"f8 |"G7"ff ed c2 A2 |

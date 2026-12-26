@@ -6,6 +6,7 @@ Z: https://www.youtube.com/watch?v=-Yw3ewe5jCI
 M: C
 L: 1/8
 Q: 1/4=160
+%%MIDI gchord bzczbzcz
 K: C
 G2 |\
 "C"G3G c3c | "F"dcBA "G7"G4 | "C"EGcd "Am"e2g2 | "Dm"d4- "G7"d2z2 |

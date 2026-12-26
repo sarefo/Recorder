@@ -6,6 +6,7 @@ Z: https://www.thesumoftheparts.com.au/wp-content/uploads/2016/12/Te-Hokinga-Mai
 M: C
 L: 1/8
 Q:1/4=80
+%%MIDI gchord fGHIfGHI
 K:Eb
 "Eb"z2 B>B B3 B|"Eb7"G/F/E- E4 FG|"Ab"A A2>A2 A2 C|E6-Ec|
 "Eb"BG2 G/G/ GG- GG|"Bb"AG F2 FE2D|"Ab"E4-E2-EF|"Eb"E8|

@@ -5,6 +5,7 @@ N: From the mu-tech arrangement (track 0, Londonderry_Air), chords fitted from i
 L: 1/8
 Q: 1/4=120
 M: 4/4
+%%MIDI gchord fGHIfGHI
 K: F
 E2 "C"F2 G2|"F"A4 z2 G2|A2 d2 c2 A2|"Bb"G2 F2 D4|
 z2 F2 A2 B2|"F"c4 z2 d2|"Am"c2 A2 "Dm"F2 A2|"G"G8|

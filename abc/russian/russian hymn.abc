@@ -6,6 +6,7 @@ L:1/8
 Q:1/4=76
 M:2/4
 I:linebreak $
+%%MIDI gchord bzbz
 K:C
 V:1 treble nm="Piano" snm="Pno."
 V:1

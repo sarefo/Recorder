@@ -5,6 +5,7 @@ N: Abcnotation copy of Allan's Violin Gems. Bar 8 printed a high g where the phr
 L: 1/8
 Q: 1/4=84
 M: 4/4
+%%MIDI gchord fGHIfGHI
 K: F
 C2|"F"F2 FG A2 GF|"C"G2 GF D2 C2|"F"F2 F2 F2 Ac|
 "Bb"d4 c2 c2|"F"d2 dc A2 Ac|

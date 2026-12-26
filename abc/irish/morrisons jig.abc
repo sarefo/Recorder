@@ -6,6 +6,7 @@ N: Source: thesession.org tune #71, setting 3. Transposed -2 semitones for recor
 L: 1/8
 Q: 3/8=80
 M: 6/8
+%%MIDI gchord fzcfzc
 K: Ddor
 |:"Dm"D2 DA2 A|D2 D "C"GEC|"Dm"D2 DA2 A|cAG "C"EDC|
 "Dm"D2 DA2 A|D2 D "C"GEC|"Dm"F2 FE2 G|"C"cGF EDC:|

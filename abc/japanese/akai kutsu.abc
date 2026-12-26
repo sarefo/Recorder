@@ -6,6 +6,7 @@ N:Melody from the mu-tech.org WorldTrad MIDI (red_shoes_xf, Country arrangement)
 M:4/4
 Q:1/4=92
 L:1/8
+%%MIDI gchord fGHIfGHI
 K:Cm
 "Cm"CD EF G4 |"Cm"G2 "Fm"AF "Cm"G4 |"Cm"G2 c2 "Ab"e2 c2 |"G7"d6 z2 |
 "Fm"c2 c2 "Dm7b5"A2 A2 |"Cm"G2 G2 "Fm"F2 A2 |"Cm"G2 A2 "G7"G2 G2 |"Cm"C6 z2 |]

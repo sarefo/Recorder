@@ -9,6 +9,7 @@ N:Length: the source repeats the verse after 62 beats; this pass is padded with 
 M:4/4
 Q:1/4=116
 L:1/8
+%%MIDI gchord fcfcfcfc
 K:Em
 B/B/B/B/ | "Em"zB AG "Bm7"A3/2B z3/2 |"Bm7"z4 "Em7"z2 B/B/B/B/- |"Eb7"BG "F7"GA- "G7"A G3 |"G"z4 "Am7"z2 G/GA/- |
 "D"AA zA "G"BB/A _B/A/G/ |"C"A D2 z2 z/G/ G/GA/- |"D"A/A/B AG "G"z G2 z |

@@ -10,6 +10,7 @@ N:12 and 28 up into the melody; this file keeps the original held notes there.
 M:3/4
 Q:1/4=108
 L:1/8
+%%MIDI gchord fGHIJI
 K:Fm
 |:"Fm"a2 g2 f2 |"Cm/Eb"g2 c2 c2 |"Db"f2 FG AB |"C"c6 |
 "Db"d2 ed cB |"Ab"c2 dc BA |"C7"B2 cB "Fm"AB |"C"PG6 |

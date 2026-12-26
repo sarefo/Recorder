@@ -6,5 +6,6 @@ N: performance. CHECK: only one arrangement compared. Chords derived from the me
 L: 1/8
 Q: 1/4=120
 M: 4/4
+%%MIDI gchord fcfcfcfc
 K: Gm
 D2 e2 |"Dm"d8- |"Dm"d4 f4 |"Dm"d8- |"Dm"d8 |"G"d2 B2 G2 D2 |"Dm"F3 E D3 E |"Dm"D8- |"Dm"D3 e d4- |"Dm"d8- |"Dm"d4 |]

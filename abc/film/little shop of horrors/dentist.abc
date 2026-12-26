@@ -15,6 +15,7 @@ N: tempo is unchanged.
 L: 1/8
 Q: 1/2=120
 M: 4/4
+%%MIDI gchord fcfcfcfc
 K: Cm
 "Cm"C2 G2 =A2 C2 |"Cm"C2 G2 =A4 |"Cm"C4 B4 |"Cm"c2 =A4 G2 |
 "F7"G2 =A4 =A2 |"F7"=A8 |"Dm7"=A8 |"Dm7"F2 G4 =A2 |

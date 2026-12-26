@@ -6,6 +6,7 @@ N: Pitches match a second arrangement (id 13011). Chords are fitted.
 L: 1/8
 Q: 1/4=100
 M: 4/4
+%%MIDI gchord fGHIfGHI
 K: F
 "F"FG AB "Am"c2 d2 |"Bb"B8 |"Gm"BA GF "F"F3 C |"Bb"C3/2F c3/2 "Gm"F2 G2 |
 "F"FG AB "Am"c2 d2 |"Bb"B8 |"Gm"BA G F4 C |"Bb"A3/2B c3/2 "Gm"A2 G2 |

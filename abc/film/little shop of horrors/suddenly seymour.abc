@@ -12,6 +12,7 @@ N: source's. The source ends on the flat seventh over C7.
 L: 1/8
 Q: 1/4=120
 M: 4/4
+%%MIDI gchord fGHIfGHI
 K: C
 "C7"F2 G2 A2 G2 |"C7"z6 C2 |"C7"F2 G2 A2 G2 |"C7"z2 C2 z4 |
 "C7"A2 B2 c2 c2 |"C7"z2 C2 C2 E2 |"G7"F2 E2 D2 E2 |"C7"F2 G2 A2 G2 |

@@ -5,6 +5,7 @@ N:Melody and chords from the mu-tech.org lead sheet, verified against its MIDI; 
 M:4/4
 Q:1/4=53
 L:1/16
+%%MIDI gchord fGHIfGHI
 K:G
 "G" d2 d1 e1 d2 B2 d2 d1 e1 d2 B2 |"G" B8 B2 A2 B4 |
 "G" d2 d1 e1 d2 B2 d2 d1 e1 d2 B2 |"G" B8 B2 A2 B4 |

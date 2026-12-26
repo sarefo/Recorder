@@ -7,6 +7,7 @@ N: Chords derived from the melody.
 L: 1/8
 Q: 1/4=107
 M: 3/4
+%%MIDI gchord fGHIJI
 K: Dm
 "Dm"A3 D3|"Dm"F/G/ A2 D2 F/G/|"Dm"E D F/G/ A D F/G/|"Dm"A D F/G/ A3|
 "Cm"G3 C3|"Cm"_E F/G3/2 C2 _E/F/|"Dm"D6|]

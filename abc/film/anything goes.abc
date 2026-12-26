@@ -13,6 +13,7 @@ N:piano and bass. "An-y-thing" is played straight, not dotted.
 M:4/4
 Q:1/4=160
 L:1/8
+%%MIDI gchord bzzczbzc
 K:C
 G2 |"C" G2 A2 E2 G2 | A2 GA2G E2 | GA2E G2Ac- |cA c2 "C7"d2 e2 |
 "F6" d8- |"Fm6" d2 z2 cc c2 |"C" c8- | c2 z2 "G7" z2 G2 |

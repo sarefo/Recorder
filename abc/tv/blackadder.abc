@@ -6,6 +6,7 @@ N: 98% of pitches match a second MIDI. Chords are fitted.
 L: 1/8
 Q: 1/4=112
 M: 4/4
+%%MIDI gchord bzczbzcz
 K: F
 C |"F"F3 C FC FA |"G"=B6 zG |"Gm"B3 G BA GF |"C"F4 E2 zC |
 "F"F3 C FC FA |"G"=B3 G "Gm"_BA GF |"C"F3 G/F/ Ez c2 |"F"c4 A2 c2 |

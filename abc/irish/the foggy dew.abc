@@ -6,6 +6,7 @@ N: Source: thesession.org tune #6862, setting 7.
 L: 1/8
 Q: 1/4=84
 M: 4/4
+%%MIDI gchord fGHIfGHI
 K: Dm
 "Dm"Ac|d2 cA d2 cA|"C"G2 A2 C2 DE|"F"FAGF "Dm"(D2 D)C|D6 Ac|
 d2 cA d2 cA|"C"G2 A2 C2 DE|"F"FAGF "Dm"(D2 D)C|D6 E2|

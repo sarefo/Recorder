@@ -5,6 +5,7 @@ N: Melody and chords from the mu-tech arrangement, moved to F for range.
 L: 1/8
 Q: 1/4=100
 M: 3/4
+%%MIDI gchord fGHIJI
 K: F
 "Am"C>C A>A G>G|"F"F4 A2|"F"C>C F>F E>E|"Bb"D4 G2|
 "Gm"D>D G>G F>F|"C"E4 G2|"C"C>C D>D E>E|"F"F6|

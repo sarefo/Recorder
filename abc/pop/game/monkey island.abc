@@ -13,6 +13,7 @@ Z: http://easymusic.altervista.org/recorder-the-secret-of-monkey-island-main-the
 M: 4/4
 Q: 1/4=180
 L: 1/8
+%%MIDI gchord fzcfzcfc
 K: Am
 |:"Am"A2 Ac "G"BA G2 |"F"A4-"C"A2 G2 |"C"GF EG "Dm"F2 F2 |"Am"E6 A2 |
 "Am"A3 c "G"BA G2 |"F"A6 zB |"C"c2 c2 "Dm"d4 |"G"B3 c BA GB |

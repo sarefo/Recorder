@@ -6,6 +6,7 @@ N: CHECK: only one arrangement has this line.
 L: 1/8
 Q: 1/4=120
 M: 4/4
+%%MIDI gchord fcfcfcfc
 K: F
 "C7"F^F/=F/ c4 z2 |"C7"z^f/=f/ c4 z2 |"C7"F^F/=F/ cf ^d4- |"C7"^d2 z2 z4 |
 "C7"z4 F^F/=F/ c2- |"C7"c2 z2 f^f/=f/ c2- |"C7"c3 z F^F/=F/ cf |"C7"^f8 |]

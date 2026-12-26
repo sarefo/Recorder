@@ -11,6 +11,7 @@ N:not cross-checked against a second transcription.
 M:4/4
 Q:1/4=132
 L:1/8
+%%MIDI gchord bzzczbzc
 K:G
 "G"G2 E F2 F2"Em" E |"Am7"G2 A B2"D7" B3 |"G"G2 E F2 F2"Em" E |"Am7"G2 A B2"D7" B3 |
 "G"d G3 d"G7" G3 |"C"d G3 d"Cm" G3 |"G"d2 c3/2 B/"Em" A2 G2 |"Am7"A4-"D7" A4 |

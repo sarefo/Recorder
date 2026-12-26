@@ -5,6 +5,7 @@ N:Uruguayan folk song (the chirping of birds). Melody from the mu-tech.org World
 M:4/4
 Q:1/4=130
 L:1/8
+%%MIDI gchord bzzczzcz
 K:Gm
 "Gm" B3 B GG FF |"D" D D4 z3 |"Gm" B3 B GG FF |"D" A6 z2 |
 "Cm" c3 c BB GG |"D" A A3 z A AG |"Bb" F3 G"Dm" FG EF |"Gm" D6 z2 |

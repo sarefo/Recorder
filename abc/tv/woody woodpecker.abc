@@ -6,6 +6,7 @@ N: swing the MIDI plays. CHECK: only one arrangement found. Chords are fitted.
 L: 1/8
 Q: 3/8=120
 M: 12/8
+%%MIDI gchord fzcfzcfzcfzc
 K: F
 CFA|"F"c2A z6 "F"CFA|"F"cA4-A z2 c3 A|"G7"B2c B3 A3 G2F-|"F"F9 "F"CFA|
 "F"c2A z6 "F"CFA|"F"cA4-A z2 c3 A|"G7"B2c B3 A3 G2c-|"F"c9|]

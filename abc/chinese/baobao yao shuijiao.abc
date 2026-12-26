@@ -8,6 +8,7 @@ R: Xiaodiao, Yao'erge
 M: 2/4
 L: 1/16
 Q: 1/4=60
+%%MIDI gchord fGHI
 K: G
 "G"d4B4 | "Am"A8- | "Am"A4E2z2- | z6DE |
 "Em"G2E2G2E2 | "G"G2B2A4- | "Am"A4E2z2- | z8 |

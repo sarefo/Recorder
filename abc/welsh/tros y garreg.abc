@@ -6,6 +6,7 @@ N: Source: thesession.org tune #2941, setting 1.
 L: 1/8
 Q: 3/8=66
 M: 6/8
+%%MIDI gchord fGHIHG
 K: Am
 |:"Am"A2A ^GFE|"Am"ABA B3|"C"c2B BAG|"Dm"cdc d3|
 "C"e2e efe|"E7"d2d de^g|"Am"a2e fed|"Am"cdB A3:|

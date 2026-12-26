@@ -6,6 +6,7 @@ N: Written in 6/8 for the MIDI's triplet pulse. Chords are fitted.
 L: 1/8
 Q: 3/8=60
 M: 6/8
+%%MIDI gchord fzcfzc
 K: Gm
 GA |"Gm"G2 ^F2 =E2 |"Gm"D4 G2 |"Gm"D6 |"Gm"z4 GA |"Gm"G2 ^F2 =E2 |"Gm"D4 G2 |"Gm"D6 |"Gm"z4 B2 |
 "D7"^F4 c2|"Gm"G4 d2|"Am"A4 e2|"Bdim"B4 f2|"C#dim"^c4 g2|"D7"d2 e2|]

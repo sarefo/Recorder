@@ -3,6 +3,7 @@ T: Johnny I Hardly Knew Ya
 R: march
 M: 6/8
 L: 1/8
+%%MIDI gchord fzcfzc
 K: Amin
 P: A
 |: "Am"E2A AAB|"Am"c2B c2A|"G"G3 z2E|"Em"G3 z2E|

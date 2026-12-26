@@ -5,6 +5,7 @@ N: Christmas carol that Pablo Casals played at the end of his concerts. From Jac
 L: 1/8
 Q: 1/4=66
 M: 2/4
+%%MIDI gchord fGHI
 K: Dm
 E|"Dm"DE FG|"Dm"A3d|"A7"^cA B=c|
 "Dm"A3B|"Dm"cB dd|"A7"^c>B A2-|"Dm"A2z||

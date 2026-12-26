@@ -5,6 +5,7 @@ N:Melody and chords from the lieder-archiv.de lead sheet and MIDI (written in G,
 M:3/4
 Q:1/4=108
 L:1/8
+%%MIDI gchord fGHIJI
 K:F
 CCC |"F" F2 A2 GF |"C" G3 CCC |"F" F2 A2 GF |"C" G3 AFG |
 "F" AcB AGF |[M:2/4] "C7" GB "F" AG |"Dm" F2 "C" G2 |[M:3/4] "F" A2 zAFG |"F" AcB AGF |

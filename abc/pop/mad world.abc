@@ -7,6 +7,7 @@ N: One pass is a verse couplet played twice (the source plays it four times, eac
 M: 4/4
 Q: 1/4=92
 L: 1/8
+%%MIDI gchord fGHIfGHI
 K: Ddor
 |:"Dm"z2 DD FF DD|"F"AA2 A2 F3|"C"GG2 G2 E3|"G"GG2 G2 FED:|
 "Dm"z2 DD FF AA|"G"BG2 D BB GG|"Dm"D3 D FF AA|"G"BGGG BB GG|

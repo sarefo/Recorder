@@ -4,6 +4,7 @@ N: Transposed
 Z: https://www.norbeck.nu/abc/display.asp?rhythm=misc&ref=26
 M:C|
 L:1/8
+%%MIDI gchord bzzczbzc
 K:C
 A2 _B2=B2 |: "C"c2c2 AGEE | GEA2 GEDC | "C"C2CE-EGAG | c4 zGAG |
 c2c2 AGEE | GEA2 GEDE | "G"G2GA BdBA | G4 zGAG |

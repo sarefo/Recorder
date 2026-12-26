@@ -6,6 +6,7 @@ N: Source: thesession.org tune #601, setting 8. Transposed -2 semitones for reco
 L: 1/8
 Q: 1/4=92
 M: 3/4
+%%MIDI gchord fGHIJI
 K: F
 |:cB|"F"A3G F2|"F"A3B c2|"C"G3A G2|
 "C"G4 cB|

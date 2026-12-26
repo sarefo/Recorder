@@ -5,6 +5,7 @@ N:Melody from the mu-tech.org WorldTrad MIDI arrangement (filed as a Cuban folk 
 M:4/4
 Q:1/4=130
 L:1/8
+%%MIDI gchord bzzczzcz
 K:F
 "Gm" d2 dd dd z2 |"Gm" z4 z BdB |"F" c2 dA cc z2 |"F" z8 |
 "F" A2 Bc"Bb" d4 |"C7" c4 z dBG |"F" F2 FE"Bb" D4 |"C7" C4 z FGF |

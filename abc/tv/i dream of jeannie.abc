@@ -13,6 +13,7 @@ N: this MIDI re-uploaded), so the Db-major B part rests on one sequencer.
 L: 1/8
 Q: 1/4=215
 M: 4/4
+%%MIDI gchord bzzczbzc
 K: F
 |:"Gm"G3 d z3 d |"C7"zc ze dz cz |"Dm"F3 d z3 d |"Dm"zc ze "F"dz cz |
 "Gm"G3 d z3 d |"C7"zc ze dz cz |"F"F2 z6 |"C"z8 :|

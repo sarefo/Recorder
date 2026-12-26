@@ -5,6 +5,7 @@ N: Track 0 of zorba-mid, chords fitted from the arrangement. CHECK: the MIDI rhy
 L: 1/8
 Q: 1/4=120
 M: 4/4
+%%MIDI gchord bzczbzcz
 K: C
 "C"G2 z2 G2 z3/2A/|G2 z2 G2 z2|"Dm"F2 z3/2G/ F3/2 z2 z/|"C"E3/2z3/2 F/E/ "G"D3/2z3/2 E/C/|
 "C"D/ z3 z/ z4|e2 z2 e3/2 z2 f/|e2 z2 e3/2 z2 z/|"Dm"d3/2 z2 e/ d3/2 z2 B/|

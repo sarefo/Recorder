@@ -8,6 +8,7 @@ R: Xiaodiao. Nannü liqing
 M: 2/4
 L: 1/16
 Q: 1/4=66
+%%MIDI gchord fGHI
 K: C
 "Dm"d4d2d2 | "C"c3de2e2 | "Dm"d6e2 | "Am"c4A4 |
 "Am"e4e2e2 | "G"d2d2B2A2 | "G"G6A2 | "G"G6z2 |

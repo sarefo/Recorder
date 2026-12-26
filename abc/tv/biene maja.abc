@@ -10,6 +10,7 @@ N: from the MIDI's bass and comping.
 L: 1/8
 Q: 1/4=100
 M: 4/4
+%%MIDI gchord fGHIfGHI
 K: F
 "F"z C FA dc AF |"C"G8 |"Bb"z C DF BA Gd |"F"c8 |
 "F"z C FA dc AF |"C"G8 |"Bb"z C DF BA GD |"F"F8- |

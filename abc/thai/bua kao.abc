@@ -9,6 +9,7 @@ N: Transposed up a tone from A-flat for recorder; chords derived from the score'
 M: 4/4
 L: 1/8
 Q: 1/4=60
+%%MIDI gchord fGHIfGHI
 K: Bb
 z2 "Gm"GB F2 D2 | "Bb"B4 "Eb"c2 d2 | "Bb"d2 f2 "Eb"f2 gf | "Bb"d8- |
 "Bb"d4 "Gm"G2 B2 | "Eb"c4 "Bb"Bcdf | "Gm"G4 GF D2 | "F"F8- |

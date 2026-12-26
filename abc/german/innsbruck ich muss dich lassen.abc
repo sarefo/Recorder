@@ -5,6 +5,7 @@ N:Melody and chords from the lieder-archiv.de lead sheet and MIDI; the melody al
 M:4/4
 Q:1/4=104
 L:1/8
+%%MIDI gchord bzbzbzbz
 K:F
 F4 |"Dm" F2 "C" G2 "F" A4 |"Am" c4 "Bb" B4 |"F" A4 z2 A2 |"F" c3 "Bb" B "C" G4 |
 "Am" A4 "Dm" F4 |"A" E4 z2 "Dm" F2 |"Bb6" G2 F2 "Dm" E2 F2 |"C" G4 z2 G2 |

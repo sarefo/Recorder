@@ -6,6 +6,7 @@ N:Melody from the mu-tech.org WorldTrad MIDI (spring_stream_xf, Country arrangem
 M:4/4
 Q:1/4=100
 L:1/8
+%%MIDI gchord fGHIfGHI
 K:C
 "C"E2 G2 A2 G2 |"C"E2 G2 "Am"c2 c2 |"F"A2 A2 "C"G2 E2 |"Am"C2 "G7"D2 "C"E2 z2 |
 "C"E2 G2 A2 G2 |"C"E2 G2 "Am"c2 c2 |"F"A2 A2 "C"G2 E2 |"G7"D2 E2 "C"C2 z2 |

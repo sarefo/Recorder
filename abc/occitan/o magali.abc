@@ -7,6 +7,7 @@ N: Melody and score from mamalisa.com (Monique Palomares), transposed up a fourt
 L: 1/8
 Q: 3/8=100
 M: 6/8
+%%MIDI gchord fGHIHG
 K: C
 "C"z3 eee |"C"e2d g2f |"C"edc "G"ddd |"G"d2e fed |"C"c2z eee |
 "C"e2d g2f |"C"edc "G"ddd |"G"d2e fed |"C"c2z Gce |

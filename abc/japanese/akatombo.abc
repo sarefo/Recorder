@@ -6,6 +6,7 @@ N:No MIDI exists for this tune on mu-tech.org, so the melody and chords are read
 M:3/4
 Q:1/4=92
 L:1/8
+%%MIDI gchord fGHIJI
 K:F
 "F"CF F3 G |"F"Ac "Bb"fd "F"c2 |"Dm"dF F2 "C"G2 |"F"A4 z2 |
 "Dm"Ad "F"c3 d |"Bb"fd "F"cd cA |"F"cA FA "C"GF |"F"F4 z2 |

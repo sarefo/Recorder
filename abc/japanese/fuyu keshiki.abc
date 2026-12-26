@@ -5,6 +5,7 @@ N:Ministry of Education songbook tune (the lead sheet credits it as a Japanese t
 M:3/4
 Q:1/4=80
 L:1/8
+%%MIDI gchord fGHIJI
 K:F
 "F"F2 A2 "Dm7"c2 |"Am"c3 B "Dm7"A2 |"Bb"G3 A "G"GE |"C"C4 z2 |
 "C"C2 E2 G2 |"F"A3 G "Bm7b5"F2 |"F"A3 G "C7"FE |"F"F4 z2 |

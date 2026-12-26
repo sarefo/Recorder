@@ -5,6 +5,7 @@ N:Melody read from Ron Cytron's printed lead sheet and checked against John Cham
 M:3/4
 Q:1/4=84
 L:1/8
+%%MIDI gchord fGHIJI
 K:Dm
 A |:"Dm" AA AD DA |"Gm" A2 G3 G |"A7" GB A2 G2 |"D" ^F4 zA |
 "Dm" AA AA BA |"Gm" A2 GB AG |"Dm" F4"A7" E2 |1"Dm" D4 zA :|2"Dm" D6- |

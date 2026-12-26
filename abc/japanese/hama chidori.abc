@@ -6,6 +6,7 @@ N:Melody from the mu-tech.org WorldTrad MIDI (Hama_Chidori), chords from its gen
 M:3/4
 Q:1/4=92
 L:1/8
+%%MIDI gchord fGHIJI
 K:C
 "C"C4 D2 |"C"E4 G2 |"F"A4 c2 |"C"G6 |
 "C"A4 G2 |"C"E2 D2 C2 |"G7"D6- |"G7"D2 z4 |

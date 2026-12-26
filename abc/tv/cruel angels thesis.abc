@@ -6,6 +6,7 @@ N: Intro and first verse. Agrees with a second MIDI. Chords are fitted.
 L: 1/8
 Q: 1/4=80
 M: 4/4
+%%MIDI gchord fcfcfcfc
 K: F
 "Dm"D2 F2 "Bb"G3/2F3/2 G |"C"GG cB "F"A/GA z3/2 |"Dm"A2 c2 "Gm"d3/2G3/2 F |"C"cc Ac "Gm"c3/2 d2- d/- |
 d8 |z2 FC/C3/2 z2 F |"C"F3/2G3/2 C C z2 C |"Dm"A3/2B3/2 A "C"G3/2F3/2 G |

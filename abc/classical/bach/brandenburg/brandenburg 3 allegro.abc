@@ -10,6 +10,7 @@ N:Chords read from the viola and cello parts of the score.
 M:2/2
 Q:1/4=104
 L:1/16
+%%MIDI gchord bzbzbzbz
 K:C
 "C"cBc2 GFG2 cBc2 EDE2 |"C"cBc2 CDE2 "G"^F2GF GAGB |
 "G"GcG^F GAGd GeGF GAGf |"G7"Gge2 dcd2 "C"cBc2 BAGc |

@@ -11,6 +11,7 @@ N:Single source, not cross-checked.
 M:4/4
 Q:1/4=130
 L:1/8
+%%MIDI gchord bzzczbzc
 K:F
 C2 |"F"c4- cA GF |D6 C2 |F4- FF GA |c6 CD |
 F4- FG A2 |c4 A2 c2 |"C"c4- cA G2 |D6 C2 |

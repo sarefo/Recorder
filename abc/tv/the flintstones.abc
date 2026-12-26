@@ -7,6 +7,7 @@ N: Last bar taken from bar 8; the source ends on a tag.
 L: 1/8
 Q: 1/4=160
 M: 4/4
+%%MIDI gchord bzzczbzc
 K: C
 "C"G2 Cz c2 AG- |"F"G C2 z G2 FE |"C"EF G C2 D2 E- |"C"E4- E z2 G- |
 "C"G C2 z c2 AG- |"F"G C2 z GG FE |"C"EF G C2 D2 C- |"C"C4- C z2 B- |

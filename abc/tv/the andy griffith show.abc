@@ -7,6 +7,7 @@ N: Chords are fitted.
 L: 1/8
 Q: 1/4=175
 M: 4/4
+%%MIDI gchord bzzczbzc
 K: F
 C D2 |"F"F2 z2 c3 B |"Bb"A2 F2 "F"c3 B |A2 F2 "Dm"D2 F2 |"G"A2 FG zC D2 |
 "F"F2 z2 c3 B |"Bb"A2 F2 "Bbm"c3 B |"F"A2 F2 "G"=B2 G2 |"C"c4 zC D2 |

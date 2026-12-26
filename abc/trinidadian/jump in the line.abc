@@ -7,6 +7,7 @@ N:Pitches machine-read from the Hal Leonard piano/vocal edition (Clara Music, 19
 M:C|
 Q:1/2=112
 L:1/8
+%%MIDI gchord fzcfzcfc
 K:F
 "F" c2 z2 c2 z2 | c2 z A c2 c2 | z c2 c c2 c2 |"C7" c2 z2 z4 |
 e2 z2 e2 z2 | e2 z d c2 c2 | z c2 B A2 G2 |"F" F2 z2 z4 |

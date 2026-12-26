@@ -5,6 +5,7 @@ N:Melody and chords from the mu-tech.org lead sheet, verified against its MIDI. 
 M:4/4
 Q:1/4=108
 L:1/8
+%%MIDI gchord bzzczzcz
 K:Am
 |:"Am" E2 E2"Em" E/G/F/G/ FE |"Am" E2 E2"Em" E/G/F/G/ FE |"Dm7" FF E3/C/ DD CD |"Dm7" FF E3/C/ DD CC :|
 |:"Am" EE E2"Em" E/F/G/F/ F/E/E |"Am" EE E2"Em" E/F/G/F/ F/E/E |"Dm" FF E3/C/ DD CC |"Dm" FF E3/C/ DD CC :|

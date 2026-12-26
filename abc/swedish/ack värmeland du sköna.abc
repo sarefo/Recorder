@@ -5,6 +5,7 @@ N:Swedish folk song (Värmlandsvisan). Melody and chords from the mu-tech.org le
 M:4/4
 Q:1/4=100
 L:1/8
+%%MIDI gchord fGHIfGHI
 K:Gm
 D |"Eb"G3/2A/ Bc "D"d2 zD |"Gm"G3/2A/ Bc d3/2d/ "D7"^fa |"Gm"a3/2g/ "F7"gf "Bb"d3 "Bdim"d |"Cm"c2 "D7"ed "Gm"BB "Cm6"dc |
 "D7sus4"A3/2B/ "Gm"G4 zD |"Gm"G3/2A/ Bc d3/2d/ "D7"^fa |"Gm"a3/2g/ "F7"gf "Bb"d3 "Bdim"d |"Cm"c2 "D7"ed "Gm"BB "Cm6"dc |

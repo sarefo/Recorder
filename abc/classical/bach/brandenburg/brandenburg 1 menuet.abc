@@ -13,6 +13,7 @@ N:the lower parts of the same score.
 M:3/4
 Q:1/4=108
 L:1/8
+%%MIDI gchord fGHIJI
 K:C
 |: "C"G2 _B2 A2 |"C7"G2 FE F2 |"C7"G2 _B2 A2 |"C"G4 c2 |
 "G7"F2 D2 E2 |"G7"F2 A4 |"G7"F2 ED G2 |"C"E4 D2 |

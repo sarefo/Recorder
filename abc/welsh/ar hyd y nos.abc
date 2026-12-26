@@ -6,6 +6,7 @@ N: Source: thesession.org tune #14299, setting 1. Transposed -2 semitones for re
 L: 1/8
 Q: 1/4=84
 M: 4/4
+%%MIDI gchord fGHIfGHI
 K: F
 |:"F"F3 E D2 F2|"C7"G3 F E2 C2|"Gm"D4 E3 E|"F"F8:|
 "Bb"B3 A B2 c2|"Bb"d3 c B2 A2|"Gm"B3 A G2 F2|"C7"A3 G F2 E2|

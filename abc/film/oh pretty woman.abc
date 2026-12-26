@@ -5,6 +5,7 @@ N: Track 0 of pretty-woman-2-mid, chords fitted from the arrangement. CHECK: the
 L: 1/8
 Q: 1/4=125
 M: 4/4
+%%MIDI gchord fcfcfcfc
 K: G
 ED|"C"D C3-C/ z3/2 ED|"Am"D2 C E3 EE|"C"D C3 z2 EE|
 "Am"D2 C E3 DE|"F"D C3 z4|z=F AA "G"A2 Gz|z=F DF G3-G/ z/|

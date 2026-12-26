@@ -6,6 +6,7 @@ N: CHECK: only one arrangement compared. Chords are fitted.
 L: 1/8
 Q: 1/4=120
 M: 4/4
+%%MIDI gchord bzczbzcz
 K: F
 A2 c2 |"F"c2 c2 B4 |"F"A2 c6- |"F"c4 c2 d2 |
 "Bb"B2 d2 f4 |"F"d2 c6- |"F"c4 c2 d2 |"Bb"B2 d2 f e2 z |

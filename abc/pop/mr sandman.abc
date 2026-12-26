@@ -8,6 +8,7 @@ N:the loop pays back the pickup.
 M:4/4
 Q:1/4=130
 L:1/8
+%%MIDI gchord bzzczbzc
 K:Bb
 "F7"F2 G2 | "Bb"A2 G6 | z8 | "A7"A2 A2 G2 A2- | A4 z4 |
 "D7"z2 B2 B2 A2 | B2 B2 z2 A2 | "G7"E2 E2 D2 E2- | E2 z6 |

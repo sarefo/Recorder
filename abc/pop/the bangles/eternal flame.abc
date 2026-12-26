@@ -7,6 +7,7 @@ N:Verse and chorus. Melody from the vocal channel of a MIDI arrangement (hamiene
 N:Lyrics supplied by the user. The first nine bars are sung twice (two w: lines); the echoed "(burning)" and the repeated outro are left out. A ~ puts two words under one note (verse 2 "you are" and "Or is"); a * marks a melisma note.
 Q:1/4=76
 L:1/8
+%%MIDI gchord fGHIfGHI
 K:C
 |:"C"z2 EF/ "Am7"G7/2 z |"F"GG AG- "G7"G2 CD |
 w:Close your eyes give me your hand * dar-ling

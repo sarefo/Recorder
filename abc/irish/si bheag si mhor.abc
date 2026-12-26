@@ -6,6 +6,7 @@ N: Source: thesession.org tune #449, setting 14. Transposed -2 semitones for rec
 L: 1/8
 Q: 1/4=84
 M: 3/4
+%%MIDI gchord fGHIJI
 K: C
 cd|:"C"e2 ed c2|"C"c2 cd c2|"F"A4 G2|"C"E4 G2|
 "F"AG AB c2|"G"d4 cd|"C"e2 e2 d2|"C"c4 e2|

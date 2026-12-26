@@ -11,6 +11,7 @@ N: are written =A and =e over the C minor key.
 L: 1/8
 Q: 1/4=120
 M: 4/4
+%%MIDI gchord bzzczbzc
 K: Cm
 "Am7"d4 =e4 |"Am7"f4 g4 |"F7"=a8 |"Am7"d4 =e4 |"Am7"f4 g4 |"F7"=a8 |
 "F7"=a8 |"Dm7"F3 G =A c2 f |"Am7"z =e2 c2 =A3 |"Dm7"F3 G =A c2 f |

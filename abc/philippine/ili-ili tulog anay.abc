@@ -5,6 +5,7 @@ N:Melody and chords transcribed from a MIDI setting of the traditional Hiligayno
 M:6/8
 Q:3/8=44
 L:1/8
+%%MIDI gchord fGHIHG
 K:Gm
 DGB |"Gm" d3 gdc |"Gm" B3 dcB |"D7" A3 ced |"Gm" G3 BAB |
 "Cm" e3 cde |"Gm" d3 DGd |"D7" c3 BAd |"Gm" G3 |]

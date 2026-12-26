@@ -5,6 +5,7 @@ N:Melody and chords from the mu-tech.org lead sheet, verified against its MIDI
 M:3/4
 Q:1/4=80
 L:1/8
+%%MIDI gchord fGHIJI
 K:G
 "G" B2 B B2 B |"Am" A6 |"G" G2 G"D7" D2 D |"G" G6 |
 "G" B2 B2 B2 |"Am" B A4-A |"G" G2 G D E G |"G" G6 |

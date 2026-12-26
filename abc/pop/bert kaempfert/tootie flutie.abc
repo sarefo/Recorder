@@ -6,6 +6,7 @@ Z: https://www.musicnotes.com/sheetmusic/mtd.asp?ppn=MN0147543
 L:1/8
 M:C|
 Q:1/4=160
+%%MIDI gchord bzzczbzc
 K:F
 "F"(F>A .c2) z4|"C7"z2 z (d- d>BG>E|"F"F>A .c2) z4|
 "C7"z2 z (d- d>BG>E|"F"F>A .c2) z2 z (E|"Bb"F>B .d2) z4|

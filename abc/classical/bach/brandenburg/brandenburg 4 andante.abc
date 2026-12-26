@@ -11,6 +11,7 @@ N:continuo and strings of the score.
 M:3/4
 Q:1/4=60
 L:1/8
+%%MIDI gchord fGHIJI
 K:Dm
 "Dm"z2 AB AB |"Gm"GF "A7"GB AG |"Dm"F2 AB AB |"Dm"GF "A7"GB AG |
 "Dm"F2 FG FG |"Gm"ED "A7"EF DE |"A"^C2 "Dm"FG FG |"Gm"ED EF "Bb"DE |

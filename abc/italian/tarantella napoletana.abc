@@ -6,6 +6,7 @@ R:Jig
 Q:3/8=120
 M:6/8
 L:1/8
+%%MIDI gchord fzcfzc
 K:Dm
 P:A
 |:"Dm"d2dA2A|d2dA2A|"Gm"B2BBcB|"Dm"A2zA2A|
