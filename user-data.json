@@ -985,12 +985,13 @@
       "createdAt": "2026-11-07T03:10:49.712Z"
     },
     "film/20th century fox fanfare.abc": {
-      "status": null,
-      "favorite": false,
+      "status": "practicing",
+      "favorite": true,
       "notes": "",
       "lastPlayed": "2026-12-26T02:50:19.927Z",
       "playCount": 1,
-      "createdAt": "2026-12-25T19:19:23.806Z"
+      "createdAt": "2026-12-25T19:19:23.806Z",
+      "updatedAt": "2026-12-26T02:51:16.419Z"
     },
     "film/a summer place.abc": {
       "status": null,
@@ -1653,12 +1654,13 @@
       "createdAt": "2026-09-27T05:16:22.672Z"
     },
     "film/unchained melody.abc": {
-      "status": null,
-      "favorite": false,
+      "status": "practicing",
+      "favorite": true,
       "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-25T19:19:23.806Z"
+      "lastPlayed": "2026-12-26T02:51:25.897Z",
+      "playCount": 1,
+      "createdAt": "2026-12-25T19:19:23.806Z",
+      "updatedAt": "2026-12-26T02:51:36.619Z"
     },
     "film/when you wish upon a star.abc": {
       "status": null,
@@ -5977,6 +5979,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "film/unchained melody.abc",
+      "timestamp": "2026-12-26T02:51:25.897Z"
+    },
+    {
       "filePath": "film/20th century fox fanfare.abc",
       "timestamp": "2026-12-26T02:50:19.927Z"
     },
@@ -6051,10 +6057,6 @@
     {
       "filePath": "pop/the bangles/eternal flame.abc",
       "timestamp": "2026-12-20T06:20:29.953Z"
-    },
-    {
-      "filePath": "pop/top of the world.abc",
-      "timestamp": "2026-12-20T05:56:16.177Z"
     }
   ],
   "activity": {
@@ -6810,7 +6812,8 @@
       "film/raiders march.abc": 1,
       "film/star wars main theme.abc": 1,
       "film/the good the bad and the ugly.abc": 2,
-      "film/the third man.abc": 2
+      "film/the third man.abc": 2,
+      "film/unchained melody.abc": 1
     }
   },
   "statusLog": [
@@ -7748,6 +7751,16 @@
       "path": "film/axel f.abc",
       "status": "practicing",
       "at": "2026-12-26T02:50:14.309Z"
+    },
+    {
+      "path": "film/20th century fox fanfare.abc",
+      "status": "practicing",
+      "at": "2026-12-26T02:51:15.054Z"
+    },
+    {
+      "path": "film/unchained melody.abc",
+      "status": "practicing",
+      "at": "2026-12-26T02:51:36.619Z"
     }
   ],
   "marks": {
