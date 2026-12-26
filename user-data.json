@@ -1638,8 +1638,8 @@
       "status": null,
       "favorite": false,
       "notes": "",
-      "lastPlayed": "2026-12-26T02:42:12.356Z",
-      "playCount": 2,
+      "lastPlayed": "2026-12-26T02:42:22.317Z",
+      "playCount": 3,
       "createdAt": "2026-11-07T03:10:49.713Z"
     },
     "film/tiersen/la valse d'amelie.abc": {
@@ -5976,7 +5976,7 @@
   "recentlyPlayed": [
     {
       "filePath": "film/the third man.abc",
-      "timestamp": "2026-12-26T02:42:12.356Z"
+      "timestamp": "2026-12-26T02:42:22.317Z"
     },
     {
       "filePath": "film/star wars main theme.abc",
@@ -6805,7 +6805,7 @@
       "film/poledouris/robocop.abc": 1,
       "film/raiders march.abc": 1,
       "film/star wars main theme.abc": 1,
-      "film/the third man.abc": 1
+      "film/the third man.abc": 2
     }
   },
   "statusLog": [
