@@ -1635,8 +1635,8 @@
       "status": null,
       "favorite": false,
       "notes": "",
-      "lastPlayed": "2026-12-26T09:37:19.512Z",
-      "playCount": 1,
+      "lastPlayed": "2026-12-26T09:55:29.813Z",
+      "playCount": 2,
       "createdAt": "2026-12-26T09:37:14.869Z"
     },
     "film/poledouris/robocop.abc": {
@@ -6488,6 +6488,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "film/poledouris/flesh and blood.abc",
+      "timestamp": "2026-12-26T09:55:29.813Z"
+    },
+    {
       "filePath": "brazilian/atirei o pau no gato.abc",
       "timestamp": "2026-12-26T09:55:17.841Z"
     },
@@ -6502,10 +6506,6 @@
     {
       "filePath": "jazz/blue bossa.abc",
       "timestamp": "2026-12-26T09:46:43.134Z"
-    },
-    {
-      "filePath": "film/poledouris/flesh and blood.abc",
-      "timestamp": "2026-12-26T09:37:19.512Z"
     },
     {
       "filePath": "klezmer/alter sher.abc",
@@ -7326,7 +7326,7 @@
       "film/james bond theme.abc": 1,
       "film/jaws theme.abc": 1,
       "film/my favorite things.abc": 1,
-      "film/poledouris/flesh and blood.abc": 1,
+      "film/poledouris/flesh and blood.abc": 2,
       "film/poledouris/robocop.abc": 1,
       "film/raiders march.abc": 1,
       "film/star wars main theme.abc": 1,
