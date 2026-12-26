@@ -3143,8 +3143,8 @@
       "status": "practicing",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-11-14T07:39:11.909Z",
-      "playCount": 3,
+      "lastPlayed": "2026-12-26T09:46:43.134Z",
+      "playCount": 4,
       "createdAt": "2026-11-03T12:52:58.238Z",
       "updatedAt": "2026-11-04T01:45:32.242Z"
     },
@@ -6488,6 +6488,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "jazz/blue bossa.abc",
+      "timestamp": "2026-12-26T09:46:43.134Z"
+    },
+    {
       "filePath": "film/poledouris/flesh and blood.abc",
       "timestamp": "2026-12-26T09:37:19.512Z"
     },
@@ -6562,10 +6566,6 @@
     {
       "filePath": "film/jaws theme.abc",
       "timestamp": "2026-12-26T03:28:45.081Z"
-    },
-    {
-      "filePath": "film/high noon.abc",
-      "timestamp": "2026-12-26T03:27:26.095Z"
     }
   ],
   "activity": {
@@ -7337,6 +7337,7 @@
       "film/zimmer/rain man.abc": 1,
       "film/zimmer/the dark knight.abc": 2,
       "film/zimmer/this land.abc": 1,
+      "jazz/blue bossa.abc": 1,
       "klezmer/alter sher.abc": 1,
       "korean/arirang.abc": 1,
       "pop/queen/who wants to live forever.abc": 1,
