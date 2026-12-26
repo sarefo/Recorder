@@ -5,6 +5,7 @@ import json
 import hashlib
 import datetime
 import subprocess
+import zipfile
 
 def is_valid_abc_file(abc_file_path):
     """Check if ABC file has a valid X: field with a number."""
@@ -132,6 +133,30 @@ def generate_abc_file_list():
         js_file.write("}\n")
     
     print(f"Generated file list with {len(file_list)} ABC files")
+    generate_abc_bundle(project_dir, abc_dir, file_list)
+
+
+def generate_abc_bundle(project_dir, abc_dir, file_list):
+    """Build a deterministic compressed ZIP of all valid ABC tunes sorted by path
+    so e-reader bulk syncs can download the whole library in one HTTPS request."""
+    js_dir = os.path.join(project_dir, 'js', 'data')
+    os.makedirs(js_dir, exist_ok=True)
+    bundle_path = os.path.join(js_dir, 'abc-bundle.zip')
+
+    sorted_files = sorted(file_list, key=lambda x: x["file"])
+    with zipfile.ZipFile(bundle_path, 'w', compression=zipfile.ZIP_DEFLATED, compresslevel=9) as zf:
+        for entry in sorted_files:
+            rel = entry["file"]
+            full_path = os.path.join(abc_dir, *rel.split('/'))
+            with open(full_path, 'rb') as f:
+                data = f.read().replace(b'\r\n', b'\n')
+            zi = zipfile.ZipInfo(filename=rel, date_time=(2025, 1, 1, 0, 0, 0))
+            zi.compress_type = zipfile.ZIP_DEFLATED
+            zi.external_attr = 0o644 << 16
+            zf.writestr(zi, data)
+
+    size_kb = os.path.getsize(bundle_path) / 1024.0
+    print(f"Generated ABC bundle ({len(sorted_files)} files, {size_kb:.1f} KB) -> {bundle_path}")
 
 def extract_doc_title(md_file_path):
     """Extract the title from a markdown file."""
