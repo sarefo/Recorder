@@ -5443,24 +5443,24 @@
       "status": null,
       "favorite": false,
       "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
+      "lastPlayed": "2026-12-26T10:37:36.357Z",
+      "playCount": 1,
       "createdAt": "2026-12-26T10:33:53.232Z"
     },
     "renaissance/bransle double.abc": {
       "status": null,
       "favorite": false,
       "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
+      "lastPlayed": "2026-12-26T10:37:53.140Z",
+      "playCount": 1,
       "createdAt": "2026-12-26T10:33:53.232Z"
     },
     "renaissance/la mourisque.abc": {
       "status": null,
       "favorite": false,
       "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
+      "lastPlayed": "2026-12-26T10:38:07.248Z",
+      "playCount": 1,
       "createdAt": "2026-12-26T10:33:53.232Z"
     },
     "renaissance/la volta.abc": {
@@ -5483,8 +5483,8 @@
       "status": null,
       "favorite": false,
       "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
+      "lastPlayed": "2026-12-26T10:38:20.927Z",
+      "playCount": 1,
       "createdAt": "2026-12-26T10:33:53.232Z"
     },
     "romanian/tarancuta.abc": {
@@ -6585,6 +6585,22 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "renaissance/pavane belle qui tiens ma vie.abc",
+      "timestamp": "2026-12-26T10:38:20.927Z"
+    },
+    {
+      "filePath": "renaissance/la mourisque.abc",
+      "timestamp": "2026-12-26T10:38:07.248Z"
+    },
+    {
+      "filePath": "renaissance/bransle double.abc",
+      "timestamp": "2026-12-26T10:37:53.140Z"
+    },
+    {
+      "filePath": "renaissance/ballet des baccanales.abc",
+      "timestamp": "2026-12-26T10:37:36.357Z"
+    },
+    {
       "filePath": "french/douce dame jolie.abc",
       "timestamp": "2026-12-26T10:37:10.711Z"
     },
@@ -6647,22 +6663,6 @@
     {
       "filePath": "breton/son ar chistr.abc",
       "timestamp": "2026-12-26T05:40:48.446Z"
-    },
-    {
-      "filePath": "pop/queen/who wants to live forever.abc",
-      "timestamp": "2026-12-26T05:40:46.904Z"
-    },
-    {
-      "filePath": "pop/jamiroquai/virtual insanity.abc",
-      "timestamp": "2026-12-26T05:40:45.310Z"
-    },
-    {
-      "filePath": "french/la vie en rose.abc",
-      "timestamp": "2026-12-26T05:40:43.115Z"
-    },
-    {
-      "filePath": "film/zimmer/this land.abc",
-      "timestamp": "2026-12-26T04:26:22.887Z"
     }
   ],
   "activity": {
@@ -7434,6 +7434,7 @@
       "film/zimmer/rain man.abc": 1,
       "film/zimmer/the dark knight.abc": 2,
       "film/zimmer/this land.abc": 1,
+      "french/douce dame jolie.abc": 1,
       "jazz/autumn leaves.abc": 1,
       "jazz/blue bossa.abc": 1,
       "jazz/moon river.abc": 1,
@@ -7444,6 +7445,10 @@
       "medieval/stella splendens.abc": 1,
       "medieval/trotto.abc": 1,
       "pop/queen/who wants to live forever.abc": 1,
+      "renaissance/ballet des baccanales.abc": 1,
+      "renaissance/bransle double.abc": 1,
+      "renaissance/la mourisque.abc": 1,
+      "renaissance/pavane belle qui tiens ma vie.abc": 1,
       "scottish/balquidder_lasses.abc": 2,
       "yiddish/bei mir bist du schon.abc": 2
     }
@@ -11338,6 +11343,52 @@
         "at": "2026-11-02T13:50:21.564Z"
       }
     },
+    "renaissance/ballet des baccanales.abc": {
+      "1": {
+        "pitch": "_B",
+        "prev": "A",
+        "pitchSeen": 14,
+        "transSeen": 10,
+        "count": 1,
+        "at": "2026-12-26T10:37:46.490Z"
+      }
+    },
+    "renaissance/bransle double.abc": {
+      "2": {
+        "pitch": "^F",
+        "prev": "E",
+        "pitchSeen": 25,
+        "transSeen": 11,
+        "count": 1,
+        "at": "2026-12-26T10:38:03.270Z"
+      },
+      "23": {
+        "pitch": "^C",
+        "prev": "E",
+        "pitchSeen": 2,
+        "transSeen": 2,
+        "count": 1,
+        "at": "2026-12-26T10:38:03.272Z"
+      },
+      "52": {
+        "pitch": "^c",
+        "prev": "d",
+        "pitchSeen": 9,
+        "transSeen": 4,
+        "count": 1,
+        "at": "2026-12-26T10:38:03.274Z"
+      }
+    },
+    "renaissance/la mourisque.abc": {
+      "11": {
+        "pitch": "^F",
+        "prev": "A",
+        "pitchSeen": 4,
+        "transSeen": 4,
+        "count": 1,
+        "at": "2026-12-26T10:38:17.364Z"
+      }
+    },
     "russian/korobeiniki.abc": {
       "22": {
         "pitch": "_B",
@@ -14239,6 +14290,41 @@
         "11": {
           "state": "red",
           "pitch": "_B"
+        }
+      }
+    },
+    "renaissance/ballet des baccanales.abc": {
+      "at": "2026-12-26T10:37:36.489Z",
+      "notes": {
+        "1": {
+          "state": "red",
+          "pitch": "_B"
+        }
+      }
+    },
+    "renaissance/bransle double.abc": {
+      "at": "2026-12-26T10:37:53.271Z",
+      "notes": {
+        "2": {
+          "state": "red",
+          "pitch": "^F"
+        },
+        "23": {
+          "state": "red",
+          "pitch": "^C"
+        },
+        "52": {
+          "state": "red",
+          "pitch": "^c"
+        }
+      }
+    },
+    "renaissance/la mourisque.abc": {
+      "at": "2026-12-26T10:38:07.360Z",
+      "notes": {
+        "11": {
+          "state": "red",
+          "pitch": "^F"
         }
       }
     },
