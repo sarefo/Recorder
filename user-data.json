@@ -2166,8 +2166,8 @@
       "status": null,
       "favorite": false,
       "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
+      "lastPlayed": "2026-12-26T04:26:22.887Z",
+      "playCount": 1,
       "createdAt": "2026-12-26T04:23:59.343Z"
     },
     "film/zimmer/time.abc": {
@@ -6479,6 +6479,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "film/zimmer/this land.abc",
+      "timestamp": "2026-12-26T04:26:22.887Z"
+    },
+    {
       "filePath": "film/zimmer/the dark knight.abc",
       "timestamp": "2026-12-26T04:25:25.238Z"
     },
@@ -6553,10 +6557,6 @@
     {
       "filePath": "film/star wars main theme.abc",
       "timestamp": "2026-12-25T19:30:47.279Z"
-    },
-    {
-      "filePath": "film/raiders march.abc",
-      "timestamp": "2026-12-25T19:30:01.789Z"
     }
   ],
   "activity": {
@@ -7326,6 +7326,7 @@
       "film/unchained melody.abc": 1,
       "film/zimmer/rain man.abc": 1,
       "film/zimmer/the dark knight.abc": 2,
+      "film/zimmer/this land.abc": 1,
       "pop/queen/who wants to live forever.abc": 1
     }
   },
@@ -9381,6 +9382,16 @@
         "transSeen": 5,
         "count": 1,
         "at": "2026-12-26T04:24:26.475Z"
+      }
+    },
+    "film/zimmer/this land.abc": {
+      "42": {
+        "pitch": "^F",
+        "prev": "E",
+        "pitchSeen": 6,
+        "transSeen": 3,
+        "count": 1,
+        "at": "2026-12-26T04:26:33.009Z"
       }
     },
     "french/belle qui tiens ma vie.abc": {
@@ -12754,6 +12765,15 @@
         "3": {
           "state": "red",
           "pitch": "_B"
+        }
+      }
+    },
+    "film/zimmer/this land.abc": {
+      "at": "2026-12-26T04:26:23.006Z",
+      "notes": {
+        "42": {
+          "state": "red",
+          "pitch": "^F"
         }
       }
     },
