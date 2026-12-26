@@ -8665,6 +8665,24 @@
         "at": "2026-12-25T19:30:57.401Z"
       }
     },
+    "film/the good the bad and the ugly.abc": {
+      "61": {
+        "pitch": "e",
+        "prev": "f",
+        "pitchSeen": 6,
+        "transSeen": 4,
+        "count": 1,
+        "at": "2026-12-26T02:47:37.917Z"
+      },
+      "62": {
+        "pitch": "d",
+        "prev": "e",
+        "pitchSeen": 21,
+        "transSeen": 4,
+        "count": 1,
+        "at": "2026-12-26T02:47:38.490Z"
+      }
+    },
     "film/the third man.abc": {
       "133": {
         "pitch": "_B",
@@ -11936,6 +11954,19 @@
         "5": {
           "state": "red",
           "pitch": "_B"
+        }
+      }
+    },
+    "film/the good the bad and the ugly.abc": {
+      "at": "2026-12-26T02:47:28.485Z",
+      "notes": {
+        "61": {
+          "state": "red",
+          "pitch": "e"
+        },
+        "62": {
+          "state": "red",
+          "pitch": "d"
         }
       }
     },
