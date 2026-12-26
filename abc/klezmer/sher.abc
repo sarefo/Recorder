@@ -6,10 +6,10 @@ L: 1/16
 Q: 1/4=100
 M: 2/4
 K: APhr
-|"A"A2B2 ^c4-|cB^c2 B2A2|^c2d2 e4-|
-e2de d2^c2|"A"A2B2 ^c4-|cB^c2 B2A2|BAA2 z2 :|
+|:"A"A2B2 ^c4-|cB^c2 B2A2|^c2d2 e4-|
+e2de d2^c2|"A"A2B2 ^c4-|cB^c2 B2A2|1 BAA2 z4 :|2 BAA2 z2 |
 |: A2|"Dm"d4 A4|^c2d2 efdf|e4 a4|
-"Dm"d4 BAA2 z2 :|
+"Dm"d8|BAA2 z2 :|
 |: A2|"Dm"~d8|f6 ^g2|^gagf gagf|
 feed efA2|"Dm"d6 f2|a4 a4|^gagf gagf|
 feed d2 :|
@@ -30,4 +30,4 @@ d2fe def2|fggf fggf|fggf fed2|"Dm"f2f2 {f}edef|
 |: (3E^F^G|"Dm"A4 G4|"Dm"F4 "A"E4|"Dm"D3E FEFD|
 "A"E4 z2(3EF^F|"Gm"GFGE "Dm"FEFD|"A"EDFE "Dm"D4|BAA2 z2 :|
 |: D2|"Gm"G4 A4|B4 d4|G4 A4|
-B4 d4|"A"^cded ~c3B|BAA2 z2 :|
+B4 d4|"A"^cded ~c3B|1 BAA2 z2 :|2 BAA2 z4 |]

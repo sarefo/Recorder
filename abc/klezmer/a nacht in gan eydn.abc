@@ -1,7 +1,7 @@
 X: 1
 T: A Nacht In Gan Eydn
 O: Klezmer
-N: From the allklez collection (ifdo.ca), Sapoznik "The Compleat Klezmer" p.38. CHECK: goes outside C4-A5 (A3-F5). CHECK: one pass is not a whole number of bars, so the loop limps.
+N: From the allklez collection (ifdo.ca), Sapoznik "The Compleat Klezmer" p.38. CHECK: goes outside C4-A5 (A3-F5).
 L: 1/8
 Q: 1/4=100
 M: 2/4
@@ -10,8 +10,8 @@ K: Dm
 "C7"zCFG|"F"A2 GF|A2 GF|GA F2|
 "C7"zCFA|
 |"F"c2 "C7"B2|"F"A2 GF|"A7"FG FE|
-"Dm"D3 "C7"C|"F"FG2F|"A7"(3AGF (3FED|"Dm"D4-|
-D :|
+"Dm"D3 "C7"C|"F"FG2F|"A7"(3AGF (3FED|"Dm"D4-
+|1 D :|2 D3 |
 |: A|"Dm"Ad dd|dA f/e/d|G3 G|
 ^FG AB|A4-|A2 "C7"C2
 |"F"CF FA|cc "D7"BA|"Gm"dG GG|

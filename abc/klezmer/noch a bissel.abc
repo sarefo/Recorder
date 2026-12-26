@@ -1,7 +1,7 @@
 X: 1
 T: Noch A Bissel
 O: Klezmer
-N: From the allklez collection (ifdo.ca), Kammen 1#8. CHECK: goes outside C4-A5 (B3-C6). CHECK: one pass is not a whole number of bars, so the loop limps.
+N: From the allklez collection (ifdo.ca), Kammen 1#8. CHECK: goes outside C4-A5 (B3-C6).
 L: 1/8
 Q: 1/4=100
 M: 2/4
@@ -22,4 +22,4 @@ K: C
 [c'e]>g  [c'e]>g|"Cm"c'g c'_b|ag _ba|"C"[g4=e4]|
 c4
 |"Cm"c'g c'_b|ag _ba|"G7"g^f ag|
-[g2=e2] [e2G2]|"G7"[dF][cE] [dF][eG]|"C"[c4E4]-|[cE] :|
+[g2=e2] [e2G2]|"G7"[dF][cE] [dF][eG]|1 "C"[c4E4]-|[cE] :|2 "C"[c4E4]-|[c4E4] |]

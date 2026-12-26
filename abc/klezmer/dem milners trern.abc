@@ -7,8 +7,8 @@ Q: 1/4=100
 M: 3/4
 K: G
 DG A|"G" B2 AD GA|"D" B2 AD GA|
-"G" BG "Am" cB|"D" (A4|A) |:E AB|
+[M:2/4]"G" BG "Am" cB|"D" (A4|A)E AB|:
 "Am" ce (e2|e)D GA|"G" Bd (d2|d)D GA|
-BG "D" AF|"G" G4|G:||:E AB|
+BG "D" AF|"G" G4|GE AB:||:
 "Am" ce e2|eD GA|"G" Bd (d2|d)D GA|
-BG "D" AF|"G" (G4|G):|
+BG "D" AF|"G" G4-|[1 GE AB :|[2 G z2 |]

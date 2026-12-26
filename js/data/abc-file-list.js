@@ -2477,7 +2477,7 @@ class AbcFileList {
                 "name": "A Hoolyeh Tanz",
                 "file": "klezmer/a hoolyeh tanz.abc",
                 "category": "klezmer",
-                "hash": "32b4ca2dc1",
+                "hash": "026bf2ba98",
                 "added": "2026-11-07"
         },
         {
@@ -2491,7 +2491,7 @@ class AbcFileList {
                 "name": "A Nacht In Gan Eydn",
                 "file": "klezmer/a nacht in gan eydn.abc",
                 "category": "klezmer",
-                "hash": "e13618000c",
+                "hash": "eb58327136",
                 "added": "2026-11-07"
         },
         {
@@ -2505,7 +2505,7 @@ class AbcFileList {
                 "name": "Abi Gezint",
                 "file": "klezmer/abi gezint.abc",
                 "category": "klezmer",
-                "hash": "139628f3bf",
+                "hash": "5379eb21be",
                 "added": "2026-11-07"
         },
         {
@@ -2533,14 +2533,14 @@ class AbcFileList {
                 "name": "Araber Tants",
                 "file": "klezmer/araber tants.abc",
                 "category": "klezmer",
-                "hash": "1039208754",
+                "hash": "84649bfcbb",
                 "added": "2026-11-07"
         },
         {
                 "name": "Arum Dem Fayer",
                 "file": "klezmer/arum dem fayer.abc",
                 "category": "klezmer",
-                "hash": "b129322420",
+                "hash": "0583f17143",
                 "added": "2026-11-07"
         },
         {
@@ -2575,14 +2575,14 @@ class AbcFileList {
                 "name": "Baym Rebin's Sude",
                 "file": "klezmer/baym rebins sude.abc",
                 "category": "klezmer",
-                "hash": "d15532edf9",
+                "hash": "9d567de942",
                 "added": "2026-11-07"
         },
         {
                 "name": "Baym Rebn In Palestine",
                 "file": "klezmer/baym rebn in palestine.abc",
                 "category": "klezmer",
-                "hash": "8ac9df38de",
+                "hash": "0a3481ad85",
                 "added": "2026-11-07"
         },
         {
@@ -2610,7 +2610,7 @@ class AbcFileList {
                 "name": "Billy's Freilach",
                 "file": "klezmer/billys freilach.abc",
                 "category": "klezmer",
-                "hash": "d73b00b209",
+                "hash": "72505d0273",
                 "added": "2026-11-07"
         },
         {
@@ -2638,7 +2638,7 @@ class AbcFileList {
                 "name": "Boiereasca",
                 "file": "klezmer/boiereasca.abc",
                 "category": "klezmer",
-                "hash": "a4e78b166e",
+                "hash": "12ce43d909",
                 "added": "2026-11-07"
         },
         {
@@ -2666,21 +2666,21 @@ class AbcFileList {
                 "name": "Bulgar In D",
                 "file": "klezmer/bulgar in d.abc",
                 "category": "klezmer",
-                "hash": "2cb574a9f5",
+                "hash": "a051cb2b33",
                 "added": "2026-11-07"
         },
         {
                 "name": "Carpathian Tune",
                 "file": "klezmer/carpathian tune.abc",
                 "category": "klezmer",
-                "hash": "fa8183a2e4",
+                "hash": "756e400110",
                 "added": "2026-11-07"
         },
         {
                 "name": "Charles Corman's",
                 "file": "klezmer/bulgar charles cormans.abc",
                 "category": "klezmer",
-                "hash": "0985cbbf61",
+                "hash": "b6dd1d85fb",
                 "added": "2026-11-07"
         },
         {
@@ -2701,21 +2701,21 @@ class AbcFileList {
                 "name": "Dem Milners Trern",
                 "file": "klezmer/dem milners trern.abc",
                 "category": "klezmer",
-                "hash": "23b9949802",
+                "hash": "f8195d8211",
                 "added": "2026-11-07"
         },
         {
                 "name": "Dem Rebns Nign",
                 "file": "klezmer/dem rebns nign.abc",
                 "category": "klezmer",
-                "hash": "7f9abf819c",
+                "hash": "0d37278bf9",
                 "added": "2026-11-07"
         },
         {
                 "name": "Dem Trisker Rebns Khusid",
                 "file": "klezmer/dem trisker rebns khusid.abc",
                 "category": "klezmer",
-                "hash": "2356a84ece",
+                "hash": "c7a7b55856",
                 "added": "2026-11-07"
         },
         {
@@ -2736,7 +2736,7 @@ class AbcFileList {
                 "name": "Der Heyser Bulgar",
                 "file": "klezmer/der heyser bulgar.abc",
                 "category": "klezmer",
-                "hash": "301933b844",
+                "hash": "fc5222a23a",
                 "added": "2026-11-07"
         },
         {
@@ -2750,7 +2750,7 @@ class AbcFileList {
                 "name": "Der Mu\u017einikal",
                 "file": "klezmer/der muvzinikal.abc",
                 "category": "klezmer",
-                "hash": "0c9cd64c85",
+                "hash": "6a7363f8da",
                 "added": "2026-11-07"
         },
         {
@@ -2764,7 +2764,7 @@ class AbcFileList {
                 "name": "Di Goldene Khasene",
                 "file": "klezmer/di goldene khasene.abc",
                 "category": "klezmer",
-                "hash": "d01a41b561",
+                "hash": "5401879e84",
                 "added": "2026-11-07"
         },
         {
@@ -2778,14 +2778,14 @@ class AbcFileList {
                 "name": "Di Rayze Nukh Amerike",
                 "file": "klezmer/di rayze nukh amerike.abc",
                 "category": "klezmer",
-                "hash": "1670bc30f9",
+                "hash": "46d85e0995",
                 "added": "2026-11-07"
         },
         {
                 "name": "Die Mame Is Gegangen In Markt Areyn",
                 "file": "klezmer/die mame is gegangen in markt areyn.abc",
                 "category": "klezmer",
-                "hash": "58c4bb86dc",
+                "hash": "685fcfafb7",
                 "added": "2026-11-07"
         },
         {
@@ -2806,7 +2806,7 @@ class AbcFileList {
                 "name": "Epstein Bulgar",
                 "file": "klezmer/epstein bulgar.abc",
                 "category": "klezmer",
-                "hash": "3e3a63ffed",
+                "hash": "83400985e5",
                 "added": "2026-11-07"
         },
         {
@@ -2827,14 +2827,14 @@ class AbcFileList {
                 "name": "Firn Di Mekhutonim Aheym",
                 "file": "klezmer/firn di mekhutonim aheym.abc",
                 "category": "klezmer",
-                "hash": "0e513ff7f2",
+                "hash": "beb2e9eb3c",
                 "added": "2026-11-07"
         },
         {
                 "name": "Flatbush Waltz",
                 "file": "klezmer/flatbush waltz.abc",
                 "category": "klezmer",
-                "hash": "72c4cbb685",
+                "hash": "9f97c8e1fb",
                 "added": "2026-11-07"
         },
         {
@@ -2855,7 +2855,7 @@ class AbcFileList {
                 "name": "Freilach: The Silver Wedding #2",
                 "file": "klezmer/freilach the silver wedding 2.abc",
                 "category": "klezmer",
-                "hash": "895a82bc74",
+                "hash": "192e682e15",
                 "added": "2026-11-07"
         },
         {
@@ -2869,14 +2869,14 @@ class AbcFileList {
                 "name": "Freilakhs \"Hulye Kaptsn\"",
                 "file": "klezmer/freilakhs hulye kaptsn.abc",
                 "category": "klezmer",
-                "hash": "43174d3750",
+                "hash": "66c6428e08",
                 "added": "2026-11-07"
         },
         {
                 "name": "Freilakhs \"Shlimazl Haysin\"",
                 "file": "klezmer/freilakhs shlimazl haysin.abc",
                 "category": "klezmer",
-                "hash": "ac18a6bd65",
+                "hash": "e7bb4710aa",
                 "added": "2026-11-07"
         },
         {
@@ -2890,7 +2890,7 @@ class AbcFileList {
                 "name": "Freylachs",
                 "file": "klezmer/freylachs.abc",
                 "category": "klezmer",
-                "hash": "1243141cab",
+                "hash": "20bdeb4e82",
                 "added": "2026-11-07"
         },
         {
@@ -2904,28 +2904,28 @@ class AbcFileList {
                 "name": "Freylachs In D Minor (1)",
                 "file": "klezmer/freylachs in d minor 1.abc",
                 "category": "klezmer",
-                "hash": "716a9c0afd",
+                "hash": "715dbcc541",
                 "added": "2026-11-07"
         },
         {
                 "name": "Freylachs In D Minor (2)",
                 "file": "klezmer/freylachs in d minor 2.abc",
                 "category": "klezmer",
-                "hash": "ea5746420e",
+                "hash": "4a9f818bda",
                 "added": "2026-11-07"
         },
         {
                 "name": "Freylekhs",
                 "file": "klezmer/freylekhs.abc",
                 "category": "klezmer",
-                "hash": "234a7a4f35",
+                "hash": "2e82dd564b",
                 "added": "2026-11-07"
         },
         {
                 "name": "Fun Der Khupe",
                 "file": "klezmer/fun der khupe.abc",
                 "category": "klezmer",
-                "hash": "c97a598ab0",
+                "hash": "10bf72dbfb",
                 "added": "2026-11-07"
         },
         {
@@ -2939,7 +2939,7 @@ class AbcFileList {
                 "name": "Garofitsa (freylach)",
                 "file": "klezmer/garofitsa freylach.abc",
                 "category": "klezmer",
-                "hash": "8cd6b6b1ee",
+                "hash": "0a2903ffeb",
                 "added": "2026-11-07"
         },
         {
@@ -2981,14 +2981,14 @@ class AbcFileList {
                 "name": "Hasidic Waltz",
                 "file": "klezmer/hasidic waltz.abc",
                 "category": "klezmer",
-                "hash": "8e45f7d170",
+                "hash": "38b3fb2ef5",
                 "added": "2026-11-07"
         },
         {
                 "name": "Haynt Iz Purim, Brider!",
                 "file": "klezmer/haynt iz purim brider.abc",
                 "category": "klezmer",
-                "hash": "f6e19cdc06",
+                "hash": "9d12e3f406",
                 "added": "2026-11-07"
         },
         {
@@ -3030,28 +3030,28 @@ class AbcFileList {
                 "name": "Hora Fetelor",
                 "file": "klezmer/hora fetelor.abc",
                 "category": "klezmer",
-                "hash": "2c7e2c692a",
+                "hash": "57c3abf9d6",
                 "added": "2026-11-07"
         },
         {
                 "name": "Hora La Patru",
                 "file": "klezmer/hora la patru.abc",
                 "category": "klezmer",
-                "hash": "3ebf626b4b",
+                "hash": "26525ab2ec",
                 "added": "2026-11-07"
         },
         {
                 "name": "In Odess'",
                 "file": "klezmer/in odess.abc",
                 "category": "klezmer",
-                "hash": "7dec332ae9",
+                "hash": "458898da8b",
                 "added": "2026-11-07"
         },
         {
                 "name": "Ira's Sher",
                 "file": "klezmer/iras sher.abc",
                 "category": "klezmer",
-                "hash": "0dd148f1d4",
+                "hash": "4740bc2cda",
                 "added": "2026-11-07"
         },
         {
@@ -3079,21 +3079,21 @@ class AbcFileList {
                 "name": "Jewish Freilakhs",
                 "file": "klezmer/jewish freilakhs.abc",
                 "category": "klezmer",
-                "hash": "3c8ed64fa2",
+                "hash": "b1541320e6",
                 "added": "2026-11-07"
         },
         {
                 "name": "Joe Kutcher's #1",
                 "file": "klezmer/bulgar joe kutchers 1.abc",
                 "category": "klezmer",
-                "hash": "4ae3ae436c",
+                "hash": "9efc4bc0ab",
                 "added": "2026-11-07"
         },
         {
                 "name": "Joe Kutcher's #2",
                 "file": "klezmer/bulgar joe kutchers 2.abc",
                 "category": "klezmer",
-                "hash": "56a5f9c0df",
+                "hash": "232f9ab073",
                 "added": "2026-11-07"
         },
         {
@@ -3177,14 +3177,14 @@ class AbcFileList {
                 "name": "Kishiniever Bulgar",
                 "file": "klezmer/kishiniever bulgar a bulgar from kishiniev.abc",
                 "category": "klezmer",
-                "hash": "46983f8608",
+                "hash": "4f299ebaf0",
                 "added": "2026-11-07"
         },
         {
                 "name": "Kolomeike 1",
                 "file": "klezmer/kolomeike 1.abc",
                 "category": "klezmer",
-                "hash": "96e2e06212",
+                "hash": "f07feb053e",
                 "added": "2026-11-07"
         },
         {
@@ -3198,14 +3198,14 @@ class AbcFileList {
                 "name": "Lebedich Un Freilech",
                 "file": "klezmer/lebedich un freilech.abc",
                 "category": "klezmer",
-                "hash": "f1dbc018c5",
+                "hash": "4ef6b3df6c",
                 "added": "2026-11-07"
         },
         {
                 "name": "Leben Zol Palestina",
                 "file": "klezmer/leben zol palestina.abc",
                 "category": "klezmer",
-                "hash": "9074526c56",
+                "hash": "d8c791c526",
                 "added": "2026-11-07"
         },
         {
@@ -3219,7 +3219,7 @@ class AbcFileList {
                 "name": "Long Live The Nigun",
                 "file": "klezmer/long live the nigun.abc",
                 "category": "klezmer",
-                "hash": "6979b8a4ef",
+                "hash": "7351ff3417",
                 "added": "2026-11-07"
         },
         {
@@ -3233,7 +3233,7 @@ class AbcFileList {
                 "name": "Mayn Rue Platz",
                 "file": "klezmer/mayn rue platz.abc",
                 "category": "klezmer",
-                "hash": "497ed03008",
+                "hash": "a7ca2bd186",
                 "added": "2026-11-07"
         },
         {
@@ -3254,7 +3254,7 @@ class AbcFileList {
                 "name": "Mein Shtet'l Yass",
                 "file": "klezmer/mein shtetl yass.abc",
                 "category": "klezmer",
-                "hash": "45c3acb9ed",
+                "hash": "38c49c671d",
                 "added": "2026-11-07"
         },
         {
@@ -3268,21 +3268,21 @@ class AbcFileList {
                 "name": "Mitzvo Tants Mit Der Kale",
                 "file": "klezmer/mitzvo tants mit der kale.abc",
                 "category": "klezmer",
-                "hash": "5b9dc2f36d",
+                "hash": "39d57b5169",
                 "added": "2026-11-07"
         },
         {
                 "name": "Moldavian Tants",
                 "file": "klezmer/moldavian tants.abc",
                 "category": "klezmer",
-                "hash": "1d73fb1f2f",
+                "hash": "0e4e57b32b",
                 "added": "2026-11-07"
         },
         {
                 "name": "Monastritch",
                 "file": "klezmer/monastritch.abc",
                 "category": "klezmer",
-                "hash": "bba8d78dd2",
+                "hash": "4dffc8925b",
                 "added": "2026-11-07"
         },
         {
@@ -3303,7 +3303,7 @@ class AbcFileList {
                 "name": "Nifty's Freylekhs",
                 "file": "klezmer/niftys freylekhs.abc",
                 "category": "klezmer",
-                "hash": "7b9351e400",
+                "hash": "6ff523bfd1",
                 "added": "2026-11-07"
         },
         {
@@ -3317,7 +3317,7 @@ class AbcFileList {
                 "name": "Noch A Bissel",
                 "file": "klezmer/noch a bissel.abc",
                 "category": "klezmer",
-                "hash": "f72ee699a1",
+                "hash": "7871ec2d32",
                 "added": "2026-11-07"
         },
         {
@@ -3331,21 +3331,21 @@ class AbcFileList {
                 "name": "Oi Shloimele",
                 "file": "klezmer/oi shloimele.abc",
                 "category": "klezmer",
-                "hash": "14bf633be3",
+                "hash": "80d223650d",
                 "added": "2026-11-07"
         },
         {
                 "name": "Oi Tate",
                 "file": "klezmer/oi tate.abc",
                 "category": "klezmer",
-                "hash": "8c3cc06cb3",
+                "hash": "7d5e5f7fa7",
                 "added": "2026-11-07"
         },
         {
                 "name": "Oj Dortn",
                 "file": "klezmer/oj dortn.abc",
                 "category": "klezmer",
-                "hash": "9215117a0b",
+                "hash": "b11940477d",
                 "added": "2026-11-07"
         },
         {
@@ -3359,7 +3359,7 @@ class AbcFileList {
                 "name": "Ot Azoy",
                 "file": "klezmer/ot azoy.abc",
                 "category": "klezmer",
-                "hash": "64407c18bf",
+                "hash": "457c9d4345",
                 "added": "2026-11-07"
         },
         {
@@ -3380,21 +3380,21 @@ class AbcFileList {
                 "name": "Rumanian Bulgar",
                 "file": "klezmer/rumanian bulgar.abc",
                 "category": "klezmer",
-                "hash": "611fe1f7f6",
+                "hash": "a0327463eb",
                 "added": "2026-11-07"
         },
         {
                 "name": "Rumanian Bulgar (freylach)",
                 "file": "klezmer/rumanian bulgar freylach.abc",
                 "category": "klezmer",
-                "hash": "87f6f54b39",
+                "hash": "c966f14919",
                 "added": "2026-11-07"
         },
         {
                 "name": "Rumshinsky Bulgur",
                 "file": "klezmer/rumshinsky bulgur.abc",
                 "category": "klezmer",
-                "hash": "6a8e473be2",
+                "hash": "5153883a2e",
                 "added": "2026-11-07"
         },
         {
@@ -3408,14 +3408,14 @@ class AbcFileList {
                 "name": "Russian Sher",
                 "file": "klezmer/russian sher.abc",
                 "category": "klezmer",
-                "hash": "945ab3a9a2",
+                "hash": "b55b065db7",
                 "added": "2026-11-07"
         },
         {
                 "name": "Sadegurer Khosid",
                 "file": "klezmer/sadegurer khosid.abc",
                 "category": "klezmer",
-                "hash": "57d622e2a0",
+                "hash": "90d996db0a",
                 "added": "2026-11-07"
         },
         {
@@ -3443,7 +3443,7 @@ class AbcFileList {
                 "name": "Sher",
                 "file": "klezmer/sher.abc",
                 "category": "klezmer",
-                "hash": "d6d5f1e842",
+                "hash": "b141b2d74d",
                 "added": "2026-11-07"
         },
         {
@@ -3457,7 +3457,7 @@ class AbcFileList {
                 "name": "Sher 3 (\"Philadelphia\")",
                 "file": "klezmer/sher 3 philadelphia.abc",
                 "category": "klezmer",
-                "hash": "a0987ec28d",
+                "hash": "273bd8a4f1",
                 "added": "2026-11-07"
         },
         {
@@ -3506,14 +3506,14 @@ class AbcFileList {
                 "name": "Shver Un Shviger",
                 "file": "klezmer/shver un shviger.abc",
                 "category": "klezmer",
-                "hash": "3712b6b824",
+                "hash": "f319864318",
                 "added": "2026-11-07"
         },
         {
                 "name": "Sidney's Ershte Bulgar",
                 "file": "klezmer/sidneys ershte bulgar.abc",
                 "category": "klezmer",
-                "hash": "3f4ca7bad4",
+                "hash": "96fb060369",
                 "added": "2026-11-07"
         },
         {
@@ -3527,7 +3527,7 @@ class AbcFileList {
                 "name": "Sorele's Bat Mitsve",
                 "file": "klezmer/soreles bat mitsve.abc",
                 "category": "klezmer",
-                "hash": "90f192dc77",
+                "hash": "51d3f4549e",
                 "added": "2026-11-07"
         },
         {
@@ -3541,7 +3541,7 @@ class AbcFileList {
                 "name": "S\u00eerba From Carpati",
                 "file": "klezmer/sirba from carpati.abc",
                 "category": "klezmer",
-                "hash": "af959e4c82",
+                "hash": "be529ecc2f",
                 "added": "2026-11-07"
         },
         {
@@ -3555,14 +3555,14 @@ class AbcFileList {
                 "name": "Tiraspoler Bulgar",
                 "file": "klezmer/tiraspoler bulgar.abc",
                 "category": "klezmer",
-                "hash": "b885e4b7d3",
+                "hash": "0794071ed0",
                 "added": "2026-11-07"
         },
         {
                 "name": "Tish Nigun",
                 "file": "klezmer/tish nigun.abc",
                 "category": "klezmer",
-                "hash": "a6b9953d4a",
+                "hash": "6c062b907c",
                 "added": "2026-11-07"
         },
         {

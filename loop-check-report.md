@@ -7,7 +7,7 @@ node .claude/skills/abc-new-tune/scripts/abc_loop_check.mjs \
     --bad --bars --skip 670_songs --report loop-check-report.md abc
 ```
 
-2 tunes, from 1 files. Bar numbers count every barline in playing order, so they match what the checker prints on the terminal. Line numbers are 1-based in the file, and point at the start of the bar.
+3 tunes, from 2 files. Bar numbers count every barline in playing order, so they match what the checker prints on the terminal. Line numbers are 1-based in the file, and point at the start of the bar.
 
 0 of them have a single bad bar, 0 have two or three, and 2 are mis-barred throughout. The first group is where the quick wins are.
 
@@ -44,4 +44,17 @@ Look at bars **34** (line 32), **36** (line 32), **42** (line 34), **44** (line 
 | 44 | 69 | 0.6354 | 4/8 | too long | `=e/4 (12:7:2z _e/4 (6:5:2=e z/4` |
 
 Look at bars **34** (line 67), **36** (line 67), **42** (line 69), **44** (line 69).
+
+## Could not be measured (1)
+
+The played length disagrees with the written length even though there is no repeat to expand, so the script will not pass judgement on these. Worth a look by hand.
+
+### abc/irish/she moved through the fair.abc
+
+*She Moved Through the Fair* · 6/8 per bar · 24 bars · written 138/8 but measured 144/8 with no repeats to expand -- not judged.
+
+| bar | line | has | wants | | notes in the bar |
+|----:|-----:|----:|------:|:--|:---|
+| 1 | 11 | 2/8 | 6/8 | ok, answered | `(3DEF` |
+| 24 | 16 | 4/8 | 6/8 | ok, answered | `"D"D4` |
 

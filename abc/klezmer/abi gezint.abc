@@ -1,7 +1,7 @@
 X: 1
 T: Abi Gezint
 O: Klezmer
-N: From the allklez collection (ifdo.ca). Moved +7 semitones for range. CHECK: one pass is not a whole number of bars, so the loop limps.
+N: From the allklez collection (ifdo.ca). Moved +7 semitones for range.
 L: 1/8
 Q: 1/4=100
 M: 2/4
@@ -14,4 +14,4 @@ zA Bc|"Dm"d>A d>A|d>e "G7"g/f/e/d/|"C"e2 "Dm"d2|
 |"Am"AB c>d|"Dm"ed "E7"c<B|"Gm"EA c2|
 "B7"cB "E7"A^G|"Am"A4-|A3 z|:"Am"a/a/a/a/ "A7"eg|
 "Dm"f/f/f/f/ Bf|"E7"e/e/e/e/ Bc
-|"Am"A3 A|1"E7"Bc dB|"Am"cd e>e|e4 :|2"E"BB ee| "F#m"^ff e3 z|]
+|"Am"A3 A|1"E7"Bc dB|"Am"cd e>e|e4 :|2"E"BB ee|"F#m"^ff e2-|e z2|]

@@ -166,3 +166,19 @@ follows the cadence notes.
     `high noon`, `unchained melody`, `20th century fox fanfare`,
     `when you wish upon a star`, `the shadow of your smile`), and 18 other
     cinema classics — all with sourced chords and idiomatic `%%MIDI gchord`.
+- 2026-12-26 (second pass):
+  - Added 13 John Williams film classics (`et flying theme`, `princess leias
+    theme`, `the force theme`, `yodas theme`, `across the stars`, `duel of the
+    fates`, `superman march`, `somewhere in my memory`, `jaws theme`, `close
+    encounters`, `hymn to the fallen`, `hook`, `the olympic spirit`) — all with
+    sourced chords and idiomatic `%%MIDI gchord`.
+  - Upgraded 281 more tunes across Pop (Police reggae/arpeggio, Jamiroquai
+    funk, Eurythmics synth, ballads), TV themes (incl. Mission: Impossible 5/4
+    `bzzbzzczcz`), Little Shop of Horrors, Japanese/Chinese folk songs,
+    Celtic/European/World slow airs & lullabies, Bach Brandenburg/Minuets, and
+    Caribbean/Middle-Eastern/Balkan grooves from default oom-pah to idiomatic
+    `%%MIDI gchord` patterns; fixed `pop/queen/who wants to live forever.abc`
+    loop length.
+  - Fixed all 70 `abc/klezmer/` loop, repeat-join, and over-full bar errors
+    (172/172 klezmer tunes now pass `abc_loop_check.mjs --bad --bars`, leaving
+    only the deferred `chamberguito.abc` across the entire 785-tune repo).

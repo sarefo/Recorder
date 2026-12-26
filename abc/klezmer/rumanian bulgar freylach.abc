@@ -1,7 +1,7 @@
 X: 1
 T: Rumanian Bulgar (freylach)
 O: Klezmer
-N: From the allklez collection (ifdo.ca). CHECK: goes outside C4-A5 (A#3-D5). CHECK: one pass is not a whole number of bars, so the loop limps.
+N: From the allklez collection (ifdo.ca). CHECK: goes outside C4-A5 (A#3-D5).
 L: 1/16
 Q: 1/4=100
 M: 2/4
@@ -19,5 +19,5 @@ F2G2 F2E2|A2G2 F2E2|F2E2 D2C2|"D"D8-|1 D4 z4 :|2 D2|
 "D"d2 A4 G2|A8|z2 A2 c2B2|A2G2 F2G2|
 A2D2 E2F2
 |"Gm"G8|z2D2 B,2D2|G2B2 A2G2|
-"D"d2 A4 G2|F2G2 A2G2|"Cm"F2C2 D2E2|"D"D8-|
-D2 :|
+"D"d2 A4 G2|F2G2 A2G2|"Cm"F2C2 D2E2|1 "D"D8-|
+D2 :|2 "D"D8-|D4 z4 |]

@@ -1,7 +1,7 @@
 X: 1
 T: Freilakhs "Hulye Kaptsn"
 O: Klezmer
-N: From the allklez collection (ifdo.ca), German Goldenshteyn "Shpilt klezmorimlach klingen zoln di gesalach" New York 2003. CHECK: one pass is not a whole number of bars, so the loop limps.
+N: From the allklez collection (ifdo.ca), German Goldenshteyn "Shpilt klezmorimlach klingen zoln di gesalach" New York 2003.
 L: 1/16
 Q: 1/4=100
 M: 2/4
@@ -11,7 +11,7 @@ K: Ephr^g
 |"Am"(c2B2) A4|"E"(B2A2 G4)|"F"({B}A2G2F2A2|
 "E"G8)|"F"({B}A2G2F2A2|"E"G8)|"F"({G}F2E2D2F2|1 "E"E8 :|2 "E"E6 E2|
 |: "E"G4 (A3B|"Am"A2 G4) E2|"E"G4 (A3B|"Am"A2 G4) E2|
-"E"G4A4|"Am"B4 c4|1 "Am"(B2A2G2A2)|"E"B4 e4 :|2 "E"(B2A2GF2|"E"E8)|
+"E"G4A4|"Am"B4 c4|1 "Am"(B2A2G2A2)|"E"B4 e4 :|2 "E"(B2A2G2F2|"E"E8)|
 |: "Am"A8|"Am"c8|"Am"A4 e4|"Am"c4 A4|
 "Am"A3B c2c2|"Am"c2c2c2c2|("Am"c3BA2c2|"E"B8)|
 ("E"{c}B2A2G2B2|"Am"A8)|"F"({B}A2G2F2A2|"E"G8)|
