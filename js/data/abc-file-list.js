@@ -3895,13 +3895,6 @@ class AbcFileList {
                 "added": "2026-12-26"
         },
         {
-                "name": "Douce Dame Jolie",
-                "file": "medieval/douce dame jolie.abc",
-                "category": "medieval",
-                "hash": "311075c204",
-                "added": "2026-12-26"
-        },
-        {
                 "name": "Saltarello",
                 "file": "medieval/saltarello.abc",
                 "category": "medieval",
@@ -4410,13 +4403,6 @@ class AbcFileList {
                 "file": "renaissance/les quatre branles.abc",
                 "category": "renaissance",
                 "hash": "b47f7f3cc2",
-                "added": "2026-12-26"
-        },
-        {
-                "name": "Pavane (Belle qui tiens ma vie)",
-                "file": "renaissance/pavane belle qui tiens ma vie.abc",
-                "category": "renaissance",
-                "hash": "30a8d11457",
                 "added": "2026-12-26"
         },
         {
