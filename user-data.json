@@ -4699,12 +4699,13 @@
       "createdAt": "2026-11-07T03:10:49.711Z"
     },
     "korean/arirang.abc": {
-      "status": null,
+      "status": "good",
       "favorite": true,
       "notes": "",
       "lastPlayed": "2026-12-26T08:18:21.882Z",
       "playCount": 20,
-      "createdAt": "2026-01-18T20:46:38.366Z"
+      "createdAt": "2026-01-18T20:46:38.366Z",
+      "updatedAt": "2026-12-26T08:19:44.485Z"
     },
     "latino/chamberguito.abc": {
       "status": null,
@@ -5458,8 +5459,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-12-19T09:48:00.830Z",
-      "playCount": 58,
+      "lastPlayed": "2026-12-26T08:20:10.348Z",
+      "playCount": 59,
       "createdAt": "2026-01-18T20:46:38.367Z"
     },
     "scottish/birkhall.abc": {
@@ -6479,6 +6480,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "scottish/balquidder_lasses.abc",
+      "timestamp": "2026-12-26T08:20:10.348Z"
+    },
+    {
       "filePath": "korean/arirang.abc",
       "timestamp": "2026-12-26T08:18:21.882Z"
     },
@@ -6553,10 +6558,6 @@
     {
       "filePath": "film/unchained melody.abc",
       "timestamp": "2026-12-26T02:51:25.897Z"
-    },
-    {
-      "filePath": "film/20th century fox fanfare.abc",
-      "timestamp": "2026-12-26T02:50:19.927Z"
     }
   ],
   "activity": {
@@ -7328,7 +7329,8 @@
       "film/zimmer/the dark knight.abc": 2,
       "film/zimmer/this land.abc": 1,
       "korean/arirang.abc": 1,
-      "pop/queen/who wants to live forever.abc": 1
+      "pop/queen/who wants to live forever.abc": 1,
+      "scottish/balquidder_lasses.abc": 2
     }
   },
   "statusLog": [
@@ -8306,6 +8308,11 @@
       "path": "film/zimmer/rain man.abc",
       "status": "needs-practice",
       "at": "2026-12-26T04:25:10.545Z"
+    },
+    {
+      "path": "korean/arirang.abc",
+      "status": "good",
+      "at": "2026-12-26T08:19:44.485Z"
     }
   ],
   "marks": {
