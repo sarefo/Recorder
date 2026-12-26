@@ -1,0 +1,29 @@
+X:1
+T:Étude Op. 2 No. 1
+C:Alexander Scriabin
+O:Three Pieces, Op. 2, No. 1 (in C-sharp minor)
+N:Transposed up a semitone from C-sharp minor to D minor so the lowest note is
+N:D4 and the key signature has one flat. The three high-register phrases (bars
+N:5-6, 13-14 and 30-31) are played an octave lower to stay within D4-A5. Grace
+N:notes in bars 17, 19, 23-25, 34, 36 and 38-40 are omitted; bars 16 and 33
+N:include the three repeated inner-voice eighth notes that bridge into the next
+N:phrase.
+N:Melody and chords derived from the Humdrum **kern score in the Mysterium Corpus
+N:(github.com/bel28kent/Mysterium, first edition Jurgenson 1894).
+M:3/4
+Q:1/4=76
+L:1/8
+%%MIDI gchord fzczcz
+K:Dm
+"Dm"DE FG Ad | "Gm"c3/2B/ B4 | "Gm"GA Bc "Em7b5"dg | "A7"f3/2e/ e4 |
+"Dm"DE FG Ad | "Am"c3/2A/ A2 "Dm"F2 | "C"e3/2c/ c2 "E7"e2 | "Am"c3/2A/ "A7"A4 |
+"Dm"DE FG "Bm7b5"Ad | "E7"c3/2=B/ B4 | "Am"A=B cd "F#m7b5"ea | "B7"g3/2^f/ f4 |
+"Em"E^F GA =Be | "Bm"d3/2=B/ B2 "Em"G2 | "D"^f3/2d/ d2 "F#7"f2 | "Bm"d3/2=B/ B^f ff |
+"B7"=B^c "F#m7"c=c ^c^f | "F#m7"^c3/2=B/ "B7"B4 | "B7"=B^c "F#m7"c=c (3^c^g^f | "F#m7"^f3/2=B/ "B7"B4 |
+"E7"e4 "A7"e2 | "D7"_e2 d2 "G7"d2 | "A7"^FE E_E E=E | "A7"^FE E_E E=E |
+"A7"FE E_E =EF | "Dm"DE FG Ad | "Gm"c3/2B/ B4 | "Gm"GA Bc "Em7b5"dg |
+"A7"f3/2e/ e4 | "Dm"DE FG Ad | "Am"c3/2A/ A2 "Dm"F2 | "C"e3/2c/ c2 "E7"e2 |
+"Am"c3/2A/ Ae ee | "A7"AB "Gm"BA Be | "Gm"B3/2A/ "A7"A4 | "A7"AB "Gm"BA (3Bfe |
+"Gm"e3/2A/ "A7"A4 | "Dm7"AB BA "Bb"dG | "Bbmaj7"FG GF "Gm"BE | "Em7b5"EF FE "Dm"AD |
+"Gm"F3/2E/ E2 "G#dim7"F2 | "Dm"DE FG Ad | "G#dim7"c3/2B/ A2 "Gm"G2 | "Dm"F3/2D/ D2 "Gm"G2 |
+"Dm"FD D4 |]

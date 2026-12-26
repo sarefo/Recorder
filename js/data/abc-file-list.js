@@ -759,6 +759,34 @@ class AbcFileList {
                 "added": "2025-04-04"
         },
         {
+                "name": "Prelude Op. 11 No. 15",
+                "file": "classical/scriabin/prelude 11.15.abc",
+                "category": "classical/scriabin",
+                "hash": "ecfaf1faa5",
+                "added": "2026-12-26"
+        },
+        {
+                "name": "Prelude Op. 11 No. 2",
+                "file": "classical/scriabin/prelude 11.02.abc",
+                "category": "classical/scriabin",
+                "hash": "f0d2f73f4c",
+                "added": "2025-04-25"
+        },
+        {
+                "name": "Prelude Op. 11 No. 4",
+                "file": "classical/scriabin/prelude 11.04.abc",
+                "category": "classical/scriabin",
+                "hash": "44b23b00b4",
+                "added": "2026-12-26"
+        },
+        {
+                "name": "\u00c9tude Op. 2 No. 1",
+                "file": "classical/scriabin/etude 2.01.abc",
+                "category": "classical/scriabin",
+                "hash": "4dcfa9337f",
+                "added": "2026-12-26"
+        },
+        {
                 "name": "Waltz No.2",
                 "file": "classical/shostakovich/waltz 2.abc",
                 "category": "classical/shostakovich",

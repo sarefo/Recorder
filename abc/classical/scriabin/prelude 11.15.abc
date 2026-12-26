@@ -1,0 +1,22 @@
+X:1
+T:Prelude Op. 11 No. 15
+C:Alexander Scriabin
+O:24 Preludes, Op. 11, No. 15 (in D-flat major)
+N:Transposed down a semitone from D-flat major to C major (completely diatonic,
+N:no accidentals). Bars 1-8 present the opening left-hand melody raised an octave
+N:(G4-A5); bars 9-28 follow the right-hand line at transposed pitch (C4-A5), with
+N:the two beat-2 dips in bars 19 and 20 (B3) folded up an octave to B4.
+N:Melody and chords derived from the Humdrum **kern score in the Mysterium Corpus
+N:(github.com/bel28kent/Mysterium, Edition Peters).
+M:4/4
+Q:1/4=44
+L:1/8
+%%MIDI gchord fcccfccc
+K:C
+"Am7"zc Gc "C"dg ec |"Dm"f8 |"Dm7"zd Ad "Dm"ea fd |"Em"g8 |
+"Cmaj7"ze Be ge ge |"Dm7"fd Ad fd fd |"Am7"ec Gc ec Gc |"Dm7"dc "G"B4 c2 |
+"Am7"c4 "C"g4 |"Dm"A2 f2 e3 d |"Dm7"d4 "Dm"a4 |"Em"B2 g2 f3 e |
+"Cmaj7"e e2 e e3 g |"Dm7"c d2 d d3 f |"Am7"B c2 c B c2 c |"Dm7"A d2 d "G"dc G2- |
+"Em7"GG DG BG BG |"Dm7"AF CF AF AF |"Cmaj7"GE BE GE GE |"Dm"FE "Cmaj7"BE GE GE |
+"Dm"FE "Am7"GE "Dm"FE "Am7"GE |"Dm"FE "G"D4 C2 |"Am7"c4 "C"g4 |"Dm"A2 f2 e3 d |
+"Dm"d8 |"G"d8 |"C"e8- |"C"e8 |]

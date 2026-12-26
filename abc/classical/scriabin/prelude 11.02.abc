@@ -1,3 +1,32 @@
-X:
-T: Prelude 11.02
-C: Scriabin
+X:1
+T:Prelude Op. 11 No. 2
+C:Alexander Scriabin
+O:24 Preludes, Op. 11, No. 2 (in A minor)
+N:Transposed down a fourth from A minor to E minor so the main theme sits cleanly
+N:within C4-G5. Bars 31-32 and 56-58 are played an octave higher, bars 42-43 an
+N:octave lower, and five isolated low eighth/quarter notes (bars 6, 8, 9, 54, 55)
+N:are folded up an octave to stay within C4-A5.
+N:Melody and chords derived from the Humdrum **kern score in the Mysterium Corpus
+N:(github.com/bel28kent/Mysterium, Edition Peters).
+M:3/4
+Q:1/4=132
+L:1/8
+%%MIDI gchord fzczcz
+K:Em
+"F#m7b5"z3 B cg |"F#7"f3 e E2 |"B7"zA dc F2 |"B7"zF cB "Em"E2 |
+"C#m7b5"z3 F Gd |"C#7"^c3 B B2 |"F#7"zE AG ^C2 |"F#7"zC GF "B7"B=F |
+"E7"z3 B E^G |"F"A6 |"Bdim"z3 D =FA |"F"c6 |
+"C"z2 c2 B2 |"F#7"^A2 g2 f2 |"F#m7b5"A3 A Bc |"B7"G=F ^F c2 B |
+"F#m7b5"z3 B cg |"F#7"f3 e E2 |"B7"zA dc G2 |"B7"zG cB F2 |
+"Abm"z3 ^A Bf |"F7"=f3 ^d ^D2 |"Bb7"z^G ^cB F2 |"Ebm"zF B^A "Bb7"=F2 |
+"Bb7"z3 =F _Bd |"G7"=f6 |"Bm"z3 D FB |"Em7"d6 |
+"G"z2 G2 F2 |"C#7"=F2 d2 ^c2 |"C#m7b5"e3 e fg |"F#7"fd ^c^A cB |
+"Bm"z^C ED FB |"E7"^gf z^c ed |"Bm"^c4 "E7"B2 |"F#7"^A2 B2 d2 |
+"D"^ce dA ^A2- |"A7"^A^c BE F2- |"D"FA ^CD EF |"A7"^GA BA ^cd |
+"Dm"zE G=F Ad |"G7"BA =FE GF |"Dm"E4 "G7"D2 |"Dm"^c2 d3 =f |
+"F"eg =fc ^cd |"C7"ed GA cA |"F"E=F GF AE |"B7"c^D f^A cB |
+"F#m7b5"z3 B cg |"F#7"f3 e E2 |"B7"zA dc F2 |"E7"z=F cB E2 |
+"Bm7b5"z3 E =Fc |"B7"B3 A A2 |"E7"zD G=F B2 |"E7"z_B =fe "A7"A_e |
+"D7"z3 A df |"B7"a6 |"B7"z3 ^D FB |"Ab7"c6 |
+"C"z2 c2 B2 |"F#7"^A2 g2 f2 |"F#m7b5"A3 A B^G |"F#7"A3/2f/ f2 ^A2- |
+"Em"^A2 Bz "Am"D2 |"B7"^D2 E2 c2 |"Em"zE dc "B7"^D2- |"Em"^DE G4 |]

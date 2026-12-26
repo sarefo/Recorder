@@ -1,0 +1,28 @@
+X:1
+T:Prelude Op. 11 No. 4
+C:Alexander Scriabin
+O:24 Preludes, Op. 11, No. 4 (in E minor)
+N:Original key (E minor), 24 bars. The opening left-hand melody (bars 1-4, 9-12)
+N:and coda sigh (bars 20-21) are raised an octave so the whole piece stays within
+N:C#4-A5, including the triplet octave drops in bars 2, 4, 10 and 12; the quiet
+N:right-hand echoes (bars 2-3, 4-5, 10-11, 12-13) and middle phrases (bars 5-8,
+N:13-19) are at written pitch.
+N:Melody and chords derived from the Humdrum **kern score in the Mysterium Corpus
+N:(github.com/bel28kent/Mysterium, Edition Peters).
+M:3/2
+Q:1/4=76
+L:1/8
+%%MIDI gchord fzczczfzczcz
+K:Em
+"Em"z3 a ^g=g "B+"g4 g2- | "Em"gf e=d "F#7"(3d^c3/2F/ f2 d2 ^c2 |
+"Bm"B2 z e ^d=d "F#+"d4 d2- | "Bm"d^c BA "C#7"(3A^G3/2^C/ ^c2 A2 ^G2 |
+"Em"=G2 z2 E2 "C#m7b5"G4 F2 | "D#dim7"F4 F2 A4 G2 |
+"G7"G2 ^c2 B2 "F#7"^A2 d2 ^c2 | "Am"=c2 B2 ^d2 "B7"g2 f2 g2 |
+"Em"e2 z a ^g=g "B+"g4 g2- | "Em"gf e=d "F#7"(3d^c3/2F/ f2 d2 ^c2 |
+"Bm"B2 z e ^d=d "F#+"d4 d2- | "Bm"d^c BA "C#7"(3A^G3/2^C/ ^c2 A2 ^G2 |
+"Em"=G2 z2 E2 "C#m7b5"G4 F2 | "D#dim7"F4 F2 A4 G2 |
+"Bm7b5"z4 B2 "G#dim7"d4 d2 | "Dm"d6 "F"c6 |
+z6 "C7"c6 | "Em"B6 z6 |
+"B7"B6 z6 | "Em"G3 A ^G=G "B+"G6 |
+"Em"G3 A ^G=G "B+"G6 | "Em"B6 z6 |
+"Em"B6 z6 | "Em"E6 z6 |]
