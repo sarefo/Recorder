@@ -1116,13 +1116,13 @@
       "createdAt": "2026-11-07T03:10:49.713Z"
     },
     "film/et flying theme.abc": {
-      "status": "needs-practice",
+      "status": "practicing",
       "favorite": true,
       "notes": "",
       "lastPlayed": "2026-12-26T03:33:09.470Z",
       "playCount": 2,
       "createdAt": "2026-12-26T03:24:46.506Z",
-      "updatedAt": "2026-12-26T03:33:18.883Z"
+      "updatedAt": "2026-12-26T03:34:34.762Z"
     },
     "film/for the love of a princess.abc": {
       "status": null,
@@ -1136,8 +1136,8 @@
       "status": null,
       "favorite": false,
       "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
+      "lastPlayed": "2026-12-26T03:34:51.419Z",
+      "playCount": 1,
       "createdAt": "2026-12-25T17:56:50.869Z"
     },
     "film/ghostbusters.abc": {
@@ -6086,6 +6086,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "film/gabriels oboe.abc",
+      "timestamp": "2026-12-26T03:34:51.419Z"
+    },
+    {
       "filePath": "film/et flying theme.abc",
       "timestamp": "2026-12-26T03:33:09.470Z"
     },
@@ -6160,10 +6164,6 @@
     {
       "filePath": "film/poledouris/robocop.abc",
       "timestamp": "2026-12-25T19:19:30.816Z"
-    },
-    {
-      "filePath": "pop/forever young.abc",
-      "timestamp": "2026-12-25T04:05:39.665Z"
     }
   ],
   "activity": {
@@ -6915,6 +6915,7 @@
       "film/axel f.abc": 1,
       "film/cinema paradiso.abc": 1,
       "film/et flying theme.abc": 2,
+      "film/gabriels oboe.abc": 1,
       "film/herrmann/psycho.abc": 1,
       "film/high noon.abc": 1,
       "film/hisaishi/carrying you.abc": 1,
@@ -7897,6 +7898,11 @@
       "path": "film/et flying theme.abc",
       "status": "needs-practice",
       "at": "2026-12-26T03:33:18.883Z"
+    },
+    {
+      "path": "film/et flying theme.abc",
+      "status": "practicing",
+      "at": "2026-12-26T03:34:34.762Z"
     }
   ],
   "marks": {
