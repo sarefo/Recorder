@@ -1631,6 +1631,14 @@
       "playCount": 0,
       "createdAt": "2026-11-07T03:10:49.713Z"
     },
+    "film/poledouris/flesh and blood.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": "2026-12-26T09:37:19.512Z",
+      "playCount": 1,
+      "createdAt": "2026-12-26T09:37:14.869Z"
+    },
     "film/poledouris/robocop.abc": {
       "status": null,
       "favorite": false,
@@ -6480,6 +6488,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "film/poledouris/flesh and blood.abc",
+      "timestamp": "2026-12-26T09:37:19.512Z"
+    },
+    {
       "filePath": "klezmer/alter sher.abc",
       "timestamp": "2026-12-26T08:56:16.879Z"
     },
@@ -6554,10 +6566,6 @@
     {
       "filePath": "film/high noon.abc",
       "timestamp": "2026-12-26T03:27:26.095Z"
-    },
-    {
-      "filePath": "film/hook.abc",
-      "timestamp": "2026-12-26T03:26:53.239Z"
     }
   ],
   "activity": {
@@ -7318,6 +7326,7 @@
       "film/james bond theme.abc": 1,
       "film/jaws theme.abc": 1,
       "film/my favorite things.abc": 1,
+      "film/poledouris/flesh and blood.abc": 1,
       "film/poledouris/robocop.abc": 1,
       "film/raiders march.abc": 1,
       "film/star wars main theme.abc": 1,
