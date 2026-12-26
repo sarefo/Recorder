@@ -3134,8 +3134,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-12-14T02:04:15.921Z",
-      "playCount": 29,
+      "lastPlayed": "2026-12-26T09:48:51.715Z",
+      "playCount": 30,
       "createdAt": "2026-10-13T03:57:34.032Z",
       "updatedAt": "2026-10-30T05:00:26.736Z"
     },
@@ -6488,6 +6488,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "jazz/autumn leaves.abc",
+      "timestamp": "2026-12-26T09:48:51.715Z"
+    },
+    {
       "filePath": "jazz/blue bossa.abc",
       "timestamp": "2026-12-26T09:46:43.134Z"
     },
@@ -6562,10 +6566,6 @@
     {
       "filePath": "film/my favorite things.abc",
       "timestamp": "2026-12-26T03:29:35.282Z"
-    },
-    {
-      "filePath": "film/jaws theme.abc",
-      "timestamp": "2026-12-26T03:28:45.081Z"
     }
   ],
   "activity": {
@@ -7337,6 +7337,7 @@
       "film/zimmer/rain man.abc": 1,
       "film/zimmer/the dark knight.abc": 2,
       "film/zimmer/this land.abc": 1,
+      "jazz/autumn leaves.abc": 1,
       "jazz/blue bossa.abc": 1,
       "klezmer/alter sher.abc": 1,
       "korean/arirang.abc": 1,
