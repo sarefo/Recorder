@@ -4863,8 +4863,8 @@
       "status": null,
       "favorite": false,
       "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
+      "lastPlayed": "2026-12-26T10:34:24.837Z",
+      "playCount": 1,
       "createdAt": "2026-12-26T10:33:53.232Z"
     },
     "medieval/stella splendens.abc": {
@@ -4879,8 +4879,8 @@
       "status": null,
       "favorite": false,
       "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
+      "lastPlayed": "2026-12-26T10:34:59.220Z",
+      "playCount": 1,
       "createdAt": "2026-12-26T10:33:53.232Z"
     },
     "mexican/cielito lindo.abc": {
@@ -6584,6 +6584,14 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "medieval/trotto.abc",
+      "timestamp": "2026-12-26T10:34:59.220Z"
+    },
+    {
+      "filePath": "medieval/saltarello.abc",
+      "timestamp": "2026-12-26T10:34:24.837Z"
+    },
+    {
       "filePath": "film/poledouris/flesh and blood.abc",
       "timestamp": "2026-12-26T09:55:29.813Z"
     },
@@ -6654,14 +6662,6 @@
     {
       "filePath": "film/anything goes.abc",
       "timestamp": "2026-12-26T03:38:04.098Z"
-    },
-    {
-      "filePath": "film/gabriels oboe.abc",
-      "timestamp": "2026-12-26T03:34:51.419Z"
-    },
-    {
-      "filePath": "film/et flying theme.abc",
-      "timestamp": "2026-12-26T03:33:09.470Z"
     }
   ],
   "activity": {
@@ -7438,6 +7438,7 @@
       "jazz/moon river.abc": 1,
       "klezmer/alter sher.abc": 1,
       "korean/arirang.abc": 1,
+      "medieval/saltarello.abc": 1,
       "pop/queen/who wants to live forever.abc": 1,
       "scottish/balquidder_lasses.abc": 2,
       "yiddish/bei mir bist du schon.abc": 2
@@ -13833,6 +13834,15 @@
         "126": {
           "state": "red",
           "pitch": "f"
+        }
+      }
+    },
+    "medieval/trotto.abc": {
+      "at": "2026-12-26T10:34:59.343Z",
+      "notes": {
+        "7": {
+          "state": "red",
+          "pitch": "_B"
         }
       }
     },
