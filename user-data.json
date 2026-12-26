@@ -3397,8 +3397,8 @@
       "status": null,
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-11-10T12:01:31.562Z",
-      "playCount": 2,
+      "lastPlayed": "2026-12-26T08:56:16.879Z",
+      "playCount": 3,
       "createdAt": "2026-11-06T17:04:02.205Z",
       "updatedAt": "2026-11-07T03:11:06.063Z"
     },
@@ -6480,6 +6480,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "klezmer/alter sher.abc",
+      "timestamp": "2026-12-26T08:56:16.879Z"
+    },
+    {
       "filePath": "yiddish/bei mir bist du schon.abc",
       "timestamp": "2026-12-26T08:50:29.157Z"
     },
@@ -6554,10 +6558,6 @@
     {
       "filePath": "film/hook.abc",
       "timestamp": "2026-12-26T03:26:53.239Z"
-    },
-    {
-      "filePath": "film/hisaishi/carrying you.abc",
-      "timestamp": "2026-12-26T02:53:57.327Z"
     }
   ],
   "activity": {
@@ -7328,6 +7328,7 @@
       "film/zimmer/rain man.abc": 1,
       "film/zimmer/the dark knight.abc": 2,
       "film/zimmer/this land.abc": 1,
+      "klezmer/alter sher.abc": 1,
       "korean/arirang.abc": 1,
       "pop/queen/who wants to live forever.abc": 1,
       "scottish/balquidder_lasses.abc": 2,
