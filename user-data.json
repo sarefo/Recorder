@@ -131,8 +131,8 @@
       "status": null,
       "favorite": false,
       "notes": "",
-      "lastPlayed": "2026-12-06T06:30:11.002Z",
-      "playCount": 1,
+      "lastPlayed": "2026-12-26T09:54:17.830Z",
+      "playCount": 2,
       "createdAt": "2026-08-01T08:03:26.600Z"
     },
     "breton/les filles des forges de paimpont.abc": {
@@ -6488,6 +6488,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "brazilian/atirei o pau no gato.abc",
+      "timestamp": "2026-12-26T09:54:17.830Z"
+    },
+    {
       "filePath": "jazz/moon river.abc",
       "timestamp": "2026-12-26T09:51:37.976Z"
     },
@@ -6562,10 +6566,6 @@
     {
       "filePath": "film/et flying theme.abc",
       "timestamp": "2026-12-26T03:33:09.470Z"
-    },
-    {
-      "filePath": "film/the force theme.abc",
-      "timestamp": "2026-12-26T03:31:45.747Z"
     }
   ],
   "activity": {
