@@ -1,0 +1,15 @@
+X: 1
+T: La Mourisque
+C: Tielman Susato (1551)
+O: Danserye, Antwerp, 1551 (No. 5)
+N: Stomping Flemish Renaissance morris dance in G major (D4-D5).
+N: Melody and four-part chords from flutetunes.com (id 3690), lowered one octave; cross-checked with Musica Viva.
+L: 1/8
+Q: 1/4=192
+M: 4/4
+%%MIDI gchord bzczbzcz
+K: G
+|: "G"Bc d2 d2 d2 | "G"d6 "Am"c2 |1 "Em"B2 G2 G2 "Am"A2 | "D"F4 D4 :|2 "Em"B2 G2 G2 "D"A2 | "G"D4 D4 |
+|: "G"Bc d2 d2 d2 | "G"d6 "Am"c2 |1 "Em"B2 G2 G2 "Am"A2 | "D"F4 D4 :|2 "Em"B2 G2 G2 "D"A2 | "G"D4 z2 B2 |
+|: "G"B2 "Em"G2 G2 "D"A2 | "G"B2 "Em"G2 "Am"c2 "D"A2 | "G"B2 G2 "Em"G2 "Am"A2 |1 "D"F4 D2 "G"B2 :|2 "G"D4 z2 B2 |
+|: "G"B2 "Em"G2 G2 "D"A2 | "G"B2 "Em"G2 "Am"c2 "D"A2 | "G"B2 G2 "Em"G2 "Am"A2 |1 "D"F4 D2 "G"B2 :|2 "G"D8 |]

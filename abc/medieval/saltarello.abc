@@ -1,0 +1,21 @@
+X: 1
+T: Saltarello
+O: Italy, 14th century (BL Add. MS 29987)
+N: Driving medieval Italian dance with five repeated puncta (C4-B4).
+N: Melody from hamienet.com (id 346953726464551), transposed down a fifth from G; chords derived.
+L: 1/8
+Q: 3/8=120
+M: 6/8
+K: C
+|: "C"CDC EDE | "G"G2G GAG | "F"F2F DEF | "G"EDE C2E |
+"C"CDC EDE | "G"G3 G2A | "G"BAG FED | "C"C3 C3 :|
+|: "G"G2G GAB | "C"A2G "G"GAB | "C"A2G "F"FED | "G"EDE "C"C2E |
+"G"G2G GAB | "C"A2G "G"G2A | "G"BAG FED |1 "C"C3 C2E :|2 "C"C2C GAG |
+"G"E2G GAG | "Dm"D2D "G"G2A | "G"BAG BAG | "C"A2G "G"GAG |
+"C"E2G GAG | "Dm"D2G "G"G2A | "G"BAG FED | "C"C2G GAG |
+"C"E2G GAG | "F"F2G "G"G2A | "G"BAG BAG | "C"A2G "G"GAG |
+"C"E2G GAG | "F"F2G "G"G2A | "G"BAG FED | "C"C3 C2E |
+|: "C"C2E C2E | "Dm"E2D DEF | "Dm"D2F D2F | "F"F2E CDE |
+"C"C2E C2E | "Dm"E2D DEF | "G"GAG FED | "C"C3 C2E :|
+|: "G"G3 "F"F3 | "C"E3 C2E | "Dm"D2D FED | "C"E2C E2F |
+"G"G3 "F"F3 | "C"E3 C2E | "Dm"D2D FED | "C"C3 E2F :|

@@ -3881,6 +3881,48 @@ class AbcFileList {
                 "added": "2025-04-10"
         },
         {
+                "name": "Agincourt Carol",
+                "file": "medieval/agincourt carol.abc",
+                "category": "medieval",
+                "hash": "446cda7010",
+                "added": "2026-12-26"
+        },
+        {
+                "name": "Cantiga 422: Madre de Deus",
+                "file": "medieval/cantiga 422 madre de deus.abc",
+                "category": "medieval",
+                "hash": "633a80e916",
+                "added": "2026-12-26"
+        },
+        {
+                "name": "Douce Dame Jolie",
+                "file": "medieval/douce dame jolie.abc",
+                "category": "medieval",
+                "hash": "311075c204",
+                "added": "2026-12-26"
+        },
+        {
+                "name": "Saltarello",
+                "file": "medieval/saltarello.abc",
+                "category": "medieval",
+                "hash": "806aacf0aa",
+                "added": "2026-12-26"
+        },
+        {
+                "name": "Stella Splendens",
+                "file": "medieval/stella splendens.abc",
+                "category": "medieval",
+                "hash": "06f658c1e1",
+                "added": "2026-12-26"
+        },
+        {
+                "name": "Trotto",
+                "file": "medieval/trotto.abc",
+                "category": "medieval",
+                "hash": "673f98fb13",
+                "added": "2026-12-26"
+        },
+        {
                 "name": "Cielito Lindo",
                 "file": "mexican/cielito lindo.abc",
                 "category": "mexican",
@@ -4334,6 +4376,48 @@ class AbcFileList {
                 "category": "puerto rican",
                 "hash": "582256cb9c",
                 "added": "2026-10-24"
+        },
+        {
+                "name": "Ballet des Baccanales",
+                "file": "renaissance/ballet des baccanales.abc",
+                "category": "renaissance",
+                "hash": "b7a4c6d4ba",
+                "added": "2026-12-26"
+        },
+        {
+                "name": "Bransle Double",
+                "file": "renaissance/bransle double.abc",
+                "category": "renaissance",
+                "hash": "30c1efd168",
+                "added": "2026-12-26"
+        },
+        {
+                "name": "La Mourisque",
+                "file": "renaissance/la mourisque.abc",
+                "category": "renaissance",
+                "hash": "bf7ef82b2b",
+                "added": "2026-12-26"
+        },
+        {
+                "name": "La Volta",
+                "file": "renaissance/la volta.abc",
+                "category": "renaissance",
+                "hash": "edf8c68135",
+                "added": "2026-12-26"
+        },
+        {
+                "name": "Les Quatre Branles",
+                "file": "renaissance/les quatre branles.abc",
+                "category": "renaissance",
+                "hash": "b47f7f3cc2",
+                "added": "2026-12-26"
+        },
+        {
+                "name": "Pavane (Belle qui tiens ma vie)",
+                "file": "renaissance/pavane belle qui tiens ma vie.abc",
+                "category": "renaissance",
+                "hash": "30a8d11457",
+                "added": "2026-12-26"
         },
         {
                 "name": "\u021a\u0103r\u0103ncu\u021ba",

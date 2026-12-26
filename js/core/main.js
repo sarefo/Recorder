@@ -1,4 +1,4 @@
-const APP_BUILD = '2026-12-26-12';
+const APP_BUILD = '2026-12-26-13';
 console.log(`[App] build: ${APP_BUILD}`);
 
 // Initialize the application when DOM is ready
