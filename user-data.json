@@ -988,8 +988,8 @@
       "status": null,
       "favorite": false,
       "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
+      "lastPlayed": "2026-12-26T02:50:19.927Z",
+      "playCount": 1,
       "createdAt": "2026-12-25T19:19:23.806Z"
     },
     "film/a summer place.abc": {
@@ -1026,12 +1026,13 @@
       "createdAt": "2026-12-25T17:56:50.869Z"
     },
     "film/axel f.abc": {
-      "status": null,
-      "favorite": false,
+      "status": "practicing",
+      "favorite": true,
       "notes": "",
       "lastPlayed": "2026-12-26T02:48:30.587Z",
       "playCount": 1,
-      "createdAt": "2026-12-25T17:56:50.869Z"
+      "createdAt": "2026-12-25T17:56:50.869Z",
+      "updatedAt": "2026-12-26T02:50:15.532Z"
     },
     "film/cantina band.abc": {
       "status": null,
@@ -5976,6 +5977,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "film/20th century fox fanfare.abc",
+      "timestamp": "2026-12-26T02:50:19.927Z"
+    },
+    {
       "filePath": "film/axel f.abc",
       "timestamp": "2026-12-26T02:48:30.587Z"
     },
@@ -6050,10 +6055,6 @@
     {
       "filePath": "pop/top of the world.abc",
       "timestamp": "2026-12-20T05:56:16.177Z"
-    },
-    {
-      "filePath": "japanese/kojo no tsuki.abc",
-      "timestamp": "2026-12-20T03:55:00.289Z"
     }
   ],
   "activity": {
@@ -6801,6 +6802,7 @@
       "pop/forever young.abc": 2
     },
     "2026-12-26": {
+      "film/20th century fox fanfare.abc": 1,
       "film/axel f.abc": 1,
       "film/cinema paradiso.abc": 1,
       "film/james bond theme.abc": 1,
@@ -7741,6 +7743,11 @@
       "path": "film/the good the bad and the ugly.abc",
       "status": "practicing",
       "at": "2026-12-26T02:48:20.236Z"
+    },
+    {
+      "path": "film/axel f.abc",
+      "status": "practicing",
+      "at": "2026-12-26T02:50:14.309Z"
     }
   ],
   "marks": {
