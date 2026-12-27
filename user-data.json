@@ -1107,27 +1107,28 @@
       "createdAt": "2026-12-27T05:21:57.545Z"
     },
     "classical/scriabin/prelude 11.02.abc": {
-      "status": null,
+      "status": "needs-practice",
       "favorite": false,
       "notes": "",
       "lastPlayed": "2026-12-27T06:01:07.908Z",
       "playCount": 2,
-      "createdAt": "2026-12-26T12:09:31.486Z"
+      "createdAt": "2026-12-26T12:09:31.486Z",
+      "updatedAt": "2026-12-27T06:02:34.882Z"
     },
     "classical/scriabin/prelude 11.04.abc": {
       "status": null,
       "favorite": false,
       "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
+      "lastPlayed": "2026-12-27T06:02:58.229Z",
+      "playCount": 1,
       "createdAt": "2026-12-26T12:09:31.486Z"
     },
     "classical/scriabin/prelude 11.05.abc": {
       "status": null,
       "favorite": false,
       "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
+      "lastPlayed": "2026-12-27T06:03:28.298Z",
+      "playCount": 1,
       "createdAt": "2026-12-27T05:21:57.545Z"
     },
     "classical/scriabin/prelude 11.09.abc": {
@@ -1186,8 +1187,8 @@
       "status": null,
       "favorite": false,
       "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
+      "lastPlayed": "2026-12-27T06:02:39.104Z",
+      "playCount": 1,
       "createdAt": "2026-12-27T05:21:57.545Z"
     },
     "classical/scriabin/prelude 13.03.abc": {
@@ -6959,6 +6960,18 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "classical/scriabin/prelude 11.05.abc",
+      "timestamp": "2026-12-27T06:03:28.298Z"
+    },
+    {
+      "filePath": "classical/scriabin/prelude 11.04.abc",
+      "timestamp": "2026-12-27T06:02:58.229Z"
+    },
+    {
+      "filePath": "classical/scriabin/prelude 11.22.abc",
+      "timestamp": "2026-12-27T06:02:39.104Z"
+    },
+    {
       "filePath": "classical/scriabin/prelude 11.02.abc",
       "timestamp": "2026-12-27T06:01:07.908Z"
     },
@@ -7025,18 +7038,6 @@
     {
       "filePath": "jazz/blue moon.abc",
       "timestamp": "2026-12-27T04:47:44.876Z"
-    },
-    {
-      "filePath": "renaissance/pavane belle qui tiens ma vie.abc",
-      "timestamp": "2026-12-26T10:38:20.927Z"
-    },
-    {
-      "filePath": "renaissance/la mourisque.abc",
-      "timestamp": "2026-12-26T10:38:07.248Z"
-    },
-    {
-      "filePath": "renaissance/bransle double.abc",
-      "timestamp": "2026-12-26T10:37:53.140Z"
     }
   ],
   "activity": {
@@ -7834,11 +7835,13 @@
       "classical/scriabin/mazurka 3.02.abc": 2,
       "classical/scriabin/nocturne 9.02.abc": 1,
       "classical/scriabin/prelude 11.02.abc": 2,
+      "classical/scriabin/prelude 11.04.abc": 1,
       "classical/scriabin/prelude 11.10.abc": 1,
       "classical/scriabin/prelude 11.11.abc": 1,
       "classical/scriabin/prelude 11.13.abc": 1,
       "classical/scriabin/prelude 11.15.abc": 1,
       "classical/scriabin/prelude 11.17.abc": 2,
+      "classical/scriabin/prelude 11.22.abc": 1,
       "jazz/blue moon.abc": 2,
       "occitan/adiu paure carnaval.abc": 1,
       "occitan/ai vist lo lop.abc": 1,
@@ -8873,6 +8876,11 @@
       "path": "classical/scriabin/prelude 11.17.abc",
       "status": "good",
       "at": "2026-12-27T06:00:19.403Z"
+    },
+    {
+      "path": "classical/scriabin/prelude 11.02.abc",
+      "status": "needs-practice",
+      "at": "2026-12-27T06:02:34.882Z"
     }
   ],
   "marks": {
@@ -9596,6 +9604,32 @@
         "transSeen": 2,
         "count": 1,
         "at": "2026-12-26T12:10:26.606Z"
+      },
+      "38": {
+        "pitch": "^G",
+        "prev": "E",
+        "pitchSeen": 4,
+        "transSeen": 1,
+        "count": 1,
+        "at": "2026-12-27T06:02:06.200Z"
+      }
+    },
+    "classical/scriabin/prelude 11.04.abc": {
+      "7": {
+        "pitch": "^f",
+        "prev": "=g",
+        "pitchSeen": 5,
+        "transSeen": 2,
+        "count": 1,
+        "at": "2026-12-27T06:03:08.380Z"
+      },
+      "12": {
+        "pitch": "^F",
+        "prev": "^c",
+        "pitchSeen": 8,
+        "transSeen": 2,
+        "count": 1,
+        "at": "2026-12-27T06:03:08.386Z"
       }
     },
     "classical/scriabin/prelude 11.10.abc": {
@@ -9740,6 +9774,32 @@
         "transSeen": 1,
         "count": 1,
         "at": "2026-12-27T05:47:24.017Z"
+      }
+    },
+    "classical/scriabin/prelude 11.22.abc": {
+      "2": {
+        "pitch": "_e",
+        "prev": "c",
+        "pitchSeen": 2,
+        "transSeen": 2,
+        "count": 1,
+        "at": "2026-12-27T06:02:49.214Z"
+      },
+      "3": {
+        "pitch": "_B",
+        "prev": "_e",
+        "pitchSeen": 11,
+        "transSeen": 2,
+        "count": 1,
+        "at": "2026-12-27T06:02:49.218Z"
+      },
+      "44": {
+        "pitch": "_E",
+        "prev": "D",
+        "pitchSeen": 1,
+        "transSeen": 1,
+        "count": 1,
+        "at": "2026-12-27T06:02:49.221Z"
       }
     },
     "film/anything goes.abc": {
@@ -13373,7 +13433,7 @@
       }
     },
     "classical/scriabin/prelude 11.02.abc": {
-      "at": "2026-12-26T12:10:15.839Z",
+      "at": "2026-12-27T06:01:56.195Z",
       "notes": {
         "4": {
           "state": "red",
@@ -13382,6 +13442,40 @@
         "11": {
           "state": "red",
           "pitch": "^F"
+        },
+        "38": {
+          "state": "red",
+          "pitch": "^G"
+        }
+      }
+    },
+    "classical/scriabin/prelude 11.04.abc": {
+      "at": "2026-12-27T06:02:58.380Z",
+      "notes": {
+        "7": {
+          "state": "red",
+          "pitch": "^f"
+        },
+        "12": {
+          "state": "red",
+          "pitch": "^F"
+        }
+      }
+    },
+    "classical/scriabin/prelude 11.05.abc": {
+      "at": "2026-12-27T06:03:28.456Z",
+      "notes": {
+        "3": {
+          "state": "red",
+          "pitch": "_B"
+        },
+        "14": {
+          "state": "red",
+          "pitch": "_E"
+        },
+        "39": {
+          "state": "red",
+          "pitch": "_e"
         }
       }
     },
@@ -13474,6 +13568,23 @@
         "14": {
           "state": "red",
           "pitch": "^F"
+        }
+      }
+    },
+    "classical/scriabin/prelude 11.22.abc": {
+      "at": "2026-12-27T06:02:39.215Z",
+      "notes": {
+        "2": {
+          "state": "red",
+          "pitch": "_e"
+        },
+        "3": {
+          "state": "red",
+          "pitch": "_B"
+        },
+        "44": {
+          "state": "red",
+          "pitch": "_E"
         }
       }
     },
