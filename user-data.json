@@ -9391,6 +9391,14 @@
       }
     },
     "classical/scriabin/prelude 11.10.abc": {
+      "3": {
+        "pitch": "_a",
+        "prev": "f",
+        "pitchSeen": 2,
+        "transSeen": 2,
+        "count": 1,
+        "at": "2026-12-27T05:37:27.652Z"
+      },
       "16": {
         "pitch": "_B",
         "prev": null,
@@ -13052,8 +13060,12 @@
       }
     },
     "classical/scriabin/prelude 11.10.abc": {
-      "at": "2026-12-27T05:35:11.056Z",
+      "at": "2026-12-27T05:37:17.648Z",
       "notes": {
+        "3": {
+          "state": "red",
+          "pitch": "_a"
+        },
         "16": {
           "state": "red",
           "pitch": "_B"
