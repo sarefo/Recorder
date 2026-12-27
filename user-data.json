@@ -7833,6 +7833,7 @@
       "yiddish/bei mir bist du schon.abc": 2
     },
     "2026-12-27": {
+      "classical/chopin/etude op 10 no 3.abc": 1,
       "classical/chopin/mazurka op 24 no 1.abc": 1,
       "classical/scriabin/album leaf 45.01.abc": 2,
       "classical/scriabin/etude 2.01.abc": 10,
@@ -9463,6 +9464,16 @@
         "transSeen": 2,
         "count": 1,
         "at": "2026-11-15T05:01:26.341Z"
+      }
+    },
+    "classical/chopin/etude op 10 no 3.abc": {
+      "11": {
+        "pitch": "_B",
+        "prev": "A",
+        "pitchSeen": 12,
+        "transSeen": 6,
+        "count": 1,
+        "at": "2026-12-27T06:41:37.673Z"
       }
     },
     "classical/chopin/mazurka op 24 no 1.abc": {
