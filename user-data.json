@@ -782,6 +782,14 @@
       "playCount": 0,
       "createdAt": "2026-10-04T06:43:58.354Z"
     },
+    "classical/chopin/etude op 10 no 3.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-27T06:01:01.160Z"
+    },
     "classical/chopin/funeral march.abc": {
       "status": null,
       "favorite": false,
@@ -789,6 +797,86 @@
       "lastPlayed": null,
       "playCount": 0,
       "createdAt": "2026-10-04T06:43:58.354Z"
+    },
+    "classical/chopin/mazurka op 24 no 1.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-27T06:01:01.160Z"
+    },
+    "classical/chopin/mazurka op 33 no 3.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-27T06:01:01.160Z"
+    },
+    "classical/chopin/mazurka op 41 no 2.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-27T06:01:01.160Z"
+    },
+    "classical/chopin/mazurka op 6 no 4.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-27T06:01:01.160Z"
+    },
+    "classical/chopin/mazurka op 67 no 2.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-27T06:01:01.160Z"
+    },
+    "classical/chopin/mazurka op 67 no 3.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-27T06:01:01.160Z"
+    },
+    "classical/chopin/mazurka op 68 no 2.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-27T06:01:01.160Z"
+    },
+    "classical/chopin/mazurka op 68 no 3.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-27T06:01:01.160Z"
+    },
+    "classical/chopin/mazurka op 68 no 4.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-27T06:01:01.160Z"
+    },
+    "classical/chopin/mazurka op 7 no 2.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-27T06:01:01.160Z"
     },
     "classical/chopin/nocturne op 15 no 1.abc": {
       "status": null,
@@ -830,6 +918,62 @@
       "playCount": 2,
       "createdAt": "2026-10-04T06:43:58.354Z"
     },
+    "classical/chopin/prelude op 28 no 11.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-27T06:01:01.160Z"
+    },
+    "classical/chopin/prelude op 28 no 13.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-27T06:01:01.160Z"
+    },
+    "classical/chopin/prelude op 28 no 15.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-27T06:01:01.160Z"
+    },
+    "classical/chopin/prelude op 28 no 20.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-27T06:01:01.160Z"
+    },
+    "classical/chopin/prelude op 28 no 4.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-27T06:01:01.160Z"
+    },
+    "classical/chopin/prelude op 28 no 7.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-27T06:01:01.160Z"
+    },
+    "classical/chopin/prelude op 28 no 9.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-27T06:01:01.160Z"
+    },
     "classical/chopin/valse in a minor.abc": {
       "status": null,
       "favorite": false,
@@ -838,6 +982,30 @@
       "playCount": 2,
       "createdAt": "2026-10-04T06:43:58.354Z"
     },
+    "classical/chopin/valse op 34 no 2.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-27T06:01:01.160Z"
+    },
+    "classical/chopin/valse op 64 no 2.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-27T06:01:01.161Z"
+    },
+    "classical/chopin/valse op 69 no 1.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-27T06:01:01.161Z"
+    },
     "classical/chopin/valse op 69 no 2.abc": {
       "status": null,
       "favorite": false,
@@ -845,6 +1013,14 @@
       "lastPlayed": "2026-10-08T07:05:49.533Z",
       "playCount": 2,
       "createdAt": "2026-10-04T06:43:58.354Z"
+    },
+    "classical/chopin/zyczenie op 74 no 1.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-27T06:01:01.161Z"
     },
     "classical/dowland/pavane lachrimae.abc": {
       "status": null,
@@ -934,8 +1110,8 @@
       "status": null,
       "favorite": false,
       "notes": "",
-      "lastPlayed": "2026-12-26T12:10:15.583Z",
-      "playCount": 1,
+      "lastPlayed": "2026-12-27T06:01:07.908Z",
+      "playCount": 2,
       "createdAt": "2026-12-26T12:09:31.486Z"
     },
     "classical/scriabin/prelude 11.04.abc": {
@@ -6783,6 +6959,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "classical/scriabin/prelude 11.02.abc",
+      "timestamp": "2026-12-27T06:01:07.908Z"
+    },
+    {
       "filePath": "classical/scriabin/prelude 11.17.abc",
       "timestamp": "2026-12-27T05:47:13.902Z"
     },
@@ -6845,10 +7025,6 @@
     {
       "filePath": "jazz/blue moon.abc",
       "timestamp": "2026-12-27T04:47:44.876Z"
-    },
-    {
-      "filePath": "classical/scriabin/prelude 11.02.abc",
-      "timestamp": "2026-12-26T12:10:15.583Z"
     },
     {
       "filePath": "renaissance/pavane belle qui tiens ma vie.abc",
@@ -7657,7 +7833,7 @@
       "classical/scriabin/impromptu 2.03.abc": 1,
       "classical/scriabin/mazurka 3.02.abc": 2,
       "classical/scriabin/nocturne 9.02.abc": 1,
-      "classical/scriabin/prelude 11.02.abc": 1,
+      "classical/scriabin/prelude 11.02.abc": 2,
       "classical/scriabin/prelude 11.10.abc": 1,
       "classical/scriabin/prelude 11.11.abc": 1,
       "classical/scriabin/prelude 11.13.abc": 1,
