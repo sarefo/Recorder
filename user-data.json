@@ -1085,6 +1085,14 @@
       "createdAt": "2026-12-26T12:09:31.486Z",
       "updatedAt": "2026-12-27T06:36:33.267Z"
     },
+    "classical/scriabin/etude 8.11.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-27T06:54:40.096Z"
+    },
     "classical/scriabin/impromptu 2.03.abc": {
       "status": "needs-practice",
       "favorite": true,
@@ -1188,6 +1196,14 @@
       "playCount": 2,
       "createdAt": "2026-12-27T05:21:57.545Z",
       "updatedAt": "2026-12-27T06:00:19.403Z"
+    },
+    "classical/scriabin/prelude 11.21.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-27T06:54:40.096Z"
     },
     "classical/scriabin/prelude 11.22.abc": {
       "status": null,
@@ -3564,6 +3580,30 @@
       "playCount": 1,
       "createdAt": "2026-12-13T13:21:36.784Z",
       "updatedAt": "2026-12-14T02:01:15.431Z"
+    },
+    "jazz/corea/childrens song 01.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-27T06:54:40.097Z"
+    },
+    "jazz/corea/childrens song 06.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": "2026-12-27T06:54:49.012Z",
+      "playCount": 1,
+      "createdAt": "2026-12-27T06:54:40.097Z"
+    },
+    "jazz/corea/childrens song 14.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-27T06:54:40.097Z"
     },
     "jazz/days of wine and roses.abc": {
       "status": null,
@@ -6967,6 +7007,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "jazz/corea/childrens song 06.abc",
+      "timestamp": "2026-12-27T06:54:49.012Z"
+    },
+    {
       "filePath": "breton/son ar chistr.abc",
       "timestamp": "2026-12-27T06:44:44.227Z"
     },
@@ -7041,10 +7085,6 @@
     {
       "filePath": "classical/scriabin/prelude 11.11.abc",
       "timestamp": "2026-12-27T05:42:29.899Z"
-    },
-    {
-      "filePath": "classical/scriabin/prelude 11.10.abc",
-      "timestamp": "2026-12-27T05:33:54.069Z"
     }
   ],
   "activity": {
@@ -7860,6 +7900,7 @@
       "classical/scriabin/prelude 11.22.abc": 1,
       "classical/scriabin/prelude 9.01.abc": 3,
       "jazz/blue moon.abc": 2,
+      "jazz/corea/childrens song 06.abc": 2,
       "occitan/adiu paure carnaval.abc": 1,
       "occitan/ai vist lo lop.abc": 1,
       "occitan/la cambo me fai mau.abc": 3,
@@ -11410,6 +11451,24 @@
         "transSeen": 1,
         "count": 1,
         "at": "2026-12-14T01:57:26.204Z"
+      }
+    },
+    "jazz/corea/childrens song 06.abc": {
+      "6": {
+        "pitch": "^F",
+        "prev": "B",
+        "pitchSeen": 37,
+        "transSeen": 8,
+        "count": 1,
+        "at": "2026-12-27T06:54:59.144Z"
+      },
+      "58": {
+        "pitch": "^f",
+        "prev": "^d",
+        "pitchSeen": 3,
+        "transSeen": 1,
+        "count": 1,
+        "at": "2026-12-27T06:54:59.149Z"
       }
     },
     "jazz/girl from ipanema.abc": {
@@ -14996,6 +15055,19 @@
         "137": {
           "state": "red",
           "pitch": "_e"
+        }
+      }
+    },
+    "jazz/corea/childrens song 06.abc": {
+      "at": "2026-12-27T06:54:49.136Z",
+      "notes": {
+        "6": {
+          "state": "red",
+          "pitch": "^F"
+        },
+        "58": {
+          "state": "red",
+          "pitch": "^f"
         }
       }
     },
