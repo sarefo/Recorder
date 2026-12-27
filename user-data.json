@@ -3408,8 +3408,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-12-20T03:50:36.053Z",
-      "playCount": 2,
+      "lastPlayed": "2026-12-27T17:16:27.238Z",
+      "playCount": 3,
       "createdAt": "2026-10-24T11:46:54.432Z",
       "updatedAt": "2026-10-25T05:20:27.180Z"
     },
@@ -7008,6 +7008,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "japanese/haru no ogawa.abc",
+      "timestamp": "2026-12-27T17:16:27.238Z"
+    },
+    {
       "filePath": "pop/forever young.abc",
       "timestamp": "2026-12-27T17:16:01.542Z"
     },
@@ -7082,10 +7086,6 @@
     {
       "filePath": "breton/son ar chistr.abc",
       "timestamp": "2026-12-27T06:44:44.227Z"
-    },
-    {
-      "filePath": "classical/chopin/prelude op 28 no 11.abc",
-      "timestamp": "2026-12-27T06:44:15.258Z"
     }
   ],
   "activity": {
