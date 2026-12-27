@@ -963,20 +963,20 @@
       "createdAt": "2026-12-27T05:21:57.545Z"
     },
     "classical/scriabin/prelude 11.10.abc": {
-      "status": "needs-practice",
+      "status": "practicing",
       "favorite": true,
       "notes": "",
       "lastPlayed": "2026-12-27T05:33:54.069Z",
       "playCount": 1,
       "createdAt": "2026-12-27T05:21:57.545Z",
-      "updatedAt": "2026-12-27T05:34:36.215Z"
+      "updatedAt": "2026-12-27T05:42:26.535Z"
     },
     "classical/scriabin/prelude 11.11.abc": {
       "status": null,
       "favorite": false,
       "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
+      "lastPlayed": "2026-12-27T05:42:29.899Z",
+      "playCount": 1,
       "createdAt": "2026-12-27T05:21:57.545Z"
     },
     "classical/scriabin/prelude 11.13.abc": {
@@ -6780,6 +6780,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "classical/scriabin/prelude 11.11.abc",
+      "timestamp": "2026-12-27T05:42:29.899Z"
+    },
+    {
       "filePath": "classical/scriabin/prelude 11.10.abc",
       "timestamp": "2026-12-27T05:33:54.069Z"
     },
@@ -6854,10 +6858,6 @@
     {
       "filePath": "french/douce dame jolie.abc",
       "timestamp": "2026-12-26T10:37:10.711Z"
-    },
-    {
-      "filePath": "medieval/douce dame jolie.abc",
-      "timestamp": "2026-12-26T10:36:21.607Z"
     }
   ],
   "activity": {
@@ -7656,6 +7656,7 @@
       "classical/scriabin/nocturne 9.02.abc": 1,
       "classical/scriabin/prelude 11.02.abc": 1,
       "classical/scriabin/prelude 11.10.abc": 1,
+      "classical/scriabin/prelude 11.11.abc": 1,
       "jazz/blue moon.abc": 2,
       "occitan/adiu paure carnaval.abc": 1,
       "occitan/ai vist lo lop.abc": 1,
@@ -8665,6 +8666,11 @@
       "path": "classical/scriabin/prelude 11.10.abc",
       "status": "needs-practice",
       "at": "2026-12-27T05:34:35.152Z"
+    },
+    {
+      "path": "classical/scriabin/prelude 11.10.abc",
+      "status": "practicing",
+      "at": "2026-12-27T05:42:26.535Z"
     }
   ],
   "marks": {
@@ -9430,6 +9436,40 @@
         "transSeen": 2,
         "count": 1,
         "at": "2026-12-27T05:38:27.085Z"
+      }
+    },
+    "classical/scriabin/prelude 11.11.abc": {
+      "0": {
+        "pitch": "^F",
+        "prev": null,
+        "pitchSeen": 22,
+        "transSeen": 0,
+        "count": 1,
+        "at": "2026-12-27T05:42:40.030Z"
+      },
+      "54": {
+        "pitch": "^c",
+        "prev": "d",
+        "pitchSeen": 11,
+        "transSeen": 2,
+        "count": 1,
+        "at": "2026-12-27T05:42:40.037Z"
+      },
+      "61": {
+        "pitch": "^C",
+        "prev": "D",
+        "pitchSeen": 1,
+        "transSeen": 1,
+        "count": 1,
+        "at": "2026-12-27T05:42:40.042Z"
+      },
+      "62": {
+        "pitch": "^f",
+        "prev": "^C",
+        "pitchSeen": 3,
+        "transSeen": 1,
+        "count": 1,
+        "at": "2026-12-27T05:42:40.048Z"
       }
     },
     "film/anything goes.abc": {
@@ -13097,6 +13137,31 @@
         "71": {
           "state": "red",
           "pitch": "_a"
+        }
+      }
+    },
+    "classical/scriabin/prelude 11.11.abc": {
+      "at": "2026-12-27T05:43:11.543Z",
+      "notes": {
+        "0": {
+          "state": "red",
+          "pitch": "^F"
+        },
+        "9": {
+          "state": "red",
+          "pitch": "^A"
+        },
+        "54": {
+          "state": "red",
+          "pitch": "^c"
+        },
+        "61": {
+          "state": "red",
+          "pitch": "^C"
+        },
+        "62": {
+          "state": "red",
+          "pitch": "^f"
         }
       }
     },
