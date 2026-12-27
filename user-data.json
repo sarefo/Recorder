@@ -964,12 +964,12 @@
     },
     "classical/scriabin/prelude 11.10.abc": {
       "status": "needs-practice",
-      "favorite": false,
+      "favorite": true,
       "notes": "",
       "lastPlayed": "2026-12-27T05:33:54.069Z",
       "playCount": 1,
       "createdAt": "2026-12-27T05:21:57.545Z",
-      "updatedAt": "2026-12-27T05:34:35.152Z"
+      "updatedAt": "2026-12-27T05:34:36.215Z"
     },
     "classical/scriabin/prelude 11.11.abc": {
       "status": null,
