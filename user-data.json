@@ -998,13 +998,13 @@
       "createdAt": "2026-12-26T12:09:31.486Z"
     },
     "classical/scriabin/prelude 11.17.abc": {
-      "status": "practicing",
+      "status": "good",
       "favorite": true,
       "notes": "",
       "lastPlayed": "2026-12-27T05:47:13.902Z",
       "playCount": 1,
       "createdAt": "2026-12-27T05:21:57.545Z",
-      "updatedAt": "2026-12-27T05:48:33.701Z"
+      "updatedAt": "2026-12-27T06:00:19.403Z"
     },
     "classical/scriabin/prelude 11.22.abc": {
       "status": null,
@@ -8692,6 +8692,11 @@
       "path": "classical/scriabin/prelude 11.17.abc",
       "status": "practicing",
       "at": "2026-12-27T05:48:33.701Z"
+    },
+    {
+      "path": "classical/scriabin/prelude 11.17.abc",
+      "status": "good",
+      "at": "2026-12-27T06:00:19.403Z"
     }
   ],
   "marks": {
