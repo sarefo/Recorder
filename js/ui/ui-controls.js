@@ -1448,10 +1448,12 @@ class UIControls {
         if (!mgr) return;
 
         const filePath = this.player.fileManager?.currentFilePath || null;
+        const entry = mgr.getEntry(filePath);
         const available = mgr.getAvailableModes(filePath);
         const active = mgr.getModeForFile(filePath);
         const hasRich = available.length > 1;
         const chordsOn = this.player.midiPlayer?.playbackSettings?.chordsOn;
+        const midiSourceHint = entry?.midiSource ? ` — ${entry.midiSource}` : '';
 
         // Update segmented selector in the More overlay
         const control = document.getElementById('backing-source-control');
@@ -1466,7 +1468,7 @@ class UIControls {
                 if (!isAvail) {
                     btn.title = `No ${BackingSourceManager.getModeLabel(mode)} backing available for this tune`;
                 } else if (mode === 'midi') {
-                    btn.title = 'Full expressive MIDI piano accompaniment';
+                    btn.title = `Full expressive MIDI piano accompaniment${midiSourceHint}`;
                 } else if (mode === 'audio') {
                     btn.title = 'Baked realistic audio backing (supports tempo & key stretching)';
                 } else {
@@ -1482,7 +1484,8 @@ class UIControls {
             pill.textContent = BackingSourceManager.getModeLabel(active);
             pill.dataset.backingMode = active;
             pill.classList.toggle('active', active !== 'abc' && Boolean(chordsOn));
-            pill.title = `Backing: ${BackingSourceManager.getModeLabel(active)} (click to cycle ${available.map(BackingSourceManager.getModeLabel).join(' / ')})`;
+            const activeDetail = active === 'midi' ? midiSourceHint : '';
+            pill.title = `Backing: ${BackingSourceManager.getModeLabel(active)}${activeDetail} (click to cycle ${available.map(BackingSourceManager.getModeLabel).join(' / ')})`;
         }
 
         // Update Chords button label subtly when rich backing is active

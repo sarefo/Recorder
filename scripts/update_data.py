@@ -88,6 +88,16 @@ def generate_abc_file_list():
         os.makedirs(abc_dir)
         print(f"Created {abc_dir} directory")
     
+    # Load optional MIDI provenance manifest: midi/sources.json
+    midi_sources = {}
+    midi_sources_path = os.path.join(midi_dir, 'sources.json')
+    if os.path.isfile(midi_sources_path):
+        try:
+            with open(midi_sources_path, 'r', encoding='utf-8') as sf:
+                midi_sources = json.load(sf)
+        except Exception as e:
+            print(f"Warning: could not read {midi_sources_path}: {e}")
+
     # Get all .abc files including in subfolders
     file_list = []
     midi_count = 0
@@ -129,6 +139,12 @@ def generate_abc_file_list():
                 if os.path.isfile(midi_full):
                     entry["midi"] = stem + '.mid'
                     entry["midiHash"] = content_hash(midi_full)
+                    src_info = midi_sources.get(stem)
+                    if isinstance(src_info, dict):
+                        if src_info.get("origin"):
+                            entry["midiOrigin"] = src_info["origin"]
+                        if src_info.get("source"):
+                            entry["midiSource"] = src_info["source"]
                     midi_count += 1
 
                 # Optional baked audio backing sidecar: audio/<stem>.(opus|mp3|m4a|ogg|wav)

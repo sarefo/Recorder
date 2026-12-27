@@ -1,0 +1,4281 @@
+{
+  "afghan/kafir song": {
+    "origin": "arranged",
+    "style": "classical-alberti",
+    "source": "Generated classical-alberti piano arrangement from ABC chords & melody"
+  },
+  "albanian/jarnana": {
+    "origin": "arranged",
+    "style": "classical-alberti",
+    "source": "Generated classical-alberti piano arrangement from ABC chords & melody"
+  },
+  "algerian/plouf tizen tizen": {
+    "origin": "arranged",
+    "style": "classical-alberti",
+    "source": "Generated classical-alberti piano arrangement from ABC chords & melody"
+  },
+  "american/when johnny comes marching home": {
+    "origin": "midi",
+    "source": "BitMidi (when-johnny-comes-marching-home-mid, 98% align)",
+    "url": "https://bitmidi.com/when-johnny-comes-marching-home-mid",
+    "matchPct": 98,
+    "mode": "global"
+  },
+  "american/which side are you on": {
+    "origin": "arranged",
+    "style": "cinematic-lyrical",
+    "source": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
+  },
+  "argentine/dos palomitas": {
+    "origin": "arranged",
+    "style": "tango-habanera",
+    "source": "Generated tango-habanera piano arrangement from ABC chords & melody"
+  },
+  "armenian/little partridge": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "australian/waltzing matilda": {
+    "origin": "arranged",
+    "style": "classical-alberti",
+    "source": "Generated classical-alberti piano arrangement from ABC chords & melody"
+  },
+  "austrian/es wird scho gleich dumpa": {
+    "origin": "arranged",
+    "style": "waltz-romantic",
+    "source": "Generated waltz-romantic piano arrangement from ABC chords & melody"
+  },
+  "austrian/lieber augustin": {
+    "origin": "arranged",
+    "style": "waltz-romantic",
+    "source": "Generated waltz-romantic piano arrangement from ABC chords & melody"
+  },
+  "bangladeshi/amar shonar bangla": {
+    "origin": "arranged",
+    "style": "waltz-romantic",
+    "source": "Generated waltz-romantic piano arrangement from ABC chords & melody"
+  },
+  "bartok/romanian folk dances/1 joc cu bata": {
+    "origin": "arranged-harmonized",
+    "style": "classical-alberti",
+    "source": "Generated classical-alberti piano arrangement (Viterbi-harmonized from ABC melody)"
+  },
+  "bartok/romanian folk dances/2 braul": {
+    "origin": "arranged-harmonized",
+    "style": "classical-alberti",
+    "source": "Generated classical-alberti piano arrangement (Viterbi-harmonized from ABC melody)"
+  },
+  "bolivian/la mariposa": {
+    "origin": "arranged",
+    "style": "cinematic-lyrical",
+    "source": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
+  },
+  "bosnian/kad ja podoh na bembasu": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "brazilian/atirei o pau no gato": {
+    "origin": "arranged",
+    "style": "jazz-bossa",
+    "source": "Generated jazz-bossa piano arrangement from ABC chords & melody"
+  },
+  "breton/les filles des forges de paimpont": {
+    "origin": "arranged",
+    "style": "celtic-folk",
+    "source": "Generated celtic-folk piano arrangement from ABC chords & melody"
+  },
+  "breton/saint patricks an dro": {
+    "origin": "arranged",
+    "style": "celtic-folk",
+    "source": "Generated celtic-folk piano arrangement from ABC chords & melody"
+  },
+  "breton/son ar chistr": {
+    "origin": "arranged",
+    "style": "celtic-folk",
+    "source": "Generated celtic-folk piano arrangement from ABC chords & melody"
+  },
+  "breton/toutouic": {
+    "origin": "arranged",
+    "style": "celtic-folk",
+    "source": "Generated celtic-folk piano arrangement from ABC chords & melody"
+  },
+  "breton/tri martolod": {
+    "origin": "arranged",
+    "style": "celtic-folk",
+    "source": "Generated celtic-folk piano arrangement from ABC chords & melody"
+  },
+  "bulgarian/rusi kosi imam": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "cajun/bosco stomp": {
+    "origin": "arranged",
+    "style": "classical-alberti",
+    "source": "Generated classical-alberti piano arrangement from ABC chords & melody"
+  },
+  "cajun/colinda": {
+    "origin": "arranged",
+    "style": "classical-alberti",
+    "source": "Generated classical-alberti piano arrangement from ABC chords & melody"
+  },
+  "cajun/jambalaya": {
+    "origin": "arranged",
+    "style": "classical-alberti",
+    "source": "Generated classical-alberti piano arrangement from ABC chords & melody"
+  },
+  "cajun/jolie blonde": {
+    "origin": "arranged",
+    "style": "waltz-romantic",
+    "source": "Generated waltz-romantic piano arrangement from ABC chords & melody"
+  },
+  "cajun/madame sosthene": {
+    "origin": "arranged",
+    "style": "waltz-romantic",
+    "source": "Generated waltz-romantic piano arrangement from ABC chords & melody"
+  },
+  "canadian/saint annes reel": {
+    "origin": "arranged",
+    "style": "classical-alberti",
+    "source": "Generated classical-alberti piano arrangement from ABC chords & melody"
+  },
+  "catalan/el cant dels ocells": {
+    "origin": "arranged",
+    "style": "cinematic-lyrical",
+    "source": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
+  },
+  "chinese/670_songs": {
+    "origin": "arranged",
+    "style": "east-asian-pentatonic",
+    "source": "Generated east-asian-pentatonic piano arrangement from ABC chords & melody"
+  },
+  "chinese/alamuhan": {
+    "origin": "arranged",
+    "style": "east-asian-pentatonic",
+    "source": "Generated east-asian-pentatonic piano arrangement from ABC chords & melody"
+  },
+  "chinese/baobao yao shuijiao": {
+    "origin": "arranged",
+    "style": "east-asian-pentatonic",
+    "source": "Generated east-asian-pentatonic piano arrangement from ABC chords & melody"
+  },
+  "chinese/caicha wuqu": {
+    "origin": "arranged",
+    "style": "east-asian-pentatonic",
+    "source": "Generated east-asian-pentatonic piano arrangement from ABC chords & melody"
+  },
+  "chinese/chongman yangguang": {
+    "origin": "arranged",
+    "style": "east-asian-pentatonic",
+    "source": "Generated east-asian-pentatonic piano arrangement from ABC chords & melody"
+  },
+  "chinese/gan shengling": {
+    "origin": "arranged",
+    "style": "east-asian-pentatonic",
+    "source": "Generated east-asian-pentatonic piano arrangement from ABC chords & melody"
+  },
+  "chinese/geming": {
+    "origin": "arranged",
+    "style": "east-asian-pentatonic",
+    "source": "Generated east-asian-pentatonic piano arrangement from ABC chords & melody"
+  },
+  "chinese/huang hua cao": {
+    "origin": "arranged",
+    "style": "east-asian-pentatonic",
+    "source": "Generated east-asian-pentatonic piano arrangement from ABC chords & melody"
+  },
+  "chinese/liangshanbo": {
+    "origin": "arranged",
+    "style": "east-asian-pentatonic",
+    "source": "Generated east-asian-pentatonic piano arrangement from ABC chords & melody"
+  },
+  "chinese/meili de caoyuan": {
+    "origin": "arranged",
+    "style": "east-asian-pentatonic",
+    "source": "Generated east-asian-pentatonic piano arrangement from ABC chords & melody"
+  },
+  "chinese/molihua": {
+    "origin": "arranged",
+    "style": "east-asian-pentatonic",
+    "source": "Generated east-asian-pentatonic piano arrangement from ABC chords & melody"
+  },
+  "chinese/na jiushi wo": {
+    "origin": "arranged",
+    "style": "east-asian-pentatonic",
+    "source": "Generated east-asian-pentatonic piano arrangement from ABC chords & melody"
+  },
+  "chinese/nianqing de pengyou": {
+    "origin": "arranged",
+    "style": "east-asian-pentatonic",
+    "source": "Generated east-asian-pentatonic piano arrangement from ABC chords & melody"
+  },
+  "chinese/nigu sifan": {
+    "origin": "arranged",
+    "style": "east-asian-pentatonic",
+    "source": "Generated east-asian-pentatonic piano arrangement from ABC chords & melody"
+  },
+  "chinese/wusuli chuange": {
+    "origin": "arranged",
+    "style": "east-asian-pentatonic",
+    "source": "Generated east-asian-pentatonic piano arrangement from ABC chords & melody"
+  },
+  "chinese/xiwang de tianye": {
+    "origin": "arranged",
+    "style": "east-asian-pentatonic",
+    "source": "Generated east-asian-pentatonic piano arrangement from ABC chords & melody"
+  },
+  "chinese/yue er ming": {
+    "origin": "arranged",
+    "style": "east-asian-pentatonic",
+    "source": "Generated east-asian-pentatonic piano arrangement from ABC chords & melody"
+  },
+  "chinese/yueguang ge": {
+    "origin": "arranged",
+    "style": "east-asian-pentatonic",
+    "source": "Generated east-asian-pentatonic piano arrangement from ABC chords & melody"
+  },
+  "chinese/zou xikou": {
+    "origin": "arranged",
+    "style": "east-asian-pentatonic",
+    "source": "Generated east-asian-pentatonic piano arrangement from ABC chords & melody"
+  },
+  "classical/bach/adams_fall": {
+    "origin": "score",
+    "source": "Bach 4-part chorale (craigsapp/bach-370-chorales: chor100.krn, ATB voices)",
+    "url": "https://github.com/craigsapp/bach-370-chorales/blob/master/kern/chor100.krn"
+  },
+  "classical/bach/air": {
+    "origin": "arranged",
+    "style": "classical-alberti",
+    "source": "Generated classical-alberti piano arrangement from ABC chords & melody"
+  },
+  "classical/bach/badinerie": {
+    "origin": "midi",
+    "source": "mfiles.co.uk (bach-badinerie-flute-piano.mid)",
+    "url": "https://www.mfiles.co.uk/downloads/bach-badinerie-flute-piano.mid",
+    "matchPct": 98,
+    "mode": "global"
+  },
+  "classical/bach/brandenburg/brandenburg 1 menuet": {
+    "origin": "midi",
+    "source": "BitMidi (bach-brandenburg-menuetto-mid, 100% align)",
+    "url": "https://bitmidi.com/bach-brandenburg-menuetto-mid",
+    "matchPct": 100,
+    "mode": "global"
+  },
+  "classical/bach/brandenburg/brandenburg 2 allegro": {
+    "origin": "midi",
+    "source": "BitMidi (brandenburg-concerto-nr-2-bwv-1047-mid, 100% align)",
+    "url": "https://bitmidi.com/brandenburg-concerto-nr-2-bwv-1047-mid",
+    "matchPct": 100,
+    "mode": "global"
+  },
+  "classical/bach/brandenburg/brandenburg 2 allegro assai": {
+    "origin": "midi",
+    "source": "BitMidi (brandenburg-concerto-nr-2-bwv-1047-mid, 100% align)",
+    "url": "https://bitmidi.com/brandenburg-concerto-nr-2-bwv-1047-mid",
+    "matchPct": 100,
+    "mode": "global"
+  },
+  "classical/bach/brandenburg/brandenburg 3 allegro": {
+    "origin": "midi",
+    "source": "BitMidi (brandenburg-concerto-nr-3-bwv-1047-mid, 100% align)",
+    "url": "https://bitmidi.com/brandenburg-concerto-nr-3-bwv-1047-mid",
+    "matchPct": 100,
+    "mode": "global"
+  },
+  "classical/bach/brandenburg/brandenburg 4 allegro": {
+    "origin": "midi",
+    "source": "BitMidi (brandenburg-concerto-nr-4-bwv-1047-mid, 100% align)",
+    "url": "https://bitmidi.com/brandenburg-concerto-nr-4-bwv-1047-mid",
+    "matchPct": 100,
+    "mode": "global"
+  },
+  "classical/bach/brandenburg/brandenburg 4 andante": {
+    "origin": "midi",
+    "source": "BitMidi (brandenburg-concerto-nr-4-bwv-1047-mid, 85% align)",
+    "url": "https://bitmidi.com/brandenburg-concerto-nr-4-bwv-1047-mid",
+    "matchPct": 85,
+    "mode": "stitched(5)"
+  },
+  "classical/bach/brandenburg/brandenburg 5 allegro": {
+    "origin": "midi",
+    "source": "BitMidi (brandenburg-concerto-nr-5-bwv-1047-mid, 100% align)",
+    "url": "https://bitmidi.com/brandenburg-concerto-nr-5-bwv-1047-mid",
+    "matchPct": 100,
+    "mode": "global"
+  },
+  "classical/bach/brandenburg/brandenburg 6 allegro": {
+    "origin": "midi",
+    "source": "BitMidi (brandenburg-concerto-nr-6-bwv-1047-mid, 100% align)",
+    "url": "https://bitmidi.com/brandenburg-concerto-nr-6-bwv-1047-mid",
+    "matchPct": 100,
+    "mode": "global"
+  },
+  "classical/bach/chorales/allein gott in der hoeh sei ehr": {
+    "origin": "score",
+    "source": "Bach 4-part chorale (craigsapp/bach-370-chorales: chor125.krn, ATB voices)",
+    "url": "https://github.com/craigsapp/bach-370-chorales/blob/master/kern/chor125.krn"
+  },
+  "classical/bach/chorales/christ lag in todesbanden": {
+    "origin": "score",
+    "source": "Bach 4-part chorale (craigsapp/bach-370-chorales: chor184.krn, ATB voices)",
+    "url": "https://github.com/craigsapp/bach-370-chorales/blob/master/kern/chor184.krn"
+  },
+  "classical/bach/chorales/ein feste burg ist unser gott": {
+    "origin": "score",
+    "source": "Bach 4-part chorale (craigsapp/bach-370-chorales: chor273.krn, ATB voices)",
+    "url": "https://github.com/craigsapp/bach-370-chorales/blob/master/kern/chor273.krn"
+  },
+  "classical/bach/chorales/es ist das heil uns kommen her": {
+    "origin": "score",
+    "source": "Bach 4-part chorale (craigsapp/bach-370-chorales: chor004.krn, ATB voices)",
+    "url": "https://github.com/craigsapp/bach-370-chorales/blob/master/kern/chor004.krn"
+  },
+  "classical/bach/chorales/es ist genug": {
+    "origin": "score",
+    "source": "Bach 4-part chorale (craigsapp/bach-370-chorales: chor216.krn, ATB voices)",
+    "url": "https://github.com/craigsapp/bach-370-chorales/blob/master/kern/chor216.krn"
+  },
+  "classical/bach/chorales/freu dich sehr o meine seele": {
+    "origin": "score",
+    "source": "Bach 4-part chorale (craigsapp/bach-370-chorales: chor029.krn, ATB voices)",
+    "url": "https://github.com/craigsapp/bach-370-chorales/blob/master/kern/chor029.krn"
+  },
+  "classical/bach/chorales/gelobet seist du jesu christ": {
+    "origin": "score",
+    "source": "Bach 4-part chorale (craigsapp/bach-370-chorales: chor051.krn, ATB voices)",
+    "url": "https://github.com/craigsapp/bach-370-chorales/blob/master/kern/chor051.krn"
+  },
+  "classical/bach/chorales/herzliebster jesu": {
+    "origin": "score",
+    "source": "Bach 4-part chorale (craigsapp/bach-370-chorales: chor059.krn, ATB voices)",
+    "url": "https://github.com/craigsapp/bach-370-chorales/blob/master/kern/chor059.krn"
+  },
+  "classical/bach/chorales/in dulci jubilo": {
+    "origin": "score",
+    "source": "Bach 4-part chorale (craigsapp/bach-370-chorales: chor143.krn, ATB voices)",
+    "url": "https://github.com/craigsapp/bach-370-chorales/blob/master/kern/chor143.krn"
+  },
+  "classical/bach/chorales/jesu meine freude": {
+    "origin": "score",
+    "source": "Bach 4-part chorale (craigsapp/bach-370-chorales: chor263.krn, ATB voices)",
+    "url": "https://github.com/craigsapp/bach-370-chorales/blob/master/kern/chor263.krn"
+  },
+  "classical/bach/chorales/meine seele erhebet den herrn": {
+    "origin": "score",
+    "source": "Bach 4-part chorale (craigsapp/bach-370-chorales: chor358.krn, ATB voices)",
+    "url": "https://github.com/craigsapp/bach-370-chorales/blob/master/kern/chor358.krn"
+  },
+  "classical/bach/chorales/nun bitten wir den heiligen geist": {
+    "origin": "score",
+    "source": "Bach 4-part chorale (craigsapp/bach-370-chorales: chor036.krn, ATB voices)",
+    "url": "https://github.com/craigsapp/bach-370-chorales/blob/master/kern/chor036.krn"
+  },
+  "classical/bach/chorales/nun danket alle gott": {
+    "origin": "score",
+    "source": "Bach 4-part chorale (craigsapp/bach-370-chorales: chor032.krn, ATB voices)",
+    "url": "https://github.com/craigsapp/bach-370-chorales/blob/master/kern/chor032.krn"
+  },
+  "classical/bach/chorales/nun komm der heiden heiland": {
+    "origin": "score",
+    "source": "Bach 4-part chorale (craigsapp/bach-370-chorales: chor028.krn, ATB voices)",
+    "url": "https://github.com/craigsapp/bach-370-chorales/blob/master/kern/chor028.krn"
+  },
+  "classical/bach/chorales/nun ruhen alle waelder": {
+    "origin": "score",
+    "source": "Bach 4-part chorale (craigsapp/bach-370-chorales: chor117.krn, ATB voices)",
+    "url": "https://github.com/craigsapp/bach-370-chorales/blob/master/kern/chor117.krn"
+  },
+  "classical/bach/chorales/o haupt voll blut und wunden": {
+    "origin": "score",
+    "source": "Bach 4-part chorale (craigsapp/bach-370-chorales: chor098.krn, ATB voices)",
+    "url": "https://github.com/craigsapp/bach-370-chorales/blob/master/kern/chor098.krn"
+  },
+  "classical/bach/chorales/o lamm gottes unschuldig": {
+    "origin": "score",
+    "source": "Bach 4-part chorale (craigsapp/bach-370-chorales: chor165.krn, ATB voices)",
+    "url": "https://github.com/craigsapp/bach-370-chorales/blob/master/kern/chor165.krn"
+  },
+  "classical/bach/chorales/schmuecke dich o liebe seele": {
+    "origin": "score",
+    "source": "Bach 4-part chorale (craigsapp/bach-370-chorales: chor022.krn, ATB voices)",
+    "url": "https://github.com/craigsapp/bach-370-chorales/blob/master/kern/chor022.krn"
+  },
+  "classical/bach/chorales/valet will ich dir geben": {
+    "origin": "score",
+    "source": "Bach 4-part chorale (craigsapp/bach-370-chorales: chor108.krn, ATB voices)",
+    "url": "https://github.com/craigsapp/bach-370-chorales/blob/master/kern/chor108.krn"
+  },
+  "classical/bach/chorales/vater unser im himmelreich": {
+    "origin": "score",
+    "source": "Bach 4-part chorale (craigsapp/bach-370-chorales: chor047.krn, ATB voices)",
+    "url": "https://github.com/craigsapp/bach-370-chorales/blob/master/kern/chor047.krn"
+  },
+  "classical/bach/chorales/vom himmel hoch da komm ich her": {
+    "origin": "score",
+    "source": "Bach 4-part chorale (craigsapp/bach-370-chorales: chor046.krn, ATB voices)",
+    "url": "https://github.com/craigsapp/bach-370-chorales/blob/master/kern/chor046.krn"
+  },
+  "classical/bach/chorales/wachet auf": {
+    "origin": "score",
+    "source": "Bach 4-part chorale (craigsapp/bach-370-chorales: chor179.krn, ATB voices)",
+    "url": "https://github.com/craigsapp/bach-370-chorales/blob/master/kern/chor179.krn"
+  },
+  "classical/bach/chorales/was gott tut das ist wohlgetan": {
+    "origin": "score",
+    "source": "Bach 4-part chorale (craigsapp/bach-370-chorales: chor293.krn, ATB voices)",
+    "url": "https://github.com/craigsapp/bach-370-chorales/blob/master/kern/chor293.krn"
+  },
+  "classical/bach/chorales/wer nur den lieben gott laesst walten": {
+    "origin": "score",
+    "source": "Bach 4-part chorale (craigsapp/bach-370-chorales: chor146.krn, ATB voices)",
+    "url": "https://github.com/craigsapp/bach-370-chorales/blob/master/kern/chor146.krn"
+  },
+  "classical/bach/chorales/werde munter mein gemuete": {
+    "origin": "score",
+    "source": "Bach 4-part chorale (craigsapp/bach-370-chorales: chor121.krn, ATB voices)",
+    "url": "https://github.com/craigsapp/bach-370-chorales/blob/master/kern/chor121.krn"
+  },
+  "classical/bach/chorales/wie schoen leuchtet der morgenstern": {
+    "origin": "score",
+    "source": "Bach 4-part chorale (craigsapp/bach-370-chorales: chor323.krn, ATB voices)",
+    "url": "https://github.com/craigsapp/bach-370-chorales/blob/master/kern/chor323.krn"
+  },
+  "classical/bach/inventions/invention 01": {
+    "origin": "midi",
+    "source": "BitMidi (piano-version-of-bachs-two-part-inventions-no-1-mid, 99% align)",
+    "url": "https://bitmidi.com/piano-version-of-bachs-two-part-inventions-no-1-mid",
+    "matchPct": 100,
+    "mode": "global"
+  },
+  "classical/bach/minuet_in_g_major": {
+    "origin": "midi",
+    "source": "mfiles.co.uk (petzold-minuet-in-g-major-bwv114.mid)",
+    "url": "https://www.mfiles.co.uk/downloads/petzold-minuet-in-g-major-bwv114.mid",
+    "matchPct": 96,
+    "mode": "global"
+  },
+  "classical/bach/minuet_in_g_minor": {
+    "origin": "midi",
+    "source": "mfiles.co.uk (petzold-minuet-in-g-minor-bwv115.mid)",
+    "url": "https://www.mfiles.co.uk/downloads/petzold-minuet-in-g-minor-bwv115.mid",
+    "matchPct": 98,
+    "mode": "global"
+  },
+  "classical/bach/tiefer_not": {
+    "origin": "score",
+    "source": "Bach 4-part chorale (craigsapp/bach-370-chorales: chor010.krn, ATB voices)",
+    "url": "https://github.com/craigsapp/bach-370-chorales/blob/master/kern/chor010.krn"
+  },
+  "classical/brahms/hungarian dance 1": {
+    "origin": "arranged",
+    "style": "classical-alberti",
+    "source": "Generated classical-alberti piano arrangement from ABC chords & melody"
+  },
+  "classical/brahms/hungarian dance 4": {
+    "origin": "arranged",
+    "style": "classical-alberti",
+    "source": "Generated classical-alberti piano arrangement from ABC chords & melody"
+  },
+  "classical/brahms/hungarian dance 5": {
+    "origin": "midi",
+    "source": "BitMidi (hungarian-dance-no-5-mid, 100% align)",
+    "url": "https://bitmidi.com/hungarian-dance-no-5-mid",
+    "matchPct": 100,
+    "mode": "global"
+  },
+  "classical/brahms/symphony 1 finale": {
+    "origin": "arranged",
+    "style": "classical-alberti",
+    "source": "Generated classical-alberti piano arrangement from ABC chords & melody"
+  },
+  "classical/brahms/waltz 15": {
+    "origin": "midi",
+    "source": "mfiles.co.uk (brahms-waltz-15.mid)",
+    "url": "https://www.mfiles.co.uk/downloads/brahms-waltz-15.mid",
+    "matchPct": 100,
+    "mode": "global"
+  },
+  "classical/brahms/wiegenlied": {
+    "origin": "midi",
+    "source": "mfiles.co.uk (brahms-lullaby-wiegenlied-piano.mid)",
+    "url": "https://www.mfiles.co.uk/downloads/brahms-lullaby-wiegenlied-piano.mid",
+    "matchPct": 98,
+    "mode": "global"
+  },
+  "classical/chopin/etude op 10 no 3": {
+    "origin": "score",
+    "source": "Humdrum **kern (craigsapp/chopin-humdrum-nifc: 010-1b-Sm-003.krn)",
+    "url": "https://github.com/craigsapp/chopin-humdrum-nifc"
+  },
+  "classical/chopin/funeral march": {
+    "origin": "score",
+    "source": "Humdrum **kern (craigsapp/chopin-humdrum-nifc: 035-1b-BH-003.krn)",
+    "url": "https://github.com/craigsapp/chopin-humdrum-nifc"
+  },
+  "classical/chopin/mazurka op 24 no 1": {
+    "origin": "score",
+    "source": "Humdrum **kern (craigsapp/chopin-mazurkas: mazurka24-1.krn)",
+    "url": "https://github.com/craigsapp/chopin-mazurkas"
+  },
+  "classical/chopin/mazurka op 33 no 3": {
+    "origin": "score",
+    "source": "Humdrum **kern (craigsapp/chopin-mazurkas: mazurka33-3.krn)",
+    "url": "https://github.com/craigsapp/chopin-mazurkas"
+  },
+  "classical/chopin/mazurka op 41 no 2": {
+    "origin": "score",
+    "source": "Humdrum **kern (craigsapp/chopin-mazurkas: mazurka41-2.krn)",
+    "url": "https://github.com/craigsapp/chopin-mazurkas"
+  },
+  "classical/chopin/mazurka op 6 no 4": {
+    "origin": "score",
+    "source": "Humdrum **kern (craigsapp/chopin-mazurkas: mazurka06-4.krn)",
+    "url": "https://github.com/craigsapp/chopin-mazurkas"
+  },
+  "classical/chopin/mazurka op 67 no 2": {
+    "origin": "score",
+    "source": "Humdrum **kern (craigsapp/chopin-mazurkas: mazurka67-2.krn)",
+    "url": "https://github.com/craigsapp/chopin-mazurkas"
+  },
+  "classical/chopin/mazurka op 67 no 3": {
+    "origin": "score",
+    "source": "Humdrum **kern (craigsapp/chopin-mazurkas: mazurka67-3.krn)",
+    "url": "https://github.com/craigsapp/chopin-mazurkas"
+  },
+  "classical/chopin/mazurka op 68 no 2": {
+    "origin": "score",
+    "source": "Humdrum **kern (craigsapp/chopin-mazurkas: mazurka68-2.krn)",
+    "url": "https://github.com/craigsapp/chopin-mazurkas"
+  },
+  "classical/chopin/mazurka op 68 no 3": {
+    "origin": "score",
+    "source": "Humdrum **kern (craigsapp/chopin-mazurkas: mazurka68-3.krn)",
+    "url": "https://github.com/craigsapp/chopin-mazurkas"
+  },
+  "classical/chopin/mazurka op 68 no 4": {
+    "origin": "score",
+    "source": "Humdrum **kern (craigsapp/chopin-mazurkas: mazurka68-4.krn)",
+    "url": "https://github.com/craigsapp/chopin-mazurkas"
+  },
+  "classical/chopin/mazurka op 7 no 2": {
+    "origin": "score",
+    "source": "Humdrum **kern (craigsapp/chopin-mazurkas: mazurka07-2.krn)",
+    "url": "https://github.com/craigsapp/chopin-mazurkas"
+  },
+  "classical/chopin/nocturne op 15 no 1": {
+    "origin": "score",
+    "source": "Humdrum **kern (craigsapp/chopin-humdrum-nifc: 015-1a-BH-001.krn)",
+    "url": "https://github.com/craigsapp/chopin-humdrum-nifc"
+  },
+  "classical/chopin/nocturne op 15 no 3": {
+    "origin": "score",
+    "source": "Humdrum **kern (craigsapp/chopin-humdrum-nifc: 015-1a-BH-003.krn)",
+    "url": "https://github.com/craigsapp/chopin-humdrum-nifc"
+  },
+  "classical/chopin/nocturne op 37 no 1": {
+    "origin": "score",
+    "source": "Humdrum **kern (craigsapp/chopin-humdrum-nifc: 037-1-BH-001.krn)",
+    "url": "https://github.com/craigsapp/chopin-humdrum-nifc"
+  },
+  "classical/chopin/nocturne op 55 no 1": {
+    "origin": "score",
+    "source": "Humdrum **kern (craigsapp/chopin-humdrum-nifc: 055-1-BH-001.krn)",
+    "url": "https://github.com/craigsapp/chopin-humdrum-nifc"
+  },
+  "classical/chopin/nocturne op 9 no 2": {
+    "origin": "score",
+    "source": "Humdrum **kern (craigsapp/chopin-humdrum-nifc: 009-1b-Sm-002.krn)",
+    "url": "https://github.com/craigsapp/chopin-humdrum-nifc"
+  },
+  "classical/chopin/prelude op 28 no 11": {
+    "origin": "score",
+    "source": "Humdrum **kern (craigsapp/chopin-preludes: prelude28-11.krn)",
+    "url": "https://github.com/craigsapp/chopin-preludes"
+  },
+  "classical/chopin/prelude op 28 no 13": {
+    "origin": "score",
+    "source": "Humdrum **kern (craigsapp/chopin-preludes: prelude28-13.krn)",
+    "url": "https://github.com/craigsapp/chopin-preludes"
+  },
+  "classical/chopin/prelude op 28 no 15": {
+    "origin": "score",
+    "source": "Humdrum **kern (craigsapp/chopin-preludes: prelude28-15.krn)",
+    "url": "https://github.com/craigsapp/chopin-preludes"
+  },
+  "classical/chopin/prelude op 28 no 20": {
+    "origin": "score",
+    "source": "Humdrum **kern (craigsapp/chopin-preludes: prelude28-20.krn)",
+    "url": "https://github.com/craigsapp/chopin-preludes"
+  },
+  "classical/chopin/prelude op 28 no 4": {
+    "origin": "score",
+    "source": "Humdrum **kern (craigsapp/chopin-preludes: prelude28-04.krn)",
+    "url": "https://github.com/craigsapp/chopin-preludes"
+  },
+  "classical/chopin/prelude op 28 no 7": {
+    "origin": "score",
+    "source": "Humdrum **kern (craigsapp/chopin-preludes: prelude28-07.krn)",
+    "url": "https://github.com/craigsapp/chopin-preludes"
+  },
+  "classical/chopin/prelude op 28 no 9": {
+    "origin": "score",
+    "source": "Humdrum **kern (craigsapp/chopin-preludes: prelude28-09.krn)",
+    "url": "https://github.com/craigsapp/chopin-preludes"
+  },
+  "classical/chopin/valse in a minor": {
+    "origin": "arranged",
+    "style": "waltz-romantic",
+    "source": "Generated waltz-romantic piano arrangement from ABC chords & melody"
+  },
+  "classical/chopin/valse op 34 no 2": {
+    "origin": "score",
+    "source": "Humdrum **kern (craigsapp/chopin-humdrum-nifc: 034_2-1-BH-002.krn)",
+    "url": "https://github.com/craigsapp/chopin-humdrum-nifc"
+  },
+  "classical/chopin/valse op 64 no 2": {
+    "origin": "score",
+    "source": "Humdrum **kern (craigsapp/chopin-humdrum-nifc: 064-1a-BH-002.krn)",
+    "url": "https://github.com/craigsapp/chopin-humdrum-nifc"
+  },
+  "classical/chopin/valse op 69 no 1": {
+    "origin": "score",
+    "source": "Humdrum **kern (craigsapp/chopin-humdrum-nifc: 069-1-MEIf-001.krn)",
+    "url": "https://github.com/craigsapp/chopin-humdrum-nifc"
+  },
+  "classical/chopin/valse op 69 no 2": {
+    "origin": "score",
+    "source": "Humdrum **kern (craigsapp/chopin-humdrum-nifc: 069-1-MEIf-002.krn)",
+    "url": "https://github.com/craigsapp/chopin-humdrum-nifc"
+  },
+  "classical/chopin/zyczenie op 74 no 1": {
+    "origin": "score",
+    "source": "Humdrum **kern (craigsapp/chopin-humdrum-nifc: 074-1-G-001.krn)",
+    "url": "https://github.com/craigsapp/chopin-humdrum-nifc"
+  },
+  "classical/dowland/pavane lachrimae": {
+    "origin": "arranged",
+    "style": "classical-alberti",
+    "source": "Generated classical-alberti piano arrangement from ABC chords & melody"
+  },
+  "classical/fucik/entry of the gladiators": {
+    "origin": "midi",
+    "source": "BitMidi (entry-of-the-gladiators-march-of-triumph-mid, 91% align)",
+    "url": "https://bitmidi.com/entry-of-the-gladiators-march-of-triumph-mid",
+    "matchPct": 91,
+    "mode": "global"
+  },
+  "classical/offenbach/galop infernal": {
+    "origin": "midi",
+    "source": "BitMidi (can-can-mid, 98% align)",
+    "url": "https://bitmidi.com/can-can-mid",
+    "matchPct": 99,
+    "mode": "stitched(15)"
+  },
+  "classical/schubert/forelle": {
+    "origin": "midi",
+    "source": "mfiles.co.uk (franz-schubert-the-trout-die-forelle.mid)",
+    "url": "https://www.mfiles.co.uk/downloads/franz-schubert-the-trout-die-forelle.mid",
+    "matchPct": 100,
+    "mode": "global"
+  },
+  "classical/schubert/impromptus/impromptus 1": {
+    "origin": "arranged-harmonized",
+    "style": "classical-alberti",
+    "source": "Generated classical-alberti piano arrangement (Viterbi-harmonized from ABC melody)"
+  },
+  "classical/scriabin/album leaf 45.01": {
+    "origin": "score",
+    "source": "Humdrum **kern (Mysterium Scriabin Corpus: Op. 45 No. 1)",
+    "url": "https://github.com/craigsapp/scriabin-mysterium"
+  },
+  "classical/scriabin/etude 2.01": {
+    "origin": "score",
+    "source": "Humdrum **kern (Mysterium Scriabin Corpus: Op. 2 No. 1)",
+    "url": "https://github.com/craigsapp/scriabin-mysterium"
+  },
+  "classical/scriabin/etude 8.11": {
+    "origin": "score",
+    "source": "Humdrum **kern (Mysterium Scriabin Corpus: Op. 8 No. 11)",
+    "url": "https://github.com/craigsapp/scriabin-mysterium"
+  },
+  "classical/scriabin/impromptu 2.03": {
+    "origin": "score",
+    "source": "Humdrum **kern (Mysterium Scriabin Corpus: Op. 2 No. 3)",
+    "url": "https://github.com/craigsapp/scriabin-mysterium"
+  },
+  "classical/scriabin/mazurka 3.02": {
+    "origin": "score",
+    "source": "Humdrum **kern (Mysterium Scriabin Corpus: Op. 3 No. 2)",
+    "url": "https://github.com/craigsapp/scriabin-mysterium"
+  },
+  "classical/scriabin/nocturne 9.02": {
+    "origin": "score",
+    "source": "Humdrum **kern (Mysterium Scriabin Corpus: Op. 9 No. 2)",
+    "url": "https://github.com/craigsapp/scriabin-mysterium"
+  },
+  "classical/scriabin/prelude 11.02": {
+    "origin": "score",
+    "source": "Humdrum **kern (Mysterium Scriabin Corpus: Op. 11 No. 2)",
+    "url": "https://github.com/craigsapp/scriabin-mysterium"
+  },
+  "classical/scriabin/prelude 11.04": {
+    "origin": "score",
+    "source": "Humdrum **kern (Mysterium Scriabin Corpus: Op. 11 No. 4)",
+    "url": "https://github.com/craigsapp/scriabin-mysterium"
+  },
+  "classical/scriabin/prelude 11.05": {
+    "origin": "score",
+    "source": "Humdrum **kern (Mysterium Scriabin Corpus: Op. 11 No. 5)",
+    "url": "https://github.com/craigsapp/scriabin-mysterium"
+  },
+  "classical/scriabin/prelude 11.09": {
+    "origin": "score",
+    "source": "Humdrum **kern (Mysterium Scriabin Corpus: Op. 11 No. 9)",
+    "url": "https://github.com/craigsapp/scriabin-mysterium"
+  },
+  "classical/scriabin/prelude 11.10": {
+    "origin": "score",
+    "source": "Humdrum **kern (Mysterium Scriabin Corpus: Op. 11 No. 10)",
+    "url": "https://github.com/craigsapp/scriabin-mysterium"
+  },
+  "classical/scriabin/prelude 11.11": {
+    "origin": "score",
+    "source": "Humdrum **kern (Mysterium Scriabin Corpus: Op. 11 No. 11)",
+    "url": "https://github.com/craigsapp/scriabin-mysterium"
+  },
+  "classical/scriabin/prelude 11.13": {
+    "origin": "score",
+    "source": "Humdrum **kern (Mysterium Scriabin Corpus: Op. 11 No. 13)",
+    "url": "https://github.com/craigsapp/scriabin-mysterium"
+  },
+  "classical/scriabin/prelude 11.15": {
+    "origin": "score",
+    "source": "Humdrum **kern (Mysterium Scriabin Corpus: Op. 11 No. 15)",
+    "url": "https://github.com/craigsapp/scriabin-mysterium"
+  },
+  "classical/scriabin/prelude 11.17": {
+    "origin": "score",
+    "source": "Humdrum **kern (Mysterium Scriabin Corpus: Op. 11 No. 17)",
+    "url": "https://github.com/craigsapp/scriabin-mysterium"
+  },
+  "classical/scriabin/prelude 11.21": {
+    "origin": "score",
+    "source": "Humdrum **kern (Mysterium Scriabin Corpus: Op. 11 No. 21)",
+    "url": "https://github.com/craigsapp/scriabin-mysterium"
+  },
+  "classical/scriabin/prelude 11.22": {
+    "origin": "score",
+    "source": "Humdrum **kern (Mysterium Scriabin Corpus: Op. 11 No. 22)",
+    "url": "https://github.com/craigsapp/scriabin-mysterium"
+  },
+  "classical/scriabin/prelude 13.03": {
+    "origin": "score",
+    "source": "Humdrum **kern (Mysterium Scriabin Corpus: Op. 13 No. 3)",
+    "url": "https://github.com/craigsapp/scriabin-mysterium"
+  },
+  "classical/scriabin/prelude 15.05": {
+    "origin": "score",
+    "source": "Humdrum **kern (Mysterium Scriabin Corpus: Op. 15 No. 5)",
+    "url": "https://github.com/craigsapp/scriabin-mysterium"
+  },
+  "classical/scriabin/prelude 16.03": {
+    "origin": "score",
+    "source": "Humdrum **kern (Mysterium Scriabin Corpus: Op. 16 No. 3)",
+    "url": "https://github.com/craigsapp/scriabin-mysterium"
+  },
+  "classical/scriabin/prelude 16.04": {
+    "origin": "score",
+    "source": "Humdrum **kern (Mysterium Scriabin Corpus: Op. 16 No. 4)",
+    "url": "https://github.com/craigsapp/scriabin-mysterium"
+  },
+  "classical/scriabin/prelude 17.04": {
+    "origin": "score",
+    "source": "Humdrum **kern (Mysterium Scriabin Corpus: Op. 17 No. 4)",
+    "url": "https://github.com/craigsapp/scriabin-mysterium"
+  },
+  "classical/scriabin/prelude 17.06": {
+    "origin": "score",
+    "source": "Humdrum **kern (Mysterium Scriabin Corpus: Op. 17 No. 6)",
+    "url": "https://github.com/craigsapp/scriabin-mysterium"
+  },
+  "classical/scriabin/prelude 22.01": {
+    "origin": "score",
+    "source": "Humdrum **kern (Mysterium Scriabin Corpus: Op. 22 No. 1)",
+    "url": "https://github.com/craigsapp/scriabin-mysterium"
+  },
+  "classical/scriabin/prelude 27.02": {
+    "origin": "score",
+    "source": "Humdrum **kern (Mysterium Scriabin Corpus: Op. 27 No. 2)",
+    "url": "https://github.com/craigsapp/scriabin-mysterium"
+  },
+  "classical/scriabin/prelude 9.01": {
+    "origin": "score",
+    "source": "Humdrum **kern (Mysterium Scriabin Corpus: Op. 9 No. 1)",
+    "url": "https://github.com/craigsapp/scriabin-mysterium"
+  },
+  "classical/shostakovich/waltz 2": {
+    "origin": "midi",
+    "source": "BitMidi (the-second-waltz-mid, 84% align)",
+    "url": "https://bitmidi.com/the-second-waltz-mid",
+    "matchPct": 84,
+    "mode": "global"
+  },
+  "classical/tchaikovsky/swan lake theme": {
+    "origin": "midi",
+    "source": "BitMidi (theme-from-the-swan-lake-mid, 94% align)",
+    "url": "https://bitmidi.com/theme-from-the-swan-lake-mid",
+    "matchPct": 95,
+    "mode": "stitched(8)"
+  },
+  "congolese/amawole": {
+    "origin": "arranged",
+    "style": "cinematic-lyrical",
+    "source": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
+  },
+  "cornish/helston furry dance": {
+    "origin": "arranged",
+    "style": "celtic-folk",
+    "source": "Generated celtic-folk piano arrangement from ABC chords & melody"
+  },
+  "cuban/guantanamera": {
+    "origin": "arranged",
+    "style": "tango-habanera",
+    "source": "Generated tango-habanera piano arrangement from ABC chords & melody"
+  },
+  "czech/na tom bosileckym mostku": {
+    "origin": "arranged",
+    "style": "waltz-romantic",
+    "source": "Generated waltz-romantic piano arrangement from ABC chords & melody"
+  },
+  "danish/er et yndigt land": {
+    "origin": "arranged",
+    "style": "cinematic-lyrical",
+    "source": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
+  },
+  "dutch/sarasponda": {
+    "origin": "arranged",
+    "style": "classical-alberti",
+    "source": "Generated classical-alberti piano arrangement from ABC chords & melody"
+  },
+  "dvorak/new world/going home": {
+    "origin": "midi",
+    "source": "mfiles.co.uk (Dvorak-Symphony9-2-from-the-New-World-cor-anglais-piano.mid)",
+    "url": "https://www.mfiles.co.uk/downloads/Dvorak-Symphony9-2-from-the-New-World-cor-anglais-piano.mid",
+    "matchPct": 95,
+    "mode": "global"
+  },
+  "egyptian/a ya zein": {
+    "origin": "arranged",
+    "style": "cinematic-lyrical",
+    "source": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
+  },
+  "english/early one morning": {
+    "origin": "arranged",
+    "style": "celtic-folk",
+    "source": "Generated celtic-folk piano arrangement from ABC chords & melody"
+  },
+  "fijian/isa lei": {
+    "origin": "arranged",
+    "style": "waltz-romantic",
+    "source": "Generated waltz-romantic piano arrangement from ABC chords & melody"
+  },
+  "film/20th century fox fanfare": {
+    "origin": "arranged",
+    "style": "cinematic-epic",
+    "source": "Generated cinematic-epic piano arrangement from ABC chords & melody"
+  },
+  "film/a whole new world": {
+    "origin": "midi",
+    "source": "BitMidi (a-whole-new-world-theme-from-aladdin-mid, 95% align)",
+    "url": "https://bitmidi.com/a-whole-new-world-theme-from-aladdin-mid",
+    "matchPct": 96,
+    "mode": "global"
+  },
+  "film/anything goes": {
+    "origin": "midi",
+    "source": "BitMidi (anything-goes-mid, 78% align)",
+    "url": "https://bitmidi.com/anything-goes-mid",
+    "matchPct": 78,
+    "mode": "global"
+  },
+  "film/as time goes by": {
+    "origin": "midi",
+    "source": "BitMidi (sinatra-as-time-goes-by-k-mid, 88% align)",
+    "url": "https://bitmidi.com/sinatra-as-time-goes-by-k-mid",
+    "matchPct": 88,
+    "mode": "global"
+  },
+  "film/axel f": {
+    "origin": "arranged",
+    "style": "cinematic-epic",
+    "source": "Generated cinematic-epic piano arrangement from ABC chords & melody"
+  },
+  "film/chariots of fire": {
+    "origin": "midi",
+    "source": "BitMidi (theme-from-chariots-of-fire-1-mid, 81% align)",
+    "url": "https://bitmidi.com/theme-from-chariots-of-fire-1-mid",
+    "matchPct": 82,
+    "mode": "global"
+  },
+  "film/circle of life": {
+    "origin": "midi",
+    "source": "BitMidi (john-circle-of-life-k-mid, 82% align)",
+    "url": "https://bitmidi.com/john-circle-of-life-k-mid",
+    "matchPct": 82,
+    "mode": "global"
+  },
+  "film/colonel bogey": {
+    "origin": "midi",
+    "source": "BitMidi (new-york-filarmonic-colonen-bogey-mid, 98% align)",
+    "url": "https://bitmidi.com/new-york-filarmonic-colonen-bogey-mid",
+    "matchPct": 98,
+    "mode": "global"
+  },
+  "film/concerning hobbits": {
+    "origin": "arranged",
+    "style": "cinematic-lyrical",
+    "source": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
+  },
+  "film/ghostbusters": {
+    "origin": "midi",
+    "source": "BitMidi (ghostbusters-from-ghostbusters-2-mid, 100% align)",
+    "url": "https://bitmidi.com/ghostbusters-from-ghostbusters-2-mid",
+    "matchPct": 100,
+    "mode": "stitched(8)"
+  },
+  "film/herbie's theme": {
+    "origin": "arranged",
+    "style": "cinematic-epic",
+    "source": "Generated cinematic-epic piano arrangement from ABC chords & melody"
+  },
+  "film/herrmann/psycho": {
+    "origin": "midi",
+    "source": "BitMidi (psycho-mid, 100% align)",
+    "url": "https://bitmidi.com/psycho-mid",
+    "matchPct": 100,
+    "mode": "global"
+  },
+  "film/herrmann/twisted nerve": {
+    "origin": "arranged",
+    "style": "cinematic-epic",
+    "source": "Generated cinematic-epic piano arrangement from ABC chords & melody"
+  },
+  "film/high noon": {
+    "origin": "arranged",
+    "style": "cinematic-lyrical",
+    "source": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
+  },
+  "film/hisaishi/carrying you": {
+    "origin": "arranged",
+    "style": "cinematic-lyrical",
+    "source": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
+  },
+  "film/hisaishi/kiki_town": {
+    "origin": "arranged",
+    "style": "cinematic-lyrical",
+    "source": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
+  },
+  "film/hisaishi/merry go round of life": {
+    "origin": "midi",
+    "source": "BitMidi (joe-hisaishi-merry-go-round-of-life-howls-moving-castle-mid, 100% align)",
+    "url": "https://bitmidi.com/joe-hisaishi-merry-go-round-of-life-howls-moving-castle-mid",
+    "matchPct": 100,
+    "mode": "global"
+  },
+  "film/hisaishi/mononoke": {
+    "origin": "midi",
+    "source": "BitMidi (princess-mononoke-mononoke-hime-mid, 90% align)",
+    "url": "https://bitmidi.com/princess-mononoke-mononoke-hime-mid",
+    "matchPct": 91,
+    "mode": "global"
+  },
+  "film/hisaishi/sonatine": {
+    "origin": "arranged",
+    "style": "cinematic-lyrical",
+    "source": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
+  },
+  "film/hisaishi/summer": {
+    "origin": "arranged",
+    "style": "cinematic-lyrical",
+    "source": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
+  },
+  "film/hisaishi/tonari no totoro": {
+    "origin": "midi",
+    "source": "BitMidi (tonari-no-totoro-tonari-no-totoro-mid, 96% align)",
+    "url": "https://bitmidi.com/tonari-no-totoro-tonari-no-totoro-mid",
+    "matchPct": 97,
+    "mode": "global"
+  },
+  "film/horner/for the love of a princess": {
+    "origin": "arranged",
+    "style": "cinematic-lyrical",
+    "source": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
+  },
+  "film/horner/my heart will go on": {
+    "origin": "arranged",
+    "style": "cinematic-lyrical",
+    "source": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
+  },
+  "film/itsumo nando demo": {
+    "origin": "arranged",
+    "style": "waltz-romantic",
+    "source": "Generated waltz-romantic piano arrangement from ABC chords & melody"
+  },
+  "film/james bond theme": {
+    "origin": "midi",
+    "source": "BitMidi (james-bond-007-theme-mid, 85% align)",
+    "url": "https://bitmidi.com/james-bond-007-theme-mid",
+    "matchPct": 86,
+    "mode": "stitched(8)"
+  },
+  "film/laras theme": {
+    "origin": "arranged",
+    "style": "waltz-romantic",
+    "source": "Generated waltz-romantic piano arrangement from ABC chords & melody"
+  },
+  "film/laura": {
+    "origin": "midi",
+    "source": "BitMidi (laura-mid, 100% align)",
+    "url": "https://bitmidi.com/laura-mid",
+    "matchPct": 100,
+    "mode": "global"
+  },
+  "film/lets call the whole thing off": {
+    "origin": "midi",
+    "source": "BitMidi (lets-call-the-whole-thing-off-mid, 78% align)",
+    "url": "https://bitmidi.com/lets-call-the-whole-thing-off-mid",
+    "matchPct": 78,
+    "mode": "global"
+  },
+  "film/little shop of horrors/call back": {
+    "origin": "arranged",
+    "style": "pop-groove",
+    "source": "Generated pop-groove piano arrangement from ABC chords & melody"
+  },
+  "film/little shop of horrors/da-doo": {
+    "origin": "arranged",
+    "style": "pop-groove",
+    "source": "Generated pop-groove piano arrangement from ABC chords & melody"
+  },
+  "film/little shop of horrors/dentist": {
+    "origin": "midi",
+    "source": "BitMidi (dentist-mid, 91% align)",
+    "url": "https://bitmidi.com/dentist-mid",
+    "matchPct": 91,
+    "mode": "stitched(15)"
+  },
+  "film/little shop of horrors/dentist chair intro": {
+    "origin": "arranged",
+    "style": "pop-groove",
+    "source": "Generated pop-groove piano arrangement from ABC chords & melody"
+  },
+  "film/little shop of horrors/feed me": {
+    "origin": "arranged",
+    "style": "pop-groove",
+    "source": "Generated pop-groove piano arrangement from ABC chords & melody"
+  },
+  "film/little shop of horrors/gas": {
+    "origin": "arranged",
+    "style": "pop-groove",
+    "source": "Generated pop-groove piano arrangement from ABC chords & melody"
+  },
+  "film/little shop of horrors/grow for me": {
+    "origin": "arranged",
+    "style": "pop-groove",
+    "source": "Generated pop-groove piano arrangement from ABC chords & melody"
+  },
+  "film/little shop of horrors/meek shall inherit": {
+    "origin": "midi",
+    "source": "BitMidi (meek-mid, 91% align)",
+    "url": "https://bitmidi.com/meek-mid",
+    "matchPct": 92,
+    "mode": "global"
+  },
+  "film/little shop of horrors/mushnik and son": {
+    "origin": "arranged",
+    "style": "pop-groove",
+    "source": "Generated pop-groove piano arrangement from ABC chords & melody"
+  },
+  "film/little shop of horrors/prologue": {
+    "origin": "arranged",
+    "style": "pop-groove",
+    "source": "Generated pop-groove piano arrangement from ABC chords & melody"
+  },
+  "film/little shop of horrors/skid row": {
+    "origin": "midi",
+    "source": "BitMidi (skid-mid, 100% align)",
+    "url": "https://bitmidi.com/skid-mid",
+    "matchPct": 100,
+    "mode": "global"
+  },
+  "film/little shop of horrors/somewhere thats green": {
+    "origin": "arranged",
+    "style": "pop-groove",
+    "source": "Generated pop-groove piano arrangement from ABC chords & melody"
+  },
+  "film/little shop of horrors/sominex": {
+    "origin": "arranged",
+    "style": "pop-groove",
+    "source": "Generated pop-groove piano arrangement from ABC chords & melody"
+  },
+  "film/little shop of horrors/suddenly seymour": {
+    "origin": "arranged",
+    "style": "pop-groove",
+    "source": "Generated pop-groove piano arrangement from ABC chords & melody"
+  },
+  "film/little shop of horrors/suppertime": {
+    "origin": "arranged",
+    "style": "pop-groove",
+    "source": "Generated pop-groove piano arrangement from ABC chords & melody"
+  },
+  "film/little shop of horrors/ya never know": {
+    "origin": "arranged",
+    "style": "pop-groove",
+    "source": "Generated pop-groove piano arrangement from ABC chords & melody"
+  },
+  "film/love story": {
+    "origin": "arranged",
+    "style": "cinematic-lyrical",
+    "source": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
+  },
+  "film/married life": {
+    "origin": "arranged",
+    "style": "waltz-romantic",
+    "source": "Generated waltz-romantic piano arrangement from ABC chords & melody"
+  },
+  "film/merry christmas mr lawrence": {
+    "origin": "arranged",
+    "style": "cinematic-lyrical",
+    "source": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
+  },
+  "film/morricone/cinema paradiso": {
+    "origin": "arranged",
+    "style": "cinematic-lyrical",
+    "source": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
+  },
+  "film/morricone/gabriels oboe": {
+    "origin": "arranged",
+    "style": "cinematic-lyrical",
+    "source": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
+  },
+  "film/morricone/here's to you": {
+    "origin": "arranged",
+    "style": "cinematic-lyrical",
+    "source": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
+  },
+  "film/morricone/once upon a time in the west": {
+    "origin": "midi",
+    "source": "BitMidi (once-upon-a-time-in-the-west-1-mid, 100% align)",
+    "url": "https://bitmidi.com/once-upon-a-time-in-the-west-1-mid",
+    "matchPct": 100,
+    "mode": "global"
+  },
+  "film/morricone/the good the bad and the ugly": {
+    "origin": "midi",
+    "source": "BitMidi (the-good-the-bad-and-the-ugly-mid, 98% align)",
+    "url": "https://bitmidi.com/the-good-the-bad-and-the-ugly-mid",
+    "matchPct": 98,
+    "mode": "stitched(8)"
+  },
+  "film/nobody does it better": {
+    "origin": "midi",
+    "source": "BitMidi (nobody-does-it-better-from-james-bond-mid, 92% align)",
+    "url": "https://bitmidi.com/nobody-does-it-better-from-james-bond-mid",
+    "matchPct": 93,
+    "mode": "global"
+  },
+  "film/oh pretty woman": {
+    "origin": "midi",
+    "source": "BitMidi (pretty-woman-2-mid, 94% align)",
+    "url": "https://bitmidi.com/pretty-woman-2-mid",
+    "matchPct": 95,
+    "mode": "global"
+  },
+  "film/over the rainbow": {
+    "origin": "arranged",
+    "style": "cinematic-lyrical",
+    "source": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
+  },
+  "film/pink panther": {
+    "origin": "midi",
+    "source": "BitMidi (theme-from-the-pink-panther-1-mid, 98% align)",
+    "url": "https://bitmidi.com/theme-from-the-pink-panther-1-mid",
+    "matchPct": 99,
+    "mode": "global"
+  },
+  "film/poledouris/anvil of crom": {
+    "origin": "arranged",
+    "style": "cinematic-epic",
+    "source": "Generated cinematic-epic piano arrangement from ABC chords & melody"
+  },
+  "film/poledouris/flesh and blood": {
+    "origin": "arranged",
+    "style": "cinematic-epic",
+    "source": "Generated cinematic-epic piano arrangement from ABC chords & melody"
+  },
+  "film/poledouris/robocop": {
+    "origin": "arranged",
+    "style": "cinematic-epic",
+    "source": "Generated cinematic-epic piano arrangement from ABC chords & melody"
+  },
+  "film/poledouris/the hunt for red october": {
+    "origin": "arranged",
+    "style": "cinematic-epic",
+    "source": "Generated cinematic-epic piano arrangement from ABC chords & melody"
+  },
+  "film/poledouris/the orgy": {
+    "origin": "arranged",
+    "style": "waltz-romantic",
+    "source": "Generated waltz-romantic piano arrangement from ABC chords & melody"
+  },
+  "film/poledouris/theology civilization": {
+    "origin": "arranged",
+    "style": "waltz-romantic",
+    "source": "Generated waltz-romantic piano arrangement from ABC chords & melody"
+  },
+  "film/rodgers/edelweiss": {
+    "origin": "midi",
+    "source": "BitMidi (edelweiss-from-the-sound-of-music-mid, 100% align)",
+    "url": "https://bitmidi.com/edelweiss-from-the-sound-of-music-mid",
+    "matchPct": 100,
+    "mode": "global"
+  },
+  "film/rodgers/my favorite things": {
+    "origin": "midi",
+    "source": "BitMidi (favorite-mid, 100% align)",
+    "url": "https://bitmidi.com/favorite-mid",
+    "matchPct": 100,
+    "mode": "stitched(17)"
+  },
+  "film/singin in the rain": {
+    "origin": "midi",
+    "source": "BitMidi (singinintherain-mid, 85% align)",
+    "url": "https://bitmidi.com/singinintherain-mid",
+    "matchPct": 85,
+    "mode": "global"
+  },
+  "film/steiner/a summer place": {
+    "origin": "midi",
+    "source": "BitMidi (percy-faith-theme-from-a-summer-place-mid, 97% align)",
+    "url": "https://bitmidi.com/percy-faith-theme-from-a-summer-place-mid",
+    "matchPct": 98,
+    "mode": "global"
+  },
+  "film/steiner/taras theme": {
+    "origin": "arranged",
+    "style": "cinematic-lyrical",
+    "source": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
+  },
+  "film/the entertainer": {
+    "origin": "midi",
+    "source": "BitMidi (the-entertainer-mid, 100% align)",
+    "url": "https://bitmidi.com/the-entertainer-mid",
+    "matchPct": 100,
+    "mode": "global"
+  },
+  "film/the godfather": {
+    "origin": "midi",
+    "source": "BitMidi (dj-ali-godfather-mid, 96% align)",
+    "url": "https://bitmidi.com/dj-ali-godfather-mid",
+    "matchPct": 96,
+    "mode": "global"
+  },
+  "film/the lonely shepherd": {
+    "origin": "arranged",
+    "style": "cinematic-epic",
+    "source": "Generated cinematic-epic piano arrangement from ABC chords & melody"
+  },
+  "film/the magnificent seven": {
+    "origin": "arranged",
+    "style": "cinematic-epic",
+    "source": "Generated cinematic-epic piano arrangement from ABC chords & melody"
+  },
+  "film/the shadow of your smile": {
+    "origin": "arranged",
+    "style": "cinematic-epic",
+    "source": "Generated cinematic-epic piano arrangement from ABC chords & melody"
+  },
+  "film/the third man": {
+    "origin": "midi",
+    "source": "BitMidi (harry-lime-theme-from-the-third-man-1-mid, 90% align)",
+    "url": "https://bitmidi.com/harry-lime-theme-from-the-third-man-1-mid",
+    "matchPct": 91,
+    "mode": "global"
+  },
+  "film/tiersen/la valse d'amelie": {
+    "origin": "arranged",
+    "style": "waltz-romantic",
+    "source": "Generated waltz-romantic piano arrangement from ABC chords & melody"
+  },
+  "film/unchained melody": {
+    "origin": "arranged",
+    "style": "barcarolle-68",
+    "source": "Generated barcarolle-68 piano arrangement from ABC chords & melody"
+  },
+  "film/when you wish upon a star": {
+    "origin": "arranged",
+    "style": "cinematic-lyrical",
+    "source": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
+  },
+  "film/williams/across the stars": {
+    "origin": "arranged",
+    "style": "waltz-romantic",
+    "source": "Generated waltz-romantic piano arrangement from ABC chords & melody"
+  },
+  "film/williams/cantina band": {
+    "origin": "midi",
+    "source": "BitMidi (cantina-3-mid, 98% align)",
+    "url": "https://bitmidi.com/cantina-3-mid",
+    "matchPct": 98,
+    "mode": "global"
+  },
+  "film/williams/close encounters": {
+    "origin": "midi",
+    "source": "BitMidi (theme-from-close-encounters-of-the-third-kind-1-mid, 93% align)",
+    "url": "https://bitmidi.com/theme-from-close-encounters-of-the-third-kind-1-mid",
+    "matchPct": 93,
+    "mode": "stitched(5)"
+  },
+  "film/williams/duel of the fates": {
+    "origin": "midi",
+    "source": "BitMidi (fates-mid, 91% align)",
+    "url": "https://bitmidi.com/fates-mid",
+    "matchPct": 91,
+    "mode": "stitched(8)"
+  },
+  "film/williams/et flying theme": {
+    "origin": "arranged",
+    "style": "cinematic-epic",
+    "source": "Generated cinematic-epic piano arrangement from ABC chords & melody"
+  },
+  "film/williams/hedwigs theme": {
+    "origin": "arranged",
+    "style": "waltz-romantic",
+    "source": "Generated waltz-romantic piano arrangement from ABC chords & melody"
+  },
+  "film/williams/hook": {
+    "origin": "arranged",
+    "style": "cinematic-epic",
+    "source": "Generated cinematic-epic piano arrangement from ABC chords & melody"
+  },
+  "film/williams/hymn to the fallen": {
+    "origin": "arranged",
+    "style": "cinematic-lyrical",
+    "source": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
+  },
+  "film/williams/imperial march": {
+    "origin": "midi",
+    "source": "BitMidi (imperial-mid, 92% align)",
+    "url": "https://bitmidi.com/imperial-mid",
+    "matchPct": 92,
+    "mode": "global"
+  },
+  "film/williams/jaws theme": {
+    "origin": "arranged",
+    "style": "cinematic-epic",
+    "source": "Generated cinematic-epic piano arrangement from ABC chords & melody"
+  },
+  "film/williams/jurassic park": {
+    "origin": "midi",
+    "source": "BitMidi (jurassic-mid, 100% align)",
+    "url": "https://bitmidi.com/jurassic-mid",
+    "matchPct": 100,
+    "mode": "global"
+  },
+  "film/williams/princess leias theme": {
+    "origin": "arranged",
+    "style": "cinematic-lyrical",
+    "source": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
+  },
+  "film/williams/raiders march": {
+    "origin": "midi",
+    "source": "BitMidi (raiders-mid, 97% align)",
+    "url": "https://bitmidi.com/raiders-mid",
+    "matchPct": 97,
+    "mode": "global"
+  },
+  "film/williams/schindlers list": {
+    "origin": "arranged",
+    "style": "cinematic-lyrical",
+    "source": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
+  },
+  "film/williams/somewhere in my memory": {
+    "origin": "arranged",
+    "style": "cinematic-lyrical",
+    "source": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
+  },
+  "film/williams/star wars main theme": {
+    "origin": "arranged",
+    "style": "cinematic-epic",
+    "source": "Generated cinematic-epic piano arrangement from ABC chords & melody"
+  },
+  "film/williams/superman march": {
+    "origin": "midi",
+    "source": "BitMidi (superman-3-mid, 98% align)",
+    "url": "https://bitmidi.com/superman-3-mid",
+    "matchPct": 99,
+    "mode": "global"
+  },
+  "film/williams/the force theme": {
+    "origin": "arranged",
+    "style": "cinematic-epic",
+    "source": "Generated cinematic-epic piano arrangement from ABC chords & melody"
+  },
+  "film/williams/the olympic spirit": {
+    "origin": "midi",
+    "source": "BitMidi (the-olympic-spirit-mid, 98% align)",
+    "url": "https://bitmidi.com/the-olympic-spirit-mid",
+    "matchPct": 99,
+    "mode": "global"
+  },
+  "film/williams/yodas theme": {
+    "origin": "arranged",
+    "style": "cinematic-lyrical",
+    "source": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
+  },
+  "film/yumejis theme": {
+    "origin": "arranged",
+    "style": "waltz-romantic",
+    "source": "Generated waltz-romantic piano arrangement from ABC chords & melody"
+  },
+  "film/zimmer/chevaliers de sangreal": {
+    "origin": "arranged",
+    "style": "cinematic-lyrical",
+    "source": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
+  },
+  "film/zimmer/cornfield chase": {
+    "origin": "arranged",
+    "style": "waltz-romantic",
+    "source": "Generated waltz-romantic piano arrangement from ABC chords & melody"
+  },
+  "film/zimmer/crimson tide": {
+    "origin": "arranged",
+    "style": "cinematic-lyrical",
+    "source": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
+  },
+  "film/zimmer/davy jones": {
+    "origin": "midi",
+    "source": "BitMidi (pirates-of-the-caribbean-davy-jones-mid, 100% align)",
+    "url": "https://bitmidi.com/pirates-of-the-caribbean-davy-jones-mid",
+    "matchPct": 100,
+    "mode": "global"
+  },
+  "film/zimmer/discombobulate": {
+    "origin": "arranged",
+    "style": "cinematic-epic",
+    "source": "Generated cinematic-epic piano arrangement from ABC chords & melody"
+  },
+  "film/zimmer/driving miss daisy": {
+    "origin": "arranged",
+    "style": "cinematic-epic",
+    "source": "Generated cinematic-epic piano arrangement from ABC chords & melody"
+  },
+  "film/zimmer/hes a pirate": {
+    "origin": "midi",
+    "source": "BitMidi (pirates-of-the-caribbean-hes-a-pirate-3-mid, 92% align)",
+    "url": "https://bitmidi.com/pirates-of-the-caribbean-hes-a-pirate-3-mid",
+    "matchPct": 93,
+    "mode": "stitched(12)"
+  },
+  "film/zimmer/jack sparrow": {
+    "origin": "arranged",
+    "style": "cinematic-epic",
+    "source": "Generated cinematic-epic piano arrangement from ABC chords & melody"
+  },
+  "film/zimmer/man of steel": {
+    "origin": "arranged",
+    "style": "cinematic-lyrical",
+    "source": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
+  },
+  "film/zimmer/now we are free": {
+    "origin": "arranged",
+    "style": "cinematic-epic",
+    "source": "Generated cinematic-epic piano arrangement from ABC chords & melody"
+  },
+  "film/zimmer/oogway ascends": {
+    "origin": "arranged",
+    "style": "cinematic-lyrical",
+    "source": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
+  },
+  "film/zimmer/rain man": {
+    "origin": "arranged",
+    "style": "cinematic-lyrical",
+    "source": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
+  },
+  "film/zimmer/spirit reunion": {
+    "origin": "arranged",
+    "style": "cinematic-epic",
+    "source": "Generated cinematic-epic piano arrangement from ABC chords & melody"
+  },
+  "film/zimmer/tennessee": {
+    "origin": "arranged",
+    "style": "cinematic-lyrical",
+    "source": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
+  },
+  "film/zimmer/the dark knight": {
+    "origin": "arranged",
+    "style": "cinematic-epic",
+    "source": "Generated cinematic-epic piano arrangement from ABC chords & melody"
+  },
+  "film/zimmer/the rock": {
+    "origin": "arranged",
+    "style": "cinematic-epic",
+    "source": "Generated cinematic-epic piano arrangement from ABC chords & melody"
+  },
+  "film/zimmer/this land": {
+    "origin": "arranged",
+    "style": "cinematic-lyrical",
+    "source": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
+  },
+  "film/zimmer/time": {
+    "origin": "arranged",
+    "style": "cinematic-lyrical",
+    "source": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
+  },
+  "film/zorba": {
+    "origin": "midi",
+    "source": "BitMidi (zorbas-dance-2-mid, 85% align)",
+    "url": "https://bitmidi.com/zorbas-dance-2-mid",
+    "matchPct": 86,
+    "mode": "global"
+  },
+  "finnish/ievan_polkka": {
+    "origin": "arranged",
+    "style": "classical-alberti",
+    "source": "Generated classical-alberti piano arrangement from ABC chords & melody"
+  },
+  "finnish/maamme": {
+    "origin": "arranged",
+    "style": "waltz-romantic",
+    "source": "Generated waltz-romantic piano arrangement from ABC chords & melody"
+  },
+  "finnish/mansikka": {
+    "origin": "arranged",
+    "style": "classical-alberti",
+    "source": "Generated classical-alberti piano arrangement from ABC chords & melody"
+  },
+  "finnish/ol kaunis kesailta": {
+    "origin": "arranged",
+    "style": "classical-alberti",
+    "source": "Generated classical-alberti piano arrangement from ABC chords & melody"
+  },
+  "finnish/tuu tuu tupakkarulla": {
+    "origin": "arranged",
+    "style": "cinematic-lyrical",
+    "source": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
+  },
+  "french/Reel du repertoire des freres pigeon": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "french/belle qui tiens ma vie": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "french/branle des chevaux": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "french/douce dame jolie": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "french/hymne a l'amour": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "french/j'ai vu le loup": {
+    "origin": "arranged",
+    "style": "cinematic-lyrical",
+    "source": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
+  },
+  "french/la foule": {
+    "origin": "arranged",
+    "style": "waltz-romantic",
+    "source": "Generated waltz-romantic piano arrangement from ABC chords & melody"
+  },
+  "french/la goualante du pauvre jean": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "french/la mer": {
+    "origin": "midi",
+    "source": "BitMidi (la-mer-2-mid, 83% align)",
+    "url": "https://bitmidi.com/la-mer-2-mid",
+    "matchPct": 84,
+    "mode": "global"
+  },
+  "french/la vie en rose": {
+    "origin": "arranged",
+    "style": "cinematic-lyrical",
+    "source": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
+  },
+  "french/le temps des cerises": {
+    "origin": "arranged",
+    "style": "waltz-romantic",
+    "source": "Generated waltz-romantic piano arrangement from ABC chords & melody"
+  },
+  "french/mistral gagnant": {
+    "origin": "arranged",
+    "style": "barcarolle-68",
+    "source": "Generated barcarolle-68 piano arrangement from ABC chords & melody"
+  },
+  "french/non je ne regrette rien": {
+    "origin": "arranged",
+    "style": "barcarolle-68",
+    "source": "Generated barcarolle-68 piano arrangement from ABC chords & melody"
+  },
+  "french/sous le ciel de paris": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "french/tourdion": {
+    "origin": "arranged",
+    "style": "barcarolle-68",
+    "source": "Generated barcarolle-68 piano arrangement from ABC chords & melody"
+  },
+  "galician/muineira de chantada": {
+    "origin": "arranged",
+    "style": "barcarolle-68",
+    "source": "Generated barcarolle-68 piano arrangement from ABC chords & melody"
+  },
+  "georgian/gandagana": {
+    "origin": "arranged-harmonized",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement (Viterbi-harmonized from ABC melody)"
+  },
+  "german/ach bittrer winter": {
+    "origin": "arranged",
+    "style": "waltz-romantic",
+    "source": "Generated waltz-romantic piano arrangement from ABC chords & melody"
+  },
+  "german/es freit ein wilder wassermann": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "german/es geht eine dunkle wolk herein": {
+    "origin": "arranged",
+    "style": "waltz-romantic",
+    "source": "Generated waltz-romantic piano arrangement from ABC chords & melody"
+  },
+  "german/es ist ein schnitter": {
+    "origin": "arranged",
+    "style": "waltz-romantic",
+    "source": "Generated waltz-romantic piano arrangement from ABC chords & melody"
+  },
+  "german/es waren zwei koenigskinder": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "german/es zogen drei burschen": {
+    "origin": "arranged",
+    "style": "waltz-romantic",
+    "source": "Generated waltz-romantic piano arrangement from ABC chords & melody"
+  },
+  "german/feinsliebchen du sollst mir nicht barfuss gehn": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "german/ich fahr dahin": {
+    "origin": "arranged",
+    "style": "waltz-romantic",
+    "source": "Generated waltz-romantic piano arrangement from ABC chords & melody"
+  },
+  "german/ich hab die nacht getraeumet": {
+    "origin": "arranged",
+    "style": "barcarolle-68",
+    "source": "Generated barcarolle-68 piano arrangement from ABC chords & melody"
+  },
+  "german/innsbruck ich muss dich lassen": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "german/kein schoener land": {
+    "origin": "arranged",
+    "style": "waltz-romantic",
+    "source": "Generated waltz-romantic piano arrangement from ABC chords & melody"
+  },
+  "german/lili marleen": {
+    "origin": "midi",
+    "source": "BitMidi (lili-marleen-mid, 98% align)",
+    "url": "https://bitmidi.com/lili-marleen-mid",
+    "matchPct": 98,
+    "mode": "global"
+  },
+  "german/maria durch ein dornwald ging": {
+    "origin": "arranged",
+    "style": "cinematic-lyrical",
+    "source": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
+  },
+  "german/muss i denn": {
+    "origin": "midi",
+    "source": "BitMidi (muss-i-denn-zum-stadele-hinaus-mid, 85% align)",
+    "url": "https://bitmidi.com/muss-i-denn-zum-stadele-hinaus-mid",
+    "matchPct": 86,
+    "mode": "global"
+  },
+  "german/o strassburg o strassburg": {
+    "origin": "arranged",
+    "style": "cinematic-lyrical",
+    "source": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
+  },
+  "german/verstohlen geht der mond auf": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "ghanaian/tue tue": {
+    "origin": "arranged",
+    "style": "classical-alberti",
+    "source": "Generated classical-alberti piano arrangement from ABC chords & melody"
+  },
+  "greek/kritikos syrtos": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "greek/misirlou": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "greek/seikilos epitaph": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "hawaiian/aloha oe": {
+    "origin": "arranged",
+    "style": "cinematic-lyrical",
+    "source": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
+  },
+  "hungarian/bujj bujj zold ag": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "hungarian/csak egy szep lany van a vilagon": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "hungarian/tavaszi szel vizet araszt": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "indian/vande mataram": {
+    "origin": "arranged",
+    "style": "classical-alberti",
+    "source": "Generated classical-alberti piano arrangement from ABC chords & melody"
+  },
+  "indonesian/rasa sayange": {
+    "origin": "arranged",
+    "style": "east-asian-pentatonic",
+    "source": "Generated east-asian-pentatonic piano arrangement from ABC chords & melody"
+  },
+  "inuit/the returning hunter": {
+    "origin": "arranged",
+    "style": "cinematic-lyrical",
+    "source": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
+  },
+  "iranian/mamasani": {
+    "origin": "arranged",
+    "style": "waltz-romantic",
+    "source": "Generated waltz-romantic piano arrangement from ABC chords & melody"
+  },
+  "irish/carolans concerto": {
+    "origin": "arranged",
+    "style": "celtic-folk",
+    "source": "Generated celtic-folk piano arrangement from ABC chords & melody"
+  },
+  "irish/drowsy maggie": {
+    "origin": "arranged",
+    "style": "celtic-folk",
+    "source": "Generated celtic-folk piano arrangement from ABC chords & melody"
+  },
+  "irish/fanny power": {
+    "origin": "arranged",
+    "style": "celtic-folk",
+    "source": "Generated celtic-folk piano arrangement from ABC chords & melody"
+  },
+  "irish/johnny i hardly knew ya": {
+    "origin": "arranged",
+    "style": "celtic-folk",
+    "source": "Generated celtic-folk piano arrangement from ABC chords & melody"
+  },
+  "irish/londonderry air": {
+    "origin": "arranged",
+    "style": "celtic-folk",
+    "source": "Generated celtic-folk piano arrangement from ABC chords & melody"
+  },
+  "irish/morrisons jig": {
+    "origin": "arranged",
+    "style": "celtic-folk",
+    "source": "Generated celtic-folk piano arrangement from ABC chords & melody"
+  },
+  "irish/oro se do bheatha bhaile": {
+    "origin": "arranged",
+    "style": "celtic-folk",
+    "source": "Generated celtic-folk piano arrangement from ABC chords & melody"
+  },
+  "irish/planxty irwin": {
+    "origin": "arranged",
+    "style": "celtic-folk",
+    "source": "Generated celtic-folk piano arrangement from ABC chords & melody"
+  },
+  "irish/she moved through the fair": {
+    "origin": "arranged",
+    "style": "celtic-folk",
+    "source": "Generated celtic-folk piano arrangement from ABC chords & melody"
+  },
+  "irish/si bheag si mhor": {
+    "origin": "arranged",
+    "style": "celtic-folk",
+    "source": "Generated celtic-folk piano arrangement from ABC chords & melody"
+  },
+  "irish/tabhair dom do lamh": {
+    "origin": "arranged",
+    "style": "celtic-folk",
+    "source": "Generated celtic-folk piano arrangement from ABC chords & melody"
+  },
+  "irish/the banshee": {
+    "origin": "arranged",
+    "style": "celtic-folk",
+    "source": "Generated celtic-folk piano arrangement from ABC chords & melody"
+  },
+  "irish/the butterfly": {
+    "origin": "arranged",
+    "style": "celtic-folk",
+    "source": "Generated celtic-folk piano arrangement from ABC chords & melody"
+  },
+  "irish/the coolin": {
+    "origin": "arranged",
+    "style": "celtic-folk",
+    "source": "Generated celtic-folk piano arrangement from ABC chords & melody"
+  },
+  "irish/the foggy dew": {
+    "origin": "arranged",
+    "style": "celtic-folk",
+    "source": "Generated celtic-folk piano arrangement from ABC chords & melody"
+  },
+  "irish/the south wind": {
+    "origin": "arranged",
+    "style": "celtic-folk",
+    "source": "Generated celtic-folk piano arrangement from ABC chords & melody"
+  },
+  "irish/the wild rover": {
+    "origin": "arranged",
+    "style": "celtic-folk",
+    "source": "Generated celtic-folk piano arrangement from ABC chords & melody"
+  },
+  "israeli/artsa alinu": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "israeli/dodi li": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "israeli/erev shel shoshanim": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "israeli/hatikvah": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "israeli/hava nagila": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "israeli/hevenu shalom aleichem": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "israeli/hine ma tov": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "israeli/ma navu": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "israeli/mayim mayim": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "israeli/shalom chaverim": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "israeli/tzena tzena": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "israeli/yerushalayim shel zahav": {
+    "origin": "arranged",
+    "style": "waltz-romantic",
+    "source": "Generated waltz-romantic piano arrangement from ABC chords & melody"
+  },
+  "israeli/zum gali gali": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "italian/bandiera_rossa": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "italian/bella ciao": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "italian/tarantella napoletana": {
+    "origin": "arranged",
+    "style": "barcarolle-68",
+    "source": "Generated barcarolle-68 piano arrangement from ABC chords & melody"
+  },
+  "italian/vitti na crozza": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "jamaican/banana boat song": {
+    "origin": "arranged",
+    "style": "classical-alberti",
+    "source": "Generated classical-alberti piano arrangement from ABC chords & melody"
+  },
+  "japanese/akai kutsu": {
+    "origin": "arranged",
+    "style": "east-asian-pentatonic",
+    "source": "Generated east-asian-pentatonic piano arrangement from ABC chords & melody"
+  },
+  "japanese/akatombo": {
+    "origin": "arranged",
+    "style": "east-asian-pentatonic",
+    "source": "Generated east-asian-pentatonic piano arrangement from ABC chords & melody"
+  },
+  "japanese/doko ka de haru ga": {
+    "origin": "arranged",
+    "style": "east-asian-pentatonic",
+    "source": "Generated east-asian-pentatonic piano arrangement from ABC chords & melody"
+  },
+  "japanese/edo komoriuta": {
+    "origin": "arranged",
+    "style": "east-asian-pentatonic",
+    "source": "Generated east-asian-pentatonic piano arrangement from ABC chords & melody"
+  },
+  "japanese/furusato": {
+    "origin": "arranged",
+    "style": "east-asian-pentatonic",
+    "source": "Generated east-asian-pentatonic piano arrangement from ABC chords & melody"
+  },
+  "japanese/fuyu keshiki": {
+    "origin": "arranged",
+    "style": "east-asian-pentatonic",
+    "source": "Generated east-asian-pentatonic piano arrangement from ABC chords & melody"
+  },
+  "japanese/hama chidori": {
+    "origin": "midi",
+    "source": "BitMidi (hama-mid, 100% align)",
+    "url": "https://bitmidi.com/hama-mid",
+    "matchPct": 100,
+    "mode": "global"
+  },
+  "japanese/hamabe no uta": {
+    "origin": "arranged",
+    "style": "east-asian-pentatonic",
+    "source": "Generated east-asian-pentatonic piano arrangement from ABC chords & melody"
+  },
+  "japanese/hana": {
+    "origin": "arranged",
+    "style": "east-asian-pentatonic",
+    "source": "Generated east-asian-pentatonic piano arrangement from ABC chords & melody"
+  },
+  "japanese/hanagasa ondo": {
+    "origin": "arranged",
+    "style": "east-asian-pentatonic",
+    "source": "Generated east-asian-pentatonic piano arrangement from ABC chords & melody"
+  },
+  "japanese/haru no ogawa": {
+    "origin": "arranged",
+    "style": "east-asian-pentatonic",
+    "source": "Generated east-asian-pentatonic piano arrangement from ABC chords & melody"
+  },
+  "japanese/hashire kotaro": {
+    "origin": "arranged",
+    "style": "east-asian-pentatonic",
+    "source": "Generated east-asian-pentatonic piano arrangement from ABC chords & melody"
+  },
+  "japanese/kagome kagome": {
+    "origin": "arranged",
+    "style": "east-asian-pentatonic",
+    "source": "Generated east-asian-pentatonic piano arrangement from ABC chords & melody"
+  },
+  "japanese/koinobori": {
+    "origin": "arranged",
+    "style": "east-asian-pentatonic",
+    "source": "Generated east-asian-pentatonic piano arrangement from ABC chords & melody"
+  },
+  "japanese/kojo no tsuki": {
+    "origin": "arranged",
+    "style": "east-asian-pentatonic",
+    "source": "Generated east-asian-pentatonic piano arrangement from ABC chords & melody"
+  },
+  "japanese/momiji": {
+    "origin": "arranged",
+    "style": "east-asian-pentatonic",
+    "source": "Generated east-asian-pentatonic piano arrangement from ABC chords & melody"
+  },
+  "japanese/oborozukiyo": {
+    "origin": "arranged",
+    "style": "east-asian-pentatonic",
+    "source": "Generated east-asian-pentatonic piano arrangement from ABC chords & melody"
+  },
+  "japanese/sakura": {
+    "origin": "midi",
+    "source": "BitMidi (sakura-sakura-mid, 98% align)",
+    "url": "https://bitmidi.com/sakura-sakura-mid",
+    "matchPct": 98,
+    "mode": "global"
+  },
+  "japanese/tinsagu nu hana": {
+    "origin": "arranged",
+    "style": "east-asian-pentatonic",
+    "source": "Generated east-asian-pentatonic piano arrangement from ABC chords & melody"
+  },
+  "japanese/tooryanse": {
+    "origin": "arranged",
+    "style": "east-asian-pentatonic",
+    "source": "Generated east-asian-pentatonic piano arrangement from ABC chords & melody"
+  },
+  "japanese/umi": {
+    "origin": "arranged",
+    "style": "east-asian-pentatonic",
+    "source": "Generated east-asian-pentatonic piano arrangement from ABC chords & melody"
+  },
+  "japanese/ureshii hinamatsuri": {
+    "origin": "arranged",
+    "style": "east-asian-pentatonic",
+    "source": "Generated east-asian-pentatonic piano arrangement from ABC chords & melody"
+  },
+  "japanese/yuuhi": {
+    "origin": "arranged",
+    "style": "east-asian-pentatonic",
+    "source": "Generated east-asian-pentatonic piano arrangement from ABC chords & melody"
+  },
+  "jazz/all of me": {
+    "origin": "arranged",
+    "style": "jazz-swing",
+    "source": "Generated jazz-swing piano arrangement from ABC chords & melody"
+  },
+  "jazz/autumn leaves": {
+    "origin": "arranged",
+    "style": "jazz-swing",
+    "source": "Generated jazz-swing piano arrangement from ABC chords & melody"
+  },
+  "jazz/blue bossa": {
+    "origin": "arranged",
+    "style": "jazz-bossa",
+    "source": "Generated jazz-bossa piano arrangement from ABC chords & melody"
+  },
+  "jazz/blue monk": {
+    "origin": "midi",
+    "source": "BitMidi (blue-monk-mid, 100% align)",
+    "url": "https://bitmidi.com/blue-monk-mid",
+    "matchPct": 100,
+    "mode": "global"
+  },
+  "jazz/blue moon": {
+    "origin": "arranged",
+    "style": "jazz-swing",
+    "source": "Generated jazz-swing piano arrangement from ABC chords & melody"
+  },
+  "jazz/bye bye blackbird": {
+    "origin": "arranged",
+    "style": "jazz-swing",
+    "source": "Generated jazz-swing piano arrangement from ABC chords & melody"
+  },
+  "jazz/comin home baby": {
+    "origin": "arranged",
+    "style": "jazz-swing",
+    "source": "Generated jazz-swing piano arrangement from ABC chords & melody"
+  },
+  "jazz/corea/childrens song 01": {
+    "origin": "midi",
+    "source": "Hamienet/Yamaha Piano MIDI (#331108281180895, Children's Song No. 1, melody-subtracted)",
+    "url": "https://www.hamienet.com/midi331108281180895.html"
+  },
+  "jazz/corea/childrens song 06": {
+    "origin": "midi",
+    "source": "Hamienet/Yamaha Piano MIDI (#331056327910133, Children's Song No. 6, melody-subtracted)",
+    "url": "https://www.hamienet.com/midi331056327910133.html"
+  },
+  "jazz/corea/childrens song 14": {
+    "origin": "midi",
+    "source": "Hamienet/Yamaha Piano MIDI (#331029277414120, Children's Song No. 14, melody-subtracted)",
+    "url": "https://www.hamienet.com/midi331029277414120.html"
+  },
+  "jazz/days of wine and roses": {
+    "origin": "arranged",
+    "style": "jazz-swing",
+    "source": "Generated jazz-swing piano arrangement from ABC chords & melody"
+  },
+  "jazz/embraceable you": {
+    "origin": "arranged",
+    "style": "jazz-swing",
+    "source": "Generated jazz-swing piano arrangement from ABC chords & melody"
+  },
+  "jazz/girl from ipanema": {
+    "origin": "arranged",
+    "style": "jazz-bossa",
+    "source": "Generated jazz-bossa piano arrangement from ABC chords & melody"
+  },
+  "jazz/in a mellow tone": {
+    "origin": "arranged-harmonized",
+    "style": "jazz-swing",
+    "source": "Generated jazz-swing piano arrangement (Viterbi-harmonized from ABC melody)"
+  },
+  "jazz/lullaby of birdland": {
+    "origin": "arranged",
+    "style": "jazz-swing",
+    "source": "Generated jazz-swing piano arrangement from ABC chords & melody"
+  },
+  "jazz/moon river": {
+    "origin": "midi",
+    "source": "BitMidi (moon-river-1-mid, 97% align)",
+    "url": "https://bitmidi.com/moon-river-1-mid",
+    "matchPct": 97,
+    "mode": "global"
+  },
+  "jazz/my funny valentine": {
+    "origin": "arranged",
+    "style": "jazz-swing",
+    "source": "Generated jazz-swing piano arrangement from ABC chords & melody"
+  },
+  "jazz/night and day": {
+    "origin": "arranged",
+    "style": "jazz-swing",
+    "source": "Generated jazz-swing piano arrangement from ABC chords & melody"
+  },
+  "jazz/satin doll": {
+    "origin": "midi",
+    "source": "BitMidi (satin-doll-mid, 79% align)",
+    "url": "https://bitmidi.com/satin-doll-mid",
+    "matchPct": 79,
+    "mode": "global"
+  },
+  "jazz/someone to watch over me": {
+    "origin": "midi",
+    "source": "BitMidi (n-costa-someone-to-watch-over-me-mid, 90% align)",
+    "url": "https://bitmidi.com/n-costa-someone-to-watch-over-me-mid",
+    "matchPct": 90,
+    "mode": "global"
+  },
+  "jazz/summertime": {
+    "origin": "arranged",
+    "style": "jazz-swing",
+    "source": "Generated jazz-swing piano arrangement from ABC chords & melody"
+  },
+  "jazz/sweet georgia brown": {
+    "origin": "arranged",
+    "style": "jazz-swing",
+    "source": "Generated jazz-swing piano arrangement from ABC chords & melody"
+  },
+  "jazz/take the a train": {
+    "origin": "midi",
+    "source": "BitMidi (take-the-a-train-3-mid, 77% align)",
+    "url": "https://bitmidi.com/take-the-a-train-3-mid",
+    "matchPct": 78,
+    "mode": "global"
+  },
+  "jazz/tea for two": {
+    "origin": "arranged",
+    "style": "jazz-swing",
+    "source": "Generated jazz-swing piano arrangement from ABC chords & melody"
+  },
+  "jazz/the way you look tonight": {
+    "origin": "midi",
+    "source": "BitMidi (the-way-you-look-tonight-from-the-way-you-look-tonight-mid, 100% align)",
+    "url": "https://bitmidi.com/the-way-you-look-tonight-from-the-way-you-look-tonight-mid",
+    "matchPct": 100,
+    "mode": "global"
+  },
+  "kazakh/mayila": {
+    "origin": "arranged",
+    "style": "waltz-romantic",
+    "source": "Generated waltz-romantic piano arrangement from ABC chords & melody"
+  },
+  "kenyan/jambo bwana": {
+    "origin": "arranged",
+    "style": "classical-alberti",
+    "source": "Generated classical-alberti piano arrangement from ABC chords & melody"
+  },
+  "klezmer/a dreidele far alle  freilachs": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/a glezele lchaym": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/a glezele yash": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/a hoolyeh tanz": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/a laibediga honga": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/a nacht in gan eydn": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/abe schwartzs famous sher": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/abi gezint": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/alle bruder": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/alter sher": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/anushka": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/araber tants": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/arum dem fayer": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/asher bara 1": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/asher bara 2": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/asher bara 3": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/ayli lyuli": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/baym rebins sude": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/baym rebn in palestine": {
+    "origin": "arranged",
+    "style": "waltz-romantic",
+    "source": "Generated waltz-romantic piano arrangement from ABC chords & melody"
+  },
+  "klezmer/belfs carnival": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/belzer nigun": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/bessaraber khusidl": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/billys freilach": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/billys khosidl": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/bobover wedding march": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/boibriker freilach": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/boiereasca": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/braneles chasene": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/broyges tants": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/buhusher chosidl": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/bulgar charles cormans": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/bulgar henry weinsteins": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/bulgar in d": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/bulgar joe kutchers 1": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/bulgar joe kutchers 2": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/bulgar mazl tov": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/carpathian tune": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/chasene valtz": {
+    "origin": "arranged",
+    "style": "waltz-romantic",
+    "source": "Generated waltz-romantic piano arrangement from ABC chords & melody"
+  },
+  "klezmer/chusidl": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/dem milners trern": {
+    "origin": "arranged",
+    "style": "waltz-romantic",
+    "source": "Generated waltz-romantic piano arrangement from ABC chords & melody"
+  },
+  "klezmer/dem rebns nign": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/dem trisker rebns khusid": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/der alte tziganer": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/der gasn nigun": {
+    "origin": "arranged",
+    "style": "waltz-romantic",
+    "source": "Generated waltz-romantic piano arrangement from ABC chords & melody"
+  },
+  "klezmer/der heyser bulgar": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/der hoyfzinger": {
+    "origin": "arranged",
+    "style": "waltz-romantic",
+    "source": "Generated waltz-romantic piano arrangement from ABC chords & melody"
+  },
+  "klezmer/der muvzinikal": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/der shtiller bulgar": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/di goldene khasene": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/di grine kusine": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/di rayze nukh amerike": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/die mame is gegangen in markt areyn": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/drey dreydlekh": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/drohobitsher khusid": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/epstein bulgar": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/essen esst zich": {
+    "origin": "arranged",
+    "style": "waltz-romantic",
+    "source": "Generated waltz-romantic piano arrangement from ABC chords & melody"
+  },
+  "klezmer/fanfara suceava": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/firn di mekhutonim aheym": {
+    "origin": "arranged",
+    "style": "waltz-romantic",
+    "source": "Generated waltz-romantic piano arrangement from ABC chords & melody"
+  },
+  "klezmer/flatbush waltz": {
+    "origin": "arranged",
+    "style": "waltz-romantic",
+    "source": "Generated waltz-romantic piano arrangement from ABC chords & melody"
+  },
+  "klezmer/frailach": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/freilach the silver wedding 1": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/freilach the silver wedding 2": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/freilag": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/freilakhs hulye kaptsn": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/freilakhs shlimazl haysin": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/freilechs von der chuppe": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/freylachs": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/freylachs in d minor 1": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/freylachs in d minor 2": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/freylachs leybele basyak": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/freylekhs": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/fun der khupe": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/fun tashlikh": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/garofitsa freylach": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/germans freilachs": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/glick": {
+    "origin": "arranged",
+    "style": "waltz-romantic",
+    "source": "Generated waltz-romantic piano arrangement from ABC chords & melody"
+  },
+  "klezmer/goldenshteyn hora": {
+    "origin": "arranged",
+    "style": "waltz-romantic",
+    "source": "Generated waltz-romantic piano arrangement from ABC chords & melody"
+  },
+  "klezmer/gut morgn": {
+    "origin": "arranged",
+    "style": "waltz-romantic",
+    "source": "Generated waltz-romantic piano arrangement from ABC chords & melody"
+  },
+  "klezmer/gypsy bulgar": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/hasidic waltz": {
+    "origin": "arranged",
+    "style": "waltz-romantic",
+    "source": "Generated waltz-romantic piano arrangement from ABC chords & melody"
+  },
+  "klezmer/haynt iz purim brider": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/hob ich mir an altn dajm": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/hop mayne homntashn": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/hopkele": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/hora agadati": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/hora fetelor": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/hora la patru": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/in odess": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/iras sher": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/itamar freilach": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/itsik hot khasene gehat": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/itzikel": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/jewish freilakhs": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/kamjensl freilach": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/kandels hora": {
+    "origin": "arranged",
+    "style": "waltz-romantic",
+    "source": "Generated waltz-romantic piano arrangement from ABC chords & melody"
+  },
+  "klezmer/karapyet": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/kasatske dg": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/keshenever bulgar": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/keshever shtikele": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/khasidim tanz": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/khosid dance": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/khosid wedding dance": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/khosidl": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/khupa tanz 2": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/kishiniever bulgar a bulgar from kishiniev": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/kolomeike 1": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/kolomeike 2": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/lebedich un freilech": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/leben zol palestina": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/leybedik russian bulgar": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/long live the nigun": {
+    "origin": "arranged",
+    "style": "waltz-romantic",
+    "source": "Generated waltz-romantic piano arrangement from ABC chords & melody"
+  },
+  "klezmer/mayn rue platz": {
+    "origin": "arranged",
+    "style": "waltz-romantic",
+    "source": "Generated waltz-romantic piano arrangement from ABC chords & melody"
+  },
+  "klezmer/mazel": {
+    "origin": "arranged",
+    "style": "waltz-romantic",
+    "source": "Generated waltz-romantic piano arrangement from ABC chords & melody"
+  },
+  "klezmer/mein shtetl yass": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/melodica bulgar": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/mhera": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/mitzvo tants mit der kale": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/moldavian tants": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/monastritch": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/naftule shpil es nokh amol": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/nakhes fun kinder": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/niftys freylekhs": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/nigun sameach": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/noch a bissel": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/odessa bulgar": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/oi shloimele": {
+    "origin": "arranged",
+    "style": "waltz-romantic",
+    "source": "Generated waltz-romantic piano arrangement from ABC chords & melody"
+  },
+  "klezmer/oi tate": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/oj dortn": {
+    "origin": "arranged",
+    "style": "waltz-romantic",
+    "source": "Generated waltz-romantic piano arrangement from ABC chords & melody"
+  },
+  "klezmer/ojfn veg stejt a bojm": {
+    "origin": "arranged",
+    "style": "waltz-romantic",
+    "source": "Generated waltz-romantic piano arrangement from ABC chords & melody"
+  },
+  "klezmer/ot azoy": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/patch tanz": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/regndl": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/rumanian bulgar": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/rumanian bulgar freylach": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/rumshinsky bulgur": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/russian freilach": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/russian sher": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/sadegurer khosid": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/schwartzs sirba": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/shabes in vilna": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/shapiros korohod": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/sher": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/sher 3 philadelphia": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/sher from khevrisa": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/sherele": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/shiroh hora": {
+    "origin": "arranged",
+    "style": "waltz-romantic",
+    "source": "Generated waltz-romantic piano arrangement from ABC chords & melody"
+  },
+  "klezmer/shmelkes nigun": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/shnirele perele": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/sholem zol zajn": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/shpil zhe mir a lidele": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/shver un shviger": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/sidneys ershte bulgar": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/simkhestoyre": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/sirba from carpati": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/soreles bat mitsve": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/stanislaver bulgar": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/tants tants yidelekh": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/tiraspoler bulgar": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/tish nigun": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/tsave": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/unzer toyrele": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/varshaver freylekhs": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/vayn a glezele": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/vi shlekht un vi biter": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/vu bist du geveyn far prohibishn": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/wedding hora": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/yidl mitn fidl": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/yoshke fort avek": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/yosis": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/yosl yosl": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/zhok moldavian dance": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "klezmer/zog maran": {
+    "origin": "arranged",
+    "style": "waltz-romantic",
+    "source": "Generated waltz-romantic piano arrangement from ABC chords & melody"
+  },
+  "korean/arirang": {
+    "origin": "arranged",
+    "style": "east-asian-pentatonic",
+    "source": "Generated east-asian-pentatonic piano arrangement from ABC chords & melody"
+  },
+  "latino/tango/adios muchachos": {
+    "origin": "midi",
+    "source": "BitMidi (adios-muchachos-mid, 83% align)",
+    "url": "https://bitmidi.com/adios-muchachos-mid",
+    "matchPct": 84,
+    "mode": "global"
+  },
+  "latino/tango/el choclo": {
+    "origin": "arranged",
+    "style": "tango-habanera",
+    "source": "Generated tango-habanera piano arrangement from ABC chords & melody"
+  },
+  "latino/tango/la cumparsita": {
+    "origin": "arranged",
+    "style": "tango-habanera",
+    "source": "Generated tango-habanera piano arrangement from ABC chords & melody"
+  },
+  "latino/tango/malena": {
+    "origin": "arranged",
+    "style": "tango-habanera",
+    "source": "Generated tango-habanera piano arrangement from ABC chords & melody"
+  },
+  "latino/tango/por una cabeza": {
+    "origin": "arranged",
+    "style": "tango-habanera",
+    "source": "Generated tango-habanera piano arrangement from ABC chords & melody"
+  },
+  "lithuanian/a a vaikuci": {
+    "origin": "arranged",
+    "style": "cinematic-lyrical",
+    "source": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
+  },
+  "macedonian/oj jano jano": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "maltese/ongi ongi ongella": {
+    "origin": "arranged",
+    "style": "classical-alberti",
+    "source": "Generated classical-alberti piano arrangement from ABC chords & melody"
+  },
+  "manx/mylecharaine": {
+    "origin": "arranged",
+    "style": "celtic-folk",
+    "source": "Generated celtic-folk piano arrangement from ABC chords & melody"
+  },
+  "manx/ny kirree fo niaghtey": {
+    "origin": "arranged",
+    "style": "celtic-folk",
+    "source": "Generated celtic-folk piano arrangement from ABC chords & melody"
+  },
+  "maori/pokarekare ana": {
+    "origin": "arranged",
+    "style": "waltz-romantic",
+    "source": "Generated waltz-romantic piano arrangement from ABC chords & melody"
+  },
+  "maori/te hokinga mai": {
+    "origin": "arranged",
+    "style": "cinematic-lyrical",
+    "source": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
+  },
+  "medieval/agincourt carol": {
+    "origin": "arranged",
+    "style": "waltz-romantic",
+    "source": "Generated waltz-romantic piano arrangement from ABC chords & melody"
+  },
+  "medieval/cantiga 422 madre de deus": {
+    "origin": "arranged",
+    "style": "classical-alberti",
+    "source": "Generated classical-alberti piano arrangement from ABC chords & melody"
+  },
+  "medieval/saltarello": {
+    "origin": "arranged",
+    "style": "barcarolle-68",
+    "source": "Generated barcarolle-68 piano arrangement from ABC chords & melody"
+  },
+  "medieval/stella splendens": {
+    "origin": "arranged",
+    "style": "classical-alberti",
+    "source": "Generated classical-alberti piano arrangement from ABC chords & melody"
+  },
+  "medieval/trotto": {
+    "origin": "arranged",
+    "style": "barcarolle-68",
+    "source": "Generated barcarolle-68 piano arrangement from ABC chords & melody"
+  },
+  "mexican/cielito lindo": {
+    "origin": "arranged",
+    "style": "waltz-romantic",
+    "source": "Generated waltz-romantic piano arrangement from ABC chords & melody"
+  },
+  "mexican/la cucaracha": {
+    "origin": "arranged",
+    "style": "classical-alberti",
+    "source": "Generated classical-alberti piano arrangement from ABC chords & melody"
+  },
+  "mongolian/dagula": {
+    "origin": "arranged",
+    "style": "east-asian-pentatonic",
+    "source": "Generated east-asian-pentatonic piano arrangement from ABC chords & melody"
+  },
+  "moroccan/a ram sam sam": {
+    "origin": "arranged",
+    "style": "classical-alberti",
+    "source": "Generated classical-alberti piano arrangement from ABC chords & melody"
+  },
+  "namibian/meguru": {
+    "origin": "arranged",
+    "style": "classical-alberti",
+    "source": "Generated classical-alberti piano arrangement from ABC chords & melody"
+  },
+  "norwegian/bortkomne": {
+    "origin": "arranged",
+    "style": "classical-alberti",
+    "source": "Generated classical-alberti piano arrangement from ABC chords & melody"
+  },
+  "norwegian/bruremarsj fra valsøyfjord": {
+    "origin": "arranged",
+    "style": "cinematic-lyrical",
+    "source": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
+  },
+  "norwegian/ja vi elsker dette landet": {
+    "origin": "arranged",
+    "style": "classical-alberti",
+    "source": "Generated classical-alberti piano arrangement from ABC chords & melody"
+  },
+  "occitan/adiu paure carnaval": {
+    "origin": "arranged",
+    "style": "waltz-romantic",
+    "source": "Generated waltz-romantic piano arrangement from ABC chords & melody"
+  },
+  "occitan/ai vist lo lop": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "occitan/la cambo me fai mau": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "occitan/o magali": {
+    "origin": "arranged",
+    "style": "barcarolle-68",
+    "source": "Generated barcarolle-68 piano arrangement from ABC chords & melody"
+  },
+  "occitan/se canta": {
+    "origin": "arranged",
+    "style": "waltz-romantic",
+    "source": "Generated waltz-romantic piano arrangement from ABC chords & melody"
+  },
+  "pakistani/hey jamalo": {
+    "origin": "arranged",
+    "style": "classical-alberti",
+    "source": "Generated classical-alberti piano arrangement from ABC chords & melody"
+  },
+  "peruvian/el condor pasa": {
+    "origin": "arranged",
+    "style": "cinematic-lyrical",
+    "source": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
+  },
+  "philippine/bahay kubo": {
+    "origin": "arranged",
+    "style": "waltz-romantic",
+    "source": "Generated waltz-romantic piano arrangement from ABC chords & melody"
+  },
+  "philippine/dandansoy": {
+    "origin": "arranged",
+    "style": "waltz-romantic",
+    "source": "Generated waltz-romantic piano arrangement from ABC chords & melody"
+  },
+  "philippine/ili-ili tulog anay": {
+    "origin": "arranged",
+    "style": "barcarolle-68",
+    "source": "Generated barcarolle-68 piano arrangement from ABC chords & melody"
+  },
+  "philippine/leron leron sinta": {
+    "origin": "arranged",
+    "style": "classical-alberti",
+    "source": "Generated classical-alberti piano arrangement from ABC chords & melody"
+  },
+  "philippine/pamulinawen": {
+    "origin": "arranged",
+    "style": "classical-alberti",
+    "source": "Generated classical-alberti piano arrangement from ABC chords & melody"
+  },
+  "philippine/sitsiritsit alibangbang": {
+    "origin": "arranged",
+    "style": "cinematic-lyrical",
+    "source": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
+  },
+  "polish/dwa serduszka": {
+    "origin": "arranged",
+    "style": "waltz-romantic",
+    "source": "Generated waltz-romantic piano arrangement from ABC chords & melody"
+  },
+  "pop/bert kaempfert/a swingin safari": {
+    "origin": "arranged",
+    "style": "pop-groove",
+    "source": "Generated pop-groove piano arrangement from ABC chords & melody"
+  },
+  "pop/bert kaempfert/tootie flutie": {
+    "origin": "arranged",
+    "style": "pop-groove",
+    "source": "Generated pop-groove piano arrangement from ABC chords & melody"
+  },
+  "pop/derniere danse": {
+    "origin": "arranged",
+    "style": "pop-groove",
+    "source": "Generated pop-groove piano arrangement from ABC chords & melody"
+  },
+  "pop/earth angel": {
+    "origin": "arranged",
+    "style": "barcarolle-68",
+    "source": "Generated barcarolle-68 piano arrangement from ABC chords & melody"
+  },
+  "pop/enjoy the silence": {
+    "origin": "midi",
+    "source": "BitMidi (enjoy-the-silence-mid, 89% align)",
+    "url": "https://bitmidi.com/enjoy-the-silence-mid",
+    "matchPct": 89,
+    "mode": "global"
+  },
+  "pop/eric clapton/layla": {
+    "origin": "midi",
+    "source": "BitMidi (clapton-gordon-layla-k-mid, 88% align)",
+    "url": "https://bitmidi.com/clapton-gordon-layla-k-mid",
+    "matchPct": 88,
+    "mode": "global"
+  },
+  "pop/eric clapton/tears in heaven": {
+    "origin": "midi",
+    "source": "BitMidi (clapton-tears-in-heaven-k-mid, 92% align)",
+    "url": "https://bitmidi.com/clapton-tears-in-heaven-k-mid",
+    "matchPct": 92,
+    "mode": "global"
+  },
+  "pop/eurythmics/here comes the rain again": {
+    "origin": "midi",
+    "source": "BitMidi (eurythmics-here-comes-the-rain-again-k-mid, 82% align)",
+    "url": "https://bitmidi.com/eurythmics-here-comes-the-rain-again-k-mid",
+    "matchPct": 82,
+    "mode": "global"
+  },
+  "pop/eurythmics/love is a stranger": {
+    "origin": "arranged",
+    "style": "pop-groove",
+    "source": "Generated pop-groove piano arrangement from ABC chords & melody"
+  },
+  "pop/eurythmics/sisters are doin it for themselves": {
+    "origin": "midi",
+    "source": "BitMidi (eurythmics-sisters-are-doin-it-for-themselves-k-mid, 92% align)",
+    "url": "https://bitmidi.com/eurythmics-sisters-are-doin-it-for-themselves-k-mid",
+    "matchPct": 93,
+    "mode": "stitched(6)"
+  },
+  "pop/eurythmics/sweet dreams": {
+    "origin": "midi",
+    "source": "BitMidi (lennox-sweet-dreams-k-mid, 97% align)",
+    "url": "https://bitmidi.com/lennox-sweet-dreams-k-mid",
+    "matchPct": 97,
+    "mode": "global"
+  },
+  "pop/eurythmics/there must be an angel": {
+    "origin": "arranged",
+    "style": "pop-groove",
+    "source": "Generated pop-groove piano arrangement from ABC chords & melody"
+  },
+  "pop/eurythmics/would i lie to you": {
+    "origin": "midi",
+    "source": "BitMidi (eurythmics-would-i-lie-to-you-k-mid, 98% align)",
+    "url": "https://bitmidi.com/eurythmics-would-i-lie-to-you-k-mid",
+    "matchPct": 99,
+    "mode": "global"
+  },
+  "pop/final_countdown": {
+    "origin": "midi",
+    "source": "BitMidi (europe-the-final-countdown-k-mid, 98% align)",
+    "url": "https://bitmidi.com/europe-the-final-countdown-k-mid",
+    "matchPct": 98,
+    "mode": "global"
+  },
+  "pop/forever young": {
+    "origin": "midi",
+    "source": "BitMidi (alphaville-forever-young-l-mid, 79% align)",
+    "url": "https://bitmidi.com/alphaville-forever-young-l-mid",
+    "matchPct": 79,
+    "mode": "global"
+  },
+  "pop/game/mario theme": {
+    "origin": "arranged",
+    "style": "pop-groove",
+    "source": "Generated pop-groove piano arrangement from ABC chords & melody"
+  },
+  "pop/game/monkey island": {
+    "origin": "arranged",
+    "style": "pop-groove",
+    "source": "Generated pop-groove piano arrangement from ABC chords & melody"
+  },
+  "pop/jamiroquai/canned heat": {
+    "origin": "midi",
+    "source": "BitMidi (jamiroquay-canned-heat-k-mid, 94% align)",
+    "url": "https://bitmidi.com/jamiroquay-canned-heat-k-mid",
+    "matchPct": 94,
+    "mode": "global"
+  },
+  "pop/jamiroquai/deeper underground": {
+    "origin": "midi",
+    "source": "BitMidi (jamiroquai-deeper-underground-mid, 100% align)",
+    "url": "https://bitmidi.com/jamiroquai-deeper-underground-mid",
+    "matchPct": 100,
+    "mode": "global"
+  },
+  "pop/jamiroquai/love foolosophy": {
+    "origin": "midi",
+    "source": "BitMidi (jamiroquay-love-foolosophy-k-mid, 93% align)",
+    "url": "https://bitmidi.com/jamiroquay-love-foolosophy-k-mid",
+    "matchPct": 94,
+    "mode": "global"
+  },
+  "pop/jamiroquai/space cowboy": {
+    "origin": "midi",
+    "source": "BitMidi (jamiroquay-space-cowboy-k-mid, 99% align)",
+    "url": "https://bitmidi.com/jamiroquay-space-cowboy-k-mid",
+    "matchPct": 99,
+    "mode": "global"
+  },
+  "pop/jamiroquai/virtual insanity": {
+    "origin": "arranged",
+    "style": "pop-ballad",
+    "source": "Generated pop-ballad piano arrangement from ABC chords & melody"
+  },
+  "pop/mad world": {
+    "origin": "arranged",
+    "style": "pop-ballad",
+    "source": "Generated pop-ballad piano arrangement from ABC chords & melody"
+  },
+  "pop/mr sandman": {
+    "origin": "arranged",
+    "style": "pop-groove",
+    "source": "Generated pop-groove piano arrangement from ABC chords & melody"
+  },
+  "pop/no doubt/don't speak": {
+    "origin": "midi",
+    "source": "BitMidi (no-doubt-dont-speak-mid, 100% align)",
+    "url": "https://bitmidi.com/no-doubt-dont-speak-mid",
+    "matchPct": 100,
+    "mode": "global"
+  },
+  "pop/personal jesus": {
+    "origin": "arranged",
+    "style": "pop-groove",
+    "source": "Generated pop-groove piano arrangement from ABC chords & melody"
+  },
+  "pop/popcorn": {
+    "origin": "midi",
+    "source": "BitMidi (popcorn-1-mid, 93% align)",
+    "url": "https://bitmidi.com/popcorn-1-mid",
+    "matchPct": 94,
+    "mode": "global"
+  },
+  "pop/que sera sera": {
+    "origin": "arranged",
+    "style": "waltz-romantic",
+    "source": "Generated waltz-romantic piano arrangement from ABC chords & melody"
+  },
+  "pop/queen/who wants to live forever": {
+    "origin": "arranged",
+    "style": "pop-ballad",
+    "source": "Generated pop-ballad piano arrangement from ABC chords & melody"
+  },
+  "pop/tequila": {
+    "origin": "midi",
+    "source": "BitMidi (tequila-1-mid, 92% align)",
+    "url": "https://bitmidi.com/tequila-1-mid",
+    "matchPct": 93,
+    "mode": "stitched(10)"
+  },
+  "pop/the bangles/eternal flame": {
+    "origin": "midi",
+    "source": "BitMidi (bangles-eternal-flame-mid, 90% align)",
+    "url": "https://bitmidi.com/bangles-eternal-flame-mid",
+    "matchPct": 91,
+    "mode": "global"
+  },
+  "pop/the police/don't stand so close to me": {
+    "origin": "midi",
+    "source": "BitMidi (dont-stand-so-close-to-me-mid, 94% align)",
+    "url": "https://bitmidi.com/dont-stand-so-close-to-me-mid",
+    "matchPct": 94,
+    "mode": "global"
+  },
+  "pop/the police/every breath you take": {
+    "origin": "midi",
+    "source": "BitMidi (every-breath-you-take-2-mid, 100% align)",
+    "url": "https://bitmidi.com/every-breath-you-take-2-mid",
+    "matchPct": 100,
+    "mode": "global"
+  },
+  "pop/the police/every little thing she does is magic": {
+    "origin": "midi",
+    "source": "BitMidi (every-little-thing-she-does-is-magic-mid, 76% align)",
+    "url": "https://bitmidi.com/every-little-thing-she-does-is-magic-mid",
+    "matchPct": 76,
+    "mode": "global"
+  },
+  "pop/the police/message in a bottle": {
+    "origin": "midi",
+    "source": "BitMidi (message-in-a-bottle-2-mid, 100% align)",
+    "url": "https://bitmidi.com/message-in-a-bottle-2-mid",
+    "matchPct": 100,
+    "mode": "global"
+  },
+  "pop/the police/roxanne": {
+    "origin": "midi",
+    "source": "BitMidi (police-roxanne-mid, 87% align)",
+    "url": "https://bitmidi.com/police-roxanne-mid",
+    "matchPct": 88,
+    "mode": "stitched(5)"
+  },
+  "pop/the police/walking on the moon": {
+    "origin": "midi",
+    "source": "BitMidi (the-police-walking-on-the-moon-k-mid, 100% align)",
+    "url": "https://bitmidi.com/the-police-walking-on-the-moon-k-mid",
+    "matchPct": 100,
+    "mode": "stitched(8)"
+  },
+  "pop/top of the world": {
+    "origin": "midi",
+    "source": "BitMidi (top-of-the-world-2-mid, 100% align)",
+    "url": "https://bitmidi.com/top-of-the-world-2-mid",
+    "matchPct": 100,
+    "mode": "global"
+  },
+  "pop/used to know": {
+    "origin": "arranged",
+    "style": "pop-ballad",
+    "source": "Generated pop-ballad piano arrangement from ABC chords & melody"
+  },
+  "pop/yakety sax": {
+    "origin": "arranged",
+    "style": "pop-groove",
+    "source": "Generated pop-groove piano arrangement from ABC chords & melody"
+  },
+  "portuguese/dorme dorme meu menino": {
+    "origin": "arranged",
+    "style": "waltz-romantic",
+    "source": "Generated waltz-romantic piano arrangement from ABC chords & melody"
+  },
+  "practice/chromatic_scale": {
+    "origin": "arranged-harmonized",
+    "style": "classical-alberti",
+    "source": "Generated classical-alberti piano arrangement (Viterbi-harmonized from ABC melody)"
+  },
+  "puerto rican/duerme mi tesoro": {
+    "origin": "arranged",
+    "style": "classical-alberti",
+    "source": "Generated classical-alberti piano arrangement from ABC chords & melody"
+  },
+  "renaissance/ballet des baccanales": {
+    "origin": "arranged",
+    "style": "classical-alberti",
+    "source": "Generated classical-alberti piano arrangement from ABC chords & melody"
+  },
+  "renaissance/bransle double": {
+    "origin": "arranged",
+    "style": "classical-alberti",
+    "source": "Generated classical-alberti piano arrangement from ABC chords & melody"
+  },
+  "renaissance/la mourisque": {
+    "origin": "arranged",
+    "style": "classical-alberti",
+    "source": "Generated classical-alberti piano arrangement from ABC chords & melody"
+  },
+  "renaissance/la volta": {
+    "origin": "arranged",
+    "style": "waltz-romantic",
+    "source": "Generated waltz-romantic piano arrangement from ABC chords & melody"
+  },
+  "renaissance/les quatre branles": {
+    "origin": "arranged",
+    "style": "classical-alberti",
+    "source": "Generated classical-alberti piano arrangement from ABC chords & melody"
+  },
+  "romanian/tarancuta": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "russian/kalinka": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "russian/korobeiniki": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "russian/russian hymn": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "russian/the red army is the strongest": {
+    "origin": "arranged-harmonized",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement (Viterbi-harmonized from ABC melody)"
+  },
+  "scottish/ae fond kiss": {
+    "origin": "arranged",
+    "style": "celtic-folk",
+    "source": "Generated celtic-folk piano arrangement from ABC chords & melody"
+  },
+  "scottish/an fhideag airgid": {
+    "origin": "arranged",
+    "style": "celtic-folk",
+    "source": "Generated celtic-folk piano arrangement from ABC chords & melody"
+  },
+  "scottish/atholl_braes_1": {
+    "origin": "arranged",
+    "style": "celtic-folk",
+    "source": "Generated celtic-folk piano arrangement from ABC chords & melody"
+  },
+  "scottish/aye waukin o": {
+    "origin": "arranged",
+    "style": "celtic-folk",
+    "source": "Generated celtic-folk piano arrangement from ABC chords & melody"
+  },
+  "scottish/balquidder_lasses": {
+    "origin": "arranged",
+    "style": "celtic-folk",
+    "source": "Generated celtic-folk piano arrangement from ABC chords & melody"
+  },
+  "scottish/birkhall": {
+    "origin": "arranged",
+    "style": "celtic-folk",
+    "source": "Generated celtic-folk piano arrangement from ABC chords & melody"
+  },
+  "scottish/bottom_bowl": {
+    "origin": "arranged",
+    "style": "celtic-folk",
+    "source": "Generated celtic-folk piano arrangement from ABC chords & melody"
+  },
+  "scottish/caber_feigh": {
+    "origin": "arranged",
+    "style": "celtic-folk",
+    "source": "Generated celtic-folk piano arrangement from ABC chords & melody"
+  },
+  "scottish/clanranald": {
+    "origin": "arranged",
+    "style": "celtic-folk",
+    "source": "Generated celtic-folk piano arrangement from ABC chords & melody"
+  },
+  "scottish/fairy_dance": {
+    "origin": "arranged",
+    "style": "celtic-folk",
+    "source": "Generated celtic-folk piano arrangement from ABC chords & melody"
+  },
+  "scottish/fang_fiddlers": {
+    "origin": "arranged",
+    "style": "celtic-folk",
+    "source": "Generated celtic-folk piano arrangement from ABC chords & melody"
+  },
+  "scottish/francis_robertson": {
+    "origin": "arranged",
+    "style": "celtic-folk",
+    "source": "Generated celtic-folk piano arrangement from ABC chords & melody"
+  },
+  "scottish/franks_reel": {
+    "origin": "arranged",
+    "style": "celtic-folk",
+    "source": "Generated celtic-folk piano arrangement from ABC chords & melody"
+  },
+  "scottish/hector the hero": {
+    "origin": "arranged",
+    "style": "celtic-folk",
+    "source": "Generated celtic-folk piano arrangement from ABC chords & melody"
+  },
+  "scottish/highland_fling": {
+    "origin": "arranged",
+    "style": "celtic-folk",
+    "source": "Generated celtic-folk piano arrangement from ABC chords & melody"
+  },
+  "scottish/highland_skip": {
+    "origin": "arranged",
+    "style": "celtic-folk",
+    "source": "Generated celtic-folk piano arrangement from ABC chords & melody"
+  },
+  "scottish/irving_steeple": {
+    "origin": "arranged",
+    "style": "celtic-folk",
+    "source": "Generated celtic-folk piano arrangement from ABC chords & melody"
+  },
+  "scottish/loch lomond": {
+    "origin": "arranged",
+    "style": "celtic-folk",
+    "source": "Generated celtic-folk piano arrangement from ABC chords & melody"
+  },
+  "scottish/sweet_molly": {
+    "origin": "arranged",
+    "style": "celtic-folk",
+    "source": "Generated celtic-folk piano arrangement from ABC chords & melody"
+  },
+  "scottish/the skye boat song": {
+    "origin": "arranged",
+    "style": "celtic-folk",
+    "source": "Generated celtic-folk piano arrangement from ABC chords & melody"
+  },
+  "serbian/ljulja ljulja ljuska": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "shanty/grogg mayles": {
+    "origin": "arranged",
+    "style": "celtic-folk",
+    "source": "Generated celtic-folk piano arrangement from ABC chords & melody"
+  },
+  "slovenian/marko skace": {
+    "origin": "arranged",
+    "style": "classical-alberti",
+    "source": "Generated classical-alberti piano arrangement from ABC chords & melody"
+  },
+  "south african/shosholoza": {
+    "origin": "arranged",
+    "style": "classical-alberti",
+    "source": "Generated classical-alberti piano arrangement from ABC chords & melody"
+  },
+  "spanish/nanita nana": {
+    "origin": "arranged",
+    "style": "barcarolle-68",
+    "source": "Generated barcarolle-68 piano arrangement from ABC chords & melody"
+  },
+  "swedish/ack värmeland du sköna": {
+    "origin": "arranged",
+    "style": "classical-alberti",
+    "source": "Generated classical-alberti piano arrangement from ABC chords & melody"
+  },
+  "swedish/akta dig för flickor": {
+    "origin": "arranged",
+    "style": "classical-alberti",
+    "source": "Generated classical-alberti piano arrangement from ABC chords & melody"
+  },
+  "swedish/du gamla du fria": {
+    "origin": "arranged",
+    "style": "cinematic-lyrical",
+    "source": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
+  },
+  "swedish/helan går": {
+    "origin": "arranged",
+    "style": "classical-alberti",
+    "source": "Generated classical-alberti piano arrangement from ABC chords & melody"
+  },
+  "swedish/i sommarens soliga dagar": {
+    "origin": "arranged",
+    "style": "classical-alberti",
+    "source": "Generated classical-alberti piano arrangement from ABC chords & melody"
+  },
+  "swiss/holdiridia": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "tanzanian/amezaliwa": {
+    "origin": "arranged",
+    "style": "classical-alberti",
+    "source": "Generated classical-alberti piano arrangement from ABC chords & melody"
+  },
+  "thai/bua kao": {
+    "origin": "arranged",
+    "style": "east-asian-pentatonic",
+    "source": "Generated east-asian-pentatonic piano arrangement from ABC chords & melody"
+  },
+  "trinidadian/jump in the line": {
+    "origin": "arranged",
+    "style": "classical-alberti",
+    "source": "Generated classical-alberti piano arrangement from ABC chords & melody"
+  },
+  "trinidadian/matilda": {
+    "origin": "arranged",
+    "style": "classical-alberti",
+    "source": "Generated classical-alberti piano arrangement from ABC chords & melody"
+  },
+  "turkish/dandini dandini dastana": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "turkish/tin tin tinimini hanim": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "turkish/uskudara gider iken": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "tv/a-team": {
+    "origin": "midi",
+    "source": "BitMidi (a-team-mid, 100% align)",
+    "url": "https://bitmidi.com/a-team-mid",
+    "matchPct": 100,
+    "mode": "global"
+  },
+  "tv/airwolf": {
+    "origin": "arranged",
+    "style": "cinematic-epic",
+    "source": "Generated cinematic-epic piano arrangement from ABC chords & melody"
+  },
+  "tv/alfred hitchcock presents": {
+    "origin": "arranged",
+    "style": "barcarolle-68",
+    "source": "Generated barcarolle-68 piano arrangement from ABC chords & melody"
+  },
+  "tv/bewitched": {
+    "origin": "midi",
+    "source": "BitMidi (bewitched-3-mid, 100% align)",
+    "url": "https://bitmidi.com/bewitched-3-mid",
+    "matchPct": 100,
+    "mode": "global"
+  },
+  "tv/biene maja": {
+    "origin": "arranged",
+    "style": "cinematic-lyrical",
+    "source": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
+  },
+  "tv/blackadder": {
+    "origin": "arranged",
+    "style": "cinematic-epic",
+    "source": "Generated cinematic-epic piano arrangement from ABC chords & melody"
+  },
+  "tv/casper": {
+    "origin": "arranged",
+    "style": "cinematic-epic",
+    "source": "Generated cinematic-epic piano arrangement from ABC chords & melody"
+  },
+  "tv/cheers": {
+    "origin": "arranged",
+    "style": "cinematic-lyrical",
+    "source": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
+  },
+  "tv/coronation street": {
+    "origin": "arranged",
+    "style": "cinematic-lyrical",
+    "source": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
+  },
+  "tv/cruel angels thesis": {
+    "origin": "midi",
+    "source": "BitMidi (evangelion-cruel-angels-thesis-mid, 100% align)",
+    "url": "https://bitmidi.com/evangelion-cruel-angels-thesis-mid",
+    "matchPct": 100,
+    "mode": "stitched(3)"
+  },
+  "tv/dallas": {
+    "origin": "midi",
+    "source": "BitMidi (dallas-mid, 97% align)",
+    "url": "https://bitmidi.com/dallas-mid",
+    "matchPct": 98,
+    "mode": "global"
+  },
+  "tv/daniel boone": {
+    "origin": "arranged",
+    "style": "cinematic-epic",
+    "source": "Generated cinematic-epic piano arrangement from ABC chords & melody"
+  },
+  "tv/detective_conan": {
+    "origin": "arranged",
+    "style": "cinematic-epic",
+    "source": "Generated cinematic-epic piano arrangement from ABC chords & melody"
+  },
+  "tv/diffrent strokes": {
+    "origin": "arranged",
+    "style": "cinematic-epic",
+    "source": "Generated cinematic-epic piano arrangement from ABC chords & melody"
+  },
+  "tv/doctor who": {
+    "origin": "arranged",
+    "style": "cinematic-epic",
+    "source": "Generated cinematic-epic piano arrangement from ABC chords & melody"
+  },
+  "tv/doraemon": {
+    "origin": "midi",
+    "source": "BitMidi (doraemon-doraemon-no-uta-mid, 97% align)",
+    "url": "https://bitmidi.com/doraemon-doraemon-no-uta-mid",
+    "matchPct": 98,
+    "mode": "global"
+  },
+  "tv/eastenders": {
+    "origin": "midi",
+    "source": "BitMidi (theme-from-the-eastenders-mid, 98% align)",
+    "url": "https://bitmidi.com/theme-from-the-eastenders-mid",
+    "matchPct": 99,
+    "mode": "global"
+  },
+  "tv/fame": {
+    "origin": "midi",
+    "source": "BitMidi (fame-mid, 79% align)",
+    "url": "https://bitmidi.com/fame-mid",
+    "matchPct": 79,
+    "mode": "global"
+  },
+  "tv/fawlty towers": {
+    "origin": "midi",
+    "source": "BitMidi (fawlty-mid, 100% align)",
+    "url": "https://bitmidi.com/fawlty-mid",
+    "matchPct": 100,
+    "mode": "global"
+  },
+  "tv/flipper": {
+    "origin": "midi",
+    "source": "BitMidi (flipper-mid, 100% align)",
+    "url": "https://bitmidi.com/flipper-mid",
+    "matchPct": 100,
+    "mode": "global"
+  },
+  "tv/fraggle rock": {
+    "origin": "midi",
+    "source": "BitMidi (fraggle-mid, 95% align)",
+    "url": "https://bitmidi.com/fraggle-mid",
+    "matchPct": 96,
+    "mode": "global"
+  },
+  "tv/friends": {
+    "origin": "arranged",
+    "style": "cinematic-epic",
+    "source": "Generated cinematic-epic piano arrangement from ABC chords & melody"
+  },
+  "tv/futurama": {
+    "origin": "midi",
+    "source": "BitMidi (futurama-mid, 100% align)",
+    "url": "https://bitmidi.com/futurama-mid",
+    "matchPct": 100,
+    "mode": "global"
+  },
+  "tv/game of thrones": {
+    "origin": "arranged",
+    "style": "waltz-romantic",
+    "source": "Generated waltz-romantic piano arrangement from ABC chords & melody"
+  },
+  "tv/get smart": {
+    "origin": "arranged",
+    "style": "cinematic-epic",
+    "source": "Generated cinematic-epic piano arrangement from ABC chords & melody"
+  },
+  "tv/gilligans island": {
+    "origin": "arranged",
+    "style": "cinematic-epic",
+    "source": "Generated cinematic-epic piano arrangement from ABC chords & melody"
+  },
+  "tv/gummi bears": {
+    "origin": "arranged",
+    "style": "cinematic-epic",
+    "source": "Generated cinematic-epic piano arrangement from ABC chords & melody"
+  },
+  "tv/happy days": {
+    "origin": "arranged",
+    "style": "cinematic-epic",
+    "source": "Generated cinematic-epic piano arrangement from ABC chords & melody"
+  },
+  "tv/hawaii five-o": {
+    "origin": "arranged",
+    "style": "cinematic-epic",
+    "source": "Generated cinematic-epic piano arrangement from ABC chords & melody"
+  },
+  "tv/hogans heroes": {
+    "origin": "arranged",
+    "style": "cinematic-epic",
+    "source": "Generated cinematic-epic piano arrangement from ABC chords & melody"
+  },
+  "tv/huckleberry hound": {
+    "origin": "arranged",
+    "style": "cinematic-epic",
+    "source": "Generated cinematic-epic piano arrangement from ABC chords & melody"
+  },
+  "tv/i dream of jeannie": {
+    "origin": "arranged",
+    "style": "cinematic-epic",
+    "source": "Generated cinematic-epic piano arrangement from ABC chords & melody"
+  },
+  "tv/knight rider": {
+    "origin": "arranged",
+    "style": "cinematic-epic",
+    "source": "Generated cinematic-epic piano arrangement from ABC chords & melody"
+  },
+  "tv/last of the summer wine": {
+    "origin": "arranged",
+    "style": "cinematic-epic",
+    "source": "Generated cinematic-epic piano arrangement from ABC chords & melody"
+  },
+  "tv/laverne and shirley": {
+    "origin": "arranged",
+    "style": "cinematic-epic",
+    "source": "Generated cinematic-epic piano arrangement from ABC chords & melody"
+  },
+  "tv/magnum pi": {
+    "origin": "arranged",
+    "style": "cinematic-epic",
+    "source": "Generated cinematic-epic piano arrangement from ABC chords & melody"
+  },
+  "tv/mash": {
+    "origin": "arranged",
+    "style": "cinematic-epic",
+    "source": "Generated cinematic-epic piano arrangement from ABC chords & melody"
+  },
+  "tv/mission impossible": {
+    "origin": "arranged",
+    "style": "cinematic-epic",
+    "source": "Generated cinematic-epic piano arrangement from ABC chords & melody"
+  },
+  "tv/mr bean": {
+    "origin": "arranged",
+    "style": "cinematic-lyrical",
+    "source": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
+  },
+  "tv/pinky and the brain": {
+    "origin": "arranged",
+    "style": "cinematic-epic",
+    "source": "Generated cinematic-epic piano arrangement from ABC chords & melody"
+  },
+  "tv/pippi longstocking": {
+    "origin": "arranged",
+    "style": "cinematic-epic",
+    "source": "Generated cinematic-epic piano arrangement from ABC chords & melody"
+  },
+  "tv/popeye": {
+    "origin": "arranged",
+    "style": "cinematic-epic",
+    "source": "Generated cinematic-epic piano arrangement from ABC chords & melody"
+  },
+  "tv/rawhide": {
+    "origin": "arranged",
+    "style": "cinematic-epic",
+    "source": "Generated cinematic-epic piano arrangement from ABC chords & melody"
+  },
+  "tv/scooby doo": {
+    "origin": "midi",
+    "source": "BitMidi (scooby-mid, 84% align)",
+    "url": "https://bitmidi.com/scooby-mid",
+    "matchPct": 84,
+    "mode": "global"
+  },
+  "tv/sesame street": {
+    "origin": "midi",
+    "source": "BitMidi (sesame-mid, 90% align)",
+    "url": "https://bitmidi.com/sesame-mid",
+    "matchPct": 91,
+    "mode": "global"
+  },
+  "tv/sherlock": {
+    "origin": "arranged",
+    "style": "cinematic-epic",
+    "source": "Generated cinematic-epic piano arrangement from ABC chords & melody"
+  },
+  "tv/spider-man": {
+    "origin": "arranged",
+    "style": "cinematic-epic",
+    "source": "Generated cinematic-epic piano arrangement from ABC chords & melody"
+  },
+  "tv/star trek": {
+    "origin": "arranged",
+    "style": "cinematic-epic",
+    "source": "Generated cinematic-epic piano arrangement from ABC chords & melody"
+  },
+  "tv/taxi": {
+    "origin": "arranged",
+    "style": "cinematic-epic",
+    "source": "Generated cinematic-epic piano arrangement from ABC chords & melody"
+  },
+  "tv/the addams family": {
+    "origin": "arranged",
+    "style": "cinematic-epic",
+    "source": "Generated cinematic-epic piano arrangement from ABC chords & melody"
+  },
+  "tv/the andy griffith show": {
+    "origin": "arranged",
+    "style": "cinematic-epic",
+    "source": "Generated cinematic-epic piano arrangement from ABC chords & melody"
+  },
+  "tv/the brady bunch": {
+    "origin": "arranged",
+    "style": "cinematic-epic",
+    "source": "Generated cinematic-epic piano arrangement from ABC chords & melody"
+  },
+  "tv/the flintstones": {
+    "origin": "arranged",
+    "style": "cinematic-epic",
+    "source": "Generated cinematic-epic piano arrangement from ABC chords & melody"
+  },
+  "tv/the munsters": {
+    "origin": "arranged",
+    "style": "cinematic-epic",
+    "source": "Generated cinematic-epic piano arrangement from ABC chords & melody"
+  },
+  "tv/the muppet show": {
+    "origin": "midi",
+    "source": "BitMidi (theme-from-the-muppet-show-mid, 96% align)",
+    "url": "https://bitmidi.com/theme-from-the-muppet-show-mid",
+    "matchPct": 96,
+    "mode": "global"
+  },
+  "tv/the odd couple": {
+    "origin": "midi",
+    "source": "BitMidi (odd-mid, 92% align)",
+    "url": "https://bitmidi.com/odd-mid",
+    "matchPct": 92,
+    "mode": "global"
+  },
+  "tv/the office": {
+    "origin": "arranged",
+    "style": "cinematic-epic",
+    "source": "Generated cinematic-epic piano arrangement from ABC chords & melody"
+  },
+  "tv/the simpsons": {
+    "origin": "arranged",
+    "style": "cinematic-epic",
+    "source": "Generated cinematic-epic piano arrangement from ABC chords & melody"
+  },
+  "tv/the smurfs": {
+    "origin": "midi",
+    "source": "BitMidi (smurfs-mid, 100% align)",
+    "url": "https://bitmidi.com/smurfs-mid",
+    "matchPct": 100,
+    "mode": "global"
+  },
+  "tv/the vicar of dibley": {
+    "origin": "arranged",
+    "style": "cinematic-epic",
+    "source": "Generated cinematic-epic piano arrangement from ABC chords & melody"
+  },
+  "tv/the waltons": {
+    "origin": "midi",
+    "source": "BitMidi (waltons-mid, 100% align)",
+    "url": "https://bitmidi.com/waltons-mid",
+    "matchPct": 100,
+    "mode": "global"
+  },
+  "tv/the wombles": {
+    "origin": "arranged",
+    "style": "cinematic-epic",
+    "source": "Generated cinematic-epic piano arrangement from ABC chords & melody"
+  },
+  "tv/the x-files": {
+    "origin": "arranged",
+    "style": "cinematic-epic",
+    "source": "Generated cinematic-epic piano arrangement from ABC chords & melody"
+  },
+  "tv/wallace and gromit": {
+    "origin": "midi",
+    "source": "BitMidi (wallace-mid, 100% align)",
+    "url": "https://bitmidi.com/wallace-mid",
+    "matchPct": 100,
+    "mode": "global"
+  },
+  "tv/woody woodpecker": {
+    "origin": "arranged",
+    "style": "barcarolle-68",
+    "source": "Generated barcarolle-68 piano arrangement from ABC chords & melody"
+  },
+  "tv/yakety sax": {
+    "origin": "midi",
+    "source": "BitMidi (yakety-sax-1-mid, 84% align)",
+    "url": "https://bitmidi.com/yakety-sax-1-mid",
+    "matchPct": 85,
+    "mode": "global"
+  },
+  "tv/yu-gi-oh": {
+    "origin": "arranged",
+    "style": "cinematic-epic",
+    "source": "Generated cinematic-epic piano arrangement from ABC chords & melody"
+  },
+  "ugandan/mwana wa nnyabo": {
+    "origin": "arranged",
+    "style": "waltz-romantic",
+    "source": "Generated waltz-romantic piano arrangement from ABC chords & melody"
+  },
+  "ukrainian/nich yaka misyachna": {
+    "origin": "arranged",
+    "style": "waltz-romantic",
+    "source": "Generated waltz-romantic piano arrangement from ABC chords & melody"
+  },
+  "unsorted/people united": {
+    "origin": "arranged",
+    "style": "classical-alberti",
+    "source": "Generated classical-alberti piano arrangement from ABC chords & melody"
+  },
+  "unsorted/spin the wheel": {
+    "origin": "arranged-harmonized",
+    "style": "classical-alberti",
+    "source": "Generated classical-alberti piano arrangement (Viterbi-harmonized from ABC melody)"
+  },
+  "uruguayan/chiu chiu chiu": {
+    "origin": "arranged",
+    "style": "tango-habanera",
+    "source": "Generated tango-habanera piano arrangement from ABC chords & melody"
+  },
+  "venezuelan/alma llanera": {
+    "origin": "arranged",
+    "style": "waltz-romantic",
+    "source": "Generated waltz-romantic piano arrangement from ABC chords & melody"
+  },
+  "vietnamese/beo dat may troi": {
+    "origin": "arranged",
+    "style": "east-asian-pentatonic",
+    "source": "Generated east-asian-pentatonic piano arrangement from ABC chords & melody"
+  },
+  "welsh/ar hyd y nos": {
+    "origin": "arranged",
+    "style": "celtic-folk",
+    "source": "Generated celtic-folk piano arrangement from ABC chords & melody"
+  },
+  "welsh/llwyn onn": {
+    "origin": "arranged",
+    "style": "celtic-folk",
+    "source": "Generated celtic-folk piano arrangement from ABC chords & melody"
+  },
+  "welsh/suo gan": {
+    "origin": "arranged",
+    "style": "celtic-folk",
+    "source": "Generated celtic-folk piano arrangement from ABC chords & melody"
+  },
+  "welsh/tros y garreg": {
+    "origin": "arranged",
+    "style": "celtic-folk",
+    "source": "Generated celtic-folk piano arrangement from ABC chords & melody"
+  },
+  "yiddish/bei mir bist du schon": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "yiddish/chiribim": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "yiddish/daloy politsey": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "yiddish/dos kelbl": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "yiddish/in kamf": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "yiddish/papirossen": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "yiddish/sheyn vi di levone": {
+    "origin": "arranged",
+    "style": "klezmer-oompah",
+    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+  },
+  "zambian/kankuluwe": {
+    "origin": "arranged",
+    "style": "cinematic-lyrical",
+    "source": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
+  },
+  "zimbabwean/walk with him": {
+    "origin": "arranged",
+    "style": "cinematic-lyrical",
+    "source": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
+  }
+}
