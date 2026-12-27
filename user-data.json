@@ -156,8 +156,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-12-26T05:40:48.446Z",
-      "playCount": 37,
+      "lastPlayed": "2026-12-27T06:44:44.227Z",
+      "playCount": 38,
       "createdAt": "2026-09-22T12:46:37.240Z",
       "updatedAt": "2026-11-03T08:21:15.611Z"
     },
@@ -926,8 +926,8 @@
       "status": null,
       "favorite": false,
       "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
+      "lastPlayed": "2026-12-27T06:44:15.258Z",
+      "playCount": 1,
       "createdAt": "2026-12-27T06:01:01.160Z"
     },
     "classical/chopin/prelude op 28 no 13.abc": {
@@ -6967,6 +6967,14 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "breton/son ar chistr.abc",
+      "timestamp": "2026-12-27T06:44:44.227Z"
+    },
+    {
+      "filePath": "classical/chopin/prelude op 28 no 11.abc",
+      "timestamp": "2026-12-27T06:44:15.258Z"
+    },
+    {
       "filePath": "classical/chopin/nocturne op 15 no 1.abc",
       "timestamp": "2026-12-27T06:42:42.874Z"
     },
@@ -7037,14 +7045,6 @@
     {
       "filePath": "classical/scriabin/prelude 11.10.abc",
       "timestamp": "2026-12-27T05:33:54.069Z"
-    },
-    {
-      "filePath": "classical/scriabin/nocturne 9.02.abc",
-      "timestamp": "2026-12-27T05:31:10.413Z"
-    },
-    {
-      "filePath": "classical/scriabin/mazurka 3.02.abc",
-      "timestamp": "2026-12-27T05:27:40.002Z"
     }
   ],
   "activity": {
@@ -9573,6 +9573,56 @@
         "transSeen": 1,
         "count": 1,
         "at": "2026-12-27T06:42:53.001Z"
+      }
+    },
+    "classical/chopin/prelude op 28 no 11.abc": {
+      "3": {
+        "pitch": "^f",
+        "prev": "e",
+        "pitchSeen": 5,
+        "transSeen": 4,
+        "count": 1,
+        "at": "2026-12-27T06:44:25.377Z"
+      },
+      "6": {
+        "pitch": "^c",
+        "prev": "=d",
+        "pitchSeen": 21,
+        "transSeen": 4,
+        "count": 1,
+        "at": "2026-12-27T06:44:25.378Z"
+      },
+      "9": {
+        "pitch": "^F",
+        "prev": "E",
+        "pitchSeen": 9,
+        "transSeen": 8,
+        "count": 1,
+        "at": "2026-12-27T06:44:25.379Z"
+      },
+      "61": {
+        "pitch": "^g",
+        "prev": "a",
+        "pitchSeen": 1,
+        "transSeen": 1,
+        "count": 1,
+        "at": "2026-12-27T06:44:25.381Z"
+      },
+      "63": {
+        "pitch": "^G",
+        "prev": "^c",
+        "pitchSeen": 2,
+        "transSeen": 1,
+        "count": 1,
+        "at": "2026-12-27T06:44:25.382Z"
+      },
+      "126": {
+        "pitch": "^C",
+        "prev": "E",
+        "pitchSeen": 1,
+        "transSeen": 1,
+        "count": 1,
+        "at": "2026-12-27T06:44:25.384Z"
       }
     },
     "classical/fucik/entry of the gladiators.abc": {
@@ -13605,6 +13655,35 @@
         "40": {
           "state": "red",
           "pitch": "_e"
+        }
+      }
+    },
+    "classical/chopin/prelude op 28 no 11.abc": {
+      "at": "2026-12-27T06:44:15.380Z",
+      "notes": {
+        "3": {
+          "state": "red",
+          "pitch": "^f"
+        },
+        "6": {
+          "state": "red",
+          "pitch": "^c"
+        },
+        "9": {
+          "state": "red",
+          "pitch": "^F"
+        },
+        "61": {
+          "state": "red",
+          "pitch": "^g"
+        },
+        "63": {
+          "state": "red",
+          "pitch": "^G"
+        },
+        "126": {
+          "state": "red",
+          "pitch": "^C"
         }
       }
     },
