@@ -998,13 +998,13 @@
       "createdAt": "2026-12-26T12:09:31.486Z"
     },
     "classical/scriabin/prelude 11.17.abc": {
-      "status": null,
+      "status": "practicing",
       "favorite": true,
       "notes": "",
       "lastPlayed": "2026-12-27T05:47:13.902Z",
       "playCount": 1,
       "createdAt": "2026-12-27T05:21:57.545Z",
-      "updatedAt": "2026-12-27T05:47:47.757Z"
+      "updatedAt": "2026-12-27T05:48:33.701Z"
     },
     "classical/scriabin/prelude 11.22.abc": {
       "status": null,
@@ -7662,7 +7662,7 @@
       "classical/scriabin/prelude 11.11.abc": 1,
       "classical/scriabin/prelude 11.13.abc": 1,
       "classical/scriabin/prelude 11.15.abc": 1,
-      "classical/scriabin/prelude 11.17.abc": 1,
+      "classical/scriabin/prelude 11.17.abc": 2,
       "jazz/blue moon.abc": 2,
       "occitan/adiu paure carnaval.abc": 1,
       "occitan/ai vist lo lop.abc": 1,
@@ -8687,6 +8687,11 @@
       "path": "classical/scriabin/prelude 11.13.abc",
       "status": "needs-practice",
       "at": "2026-12-27T05:46:36.781Z"
+    },
+    {
+      "path": "classical/scriabin/prelude 11.17.abc",
+      "status": "practicing",
+      "at": "2026-12-27T05:48:33.701Z"
     }
   ],
   "marks": {
