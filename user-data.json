@@ -5621,8 +5621,8 @@
       "status": "needs-practice",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-12-25T04:05:39.665Z",
-      "playCount": 1,
+      "lastPlayed": "2026-12-27T17:16:01.542Z",
+      "playCount": 2,
       "createdAt": "2026-12-25T04:05:33.488Z",
       "updatedAt": "2026-12-25T04:09:25.790Z"
     },
@@ -7008,6 +7008,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "pop/forever young.abc",
+      "timestamp": "2026-12-27T17:16:01.542Z"
+    },
+    {
       "filePath": "japanese/hana.abc",
       "timestamp": "2026-12-27T17:15:33.651Z"
     },
@@ -7082,10 +7086,6 @@
     {
       "filePath": "classical/chopin/prelude op 28 no 11.abc",
       "timestamp": "2026-12-27T06:44:15.258Z"
-    },
-    {
-      "filePath": "classical/chopin/nocturne op 15 no 1.abc",
-      "timestamp": "2026-12-27T06:42:42.874Z"
     }
   ],
   "activity": {
@@ -7925,6 +7925,7 @@
       "greek/kritikos syrtos.abc": 1,
       "japanese/hana.abc": 1,
       "japanese/sakura.abc": 1,
+      "pop/forever young.abc": 1,
       "tv/pippi longstocking.abc": 1,
       "tv/the simpsons.abc": 1
     }
