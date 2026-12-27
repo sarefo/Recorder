@@ -294,11 +294,9 @@
     "mode": "global"
   },
   "classical/bach/brandenburg/brandenburg 4 andante": {
-    "origin": "midi",
-    "source": "BitMidi (brandenburg-concerto-nr-4-bwv-1047-mid, 85% align)",
-    "url": "https://bitmidi.com/brandenburg-concerto-nr-4-bwv-1047-mid",
-    "matchPct": 85,
-    "mode": "stitched(5)"
+    "origin": "arranged",
+    "style": "waltz-romantic",
+    "source": "Generated waltz-romantic piano arrangement from ABC chords & melody"
   },
   "classical/bach/brandenburg/brandenburg 5 allegro": {
     "origin": "midi",
@@ -818,11 +816,9 @@
     "url": "https://github.com/craigsapp/scriabin-mysterium"
   },
   "classical/shostakovich/waltz 2": {
-    "origin": "midi",
-    "source": "BitMidi (the-second-waltz-mid, 84% align)",
-    "url": "https://bitmidi.com/the-second-waltz-mid",
-    "matchPct": 84,
-    "mode": "global"
+    "origin": "arranged",
+    "style": "waltz-romantic",
+    "source": "Generated waltz-romantic piano arrangement from ABC chords & melody"
   },
   "classical/tchaikovsky/swan lake theme": {
     "origin": "midi",
@@ -897,17 +893,15 @@
   },
   "film/anything goes": {
     "origin": "midi",
-    "source": "BitMidi (anything-goes-mid, 78% align)",
-    "url": "https://bitmidi.com/anything-goes-mid",
-    "matchPct": 78,
+    "source": "Hamienet #2659 ragtime piano & bass arrangement (100% align)",
+    "url": "https://www.hamienet.com/2659.mid",
+    "matchPct": 100,
     "mode": "global"
   },
   "film/as time goes by": {
-    "origin": "midi",
-    "source": "BitMidi (sinatra-as-time-goes-by-k-mid, 88% align)",
-    "url": "https://bitmidi.com/sinatra-as-time-goes-by-k-mid",
-    "matchPct": 88,
-    "mode": "global"
+    "origin": "arranged",
+    "style": "cinematic-lyrical",
+    "source": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
   },
   "film/axel f": {
     "origin": "arranged",
@@ -915,11 +909,9 @@
     "source": "Generated cinematic-epic piano arrangement from ABC chords & melody"
   },
   "film/chariots of fire": {
-    "origin": "midi",
-    "source": "BitMidi (theme-from-chariots-of-fire-1-mid, 81% align)",
-    "url": "https://bitmidi.com/theme-from-chariots-of-fire-1-mid",
-    "matchPct": 82,
-    "mode": "global"
+    "origin": "arranged",
+    "style": "cinematic-lyrical",
+    "source": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
   },
   "film/circle of life": {
     "origin": "midi",
@@ -941,11 +933,9 @@
     "source": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
   },
   "film/ghostbusters": {
-    "origin": "midi",
-    "source": "BitMidi (ghostbusters-from-ghostbusters-2-mid, 100% align)",
-    "url": "https://bitmidi.com/ghostbusters-from-ghostbusters-2-mid",
-    "matchPct": 100,
-    "mode": "stitched(8)"
+    "origin": "arranged",
+    "style": "cinematic-epic",
+    "source": "Generated cinematic-epic piano arrangement from ABC chords & melody"
   },
   "film/herbie's theme": {
     "origin": "arranged",
@@ -1045,11 +1035,9 @@
     "mode": "global"
   },
   "film/lets call the whole thing off": {
-    "origin": "midi",
-    "source": "BitMidi (lets-call-the-whole-thing-off-mid, 78% align)",
-    "url": "https://bitmidi.com/lets-call-the-whole-thing-off-mid",
-    "matchPct": 78,
-    "mode": "global"
+    "origin": "arranged",
+    "style": "cinematic-epic",
+    "source": "Generated cinematic-epic piano arrangement from ABC chords & melody"
   },
   "film/little shop of horrors/call back": {
     "origin": "arranged",
@@ -1062,11 +1050,9 @@
     "source": "Generated pop-groove piano arrangement from ABC chords & melody"
   },
   "film/little shop of horrors/dentist": {
-    "origin": "midi",
-    "source": "BitMidi (dentist-mid, 91% align)",
-    "url": "https://bitmidi.com/dentist-mid",
-    "matchPct": 91,
-    "mode": "stitched(15)"
+    "origin": "arranged",
+    "style": "pop-groove",
+    "source": "Generated pop-groove piano arrangement from ABC chords & melody"
   },
   "film/little shop of horrors/dentist chair intro": {
     "origin": "arranged",
@@ -1182,11 +1168,9 @@
     "mode": "stitched(8)"
   },
   "film/nobody does it better": {
-    "origin": "midi",
-    "source": "BitMidi (nobody-does-it-better-from-james-bond-mid, 92% align)",
-    "url": "https://bitmidi.com/nobody-does-it-better-from-james-bond-mid",
-    "matchPct": 93,
-    "mode": "global"
+    "origin": "arranged",
+    "style": "cinematic-epic",
+    "source": "Generated cinematic-epic piano arrangement from ABC chords & melody"
   },
   "film/oh pretty woman": {
     "origin": "midi",
@@ -1201,11 +1185,9 @@
     "source": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
   },
   "film/pink panther": {
-    "origin": "midi",
-    "source": "BitMidi (theme-from-the-pink-panther-1-mid, 98% align)",
-    "url": "https://bitmidi.com/theme-from-the-pink-panther-1-mid",
-    "matchPct": 99,
-    "mode": "global"
+    "origin": "arranged",
+    "style": "cinematic-epic",
+    "source": "Generated cinematic-epic piano arrangement from ABC chords & melody"
   },
   "film/poledouris/anvil of crom": {
     "origin": "arranged",
@@ -1278,11 +1260,9 @@
     "mode": "global"
   },
   "film/the godfather": {
-    "origin": "midi",
-    "source": "BitMidi (dj-ali-godfather-mid, 96% align)",
-    "url": "https://bitmidi.com/dj-ali-godfather-mid",
-    "matchPct": 96,
-    "mode": "global"
+    "origin": "arranged",
+    "style": "cinematic-lyrical",
+    "source": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
   },
   "film/the lonely shepherd": {
     "origin": "arranged",
@@ -1334,11 +1314,9 @@
     "mode": "global"
   },
   "film/williams/close encounters": {
-    "origin": "midi",
-    "source": "BitMidi (theme-from-close-encounters-of-the-third-kind-1-mid, 93% align)",
-    "url": "https://bitmidi.com/theme-from-close-encounters-of-the-third-kind-1-mid",
-    "matchPct": 93,
-    "mode": "stitched(5)"
+    "origin": "arranged",
+    "style": "cinematic-epic",
+    "source": "Generated cinematic-epic piano arrangement from ABC chords & melody"
   },
   "film/williams/duel of the fates": {
     "origin": "midi",
@@ -1426,11 +1404,9 @@
     "source": "Generated cinematic-epic piano arrangement from ABC chords & melody"
   },
   "film/williams/the olympic spirit": {
-    "origin": "midi",
-    "source": "BitMidi (the-olympic-spirit-mid, 98% align)",
-    "url": "https://bitmidi.com/the-olympic-spirit-mid",
-    "matchPct": 99,
-    "mode": "global"
+    "origin": "arranged",
+    "style": "cinematic-epic",
+    "source": "Generated cinematic-epic piano arrangement from ABC chords & melody"
   },
   "film/williams/yodas theme": {
     "origin": "arranged",
@@ -2062,11 +2038,9 @@
     "source": "Generated east-asian-pentatonic piano arrangement from ABC chords & melody"
   },
   "japanese/sakura": {
-    "origin": "midi",
-    "source": "BitMidi (sakura-sakura-mid, 98% align)",
-    "url": "https://bitmidi.com/sakura-sakura-mid",
-    "matchPct": 98,
-    "mode": "global"
+    "origin": "arranged",
+    "style": "east-asian-pentatonic",
+    "source": "Generated east-asian-pentatonic piano arrangement from ABC chords & melody"
   },
   "japanese/tinsagu nu hana": {
     "origin": "arranged",
@@ -2161,9 +2135,9 @@
     "source": "Generated jazz-bossa piano arrangement from ABC chords & melody"
   },
   "jazz/in a mellow tone": {
-    "origin": "arranged-harmonized",
+    "origin": "arranged",
     "style": "jazz-swing",
-    "source": "Generated jazz-swing piano arrangement (Viterbi-harmonized from ABC melody)"
+    "source": "Generated jazz-swing piano arrangement from ABC chords & melody"
   },
   "jazz/lullaby of birdland": {
     "origin": "arranged",
@@ -2171,11 +2145,9 @@
     "source": "Generated jazz-swing piano arrangement from ABC chords & melody"
   },
   "jazz/moon river": {
-    "origin": "midi",
-    "source": "BitMidi (moon-river-1-mid, 97% align)",
-    "url": "https://bitmidi.com/moon-river-1-mid",
-    "matchPct": 97,
-    "mode": "global"
+    "origin": "arranged",
+    "style": "jazz-ballad",
+    "source": "Generated jazz-ballad piano arrangement from ABC chords & melody"
   },
   "jazz/my funny valentine": {
     "origin": "arranged",
@@ -2188,11 +2160,9 @@
     "source": "Generated jazz-swing piano arrangement from ABC chords & melody"
   },
   "jazz/satin doll": {
-    "origin": "midi",
-    "source": "BitMidi (satin-doll-mid, 79% align)",
-    "url": "https://bitmidi.com/satin-doll-mid",
-    "matchPct": 79,
-    "mode": "global"
+    "origin": "arranged",
+    "style": "jazz-swing",
+    "source": "Generated jazz-swing piano arrangement from ABC chords & melody"
   },
   "jazz/someone to watch over me": {
     "origin": "midi",
@@ -3323,11 +3293,9 @@
     "source": "Generated barcarolle-68 piano arrangement from ABC chords & melody"
   },
   "pop/enjoy the silence": {
-    "origin": "midi",
-    "source": "BitMidi (enjoy-the-silence-mid, 89% align)",
-    "url": "https://bitmidi.com/enjoy-the-silence-mid",
-    "matchPct": 89,
-    "mode": "global"
+    "origin": "arranged",
+    "style": "pop-groove",
+    "source": "Generated pop-groove piano arrangement from ABC chords & melody"
   },
   "pop/eric clapton/layla": {
     "origin": "midi",
@@ -3344,11 +3312,9 @@
     "mode": "global"
   },
   "pop/eurythmics/here comes the rain again": {
-    "origin": "midi",
-    "source": "BitMidi (eurythmics-here-comes-the-rain-again-k-mid, 82% align)",
-    "url": "https://bitmidi.com/eurythmics-here-comes-the-rain-again-k-mid",
-    "matchPct": 82,
-    "mode": "global"
+    "origin": "arranged",
+    "style": "pop-groove",
+    "source": "Generated pop-groove piano arrangement from ABC chords & melody"
   },
   "pop/eurythmics/love is a stranger": {
     "origin": "arranged",
@@ -3390,10 +3356,10 @@
   },
   "pop/forever young": {
     "origin": "midi",
-    "source": "BitMidi (alphaville-forever-young-l-mid, 79% align)",
-    "url": "https://bitmidi.com/alphaville-forever-young-l-mid",
-    "matchPct": 79,
-    "mode": "global"
+    "source": "Hamienet #368594875343475 Alphaville piano/bass/pad (99% align)",
+    "url": "https://www.hamienet.com/368594875343475.mid",
+    "matchPct": 99,
+    "mode": "stitched(5)"
   },
   "pop/game/mario theme": {
     "origin": "arranged",
@@ -3406,11 +3372,9 @@
     "source": "Generated pop-groove piano arrangement from ABC chords & melody"
   },
   "pop/jamiroquai/canned heat": {
-    "origin": "midi",
-    "source": "BitMidi (jamiroquay-canned-heat-k-mid, 94% align)",
-    "url": "https://bitmidi.com/jamiroquay-canned-heat-k-mid",
-    "matchPct": 94,
-    "mode": "global"
+    "origin": "arranged",
+    "style": "pop-groove",
+    "source": "Generated pop-groove piano arrangement from ABC chords & melody"
   },
   "pop/jamiroquai/deeper underground": {
     "origin": "midi",
@@ -3461,11 +3425,9 @@
     "source": "Generated pop-groove piano arrangement from ABC chords & melody"
   },
   "pop/popcorn": {
-    "origin": "midi",
-    "source": "BitMidi (popcorn-1-mid, 93% align)",
-    "url": "https://bitmidi.com/popcorn-1-mid",
-    "matchPct": 94,
-    "mode": "global"
+    "origin": "arranged",
+    "style": "pop-groove",
+    "source": "Generated pop-groove piano arrangement from ABC chords & melody"
   },
   "pop/que sera sera": {
     "origin": "arranged",
@@ -3478,11 +3440,9 @@
     "source": "Generated pop-ballad piano arrangement from ABC chords & melody"
   },
   "pop/tequila": {
-    "origin": "midi",
-    "source": "BitMidi (tequila-1-mid, 92% align)",
-    "url": "https://bitmidi.com/tequila-1-mid",
-    "matchPct": 93,
-    "mode": "stitched(10)"
+    "origin": "arranged",
+    "style": "pop-groove",
+    "source": "Generated pop-groove piano arrangement from ABC chords & melody"
   },
   "pop/the bangles/eternal flame": {
     "origin": "midi",
@@ -3499,18 +3459,14 @@
     "mode": "global"
   },
   "pop/the police/every breath you take": {
-    "origin": "midi",
-    "source": "BitMidi (every-breath-you-take-2-mid, 100% align)",
-    "url": "https://bitmidi.com/every-breath-you-take-2-mid",
-    "matchPct": 100,
-    "mode": "global"
+    "origin": "arranged",
+    "style": "pop-groove",
+    "source": "Generated pop-groove piano arrangement from ABC chords & melody"
   },
   "pop/the police/every little thing she does is magic": {
-    "origin": "midi",
-    "source": "BitMidi (every-little-thing-she-does-is-magic-mid, 76% align)",
-    "url": "https://bitmidi.com/every-little-thing-she-does-is-magic-mid",
-    "matchPct": 76,
-    "mode": "global"
+    "origin": "arranged",
+    "style": "pop-groove",
+    "source": "Generated pop-groove piano arrangement from ABC chords & melody"
   },
   "pop/the police/message in a bottle": {
     "origin": "midi",
@@ -3534,11 +3490,9 @@
     "mode": "stitched(8)"
   },
   "pop/top of the world": {
-    "origin": "midi",
-    "source": "BitMidi (top-of-the-world-2-mid, 100% align)",
-    "url": "https://bitmidi.com/top-of-the-world-2-mid",
-    "matchPct": 100,
-    "mode": "global"
+    "origin": "arranged",
+    "style": "pop-ballad",
+    "source": "Generated pop-ballad piano arrangement from ABC chords & melody"
   },
   "pop/used to know": {
     "origin": "arranged",
@@ -3823,11 +3777,9 @@
     "source": "Generated barcarolle-68 piano arrangement from ABC chords & melody"
   },
   "tv/bewitched": {
-    "origin": "midi",
-    "source": "BitMidi (bewitched-3-mid, 100% align)",
-    "url": "https://bitmidi.com/bewitched-3-mid",
-    "matchPct": 100,
-    "mode": "global"
+    "origin": "arranged",
+    "style": "cinematic-epic",
+    "source": "Generated cinematic-epic piano arrangement from ABC chords & melody"
   },
   "tv/biene maja": {
     "origin": "arranged",
@@ -3903,11 +3855,9 @@
     "mode": "global"
   },
   "tv/fame": {
-    "origin": "midi",
-    "source": "BitMidi (fame-mid, 79% align)",
-    "url": "https://bitmidi.com/fame-mid",
-    "matchPct": 79,
-    "mode": "global"
+    "origin": "arranged",
+    "style": "cinematic-epic",
+    "source": "Generated cinematic-epic piano arrangement from ABC chords & melody"
   },
   "tv/fawlty towers": {
     "origin": "midi",
@@ -3924,11 +3874,9 @@
     "mode": "global"
   },
   "tv/fraggle rock": {
-    "origin": "midi",
-    "source": "BitMidi (fraggle-mid, 95% align)",
-    "url": "https://bitmidi.com/fraggle-mid",
-    "matchPct": 96,
-    "mode": "global"
+    "origin": "arranged",
+    "style": "cinematic-epic",
+    "source": "Generated cinematic-epic piano arrangement from ABC chords & melody"
   },
   "tv/friends": {
     "origin": "arranged",
@@ -4109,11 +4057,9 @@
     "mode": "global"
   },
   "tv/the odd couple": {
-    "origin": "midi",
-    "source": "BitMidi (odd-mid, 92% align)",
-    "url": "https://bitmidi.com/odd-mid",
-    "matchPct": 92,
-    "mode": "global"
+    "origin": "arranged",
+    "style": "cinematic-epic",
+    "source": "Generated cinematic-epic piano arrangement from ABC chords & melody"
   },
   "tv/the office": {
     "origin": "arranged",

@@ -458,6 +458,11 @@ class RenderManager {
     async playFromPosition(startMs) {
         const midiPlayer = this.player.midiPlayer;
 
+        // Unlock AudioContext synchronously within the tap/click gesture
+        if (midiPlayer.audioContext && midiPlayer.audioContext.state === 'suspended') {
+            midiPlayer.audioContext.resume().catch(() => {});
+        }
+
         // Take over playback: abort any in-flight start (preparation delay or
         // count-in) and silence whatever is sounding so sources never stack
         midiPlayer.interruptPendingStart();

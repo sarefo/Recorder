@@ -9,7 +9,7 @@ class AbcFileList {
                 "hash": "b920e5954e",
                 "added": "2026-10-24",
                 "midi": "afghan/kafir song.mid",
-                "midiHash": "511e2ae981",
+                "midiHash": "65ea5e4d7a",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated classical-alberti piano arrangement from ABC chords & melody"
         },
@@ -20,7 +20,7 @@ class AbcFileList {
                 "hash": "7201e4a2a5",
                 "added": "2026-10-24",
                 "midi": "albanian/jarnana.mid",
-                "midiHash": "f84d65ba57",
+                "midiHash": "1a6cac4539",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated classical-alberti piano arrangement from ABC chords & melody"
         },
@@ -31,7 +31,7 @@ class AbcFileList {
                 "hash": "1529feda45",
                 "added": "2026-10-24",
                 "midi": "algerian/plouf tizen tizen.mid",
-                "midiHash": "196b0e3360",
+                "midiHash": "afa2516626",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated classical-alberti piano arrangement from ABC chords & melody"
         },
@@ -53,7 +53,7 @@ class AbcFileList {
                 "hash": "985817d4a6",
                 "added": "2025-04-03",
                 "midi": "american/which side are you on.mid",
-                "midiHash": "b7587387a5",
+                "midiHash": "dd9aac7b03",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
         },
@@ -64,7 +64,7 @@ class AbcFileList {
                 "hash": "3b4b4614a7",
                 "added": "2026-10-24",
                 "midi": "argentine/dos palomitas.mid",
-                "midiHash": "7b788d1a42",
+                "midiHash": "95f495ade5",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated tango-habanera piano arrangement from ABC chords & melody"
         },
@@ -75,7 +75,7 @@ class AbcFileList {
                 "hash": "3068685f9f",
                 "added": "2026-11-07",
                 "midi": "armenian/little partridge.mid",
-                "midiHash": "bd0984782f",
+                "midiHash": "55b408e293",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -86,7 +86,7 @@ class AbcFileList {
                 "hash": "4929864d8b",
                 "added": "2025-04-02",
                 "midi": "australian/waltzing matilda.mid",
-                "midiHash": "e77587cba1",
+                "midiHash": "becfc2bc0a",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated classical-alberti piano arrangement from ABC chords & melody"
         },
@@ -97,7 +97,7 @@ class AbcFileList {
                 "hash": "224b66f9d0",
                 "added": "2025-04-02",
                 "midi": "austrian/lieber augustin.mid",
-                "midiHash": "c76bb9a088",
+                "midiHash": "ddcd46fdd9",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated waltz-romantic piano arrangement from ABC chords & melody"
         },
@@ -108,7 +108,7 @@ class AbcFileList {
                 "hash": "f08cfaad1e",
                 "added": "2025-04-02",
                 "midi": "austrian/es wird scho gleich dumpa.mid",
-                "midiHash": "44e69cab8f",
+                "midiHash": "c51f81359b",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated waltz-romantic piano arrangement from ABC chords & melody"
         },
@@ -119,7 +119,7 @@ class AbcFileList {
                 "hash": "1f3159ffd4",
                 "added": "2026-11-07",
                 "midi": "bangladeshi/amar shonar bangla.mid",
-                "midiHash": "0d2e70b4de",
+                "midiHash": "a7460bce4e",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated waltz-romantic piano arrangement from ABC chords & melody"
         },
@@ -130,7 +130,7 @@ class AbcFileList {
                 "hash": "95f442fa64",
                 "added": "2025-04-02",
                 "midi": "bartok/romanian folk dances/1 joc cu bata.mid",
-                "midiHash": "ad1872c8f0",
+                "midiHash": "bdf86e1418",
                 "midiOrigin": "arranged-harmonized",
                 "midiSource": "Generated classical-alberti piano arrangement (Viterbi-harmonized from ABC melody)"
         },
@@ -141,7 +141,7 @@ class AbcFileList {
                 "hash": "57bb96e993",
                 "added": "2025-04-02",
                 "midi": "bartok/romanian folk dances/2 braul.mid",
-                "midiHash": "ef2e60caee",
+                "midiHash": "35b107129b",
                 "midiOrigin": "arranged-harmonized",
                 "midiSource": "Generated classical-alberti piano arrangement (Viterbi-harmonized from ABC melody)"
         },
@@ -152,7 +152,7 @@ class AbcFileList {
                 "hash": "92debb45cb",
                 "added": "2026-10-24",
                 "midi": "bolivian/la mariposa.mid",
-                "midiHash": "d5d6100e4f",
+                "midiHash": "e3cba53a1c",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
         },
@@ -163,7 +163,7 @@ class AbcFileList {
                 "hash": "1146f3b151",
                 "added": "2026-11-07",
                 "midi": "bosnian/kad ja podoh na bembasu.mid",
-                "midiHash": "29229fc80c",
+                "midiHash": "f32a6c3f70",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -174,7 +174,7 @@ class AbcFileList {
                 "hash": "b766f6c046",
                 "added": "2026-08-01",
                 "midi": "brazilian/atirei o pau no gato.mid",
-                "midiHash": "d17fc5d90d",
+                "midiHash": "9ffef8b8a2",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated jazz-bossa piano arrangement from ABC chords & melody"
         },
@@ -185,7 +185,7 @@ class AbcFileList {
                 "hash": "50a91791c8",
                 "added": "2026-09-22",
                 "midi": "breton/les filles des forges de paimpont.mid",
-                "midiHash": "f3697f1c71",
+                "midiHash": "b0e5d1e1bf",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated celtic-folk piano arrangement from ABC chords & melody"
         },
@@ -196,7 +196,7 @@ class AbcFileList {
                 "hash": "fec7b3d4f7",
                 "added": "2026-09-22",
                 "midi": "breton/saint patricks an dro.mid",
-                "midiHash": "26be23b7a3",
+                "midiHash": "4ac89f1d71",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated celtic-folk piano arrangement from ABC chords & melody"
         },
@@ -207,7 +207,7 @@ class AbcFileList {
                 "hash": "beaf02427d",
                 "added": "2026-09-22",
                 "midi": "breton/son ar chistr.mid",
-                "midiHash": "01539c4067",
+                "midiHash": "daee95e5df",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated celtic-folk piano arrangement from ABC chords & melody"
         },
@@ -218,7 +218,7 @@ class AbcFileList {
                 "hash": "dcbbf76955",
                 "added": "2026-09-22",
                 "midi": "breton/toutouic.mid",
-                "midiHash": "50753a9de2",
+                "midiHash": "076aa5504d",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated celtic-folk piano arrangement from ABC chords & melody"
         },
@@ -229,7 +229,7 @@ class AbcFileList {
                 "hash": "5d9be536ca",
                 "added": "2026-09-22",
                 "midi": "breton/tri martolod.mid",
-                "midiHash": "a45aa5b972",
+                "midiHash": "7f3153f4c7",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated celtic-folk piano arrangement from ABC chords & melody"
         },
@@ -240,7 +240,7 @@ class AbcFileList {
                 "hash": "f32a8bbb9a",
                 "added": "2026-10-24",
                 "midi": "bulgarian/rusi kosi imam.mid",
-                "midiHash": "6f6bb5d1f2",
+                "midiHash": "2112533d40",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -251,7 +251,7 @@ class AbcFileList {
                 "hash": "0c6947e0ff",
                 "added": "2026-09-27",
                 "midi": "cajun/colinda.mid",
-                "midiHash": "795a9c826f",
+                "midiHash": "1a5183fe48",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated classical-alberti piano arrangement from ABC chords & melody"
         },
@@ -262,7 +262,7 @@ class AbcFileList {
                 "hash": "97311be270",
                 "added": "2026-09-27",
                 "midi": "cajun/bosco stomp.mid",
-                "midiHash": "072db8b3ed",
+                "midiHash": "a6b3474c02",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated classical-alberti piano arrangement from ABC chords & melody"
         },
@@ -273,7 +273,7 @@ class AbcFileList {
                 "hash": "dfb5772451",
                 "added": "2026-09-27",
                 "midi": "cajun/jambalaya.mid",
-                "midiHash": "c4e242b200",
+                "midiHash": "0ecf9d4213",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated classical-alberti piano arrangement from ABC chords & melody"
         },
@@ -284,7 +284,7 @@ class AbcFileList {
                 "hash": "c501da53bd",
                 "added": "2026-09-27",
                 "midi": "cajun/jolie blonde.mid",
-                "midiHash": "ad37d76d7a",
+                "midiHash": "ac08a2c3a0",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated waltz-romantic piano arrangement from ABC chords & melody"
         },
@@ -295,7 +295,7 @@ class AbcFileList {
                 "hash": "caa7217d70",
                 "added": "2026-09-27",
                 "midi": "cajun/madame sosthene.mid",
-                "midiHash": "63c7ccfa86",
+                "midiHash": "a39a799c34",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated waltz-romantic piano arrangement from ABC chords & melody"
         },
@@ -306,7 +306,7 @@ class AbcFileList {
                 "hash": "48993644b2",
                 "added": "2026-10-24",
                 "midi": "canadian/saint annes reel.mid",
-                "midiHash": "63f2c3c4d5",
+                "midiHash": "b63522f1d7",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated classical-alberti piano arrangement from ABC chords & melody"
         },
@@ -317,7 +317,7 @@ class AbcFileList {
                 "hash": "85cdc240ad",
                 "added": "2026-11-07",
                 "midi": "catalan/el cant dels ocells.mid",
-                "midiHash": "626c025d18",
+                "midiHash": "7e79c82ab8",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
         },
@@ -328,7 +328,7 @@ class AbcFileList {
                 "hash": "f67fc380fa",
                 "added": "2025-09-28",
                 "midi": "chinese/670_songs.mid",
-                "midiHash": "f6fe1eadcf",
+                "midiHash": "deb0f349c1",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated east-asian-pentatonic piano arrangement from ABC chords & melody"
         },
@@ -339,7 +339,7 @@ class AbcFileList {
                 "hash": "5cbd3834dc",
                 "added": "2026-08-03",
                 "midi": "chinese/alamuhan.mid",
-                "midiHash": "9435a0b49e",
+                "midiHash": "5cbff2d971",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated east-asian-pentatonic piano arrangement from ABC chords & melody"
         },
@@ -350,7 +350,7 @@ class AbcFileList {
                 "hash": "a50a885819",
                 "added": "2026-07-31",
                 "midi": "chinese/baobao yao shuijiao.mid",
-                "midiHash": "af389f260c",
+                "midiHash": "f4daab4d35",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated east-asian-pentatonic piano arrangement from ABC chords & melody"
         },
@@ -361,7 +361,7 @@ class AbcFileList {
                 "hash": "13ec5cb3c0",
                 "added": "2026-08-03",
                 "midi": "chinese/caicha wuqu.mid",
-                "midiHash": "2cc37389c2",
+                "midiHash": "a29a6e482d",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated east-asian-pentatonic piano arrangement from ABC chords & melody"
         },
@@ -372,7 +372,7 @@ class AbcFileList {
                 "hash": "028d432ec8",
                 "added": "2026-08-03",
                 "midi": "chinese/gan shengling.mid",
-                "midiHash": "e0589502bd",
+                "midiHash": "0addb6b2d9",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated east-asian-pentatonic piano arrangement from ABC chords & melody"
         },
@@ -383,7 +383,7 @@ class AbcFileList {
                 "hash": "1001723755",
                 "added": "2025-09-28",
                 "midi": "chinese/geming.mid",
-                "midiHash": "6699de2e30",
+                "midiHash": "80c1045005",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated east-asian-pentatonic piano arrangement from ABC chords & melody"
         },
@@ -394,7 +394,7 @@ class AbcFileList {
                 "hash": "5b09f7f8e9",
                 "added": "2025-09-28",
                 "midi": "chinese/huang hua cao.mid",
-                "midiHash": "8eaa53bde9",
+                "midiHash": "4912d1878b",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated east-asian-pentatonic piano arrangement from ABC chords & melody"
         },
@@ -405,7 +405,7 @@ class AbcFileList {
                 "hash": "19e8621c15",
                 "added": "2026-07-31",
                 "midi": "chinese/liangshanbo.mid",
-                "midiHash": "7d8733734d",
+                "midiHash": "a7b94236ce",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated east-asian-pentatonic piano arrangement from ABC chords & melody"
         },
@@ -416,7 +416,7 @@ class AbcFileList {
                 "hash": "4b0ace24e4",
                 "added": "2026-08-03",
                 "midi": "chinese/meili de caoyuan.mid",
-                "midiHash": "2e6a9e60f3",
+                "midiHash": "fe6ea73b70",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated east-asian-pentatonic piano arrangement from ABC chords & melody"
         },
@@ -427,7 +427,7 @@ class AbcFileList {
                 "hash": "b2dc6cc522",
                 "added": "2026-07-31",
                 "midi": "chinese/molihua.mid",
-                "midiHash": "d8dff8695e",
+                "midiHash": "385ee1b153",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated east-asian-pentatonic piano arrangement from ABC chords & melody"
         },
@@ -438,7 +438,7 @@ class AbcFileList {
                 "hash": "e46f8e8163",
                 "added": "2026-08-03",
                 "midi": "chinese/na jiushi wo.mid",
-                "midiHash": "0a2887c4dd",
+                "midiHash": "f849e49823",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated east-asian-pentatonic piano arrangement from ABC chords & melody"
         },
@@ -449,7 +449,7 @@ class AbcFileList {
                 "hash": "0aa49920e5",
                 "added": "2026-08-03",
                 "midi": "chinese/nianqing de pengyou.mid",
-                "midiHash": "5f2cfc66cf",
+                "midiHash": "e3c27126a2",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated east-asian-pentatonic piano arrangement from ABC chords & melody"
         },
@@ -460,7 +460,7 @@ class AbcFileList {
                 "hash": "da3dea8cd7",
                 "added": "2026-07-31",
                 "midi": "chinese/nigu sifan.mid",
-                "midiHash": "25f6cef35f",
+                "midiHash": "b40e5111c4",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated east-asian-pentatonic piano arrangement from ABC chords & melody"
         },
@@ -471,7 +471,7 @@ class AbcFileList {
                 "hash": "a5c4f4ec4f",
                 "added": "2026-08-03",
                 "midi": "chinese/chongman yangguang.mid",
-                "midiHash": "951deaf471",
+                "midiHash": "e7db3468d1",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated east-asian-pentatonic piano arrangement from ABC chords & melody"
         },
@@ -482,7 +482,7 @@ class AbcFileList {
                 "hash": "05d14c1ba5",
                 "added": "2026-08-03",
                 "midi": "chinese/wusuli chuange.mid",
-                "midiHash": "d7a26bca44",
+                "midiHash": "9a443df97a",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated east-asian-pentatonic piano arrangement from ABC chords & melody"
         },
@@ -493,7 +493,7 @@ class AbcFileList {
                 "hash": "c3c1fd692a",
                 "added": "2026-08-03",
                 "midi": "chinese/yue er ming.mid",
-                "midiHash": "b8e6ebb829",
+                "midiHash": "64f1369827",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated east-asian-pentatonic piano arrangement from ABC chords & melody"
         },
@@ -504,7 +504,7 @@ class AbcFileList {
                 "hash": "0d6db5cbfc",
                 "added": "2026-07-31",
                 "midi": "chinese/yueguang ge.mid",
-                "midiHash": "ec1288a2d8",
+                "midiHash": "75afe450f1",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated east-asian-pentatonic piano arrangement from ABC chords & melody"
         },
@@ -515,7 +515,7 @@ class AbcFileList {
                 "hash": "b55443081e",
                 "added": "2026-08-03",
                 "midi": "chinese/xiwang de tianye.mid",
-                "midiHash": "eabb736d8b",
+                "midiHash": "c05a46cdfc",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated east-asian-pentatonic piano arrangement from ABC chords & melody"
         },
@@ -526,7 +526,7 @@ class AbcFileList {
                 "hash": "c62faa4327",
                 "added": "2026-07-31",
                 "midi": "chinese/zou xikou.mid",
-                "midiHash": "81d7ba53f5",
+                "midiHash": "cafa77b42a",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated east-asian-pentatonic piano arrangement from ABC chords & melody"
         },
@@ -559,7 +559,7 @@ class AbcFileList {
                 "hash": "75059d5b70",
                 "added": "2026-10-28",
                 "midi": "classical/bach/air.mid",
-                "midiHash": "4b4df139c7",
+                "midiHash": "4f5a1e274d",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated classical-alberti piano arrangement from ABC chords & melody"
         },
@@ -581,7 +581,7 @@ class AbcFileList {
                 "hash": "ef011cb106",
                 "added": "2026-10-02",
                 "midi": "classical/bach/minuet_in_g_major.mid",
-                "midiHash": "36c645c358",
+                "midiHash": "bfd98a9da0",
                 "midiOrigin": "midi",
                 "midiSource": "mfiles.co.uk (petzold-minuet-in-g-major-bwv114.mid)"
         },
@@ -658,9 +658,9 @@ class AbcFileList {
                 "hash": "e958fda8ac",
                 "added": "2026-11-04",
                 "midi": "classical/bach/brandenburg/brandenburg 4 andante.mid",
-                "midiHash": "f2560996e5",
-                "midiOrigin": "midi",
-                "midiSource": "BitMidi (brandenburg-concerto-nr-4-bwv-1047-mid, 85% align)"
+                "midiHash": "1ce45319fd",
+                "midiOrigin": "arranged",
+                "midiSource": "Generated waltz-romantic piano arrangement from ABC chords & melody"
         },
         {
                 "name": "Brandenburg Concerto No. 5 (Allegro)",
@@ -988,7 +988,7 @@ class AbcFileList {
                 "hash": "d2f9a3010e",
                 "added": "2026-10-04",
                 "midi": "classical/brahms/hungarian dance 1.mid",
-                "midiHash": "815876cb9b",
+                "midiHash": "c51c523849",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated classical-alberti piano arrangement from ABC chords & melody"
         },
@@ -999,7 +999,7 @@ class AbcFileList {
                 "hash": "ed8adb0823",
                 "added": "2026-10-04",
                 "midi": "classical/brahms/hungarian dance 4.mid",
-                "midiHash": "6c7704eadc",
+                "midiHash": "1314483ff7",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated classical-alberti piano arrangement from ABC chords & melody"
         },
@@ -1021,7 +1021,7 @@ class AbcFileList {
                 "hash": "af1d623b84",
                 "added": "2026-10-04",
                 "midi": "classical/brahms/symphony 1 finale.mid",
-                "midiHash": "e417f5ed9a",
+                "midiHash": "31edc60d81",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated classical-alberti piano arrangement from ABC chords & melody"
         },
@@ -1362,7 +1362,7 @@ class AbcFileList {
                 "hash": "0db4ef6a15",
                 "added": "2026-10-04",
                 "midi": "classical/chopin/valse in a minor.mid",
-                "midiHash": "335f1da056",
+                "midiHash": "ac2cc61b8f",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated waltz-romantic piano arrangement from ABC chords & melody"
         },
@@ -1384,7 +1384,7 @@ class AbcFileList {
                 "hash": "614efb6cd7",
                 "added": "2025-04-23",
                 "midi": "classical/dowland/pavane lachrimae.mid",
-                "midiHash": "a136b6afce",
+                "midiHash": "c5b6ee4c69",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated classical-alberti piano arrangement from ABC chords & melody"
         },
@@ -1406,7 +1406,7 @@ class AbcFileList {
                 "hash": "2ce28446d0",
                 "added": "2026-11-01",
                 "midi": "classical/offenbach/galop infernal.mid",
-                "midiHash": "9ee0427cd6",
+                "midiHash": "d1105868ef",
                 "midiOrigin": "midi",
                 "midiSource": "BitMidi (can-can-mid, 98% align)"
         },
@@ -1428,7 +1428,7 @@ class AbcFileList {
                 "hash": "67ef3c8d2a",
                 "added": "2025-04-04",
                 "midi": "classical/schubert/impromptus/impromptus 1.mid",
-                "midiHash": "0f097e5d7e",
+                "midiHash": "a16235840d",
                 "midiOrigin": "arranged-harmonized",
                 "midiSource": "Generated classical-alberti piano arrangement (Viterbi-harmonized from ABC melody)"
         },
@@ -1725,9 +1725,9 @@ class AbcFileList {
                 "hash": "25dea94aba",
                 "added": "2025-04-23",
                 "midi": "classical/shostakovich/waltz 2.mid",
-                "midiHash": "61d3baa9fc",
-                "midiOrigin": "midi",
-                "midiSource": "BitMidi (the-second-waltz-mid, 84% align)"
+                "midiHash": "162072b79d",
+                "midiOrigin": "arranged",
+                "midiSource": "Generated waltz-romantic piano arrangement from ABC chords & melody"
         },
         {
                 "name": "Theme from \"Swan Lake\"",
@@ -1747,7 +1747,7 @@ class AbcFileList {
                 "hash": "e2ec96582c",
                 "added": "2026-08-01",
                 "midi": "congolese/amawole.mid",
-                "midiHash": "16ca99a974",
+                "midiHash": "cc304a1113",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
         },
@@ -1758,7 +1758,7 @@ class AbcFileList {
                 "hash": "309dbc5656",
                 "added": "2026-11-07",
                 "midi": "cornish/helston furry dance.mid",
-                "midiHash": "3f0672f4ed",
+                "midiHash": "88ecff3395",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated celtic-folk piano arrangement from ABC chords & melody"
         },
@@ -1769,7 +1769,7 @@ class AbcFileList {
                 "hash": "478e60c199",
                 "added": "2026-10-24",
                 "midi": "cuban/guantanamera.mid",
-                "midiHash": "4a7b1c038b",
+                "midiHash": "b26ac23768",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated tango-habanera piano arrangement from ABC chords & melody"
         },
@@ -1780,7 +1780,7 @@ class AbcFileList {
                 "hash": "5fdf1eea37",
                 "added": "2026-08-01",
                 "midi": "czech/na tom bosileckym mostku.mid",
-                "midiHash": "ff8fe25adf",
+                "midiHash": "008b338c06",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated waltz-romantic piano arrangement from ABC chords & melody"
         },
@@ -1791,7 +1791,7 @@ class AbcFileList {
                 "hash": "fda0c25596",
                 "added": "2026-10-06",
                 "midi": "danish/er et yndigt land.mid",
-                "midiHash": "f7d069142e",
+                "midiHash": "0a4a740bbe",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
         },
@@ -1802,7 +1802,7 @@ class AbcFileList {
                 "hash": "52aa47d1aa",
                 "added": "2026-08-01",
                 "midi": "dutch/sarasponda.mid",
-                "midiHash": "ed4c44c6ca",
+                "midiHash": "cf54446ec6",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated classical-alberti piano arrangement from ABC chords & melody"
         },
@@ -1813,7 +1813,7 @@ class AbcFileList {
                 "hash": "eec11aa879",
                 "added": "2025-04-02",
                 "midi": "dvorak/new world/going home.mid",
-                "midiHash": "06826126a8",
+                "midiHash": "bb7bc2f1aa",
                 "midiOrigin": "midi",
                 "midiSource": "mfiles.co.uk (Dvorak-Symphony9-2-from-the-New-World-cor-anglais-piano.mid)"
         },
@@ -1824,7 +1824,7 @@ class AbcFileList {
                 "hash": "ce061a8e42",
                 "added": "2026-08-01",
                 "midi": "egyptian/a ya zein.mid",
-                "midiHash": "5b1356246a",
+                "midiHash": "60d7fedbcc",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
         },
@@ -1835,7 +1835,7 @@ class AbcFileList {
                 "hash": "acf8761245",
                 "added": "2026-10-24",
                 "midi": "english/early one morning.mid",
-                "midiHash": "82cc86f817",
+                "midiHash": "44a811ace5",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated celtic-folk piano arrangement from ABC chords & melody"
         },
@@ -1846,7 +1846,7 @@ class AbcFileList {
                 "hash": "44b851de2b",
                 "added": "2026-11-07",
                 "midi": "fijian/isa lei.mid",
-                "midiHash": "2f758a970d",
+                "midiHash": "1c562bad96",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated waltz-romantic piano arrangement from ABC chords & melody"
         },
@@ -1857,7 +1857,7 @@ class AbcFileList {
                 "hash": "c1a440d4d3",
                 "added": "2026-12-26",
                 "midi": "film/20th century fox fanfare.mid",
-                "midiHash": "d6bca5ee06",
+                "midiHash": "f1cbc2512e",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-epic piano arrangement from ABC chords & melody"
         },
@@ -1879,9 +1879,9 @@ class AbcFileList {
                 "hash": "ecf93b10ff",
                 "added": "2026-10-31",
                 "midi": "film/anything goes.mid",
-                "midiHash": "114584dffc",
+                "midiHash": "2bb0fd3365",
                 "midiOrigin": "midi",
-                "midiSource": "BitMidi (anything-goes-mid, 78% align)"
+                "midiSource": "Hamienet #2659 ragtime piano & bass arrangement (100% align)"
         },
         {
                 "name": "As Time Goes By",
@@ -1890,9 +1890,9 @@ class AbcFileList {
                 "hash": "d9b836cf16",
                 "added": "2026-12-26",
                 "midi": "film/as time goes by.mid",
-                "midiHash": "8fa6d0d573",
-                "midiOrigin": "midi",
-                "midiSource": "BitMidi (sinatra-as-time-goes-by-k-mid, 88% align)"
+                "midiHash": "b5a4df2db9",
+                "midiOrigin": "arranged",
+                "midiSource": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
         },
         {
                 "name": "Axel F",
@@ -1901,7 +1901,7 @@ class AbcFileList {
                 "hash": "eaf37d37de",
                 "added": "2026-12-26",
                 "midi": "film/axel f.mid",
-                "midiHash": "6493826ba1",
+                "midiHash": "537b98dc65",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-epic piano arrangement from ABC chords & melody"
         },
@@ -1912,9 +1912,9 @@ class AbcFileList {
                 "hash": "5b2a9ecd80",
                 "added": "2026-11-07",
                 "midi": "film/chariots of fire.mid",
-                "midiHash": "9d4d0f6c61",
-                "midiOrigin": "midi",
-                "midiSource": "BitMidi (theme-from-chariots-of-fire-1-mid, 81% align)"
+                "midiHash": "a07c109bf1",
+                "midiOrigin": "arranged",
+                "midiSource": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
         },
         {
                 "name": "Circle of Life",
@@ -1945,7 +1945,7 @@ class AbcFileList {
                 "hash": "c24728fc39",
                 "added": "2026-11-07",
                 "midi": "film/concerning hobbits.mid",
-                "midiHash": "10d478ec6f",
+                "midiHash": "4078b63b73",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
         },
@@ -1956,9 +1956,9 @@ class AbcFileList {
                 "hash": "cdae05ca44",
                 "added": "2026-11-07",
                 "midi": "film/ghostbusters.mid",
-                "midiHash": "c261a2f7a8",
-                "midiOrigin": "midi",
-                "midiSource": "BitMidi (ghostbusters-from-ghostbusters-2-mid, 100% align)"
+                "midiHash": "6958ff6b4b",
+                "midiOrigin": "arranged",
+                "midiSource": "Generated cinematic-epic piano arrangement from ABC chords & melody"
         },
         {
                 "name": "Herbie's Theme",
@@ -1967,7 +1967,7 @@ class AbcFileList {
                 "hash": "3d73d1ab53",
                 "added": "2026-08-30",
                 "midi": "film/herbie's theme.mid",
-                "midiHash": "39c034c0b5",
+                "midiHash": "b2631f7a27",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-epic piano arrangement from ABC chords & melody"
         },
@@ -1978,7 +1978,7 @@ class AbcFileList {
                 "hash": "767957d7b8",
                 "added": "2026-12-26",
                 "midi": "film/high noon.mid",
-                "midiHash": "145bec9f79",
+                "midiHash": "2a5d9f5c5d",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
         },
@@ -1989,7 +1989,7 @@ class AbcFileList {
                 "hash": "f0c1ff656c",
                 "added": "2026-11-07",
                 "midi": "film/itsumo nando demo.mid",
-                "midiHash": "c509449ce8",
+                "midiHash": "3fcd307ecb",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated waltz-romantic piano arrangement from ABC chords & melody"
         },
@@ -2011,7 +2011,7 @@ class AbcFileList {
                 "hash": "8f8b494ffa",
                 "added": "2026-12-26",
                 "midi": "film/laras theme.mid",
-                "midiHash": "f4320587f2",
+                "midiHash": "bf7377b02d",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated waltz-romantic piano arrangement from ABC chords & melody"
         },
@@ -2033,9 +2033,9 @@ class AbcFileList {
                 "hash": "4e91130d31",
                 "added": "2026-11-01",
                 "midi": "film/lets call the whole thing off.mid",
-                "midiHash": "ecc54cbf6b",
-                "midiOrigin": "midi",
-                "midiSource": "BitMidi (lets-call-the-whole-thing-off-mid, 78% align)"
+                "midiHash": "1c0e385fa8",
+                "midiOrigin": "arranged",
+                "midiSource": "Generated cinematic-epic piano arrangement from ABC chords & melody"
         },
         {
                 "name": "Love Story (Where Do I Begin)",
@@ -2044,7 +2044,7 @@ class AbcFileList {
                 "hash": "4e453e9ecd",
                 "added": "2026-11-07",
                 "midi": "film/love story.mid",
-                "midiHash": "afd46b6330",
+                "midiHash": "3ab4c89407",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
         },
@@ -2055,7 +2055,7 @@ class AbcFileList {
                 "hash": "8b9161dd34",
                 "added": "2026-12-26",
                 "midi": "film/married life.mid",
-                "midiHash": "5af42f6ec1",
+                "midiHash": "7c28df7e31",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated waltz-romantic piano arrangement from ABC chords & melody"
         },
@@ -2066,7 +2066,7 @@ class AbcFileList {
                 "hash": "adb272531c",
                 "added": "2026-12-26",
                 "midi": "film/merry christmas mr lawrence.mid",
-                "midiHash": "e07b6a502d",
+                "midiHash": "f6620b5d1a",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
         },
@@ -2077,9 +2077,9 @@ class AbcFileList {
                 "hash": "8a3d61a19a",
                 "added": "2026-11-07",
                 "midi": "film/nobody does it better.mid",
-                "midiHash": "162b7a9fab",
-                "midiOrigin": "midi",
-                "midiSource": "BitMidi (nobody-does-it-better-from-james-bond-mid, 92% align)"
+                "midiHash": "be26a65681",
+                "midiOrigin": "arranged",
+                "midiSource": "Generated cinematic-epic piano arrangement from ABC chords & melody"
         },
         {
                 "name": "Oh, Pretty Woman",
@@ -2099,7 +2099,7 @@ class AbcFileList {
                 "hash": "f7e3591619",
                 "added": "2026-11-07",
                 "midi": "film/over the rainbow.mid",
-                "midiHash": "008575bf67",
+                "midiHash": "53b6693e18",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
         },
@@ -2132,9 +2132,9 @@ class AbcFileList {
                 "hash": "2577968a8e",
                 "added": "2026-11-07",
                 "midi": "film/the godfather.mid",
-                "midiHash": "6fe6478669",
-                "midiOrigin": "midi",
-                "midiSource": "BitMidi (dj-ali-godfather-mid, 96% align)"
+                "midiHash": "8546b6e2cb",
+                "midiOrigin": "arranged",
+                "midiSource": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
         },
         {
                 "name": "The Lonely Shepherd",
@@ -2143,7 +2143,7 @@ class AbcFileList {
                 "hash": "ea7d9ddfd9",
                 "added": "2026-12-26",
                 "midi": "film/the lonely shepherd.mid",
-                "midiHash": "a4601215ee",
+                "midiHash": "3f57b57526",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-epic piano arrangement from ABC chords & melody"
         },
@@ -2154,7 +2154,7 @@ class AbcFileList {
                 "hash": "5434cc9dc0",
                 "added": "2026-12-26",
                 "midi": "film/the magnificent seven.mid",
-                "midiHash": "cef414dbac",
+                "midiHash": "379c7686a7",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-epic piano arrangement from ABC chords & melody"
         },
@@ -2165,9 +2165,9 @@ class AbcFileList {
                 "hash": "6db2f21a8d",
                 "added": "2026-11-07",
                 "midi": "film/pink panther.mid",
-                "midiHash": "6c4043f695",
-                "midiOrigin": "midi",
-                "midiSource": "BitMidi (theme-from-the-pink-panther-1-mid, 98% align)"
+                "midiHash": "81cc5154b5",
+                "midiOrigin": "arranged",
+                "midiSource": "Generated cinematic-epic piano arrangement from ABC chords & melody"
         },
         {
                 "name": "The Shadow of Your Smile",
@@ -2176,7 +2176,7 @@ class AbcFileList {
                 "hash": "be6e18f1bf",
                 "added": "2026-12-26",
                 "midi": "film/the shadow of your smile.mid",
-                "midiHash": "2dd780428d",
+                "midiHash": "9011ac836a",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-epic piano arrangement from ABC chords & melody"
         },
@@ -2198,7 +2198,7 @@ class AbcFileList {
                 "hash": "302e754a73",
                 "added": "2026-12-26",
                 "midi": "film/unchained melody.mid",
-                "midiHash": "9fe7c35dd9",
+                "midiHash": "debe334fbe",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated barcarolle-68 piano arrangement from ABC chords & melody"
         },
@@ -2209,7 +2209,7 @@ class AbcFileList {
                 "hash": "af6b195253",
                 "added": "2026-12-26",
                 "midi": "film/when you wish upon a star.mid",
-                "midiHash": "d500099a91",
+                "midiHash": "610037a62f",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
         },
@@ -2220,7 +2220,7 @@ class AbcFileList {
                 "hash": "09dee317f6",
                 "added": "2026-12-26",
                 "midi": "film/yumejis theme.mid",
-                "midiHash": "13b5fbb32e",
+                "midiHash": "1ac424d6c3",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated waltz-romantic piano arrangement from ABC chords & melody"
         },
@@ -2231,7 +2231,7 @@ class AbcFileList {
                 "hash": "d1f663bafc",
                 "added": "2026-11-07",
                 "midi": "film/zorba.mid",
-                "midiHash": "b0f7248873",
+                "midiHash": "6ced67b98e",
                 "midiOrigin": "midi",
                 "midiSource": "BitMidi (zorbas-dance-2-mid, 85% align)"
         },
@@ -2253,7 +2253,7 @@ class AbcFileList {
                 "hash": "80da8b92af",
                 "added": "2026-12-26",
                 "midi": "film/herrmann/twisted nerve.mid",
-                "midiHash": "fde4dd58b6",
+                "midiHash": "d76c667b84",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-epic piano arrangement from ABC chords & melody"
         },
@@ -2264,7 +2264,7 @@ class AbcFileList {
                 "hash": "66aa07298f",
                 "added": "2025-07-31",
                 "midi": "film/hisaishi/kiki_town.mid",
-                "midiHash": "cfd9bbe43d",
+                "midiHash": "a339b32030",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
         },
@@ -2275,7 +2275,7 @@ class AbcFileList {
                 "hash": "7e6d81ce77",
                 "added": "2026-12-26",
                 "midi": "film/hisaishi/carrying you.mid",
-                "midiHash": "e5e5d63ae2",
+                "midiHash": "8646390508",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
         },
@@ -2308,7 +2308,7 @@ class AbcFileList {
                 "hash": "938d9bc728",
                 "added": "2026-11-07",
                 "midi": "film/hisaishi/sonatine.mid",
-                "midiHash": "1a2aeaa2d9",
+                "midiHash": "1bf8f3ab83",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
         },
@@ -2319,7 +2319,7 @@ class AbcFileList {
                 "hash": "4cca3f5c7b",
                 "added": "2025-07-31",
                 "midi": "film/hisaishi/summer.mid",
-                "midiHash": "008fb0ae4a",
+                "midiHash": "7f6d33a2ae",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
         },
@@ -2341,7 +2341,7 @@ class AbcFileList {
                 "hash": "c706c38bdc",
                 "added": "2026-12-26",
                 "midi": "film/horner/for the love of a princess.mid",
-                "midiHash": "5159f97cd8",
+                "midiHash": "e259f34081",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
         },
@@ -2352,7 +2352,7 @@ class AbcFileList {
                 "hash": "4a437fa23c",
                 "added": "2026-12-26",
                 "midi": "film/horner/my heart will go on.mid",
-                "midiHash": "d4668ebd9c",
+                "midiHash": "bbe68ae383",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
         },
@@ -2363,7 +2363,7 @@ class AbcFileList {
                 "hash": "0212e9bc8a",
                 "added": "2026-11-12",
                 "midi": "film/little shop of horrors/call back.mid",
-                "midiHash": "273480d992",
+                "midiHash": "6a0c935c92",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated pop-groove piano arrangement from ABC chords & melody"
         },
@@ -2374,7 +2374,7 @@ class AbcFileList {
                 "hash": "28738e5d5c",
                 "added": "2026-11-12",
                 "midi": "film/little shop of horrors/da-doo.mid",
-                "midiHash": "47bc7336c4",
+                "midiHash": "f27cacdb4b",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated pop-groove piano arrangement from ABC chords & melody"
         },
@@ -2385,7 +2385,7 @@ class AbcFileList {
                 "hash": "0562008d26",
                 "added": "2026-11-12",
                 "midi": "film/little shop of horrors/dentist chair intro.mid",
-                "midiHash": "37f80171aa",
+                "midiHash": "737d49b67a",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated pop-groove piano arrangement from ABC chords & melody"
         },
@@ -2396,9 +2396,9 @@ class AbcFileList {
                 "hash": "a528de73cd",
                 "added": "2026-11-12",
                 "midi": "film/little shop of horrors/dentist.mid",
-                "midiHash": "80cd946b6e",
-                "midiOrigin": "midi",
-                "midiSource": "BitMidi (dentist-mid, 91% align)"
+                "midiHash": "008e2dc656",
+                "midiOrigin": "arranged",
+                "midiSource": "Generated pop-groove piano arrangement from ABC chords & melody"
         },
         {
                 "name": "Feed Me (Git It!)",
@@ -2407,7 +2407,7 @@ class AbcFileList {
                 "hash": "13efa4e211",
                 "added": "2026-11-12",
                 "midi": "film/little shop of horrors/feed me.mid",
-                "midiHash": "bf17de4090",
+                "midiHash": "16d99f8c02",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated pop-groove piano arrangement from ABC chords & melody"
         },
@@ -2418,7 +2418,7 @@ class AbcFileList {
                 "hash": "5916524c90",
                 "added": "2026-11-12",
                 "midi": "film/little shop of horrors/gas.mid",
-                "midiHash": "b433901338",
+                "midiHash": "1522806268",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated pop-groove piano arrangement from ABC chords & melody"
         },
@@ -2429,7 +2429,7 @@ class AbcFileList {
                 "hash": "6efe2bc2d1",
                 "added": "2026-11-12",
                 "midi": "film/little shop of horrors/grow for me.mid",
-                "midiHash": "ff1f1c7838",
+                "midiHash": "b5403cb7d5",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated pop-groove piano arrangement from ABC chords & melody"
         },
@@ -2440,7 +2440,7 @@ class AbcFileList {
                 "hash": "94dec18bfa",
                 "added": "2026-11-12",
                 "midi": "film/little shop of horrors/prologue.mid",
-                "midiHash": "f19c553cb5",
+                "midiHash": "b85f29041d",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated pop-groove piano arrangement from ABC chords & melody"
         },
@@ -2451,7 +2451,7 @@ class AbcFileList {
                 "hash": "0ed0943520",
                 "added": "2026-11-12",
                 "midi": "film/little shop of horrors/mushnik and son.mid",
-                "midiHash": "4cc48d5719",
+                "midiHash": "f4da725ca3",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated pop-groove piano arrangement from ABC chords & melody"
         },
@@ -2473,7 +2473,7 @@ class AbcFileList {
                 "hash": "01e3349d3a",
                 "added": "2026-11-12",
                 "midi": "film/little shop of horrors/somewhere thats green.mid",
-                "midiHash": "fa64c8aac0",
+                "midiHash": "73596c0ab8",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated pop-groove piano arrangement from ABC chords & melody"
         },
@@ -2484,7 +2484,7 @@ class AbcFileList {
                 "hash": "7e41450cd1",
                 "added": "2026-11-12",
                 "midi": "film/little shop of horrors/sominex.mid",
-                "midiHash": "62101d916c",
+                "midiHash": "f45b3ca40f",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated pop-groove piano arrangement from ABC chords & melody"
         },
@@ -2495,7 +2495,7 @@ class AbcFileList {
                 "hash": "673cdb9646",
                 "added": "2026-11-12",
                 "midi": "film/little shop of horrors/suddenly seymour.mid",
-                "midiHash": "61196bef59",
+                "midiHash": "efd569f405",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated pop-groove piano arrangement from ABC chords & melody"
         },
@@ -2506,7 +2506,7 @@ class AbcFileList {
                 "hash": "a92c24e220",
                 "added": "2026-11-12",
                 "midi": "film/little shop of horrors/suppertime.mid",
-                "midiHash": "8833242c85",
+                "midiHash": "404a851887",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated pop-groove piano arrangement from ABC chords & melody"
         },
@@ -2528,7 +2528,7 @@ class AbcFileList {
                 "hash": "70d9159416",
                 "added": "2026-11-12",
                 "midi": "film/little shop of horrors/ya never know.mid",
-                "midiHash": "50aac0aa4f",
+                "midiHash": "44d2def86a",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated pop-groove piano arrangement from ABC chords & melody"
         },
@@ -2539,7 +2539,7 @@ class AbcFileList {
                 "hash": "9978e7630a",
                 "added": "2026-12-26",
                 "midi": "film/morricone/cinema paradiso.mid",
-                "midiHash": "db2a4b4f3e",
+                "midiHash": "f7995a3f8a",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
         },
@@ -2550,7 +2550,7 @@ class AbcFileList {
                 "hash": "2c9c966751",
                 "added": "2026-12-26",
                 "midi": "film/morricone/gabriels oboe.mid",
-                "midiHash": "d6b02faca5",
+                "midiHash": "06208cb213",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
         },
@@ -2561,7 +2561,7 @@ class AbcFileList {
                 "hash": "0877a06f7a",
                 "added": "2026-12-26",
                 "midi": "film/morricone/here's to you.mid",
-                "midiHash": "2bb1ccee6a",
+                "midiHash": "a27ce1a90a",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
         },
@@ -2594,7 +2594,7 @@ class AbcFileList {
                 "hash": "893cb4f13f",
                 "added": "2026-11-07",
                 "midi": "film/poledouris/anvil of crom.mid",
-                "midiHash": "9d3e6bece9",
+                "midiHash": "bc67a96c2e",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-epic piano arrangement from ABC chords & melody"
         },
@@ -2605,7 +2605,7 @@ class AbcFileList {
                 "hash": "aad91613b5",
                 "added": "2026-12-26",
                 "midi": "film/poledouris/flesh and blood.mid",
-                "midiHash": "aaf84cf926",
+                "midiHash": "4dc66707d6",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-epic piano arrangement from ABC chords & melody"
         },
@@ -2616,7 +2616,7 @@ class AbcFileList {
                 "hash": "091d4b6e29",
                 "added": "2026-12-26",
                 "midi": "film/poledouris/the hunt for red october.mid",
-                "midiHash": "c5e6c3ab22",
+                "midiHash": "d89ac61f7a",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-epic piano arrangement from ABC chords & melody"
         },
@@ -2627,7 +2627,7 @@ class AbcFileList {
                 "hash": "eebdd13f9c",
                 "added": "2026-11-07",
                 "midi": "film/poledouris/robocop.mid",
-                "midiHash": "c95ea13a0f",
+                "midiHash": "34c95b0a51",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-epic piano arrangement from ABC chords & melody"
         },
@@ -2638,7 +2638,7 @@ class AbcFileList {
                 "hash": "26298aaf87",
                 "added": "2026-12-26",
                 "midi": "film/poledouris/the orgy.mid",
-                "midiHash": "013916f6b6",
+                "midiHash": "3ae6bfc5f0",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated waltz-romantic piano arrangement from ABC chords & melody"
         },
@@ -2649,7 +2649,7 @@ class AbcFileList {
                 "hash": "04a939b4c6",
                 "added": "2026-12-26",
                 "midi": "film/poledouris/theology civilization.mid",
-                "midiHash": "b0aa3180e2",
+                "midiHash": "1ff741bf81",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated waltz-romantic piano arrangement from ABC chords & melody"
         },
@@ -2682,7 +2682,7 @@ class AbcFileList {
                 "hash": "f08592390f",
                 "added": "2026-12-26",
                 "midi": "film/steiner/taras theme.mid",
-                "midiHash": "8c3b7b6e7a",
+                "midiHash": "7252efbe74",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
         },
@@ -2704,7 +2704,7 @@ class AbcFileList {
                 "hash": "af502d7e1f",
                 "added": "2026-09-27",
                 "midi": "film/tiersen/la valse d'amelie.mid",
-                "midiHash": "2318f18205",
+                "midiHash": "1c7d681642",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated waltz-romantic piano arrangement from ABC chords & melody"
         },
@@ -2715,7 +2715,7 @@ class AbcFileList {
                 "hash": "9a06d424fe",
                 "added": "2026-12-26",
                 "midi": "film/williams/across the stars.mid",
-                "midiHash": "d7688a98d7",
+                "midiHash": "dd082940fa",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated waltz-romantic piano arrangement from ABC chords & melody"
         },
@@ -2737,9 +2737,9 @@ class AbcFileList {
                 "hash": "3395eb76a6",
                 "added": "2026-12-26",
                 "midi": "film/williams/close encounters.mid",
-                "midiHash": "43e2f9a73e",
-                "midiOrigin": "midi",
-                "midiSource": "BitMidi (theme-from-close-encounters-of-the-third-kind-1-mid, 93% align)"
+                "midiHash": "96794e8626",
+                "midiOrigin": "arranged",
+                "midiSource": "Generated cinematic-epic piano arrangement from ABC chords & melody"
         },
         {
                 "name": "Duel of the Fates",
@@ -2759,7 +2759,7 @@ class AbcFileList {
                 "hash": "8e9e5be382",
                 "added": "2026-12-26",
                 "midi": "film/williams/et flying theme.mid",
-                "midiHash": "17dcef7e8f",
+                "midiHash": "dea1c9b663",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-epic piano arrangement from ABC chords & melody"
         },
@@ -2770,7 +2770,7 @@ class AbcFileList {
                 "hash": "3d651a37af",
                 "added": "2026-12-26",
                 "midi": "film/williams/hedwigs theme.mid",
-                "midiHash": "2287669d75",
+                "midiHash": "b02c879d90",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated waltz-romantic piano arrangement from ABC chords & melody"
         },
@@ -2781,7 +2781,7 @@ class AbcFileList {
                 "hash": "108d5c4275",
                 "added": "2026-12-26",
                 "midi": "film/williams/hook.mid",
-                "midiHash": "4aa5b4f0c0",
+                "midiHash": "52737bb3bf",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-epic piano arrangement from ABC chords & melody"
         },
@@ -2792,7 +2792,7 @@ class AbcFileList {
                 "hash": "da38f2fab5",
                 "added": "2026-12-26",
                 "midi": "film/williams/hymn to the fallen.mid",
-                "midiHash": "00d04a35cf",
+                "midiHash": "275b4d464d",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
         },
@@ -2803,7 +2803,7 @@ class AbcFileList {
                 "hash": "60f640ea1f",
                 "added": "2026-12-26",
                 "midi": "film/williams/jaws theme.mid",
-                "midiHash": "190d817e15",
+                "midiHash": "b2ca1ab306",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-epic piano arrangement from ABC chords & melody"
         },
@@ -2825,7 +2825,7 @@ class AbcFileList {
                 "hash": "f36c640321",
                 "added": "2026-12-26",
                 "midi": "film/williams/princess leias theme.mid",
-                "midiHash": "e84e2e472c",
+                "midiHash": "4d99a097ef",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
         },
@@ -2847,7 +2847,7 @@ class AbcFileList {
                 "hash": "71b6fdd815",
                 "added": "2026-12-26",
                 "midi": "film/williams/schindlers list.mid",
-                "midiHash": "6ad27b8aad",
+                "midiHash": "7c6a49b569",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
         },
@@ -2858,7 +2858,7 @@ class AbcFileList {
                 "hash": "9e283e34b1",
                 "added": "2026-12-26",
                 "midi": "film/williams/somewhere in my memory.mid",
-                "midiHash": "5d213c6b7a",
+                "midiHash": "d6f2f8d4b0",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
         },
@@ -2869,7 +2869,7 @@ class AbcFileList {
                 "hash": "0bb9143ea1",
                 "added": "2026-12-26",
                 "midi": "film/williams/star wars main theme.mid",
-                "midiHash": "4bb862fbbd",
+                "midiHash": "368a0fc118",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-epic piano arrangement from ABC chords & melody"
         },
@@ -2891,7 +2891,7 @@ class AbcFileList {
                 "hash": "9ea2ea79a6",
                 "added": "2026-12-26",
                 "midi": "film/williams/the force theme.mid",
-                "midiHash": "7a973567fb",
+                "midiHash": "d048a763d5",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-epic piano arrangement from ABC chords & melody"
         },
@@ -2913,9 +2913,9 @@ class AbcFileList {
                 "hash": "4681d0dcaa",
                 "added": "2026-12-26",
                 "midi": "film/williams/the olympic spirit.mid",
-                "midiHash": "542371e856",
-                "midiOrigin": "midi",
-                "midiSource": "BitMidi (the-olympic-spirit-mid, 98% align)"
+                "midiHash": "c96fcd6c9d",
+                "midiOrigin": "arranged",
+                "midiSource": "Generated cinematic-epic piano arrangement from ABC chords & melody"
         },
         {
                 "name": "Yoda's Theme",
@@ -2924,7 +2924,7 @@ class AbcFileList {
                 "hash": "9b7e12ddd3",
                 "added": "2026-12-26",
                 "midi": "film/williams/yodas theme.mid",
-                "midiHash": "5ebbcd2f24",
+                "midiHash": "f849c57c5c",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
         },
@@ -2935,7 +2935,7 @@ class AbcFileList {
                 "hash": "22f6a627ec",
                 "added": "2026-12-26",
                 "midi": "film/zimmer/chevaliers de sangreal.mid",
-                "midiHash": "7bfecd58f0",
+                "midiHash": "16253a0159",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
         },
@@ -2946,7 +2946,7 @@ class AbcFileList {
                 "hash": "1767eddde6",
                 "added": "2026-12-26",
                 "midi": "film/zimmer/cornfield chase.mid",
-                "midiHash": "146b360d34",
+                "midiHash": "0ba409438c",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated waltz-romantic piano arrangement from ABC chords & melody"
         },
@@ -2957,7 +2957,7 @@ class AbcFileList {
                 "hash": "356e6cd5c6",
                 "added": "2026-12-26",
                 "midi": "film/zimmer/crimson tide.mid",
-                "midiHash": "3ebe2d33f6",
+                "midiHash": "47fe7f8268",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
         },
@@ -2979,7 +2979,7 @@ class AbcFileList {
                 "hash": "5ae1272783",
                 "added": "2026-12-26",
                 "midi": "film/zimmer/discombobulate.mid",
-                "midiHash": "72d9eb4801",
+                "midiHash": "37f4f6ea42",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-epic piano arrangement from ABC chords & melody"
         },
@@ -2990,7 +2990,7 @@ class AbcFileList {
                 "hash": "ef9d2e36a4",
                 "added": "2026-12-26",
                 "midi": "film/zimmer/driving miss daisy.mid",
-                "midiHash": "39ad82470d",
+                "midiHash": "4c0fc72d1b",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-epic piano arrangement from ABC chords & melody"
         },
@@ -3012,7 +3012,7 @@ class AbcFileList {
                 "hash": "417e074f07",
                 "added": "2026-12-26",
                 "midi": "film/zimmer/jack sparrow.mid",
-                "midiHash": "991892fdcc",
+                "midiHash": "6a30102a6e",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-epic piano arrangement from ABC chords & melody"
         },
@@ -3023,7 +3023,7 @@ class AbcFileList {
                 "hash": "ce2d8fb874",
                 "added": "2026-12-26",
                 "midi": "film/zimmer/man of steel.mid",
-                "midiHash": "fa713ceaee",
+                "midiHash": "e1ac45e3f1",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
         },
@@ -3034,7 +3034,7 @@ class AbcFileList {
                 "hash": "69b5f158e9",
                 "added": "2026-12-26",
                 "midi": "film/zimmer/now we are free.mid",
-                "midiHash": "6cc139cc33",
+                "midiHash": "325a7c20f0",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-epic piano arrangement from ABC chords & melody"
         },
@@ -3045,7 +3045,7 @@ class AbcFileList {
                 "hash": "1c0a73e992",
                 "added": "2026-12-26",
                 "midi": "film/zimmer/oogway ascends.mid",
-                "midiHash": "c39ca0e382",
+                "midiHash": "28ddc63000",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
         },
@@ -3056,7 +3056,7 @@ class AbcFileList {
                 "hash": "1a92466d77",
                 "added": "2026-12-26",
                 "midi": "film/zimmer/rain man.mid",
-                "midiHash": "1201843a02",
+                "midiHash": "f918e82963",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
         },
@@ -3067,7 +3067,7 @@ class AbcFileList {
                 "hash": "317e6e6fe0",
                 "added": "2026-12-26",
                 "midi": "film/zimmer/spirit reunion.mid",
-                "midiHash": "10fd555752",
+                "midiHash": "c369acb95c",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-epic piano arrangement from ABC chords & melody"
         },
@@ -3078,7 +3078,7 @@ class AbcFileList {
                 "hash": "7e03ef1ad1",
                 "added": "2026-12-26",
                 "midi": "film/zimmer/tennessee.mid",
-                "midiHash": "9efd3d07a3",
+                "midiHash": "debb63ea19",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
         },
@@ -3089,7 +3089,7 @@ class AbcFileList {
                 "hash": "e40aba2e17",
                 "added": "2026-12-26",
                 "midi": "film/zimmer/the dark knight.mid",
-                "midiHash": "b9683d6c3e",
+                "midiHash": "64c5c3958d",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-epic piano arrangement from ABC chords & melody"
         },
@@ -3100,7 +3100,7 @@ class AbcFileList {
                 "hash": "0a3fb78946",
                 "added": "2026-12-26",
                 "midi": "film/zimmer/the rock.mid",
-                "midiHash": "fb3557764c",
+                "midiHash": "37db2f3db6",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-epic piano arrangement from ABC chords & melody"
         },
@@ -3111,7 +3111,7 @@ class AbcFileList {
                 "hash": "aa7b58a7c1",
                 "added": "2026-12-26",
                 "midi": "film/zimmer/this land.mid",
-                "midiHash": "49c8b95fae",
+                "midiHash": "294ef60816",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
         },
@@ -3122,7 +3122,7 @@ class AbcFileList {
                 "hash": "8bff16a862",
                 "added": "2026-12-26",
                 "midi": "film/zimmer/time.mid",
-                "midiHash": "6e59f914a0",
+                "midiHash": "5963ee395b",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
         },
@@ -3133,7 +3133,7 @@ class AbcFileList {
                 "hash": "1607ed8e63",
                 "added": "2025-07-15",
                 "midi": "finnish/ievan_polkka.mid",
-                "midiHash": "2b8ee2291e",
+                "midiHash": "8ddf1e5cfc",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated classical-alberti piano arrangement from ABC chords & melody"
         },
@@ -3144,7 +3144,7 @@ class AbcFileList {
                 "hash": "43d50d983a",
                 "added": "2026-10-06",
                 "midi": "finnish/maamme.mid",
-                "midiHash": "dabe20b9c4",
+                "midiHash": "de3c9e813f",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated waltz-romantic piano arrangement from ABC chords & melody"
         },
@@ -3155,7 +3155,7 @@ class AbcFileList {
                 "hash": "c55af0b3d8",
                 "added": "2026-10-06",
                 "midi": "finnish/mansikka.mid",
-                "midiHash": "a595545401",
+                "midiHash": "b489e49f59",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated classical-alberti piano arrangement from ABC chords & melody"
         },
@@ -3166,7 +3166,7 @@ class AbcFileList {
                 "hash": "5fe0107625",
                 "added": "2026-10-02",
                 "midi": "finnish/ol kaunis kesailta.mid",
-                "midiHash": "1192398fc7",
+                "midiHash": "2850693541",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated classical-alberti piano arrangement from ABC chords & melody"
         },
@@ -3177,7 +3177,7 @@ class AbcFileList {
                 "hash": "0800932c18",
                 "added": "2026-10-02",
                 "midi": "finnish/tuu tuu tupakkarulla.mid",
-                "midiHash": "3858b0e538",
+                "midiHash": "5fb38d8d4c",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
         },
@@ -3188,7 +3188,7 @@ class AbcFileList {
                 "hash": "22956666f8",
                 "added": "2026-09-22",
                 "midi": "french/belle qui tiens ma vie.mid",
-                "midiHash": "df556c1d5c",
+                "midiHash": "126b6007b8",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -3199,7 +3199,7 @@ class AbcFileList {
                 "hash": "51b4992d25",
                 "added": "2026-09-22",
                 "midi": "french/branle des chevaux.mid",
-                "midiHash": "47c8eea3a2",
+                "midiHash": "53e3f1a1ba",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -3210,7 +3210,7 @@ class AbcFileList {
                 "hash": "13375de5d7",
                 "added": "2026-09-22",
                 "midi": "french/douce dame jolie.mid",
-                "midiHash": "7142236e46",
+                "midiHash": "5755ea84a2",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -3221,7 +3221,7 @@ class AbcFileList {
                 "hash": "f0330f848b",
                 "added": "2026-10-26",
                 "midi": "french/hymne a l'amour.mid",
-                "midiHash": "dfe6d138bc",
+                "midiHash": "f2762bcdc7",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -3232,7 +3232,7 @@ class AbcFileList {
                 "hash": "0f23ea46a5",
                 "added": "2026-09-22",
                 "midi": "french/j'ai vu le loup.mid",
-                "midiHash": "e0900b1647",
+                "midiHash": "5c2140255e",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
         },
@@ -3243,7 +3243,7 @@ class AbcFileList {
                 "hash": "52db56f08b",
                 "added": "2026-10-26",
                 "midi": "french/la foule.mid",
-                "midiHash": "868c5ae4db",
+                "midiHash": "9f1f8aa624",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated waltz-romantic piano arrangement from ABC chords & melody"
         },
@@ -3254,7 +3254,7 @@ class AbcFileList {
                 "hash": "325fc5fa7d",
                 "added": "2026-10-26",
                 "midi": "french/la mer.mid",
-                "midiHash": "6527c240b7",
+                "midiHash": "8c5ecf2ddd",
                 "midiOrigin": "midi",
                 "midiSource": "BitMidi (la-mer-2-mid, 83% align)"
         },
@@ -3265,7 +3265,7 @@ class AbcFileList {
                 "hash": "39973cc235",
                 "added": "2026-10-26",
                 "midi": "french/la vie en rose.mid",
-                "midiHash": "89c9954501",
+                "midiHash": "64f5d84bde",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
         },
@@ -3276,7 +3276,7 @@ class AbcFileList {
                 "hash": "b1026dcb77",
                 "added": "2026-10-26",
                 "midi": "french/la goualante du pauvre jean.mid",
-                "midiHash": "4ff891c4d9",
+                "midiHash": "80b8cfde57",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -3287,7 +3287,7 @@ class AbcFileList {
                 "hash": "c3791a0b2a",
                 "added": "2026-11-07",
                 "midi": "french/le temps des cerises.mid",
-                "midiHash": "aa9ce4c3c2",
+                "midiHash": "c2e781bf2f",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated waltz-romantic piano arrangement from ABC chords & melody"
         },
@@ -3298,7 +3298,7 @@ class AbcFileList {
                 "hash": "9777d506f7",
                 "added": "2026-10-26",
                 "midi": "french/mistral gagnant.mid",
-                "midiHash": "1010fc27ec",
+                "midiHash": "2bf1dc0a3d",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated barcarolle-68 piano arrangement from ABC chords & melody"
         },
@@ -3309,7 +3309,7 @@ class AbcFileList {
                 "hash": "b7428c65ec",
                 "added": "2026-10-26",
                 "midi": "french/non je ne regrette rien.mid",
-                "midiHash": "9180d376c8",
+                "midiHash": "507ab1f3ec",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated barcarolle-68 piano arrangement from ABC chords & melody"
         },
@@ -3320,7 +3320,7 @@ class AbcFileList {
                 "hash": "a09b4bec77",
                 "added": "2025-04-02",
                 "midi": "french/Reel du repertoire des freres pigeon.mid",
-                "midiHash": "13e4f84b87",
+                "midiHash": "0e976d3d17",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -3331,7 +3331,7 @@ class AbcFileList {
                 "hash": "5e12985da4",
                 "added": "2026-10-26",
                 "midi": "french/sous le ciel de paris.mid",
-                "midiHash": "b8a59918ea",
+                "midiHash": "60ca121ae1",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -3342,7 +3342,7 @@ class AbcFileList {
                 "hash": "a4c4babd5a",
                 "added": "2026-09-22",
                 "midi": "french/tourdion.mid",
-                "midiHash": "ab0492a10c",
+                "midiHash": "cfd16b0df9",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated barcarolle-68 piano arrangement from ABC chords & melody"
         },
@@ -3353,7 +3353,7 @@ class AbcFileList {
                 "hash": "342c6efadb",
                 "added": "2026-11-07",
                 "midi": "galician/muineira de chantada.mid",
-                "midiHash": "735c5b58d2",
+                "midiHash": "e61de840a3",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated barcarolle-68 piano arrangement from ABC chords & melody"
         },
@@ -3364,7 +3364,7 @@ class AbcFileList {
                 "hash": "af042aeab5",
                 "added": "2025-04-13",
                 "midi": "georgian/gandagana.mid",
-                "midiHash": "0cf3f75f77",
+                "midiHash": "10ad153d76",
                 "midiOrigin": "arranged-harmonized",
                 "midiSource": "Generated klezmer-oompah piano arrangement (Viterbi-harmonized from ABC melody)"
         },
@@ -3375,7 +3375,7 @@ class AbcFileList {
                 "hash": "3642a86636",
                 "added": "2026-10-24",
                 "midi": "german/ach bittrer winter.mid",
-                "midiHash": "1788223982",
+                "midiHash": "3df3686872",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated waltz-romantic piano arrangement from ABC chords & melody"
         },
@@ -3386,7 +3386,7 @@ class AbcFileList {
                 "hash": "0d7cef3285",
                 "added": "2026-10-24",
                 "midi": "german/es freit ein wilder wassermann.mid",
-                "midiHash": "e99b245592",
+                "midiHash": "5a467ba22e",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -3397,7 +3397,7 @@ class AbcFileList {
                 "hash": "661e5d9eb9",
                 "added": "2026-10-24",
                 "midi": "german/es geht eine dunkle wolk herein.mid",
-                "midiHash": "6bdeeefba1",
+                "midiHash": "d4693fb573",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated waltz-romantic piano arrangement from ABC chords & melody"
         },
@@ -3408,7 +3408,7 @@ class AbcFileList {
                 "hash": "8248c91c6b",
                 "added": "2026-10-24",
                 "midi": "german/es ist ein schnitter.mid",
-                "midiHash": "8df5788b1e",
+                "midiHash": "ee2554df3f",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated waltz-romantic piano arrangement from ABC chords & melody"
         },
@@ -3419,7 +3419,7 @@ class AbcFileList {
                 "hash": "de0e1bba66",
                 "added": "2026-10-24",
                 "midi": "german/es waren zwei koenigskinder.mid",
-                "midiHash": "0248e6d07d",
+                "midiHash": "0e339bc477",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -3430,7 +3430,7 @@ class AbcFileList {
                 "hash": "2704e0b66a",
                 "added": "2026-10-24",
                 "midi": "german/es zogen drei burschen.mid",
-                "midiHash": "073c59f325",
+                "midiHash": "807f19d60d",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated waltz-romantic piano arrangement from ABC chords & melody"
         },
@@ -3441,7 +3441,7 @@ class AbcFileList {
                 "hash": "c7dde770b4",
                 "added": "2026-10-24",
                 "midi": "german/feinsliebchen du sollst mir nicht barfuss gehn.mid",
-                "midiHash": "7405bbdd73",
+                "midiHash": "6cda969f22",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -3452,7 +3452,7 @@ class AbcFileList {
                 "hash": "d66a191d53",
                 "added": "2026-10-24",
                 "midi": "german/ich fahr dahin.mid",
-                "midiHash": "9d4b90e2de",
+                "midiHash": "91f456cea6",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated waltz-romantic piano arrangement from ABC chords & melody"
         },
@@ -3463,7 +3463,7 @@ class AbcFileList {
                 "hash": "e1388ebfe2",
                 "added": "2026-10-24",
                 "midi": "german/ich hab die nacht getraeumet.mid",
-                "midiHash": "f0ae859d88",
+                "midiHash": "907f9b99d3",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated barcarolle-68 piano arrangement from ABC chords & melody"
         },
@@ -3474,7 +3474,7 @@ class AbcFileList {
                 "hash": "3325029d6a",
                 "added": "2026-10-24",
                 "midi": "german/innsbruck ich muss dich lassen.mid",
-                "midiHash": "0d04e94375",
+                "midiHash": "e8f9b9ee36",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -3485,7 +3485,7 @@ class AbcFileList {
                 "hash": "a63655bb58",
                 "added": "2026-10-24",
                 "midi": "german/kein schoener land.mid",
-                "midiHash": "97bd93b492",
+                "midiHash": "88c67b5ec1",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated waltz-romantic piano arrangement from ABC chords & melody"
         },
@@ -3507,7 +3507,7 @@ class AbcFileList {
                 "hash": "db64cd0935",
                 "added": "2026-10-24",
                 "midi": "german/maria durch ein dornwald ging.mid",
-                "midiHash": "d4ee4dcc74",
+                "midiHash": "3761833b11",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
         },
@@ -3529,7 +3529,7 @@ class AbcFileList {
                 "hash": "9a0bb35dd3",
                 "added": "2026-10-24",
                 "midi": "german/o strassburg o strassburg.mid",
-                "midiHash": "f08d12f067",
+                "midiHash": "c2f96ac0bf",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
         },
@@ -3540,7 +3540,7 @@ class AbcFileList {
                 "hash": "433e8f9d68",
                 "added": "2026-10-24",
                 "midi": "german/verstohlen geht der mond auf.mid",
-                "midiHash": "5380b8901e",
+                "midiHash": "3523bbaee3",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -3551,7 +3551,7 @@ class AbcFileList {
                 "hash": "056d080272",
                 "added": "2026-08-01",
                 "midi": "ghanaian/tue tue.mid",
-                "midiHash": "932bdb4a85",
+                "midiHash": "d8757ea518",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated classical-alberti piano arrangement from ABC chords & melody"
         },
@@ -3562,7 +3562,7 @@ class AbcFileList {
                 "hash": "6fbc9134c6",
                 "added": "2026-10-24",
                 "midi": "greek/kritikos syrtos.mid",
-                "midiHash": "8de747f17c",
+                "midiHash": "f7cf7d55b2",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -3573,7 +3573,7 @@ class AbcFileList {
                 "hash": "fd11ed00c1",
                 "added": "2026-11-07",
                 "midi": "greek/misirlou.mid",
-                "midiHash": "22023d6d58",
+                "midiHash": "3b3eea158b",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -3584,7 +3584,7 @@ class AbcFileList {
                 "hash": "925688a467",
                 "added": "2026-11-07",
                 "midi": "greek/seikilos epitaph.mid",
-                "midiHash": "a59c7fac03",
+                "midiHash": "7abd3572e8",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -3595,7 +3595,7 @@ class AbcFileList {
                 "hash": "c8855a425b",
                 "added": "2026-08-01",
                 "midi": "hawaiian/aloha oe.mid",
-                "midiHash": "157d019243",
+                "midiHash": "e0275f223b",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
         },
@@ -3606,7 +3606,7 @@ class AbcFileList {
                 "hash": "7c088d7383",
                 "added": "2026-08-01",
                 "midi": "hungarian/bujj bujj zold ag.mid",
-                "midiHash": "c986627f72",
+                "midiHash": "69f6fb8359",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -3617,7 +3617,7 @@ class AbcFileList {
                 "hash": "55faf7b8eb",
                 "added": "2026-10-02",
                 "midi": "hungarian/csak egy szep lany van a vilagon.mid",
-                "midiHash": "f4f6bf494e",
+                "midiHash": "df6ece40ca",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -3628,7 +3628,7 @@ class AbcFileList {
                 "hash": "37e60e2c78",
                 "added": "2026-10-02",
                 "midi": "hungarian/tavaszi szel vizet araszt.mid",
-                "midiHash": "76867aaf7e",
+                "midiHash": "c2e961b107",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -3639,7 +3639,7 @@ class AbcFileList {
                 "hash": "5739cd2fa0",
                 "added": "2026-08-01",
                 "midi": "indian/vande mataram.mid",
-                "midiHash": "c403d0c0d9",
+                "midiHash": "dcb6ec9405",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated classical-alberti piano arrangement from ABC chords & melody"
         },
@@ -3650,7 +3650,7 @@ class AbcFileList {
                 "hash": "e02c9b4349",
                 "added": "2026-08-01",
                 "midi": "indonesian/rasa sayange.mid",
-                "midiHash": "c48a921eb4",
+                "midiHash": "9cdec46d7d",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated east-asian-pentatonic piano arrangement from ABC chords & melody"
         },
@@ -3661,7 +3661,7 @@ class AbcFileList {
                 "hash": "94e0431c93",
                 "added": "2026-10-24",
                 "midi": "inuit/the returning hunter.mid",
-                "midiHash": "d15644936e",
+                "midiHash": "619cf9420a",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
         },
@@ -3672,7 +3672,7 @@ class AbcFileList {
                 "hash": "0470bf4c84",
                 "added": "2026-10-24",
                 "midi": "iranian/mamasani.mid",
-                "midiHash": "7f410521f8",
+                "midiHash": "65a8205c4c",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated waltz-romantic piano arrangement from ABC chords & melody"
         },
@@ -3683,7 +3683,7 @@ class AbcFileList {
                 "hash": "7763f14bed",
                 "added": "2026-11-07",
                 "midi": "irish/carolans concerto.mid",
-                "midiHash": "609de2af85",
+                "midiHash": "b9fc8745ef",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated celtic-folk piano arrangement from ABC chords & melody"
         },
@@ -3694,7 +3694,7 @@ class AbcFileList {
                 "hash": "0260dded71",
                 "added": "2026-11-07",
                 "midi": "irish/drowsy maggie.mid",
-                "midiHash": "84b8515135",
+                "midiHash": "96ee6f9962",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated celtic-folk piano arrangement from ABC chords & melody"
         },
@@ -3705,7 +3705,7 @@ class AbcFileList {
                 "hash": "3a9cc9769f",
                 "added": "2026-11-07",
                 "midi": "irish/fanny power.mid",
-                "midiHash": "c9c472ff93",
+                "midiHash": "82fd4ed830",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated celtic-folk piano arrangement from ABC chords & melody"
         },
@@ -3716,7 +3716,7 @@ class AbcFileList {
                 "hash": "5bd3dfb5d1",
                 "added": "2026-07-29",
                 "midi": "irish/johnny i hardly knew ya.mid",
-                "midiHash": "c3a1fea4c8",
+                "midiHash": "c331dcc027",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated celtic-folk piano arrangement from ABC chords & melody"
         },
@@ -3727,7 +3727,7 @@ class AbcFileList {
                 "hash": "997dca2490",
                 "added": "2026-11-07",
                 "midi": "irish/londonderry air.mid",
-                "midiHash": "44f285afc5",
+                "midiHash": "c445dc6898",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated celtic-folk piano arrangement from ABC chords & melody"
         },
@@ -3738,7 +3738,7 @@ class AbcFileList {
                 "hash": "6d76c799ba",
                 "added": "2026-11-07",
                 "midi": "irish/morrisons jig.mid",
-                "midiHash": "e9917be64b",
+                "midiHash": "74ef138e13",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated celtic-folk piano arrangement from ABC chords & melody"
         },
@@ -3749,7 +3749,7 @@ class AbcFileList {
                 "hash": "2bfa392ecc",
                 "added": "2026-11-07",
                 "midi": "irish/planxty irwin.mid",
-                "midiHash": "ad42a54469",
+                "midiHash": "d56772901e",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated celtic-folk piano arrangement from ABC chords & melody"
         },
@@ -3760,7 +3760,7 @@ class AbcFileList {
                 "hash": "398323af00",
                 "added": "2026-11-07",
                 "midi": "irish/she moved through the fair.mid",
-                "midiHash": "ba6e09dd7b",
+                "midiHash": "32a9280367",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated celtic-folk piano arrangement from ABC chords & melody"
         },
@@ -3771,7 +3771,7 @@ class AbcFileList {
                 "hash": "294871da64",
                 "added": "2026-11-07",
                 "midi": "irish/si bheag si mhor.mid",
-                "midiHash": "103657eac2",
+                "midiHash": "e2b57069af",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated celtic-folk piano arrangement from ABC chords & melody"
         },
@@ -3782,7 +3782,7 @@ class AbcFileList {
                 "hash": "7f3e7d183b",
                 "added": "2026-11-07",
                 "midi": "irish/tabhair dom do lamh.mid",
-                "midiHash": "c8eabe9a14",
+                "midiHash": "bfe8aee507",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated celtic-folk piano arrangement from ABC chords & melody"
         },
@@ -3793,7 +3793,7 @@ class AbcFileList {
                 "hash": "39c05a55ef",
                 "added": "2026-11-07",
                 "midi": "irish/the banshee.mid",
-                "midiHash": "10988c3189",
+                "midiHash": "b782f6cb86",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated celtic-folk piano arrangement from ABC chords & melody"
         },
@@ -3804,7 +3804,7 @@ class AbcFileList {
                 "hash": "6e4e4c1055",
                 "added": "2026-11-07",
                 "midi": "irish/the butterfly.mid",
-                "midiHash": "8b151785c5",
+                "midiHash": "ea7803992f",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated celtic-folk piano arrangement from ABC chords & melody"
         },
@@ -3815,7 +3815,7 @@ class AbcFileList {
                 "hash": "7a873f283d",
                 "added": "2026-11-07",
                 "midi": "irish/the coolin.mid",
-                "midiHash": "8a5236e8e7",
+                "midiHash": "52cda8d5e1",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated celtic-folk piano arrangement from ABC chords & melody"
         },
@@ -3826,7 +3826,7 @@ class AbcFileList {
                 "hash": "28b28c45dc",
                 "added": "2026-11-07",
                 "midi": "irish/the foggy dew.mid",
-                "midiHash": "605321d714",
+                "midiHash": "5a4b2d0123",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated celtic-folk piano arrangement from ABC chords & melody"
         },
@@ -3837,7 +3837,7 @@ class AbcFileList {
                 "hash": "9927450f05",
                 "added": "2026-11-07",
                 "midi": "irish/the south wind.mid",
-                "midiHash": "eb6198d710",
+                "midiHash": "06bf33f544",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated celtic-folk piano arrangement from ABC chords & melody"
         },
@@ -3848,7 +3848,7 @@ class AbcFileList {
                 "hash": "35988b1bd3",
                 "added": "2026-07-29",
                 "midi": "irish/the wild rover.mid",
-                "midiHash": "77b50b1bd3",
+                "midiHash": "7e0aeb307f",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated celtic-folk piano arrangement from ABC chords & melody"
         },
@@ -3859,7 +3859,7 @@ class AbcFileList {
                 "hash": "86c94274f8",
                 "added": "2026-11-07",
                 "midi": "irish/oro se do bheatha bhaile.mid",
-                "midiHash": "d1f41ca763",
+                "midiHash": "7092fb7d88",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated celtic-folk piano arrangement from ABC chords & melody"
         },
@@ -3870,7 +3870,7 @@ class AbcFileList {
                 "hash": "e0875e2c9c",
                 "added": "2026-10-18",
                 "midi": "israeli/artsa alinu.mid",
-                "midiHash": "53470d0db2",
+                "midiHash": "68457cd08a",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -3881,7 +3881,7 @@ class AbcFileList {
                 "hash": "fef6c381f0",
                 "added": "2026-10-18",
                 "midi": "israeli/dodi li.mid",
-                "midiHash": "76138c2526",
+                "midiHash": "d879d2105c",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -3892,7 +3892,7 @@ class AbcFileList {
                 "hash": "c6bc4b8968",
                 "added": "2026-10-18",
                 "midi": "israeli/erev shel shoshanim.mid",
-                "midiHash": "d9c8d09e5f",
+                "midiHash": "9639310c94",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -3903,7 +3903,7 @@ class AbcFileList {
                 "hash": "b0cb4783a3",
                 "added": "2026-10-18",
                 "midi": "israeli/hatikvah.mid",
-                "midiHash": "706d8f1553",
+                "midiHash": "f6992555c0",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -3914,7 +3914,7 @@ class AbcFileList {
                 "hash": "a641a5feed",
                 "added": "2026-08-01",
                 "midi": "israeli/hava nagila.mid",
-                "midiHash": "da06a08add",
+                "midiHash": "4fbc75620e",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -3925,7 +3925,7 @@ class AbcFileList {
                 "hash": "87396bd92f",
                 "added": "2026-10-18",
                 "midi": "israeli/hevenu shalom aleichem.mid",
-                "midiHash": "4c082b07fc",
+                "midiHash": "669ecfc024",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -3936,7 +3936,7 @@ class AbcFileList {
                 "hash": "c5ddb6f2f8",
                 "added": "2026-10-18",
                 "midi": "israeli/hine ma tov.mid",
-                "midiHash": "ab9bf3c232",
+                "midiHash": "d1b55bf4b4",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -3947,7 +3947,7 @@ class AbcFileList {
                 "hash": "5ad02d1401",
                 "added": "2026-10-18",
                 "midi": "israeli/ma navu.mid",
-                "midiHash": "3fe061bf28",
+                "midiHash": "350a9ea406",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -3958,7 +3958,7 @@ class AbcFileList {
                 "hash": "ab8cbc23ca",
                 "added": "2026-10-18",
                 "midi": "israeli/mayim mayim.mid",
-                "midiHash": "16fc63bd06",
+                "midiHash": "f657537d19",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -3969,7 +3969,7 @@ class AbcFileList {
                 "hash": "4ee3513f75",
                 "added": "2026-10-18",
                 "midi": "israeli/shalom chaverim.mid",
-                "midiHash": "fb3bf66a17",
+                "midiHash": "140b7286a1",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -3980,7 +3980,7 @@ class AbcFileList {
                 "hash": "2026dd612c",
                 "added": "2026-10-18",
                 "midi": "israeli/tzena tzena.mid",
-                "midiHash": "735b2d4a75",
+                "midiHash": "0a18f39f6a",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -3991,7 +3991,7 @@ class AbcFileList {
                 "hash": "6fc1358b50",
                 "added": "2026-10-18",
                 "midi": "israeli/yerushalayim shel zahav.mid",
-                "midiHash": "58eba482a1",
+                "midiHash": "d4a79ee008",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated waltz-romantic piano arrangement from ABC chords & melody"
         },
@@ -4013,7 +4013,7 @@ class AbcFileList {
                 "hash": "be074a9b4f",
                 "added": "2025-06-30",
                 "midi": "italian/bandiera_rossa.mid",
-                "midiHash": "d5298845b8",
+                "midiHash": "5249c491e5",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -4024,7 +4024,7 @@ class AbcFileList {
                 "hash": "9ee76b746b",
                 "added": "2025-04-26",
                 "midi": "italian/bella ciao.mid",
-                "midiHash": "b0e6cbb9d9",
+                "midiHash": "43e1193c79",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -4035,7 +4035,7 @@ class AbcFileList {
                 "hash": "279f2d7efd",
                 "added": "2025-04-03",
                 "midi": "italian/tarantella napoletana.mid",
-                "midiHash": "05e71786ed",
+                "midiHash": "a5abf268c1",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated barcarolle-68 piano arrangement from ABC chords & melody"
         },
@@ -4046,7 +4046,7 @@ class AbcFileList {
                 "hash": "4bb39db8fc",
                 "added": "2026-11-07",
                 "midi": "italian/vitti na crozza.mid",
-                "midiHash": "737f42c1fe",
+                "midiHash": "c3ce799931",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -4057,7 +4057,7 @@ class AbcFileList {
                 "hash": "ea4cb31a37",
                 "added": "2026-08-01",
                 "midi": "jamaican/banana boat song.mid",
-                "midiHash": "b5280418cf",
+                "midiHash": "a5c8fd93cf",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated classical-alberti piano arrangement from ABC chords & melody"
         },
@@ -4068,7 +4068,7 @@ class AbcFileList {
                 "hash": "0f70a43eb3",
                 "added": "2026-10-24",
                 "midi": "japanese/akai kutsu.mid",
-                "midiHash": "cb37c3f658",
+                "midiHash": "75dd517754",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated east-asian-pentatonic piano arrangement from ABC chords & melody"
         },
@@ -4079,7 +4079,7 @@ class AbcFileList {
                 "hash": "2d51c35cd1",
                 "added": "2026-10-24",
                 "midi": "japanese/akatombo.mid",
-                "midiHash": "600835d23e",
+                "midiHash": "257da537f1",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated east-asian-pentatonic piano arrangement from ABC chords & melody"
         },
@@ -4090,7 +4090,7 @@ class AbcFileList {
                 "hash": "2b95fd077b",
                 "added": "2026-10-24",
                 "midi": "japanese/doko ka de haru ga.mid",
-                "midiHash": "79cbeb8f77",
+                "midiHash": "673aa975fc",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated east-asian-pentatonic piano arrangement from ABC chords & melody"
         },
@@ -4101,7 +4101,7 @@ class AbcFileList {
                 "hash": "7571b382ff",
                 "added": "2026-10-24",
                 "midi": "japanese/edo komoriuta.mid",
-                "midiHash": "afe0f472ce",
+                "midiHash": "b1216745b9",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated east-asian-pentatonic piano arrangement from ABC chords & melody"
         },
@@ -4112,7 +4112,7 @@ class AbcFileList {
                 "hash": "ce8d9d06e9",
                 "added": "2026-10-24",
                 "midi": "japanese/furusato.mid",
-                "midiHash": "adfdf9a9dc",
+                "midiHash": "6ae10ce221",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated east-asian-pentatonic piano arrangement from ABC chords & melody"
         },
@@ -4123,7 +4123,7 @@ class AbcFileList {
                 "hash": "011e946ee5",
                 "added": "2026-10-24",
                 "midi": "japanese/fuyu keshiki.mid",
-                "midiHash": "c109c16844",
+                "midiHash": "de165ea511",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated east-asian-pentatonic piano arrangement from ABC chords & melody"
         },
@@ -4134,7 +4134,7 @@ class AbcFileList {
                 "hash": "01c7e653d1",
                 "added": "2026-10-24",
                 "midi": "japanese/hama chidori.mid",
-                "midiHash": "fdb86ca898",
+                "midiHash": "89cb0c256a",
                 "midiOrigin": "midi",
                 "midiSource": "BitMidi (hama-mid, 100% align)"
         },
@@ -4145,7 +4145,7 @@ class AbcFileList {
                 "hash": "f0f9d61580",
                 "added": "2026-10-24",
                 "midi": "japanese/hamabe no uta.mid",
-                "midiHash": "33414d287e",
+                "midiHash": "b3b1455d3c",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated east-asian-pentatonic piano arrangement from ABC chords & melody"
         },
@@ -4153,10 +4153,10 @@ class AbcFileList {
                 "name": "Hana",
                 "file": "japanese/hana.abc",
                 "category": "japanese",
-                "hash": "b588a376be",
+                "hash": "8c7bc8d8e6",
                 "added": "2025-04-23",
                 "midi": "japanese/hana.mid",
-                "midiHash": "9dc9da5ec6",
+                "midiHash": "b37b5e83da",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated east-asian-pentatonic piano arrangement from ABC chords & melody"
         },
@@ -4167,7 +4167,7 @@ class AbcFileList {
                 "hash": "4769283c16",
                 "added": "2026-10-24",
                 "midi": "japanese/hanagasa ondo.mid",
-                "midiHash": "8e5af5a412",
+                "midiHash": "3cf3c886a4",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated east-asian-pentatonic piano arrangement from ABC chords & melody"
         },
@@ -4178,7 +4178,7 @@ class AbcFileList {
                 "hash": "c094bf2681",
                 "added": "2026-10-24",
                 "midi": "japanese/haru no ogawa.mid",
-                "midiHash": "ef4eb46f93",
+                "midiHash": "fb82d034e5",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated east-asian-pentatonic piano arrangement from ABC chords & melody"
         },
@@ -4189,7 +4189,7 @@ class AbcFileList {
                 "hash": "8bd1b7b47e",
                 "added": "2026-09-01",
                 "midi": "japanese/hashire kotaro.mid",
-                "midiHash": "27075ccf6d",
+                "midiHash": "06d031f78f",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated east-asian-pentatonic piano arrangement from ABC chords & melody"
         },
@@ -4200,7 +4200,7 @@ class AbcFileList {
                 "hash": "7b332d1fa3",
                 "added": "2026-10-24",
                 "midi": "japanese/kagome kagome.mid",
-                "midiHash": "c97bf09a1b",
+                "midiHash": "450c9d2eae",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated east-asian-pentatonic piano arrangement from ABC chords & melody"
         },
@@ -4211,7 +4211,7 @@ class AbcFileList {
                 "hash": "7db57671a5",
                 "added": "2026-10-24",
                 "midi": "japanese/koinobori.mid",
-                "midiHash": "2c5fdc97df",
+                "midiHash": "9175a2674c",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated east-asian-pentatonic piano arrangement from ABC chords & melody"
         },
@@ -4222,7 +4222,7 @@ class AbcFileList {
                 "hash": "c7d7ee9836",
                 "added": "2025-04-03",
                 "midi": "japanese/kojo no tsuki.mid",
-                "midiHash": "2fbff4ef4c",
+                "midiHash": "3b70447cf9",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated east-asian-pentatonic piano arrangement from ABC chords & melody"
         },
@@ -4233,7 +4233,7 @@ class AbcFileList {
                 "hash": "20ce26cf1c",
                 "added": "2026-10-24",
                 "midi": "japanese/momiji.mid",
-                "midiHash": "97b6a0dbab",
+                "midiHash": "c9928ba437",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated east-asian-pentatonic piano arrangement from ABC chords & melody"
         },
@@ -4244,7 +4244,7 @@ class AbcFileList {
                 "hash": "05d8b020ca",
                 "added": "2026-10-24",
                 "midi": "japanese/oborozukiyo.mid",
-                "midiHash": "bf15a636cd",
+                "midiHash": "e6432bb93e",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated east-asian-pentatonic piano arrangement from ABC chords & melody"
         },
@@ -4255,9 +4255,9 @@ class AbcFileList {
                 "hash": "5b93ee7961",
                 "added": "2025-04-03",
                 "midi": "japanese/sakura.mid",
-                "midiHash": "989267bd27",
-                "midiOrigin": "midi",
-                "midiSource": "BitMidi (sakura-sakura-mid, 98% align)"
+                "midiHash": "fce79b8b19",
+                "midiOrigin": "arranged",
+                "midiSource": "Generated east-asian-pentatonic piano arrangement from ABC chords & melody"
         },
         {
                 "name": "Tinsagu nu Hana",
@@ -4266,7 +4266,7 @@ class AbcFileList {
                 "hash": "9c87a03f16",
                 "added": "2026-10-24",
                 "midi": "japanese/tinsagu nu hana.mid",
-                "midiHash": "6a1a39885b",
+                "midiHash": "c906d55b6e",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated east-asian-pentatonic piano arrangement from ABC chords & melody"
         },
@@ -4277,7 +4277,7 @@ class AbcFileList {
                 "hash": "e62b1d8e2f",
                 "added": "2026-10-24",
                 "midi": "japanese/tooryanse.mid",
-                "midiHash": "337e109d64",
+                "midiHash": "834a98ed7e",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated east-asian-pentatonic piano arrangement from ABC chords & melody"
         },
@@ -4288,7 +4288,7 @@ class AbcFileList {
                 "hash": "efe5c7aeff",
                 "added": "2026-10-24",
                 "midi": "japanese/umi.mid",
-                "midiHash": "c1a6eaa5e0",
+                "midiHash": "9eeb4928f4",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated east-asian-pentatonic piano arrangement from ABC chords & melody"
         },
@@ -4299,7 +4299,7 @@ class AbcFileList {
                 "hash": "ac292c7fa9",
                 "added": "2026-10-24",
                 "midi": "japanese/ureshii hinamatsuri.mid",
-                "midiHash": "90e3633d50",
+                "midiHash": "ab6a28ad74",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated east-asian-pentatonic piano arrangement from ABC chords & melody"
         },
@@ -4310,7 +4310,7 @@ class AbcFileList {
                 "hash": "6759c601c4",
                 "added": "2026-10-24",
                 "midi": "japanese/yuuhi.mid",
-                "midiHash": "01ad25410b",
+                "midiHash": "03f92ee14c",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated east-asian-pentatonic piano arrangement from ABC chords & melody"
         },
@@ -4321,7 +4321,7 @@ class AbcFileList {
                 "hash": "d098a09c5e",
                 "added": "2025-04-08",
                 "midi": "jazz/all of me.mid",
-                "midiHash": "002bedfa26",
+                "midiHash": "169fa50eec",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated jazz-swing piano arrangement from ABC chords & melody"
         },
@@ -4332,7 +4332,7 @@ class AbcFileList {
                 "hash": "c6538bee1c",
                 "added": "2026-10-12",
                 "midi": "jazz/autumn leaves.mid",
-                "midiHash": "54e9d04aa5",
+                "midiHash": "e3d218c710",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated jazz-swing piano arrangement from ABC chords & melody"
         },
@@ -4343,7 +4343,7 @@ class AbcFileList {
                 "hash": "a6c20609ad",
                 "added": "2026-11-03",
                 "midi": "jazz/blue bossa.mid",
-                "midiHash": "6055e93892",
+                "midiHash": "54be97e53f",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated jazz-bossa piano arrangement from ABC chords & melody"
         },
@@ -4365,7 +4365,7 @@ class AbcFileList {
                 "hash": "524c231c23",
                 "added": "2026-10-12",
                 "midi": "jazz/blue moon.mid",
-                "midiHash": "71eb300a4b",
+                "midiHash": "a11859f242",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated jazz-swing piano arrangement from ABC chords & melody"
         },
@@ -4376,7 +4376,7 @@ class AbcFileList {
                 "hash": "b605df9220",
                 "added": "2026-10-12",
                 "midi": "jazz/bye bye blackbird.mid",
-                "midiHash": "558fcd1db3",
+                "midiHash": "c225ce5c53",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated jazz-swing piano arrangement from ABC chords & melody"
         },
@@ -4387,7 +4387,7 @@ class AbcFileList {
                 "hash": "4cae70ee0d",
                 "added": "2026-12-13",
                 "midi": "jazz/comin home baby.mid",
-                "midiHash": "61cf74cad4",
+                "midiHash": "192dc4b7ba",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated jazz-swing piano arrangement from ABC chords & melody"
         },
@@ -4398,7 +4398,7 @@ class AbcFileList {
                 "hash": "dff3d0d332",
                 "added": "2026-10-12",
                 "midi": "jazz/days of wine and roses.mid",
-                "midiHash": "523f2c4280",
+                "midiHash": "6d8e2e23ea",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated jazz-swing piano arrangement from ABC chords & melody"
         },
@@ -4409,7 +4409,7 @@ class AbcFileList {
                 "hash": "10111636cb",
                 "added": "2026-10-12",
                 "midi": "jazz/embraceable you.mid",
-                "midiHash": "4bf806bf52",
+                "midiHash": "f3a4bf5d67",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated jazz-swing piano arrangement from ABC chords & melody"
         },
@@ -4420,9 +4420,9 @@ class AbcFileList {
                 "hash": "790f3a8e73",
                 "added": "2026-11-03",
                 "midi": "jazz/in a mellow tone.mid",
-                "midiHash": "e6dbe9b088",
-                "midiOrigin": "arranged-harmonized",
-                "midiSource": "Generated jazz-swing piano arrangement (Viterbi-harmonized from ABC melody)"
+                "midiHash": "141e433fb0",
+                "midiOrigin": "arranged",
+                "midiSource": "Generated jazz-swing piano arrangement from ABC chords & melody"
         },
         {
                 "name": "Lullaby of Birdland",
@@ -4431,7 +4431,7 @@ class AbcFileList {
                 "hash": "7f9e1f77cd",
                 "added": "2026-11-03",
                 "midi": "jazz/lullaby of birdland.mid",
-                "midiHash": "d219074812",
+                "midiHash": "703cb40684",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated jazz-swing piano arrangement from ABC chords & melody"
         },
@@ -4442,9 +4442,9 @@ class AbcFileList {
                 "hash": "ae9c6d581c",
                 "added": "2026-11-03",
                 "midi": "jazz/moon river.mid",
-                "midiHash": "3526199336",
-                "midiOrigin": "midi",
-                "midiSource": "BitMidi (moon-river-1-mid, 97% align)"
+                "midiHash": "ecd6e08bcb",
+                "midiOrigin": "arranged",
+                "midiSource": "Generated jazz-ballad piano arrangement from ABC chords & melody"
         },
         {
                 "name": "My Funny Valentine",
@@ -4453,7 +4453,7 @@ class AbcFileList {
                 "hash": "b0b2cf35b4",
                 "added": "2026-10-12",
                 "midi": "jazz/my funny valentine.mid",
-                "midiHash": "3de615cd80",
+                "midiHash": "b5f900315b",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated jazz-swing piano arrangement from ABC chords & melody"
         },
@@ -4464,7 +4464,7 @@ class AbcFileList {
                 "hash": "6bb466424c",
                 "added": "2026-10-12",
                 "midi": "jazz/night and day.mid",
-                "midiHash": "c4c6febb4f",
+                "midiHash": "4c4863219a",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated jazz-swing piano arrangement from ABC chords & melody"
         },
@@ -4475,9 +4475,9 @@ class AbcFileList {
                 "hash": "41484bbc78",
                 "added": "2026-10-12",
                 "midi": "jazz/satin doll.mid",
-                "midiHash": "63e530b0ec",
-                "midiOrigin": "midi",
-                "midiSource": "BitMidi (satin-doll-mid, 79% align)"
+                "midiHash": "63f92a6cab",
+                "midiOrigin": "arranged",
+                "midiSource": "Generated jazz-swing piano arrangement from ABC chords & melody"
         },
         {
                 "name": "Someone to Watch Over Me",
@@ -4497,7 +4497,7 @@ class AbcFileList {
                 "hash": "a1d28b2f1c",
                 "added": "2026-10-12",
                 "midi": "jazz/summertime.mid",
-                "midiHash": "7fba871a79",
+                "midiHash": "d36f8eac6f",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated jazz-swing piano arrangement from ABC chords & melody"
         },
@@ -4508,7 +4508,7 @@ class AbcFileList {
                 "hash": "3d45acd5c7",
                 "added": "2026-10-12",
                 "midi": "jazz/sweet georgia brown.mid",
-                "midiHash": "27bc51aa47",
+                "midiHash": "93d60ced8c",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated jazz-swing piano arrangement from ABC chords & melody"
         },
@@ -4530,7 +4530,7 @@ class AbcFileList {
                 "hash": "fb82507299",
                 "added": "2026-10-12",
                 "midi": "jazz/tea for two.mid",
-                "midiHash": "06795a4a8c",
+                "midiHash": "fa04c94263",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated jazz-swing piano arrangement from ABC chords & melody"
         },
@@ -4541,7 +4541,7 @@ class AbcFileList {
                 "hash": "2c3f036977",
                 "added": "2026-10-12",
                 "midi": "jazz/girl from ipanema.mid",
-                "midiHash": "dcfd82c33f",
+                "midiHash": "c87667f8da",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated jazz-bossa piano arrangement from ABC chords & melody"
         },
@@ -4596,7 +4596,7 @@ class AbcFileList {
                 "hash": "04e55ac419",
                 "added": "2026-08-01",
                 "midi": "kazakh/mayila.mid",
-                "midiHash": "e324e5f224",
+                "midiHash": "6b8182727e",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated waltz-romantic piano arrangement from ABC chords & melody"
         },
@@ -4607,7 +4607,7 @@ class AbcFileList {
                 "hash": "26bfbcdb24",
                 "added": "2026-08-01",
                 "midi": "kenyan/jambo bwana.mid",
-                "midiHash": "77355fe58b",
+                "midiHash": "b10d5d763a",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated classical-alberti piano arrangement from ABC chords & melody"
         },
@@ -4618,7 +4618,7 @@ class AbcFileList {
                 "hash": "455453a85a",
                 "added": "2026-11-07",
                 "midi": "klezmer/a dreidele far alle  freilachs.mid",
-                "midiHash": "f897f02599",
+                "midiHash": "cfcb93d12f",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -4629,7 +4629,7 @@ class AbcFileList {
                 "hash": "b718621788",
                 "added": "2026-11-07",
                 "midi": "klezmer/a glezele lchaym.mid",
-                "midiHash": "86ad6885cf",
+                "midiHash": "f674e603ef",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -4640,7 +4640,7 @@ class AbcFileList {
                 "hash": "bcd8590fb3",
                 "added": "2026-11-07",
                 "midi": "klezmer/a glezele yash.mid",
-                "midiHash": "79ffd8a9ba",
+                "midiHash": "f48fad3a08",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -4651,7 +4651,7 @@ class AbcFileList {
                 "hash": "026bf2ba98",
                 "added": "2026-11-07",
                 "midi": "klezmer/a hoolyeh tanz.mid",
-                "midiHash": "54db9d65f7",
+                "midiHash": "e9a69d90fb",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -4662,7 +4662,7 @@ class AbcFileList {
                 "hash": "dc15e2020f",
                 "added": "2026-11-07",
                 "midi": "klezmer/a laibediga honga.mid",
-                "midiHash": "c3cb526e40",
+                "midiHash": "6e0a5da7b5",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -4673,7 +4673,7 @@ class AbcFileList {
                 "hash": "eb58327136",
                 "added": "2026-11-07",
                 "midi": "klezmer/a nacht in gan eydn.mid",
-                "midiHash": "e30e8fceff",
+                "midiHash": "5965001c98",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -4684,7 +4684,7 @@ class AbcFileList {
                 "hash": "60e66bb6c0",
                 "added": "2026-11-07",
                 "midi": "klezmer/abe schwartzs famous sher.mid",
-                "midiHash": "40d2221f8b",
+                "midiHash": "17360caead",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -4695,7 +4695,7 @@ class AbcFileList {
                 "hash": "5379eb21be",
                 "added": "2026-11-07",
                 "midi": "klezmer/abi gezint.mid",
-                "midiHash": "bcc52ca8ba",
+                "midiHash": "fd7d6c0c9b",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -4706,7 +4706,7 @@ class AbcFileList {
                 "hash": "70ecda3e69",
                 "added": "2026-11-07",
                 "midi": "klezmer/alle bruder.mid",
-                "midiHash": "6f5e3c33e4",
+                "midiHash": "a2cc3840e6",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -4717,7 +4717,7 @@ class AbcFileList {
                 "hash": "3b29e771a0",
                 "added": "2026-11-07",
                 "midi": "klezmer/alter sher.mid",
-                "midiHash": "b6f8cb531d",
+                "midiHash": "cd889b019e",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -4728,7 +4728,7 @@ class AbcFileList {
                 "hash": "9dbc9a273b",
                 "added": "2026-11-07",
                 "midi": "klezmer/anushka.mid",
-                "midiHash": "d52ce7de4e",
+                "midiHash": "735e629f92",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -4739,7 +4739,7 @@ class AbcFileList {
                 "hash": "84649bfcbb",
                 "added": "2026-11-07",
                 "midi": "klezmer/araber tants.mid",
-                "midiHash": "d16a38841e",
+                "midiHash": "496531742b",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -4750,7 +4750,7 @@ class AbcFileList {
                 "hash": "0583f17143",
                 "added": "2026-11-07",
                 "midi": "klezmer/arum dem fayer.mid",
-                "midiHash": "6c3cdb2bc4",
+                "midiHash": "07340f97ef",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -4761,7 +4761,7 @@ class AbcFileList {
                 "hash": "e0eed72262",
                 "added": "2026-11-07",
                 "midi": "klezmer/asher bara 1.mid",
-                "midiHash": "39bf2d2210",
+                "midiHash": "aeb63ead72",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -4772,7 +4772,7 @@ class AbcFileList {
                 "hash": "bf502e74a2",
                 "added": "2026-11-07",
                 "midi": "klezmer/asher bara 2.mid",
-                "midiHash": "0d0bd869f2",
+                "midiHash": "77af10a7e8",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -4783,7 +4783,7 @@ class AbcFileList {
                 "hash": "bababc223a",
                 "added": "2026-11-07",
                 "midi": "klezmer/asher bara 3.mid",
-                "midiHash": "f46214b52e",
+                "midiHash": "8610f5394f",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -4794,7 +4794,7 @@ class AbcFileList {
                 "hash": "18939d8443",
                 "added": "2026-11-07",
                 "midi": "klezmer/ayli lyuli.mid",
-                "midiHash": "eb83a30c65",
+                "midiHash": "08f88baaed",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -4805,7 +4805,7 @@ class AbcFileList {
                 "hash": "9d567de942",
                 "added": "2026-11-07",
                 "midi": "klezmer/baym rebins sude.mid",
-                "midiHash": "8175aaa507",
+                "midiHash": "115d22d87d",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -4816,7 +4816,7 @@ class AbcFileList {
                 "hash": "0a3481ad85",
                 "added": "2026-11-07",
                 "midi": "klezmer/baym rebn in palestine.mid",
-                "midiHash": "c20ea8a44f",
+                "midiHash": "ba677f5a26",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated waltz-romantic piano arrangement from ABC chords & melody"
         },
@@ -4827,7 +4827,7 @@ class AbcFileList {
                 "hash": "a522a2ccf2",
                 "added": "2026-11-07",
                 "midi": "klezmer/belfs carnival.mid",
-                "midiHash": "f9ef2fd516",
+                "midiHash": "d1ca2666e6",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -4838,7 +4838,7 @@ class AbcFileList {
                 "hash": "2fea6e6097",
                 "added": "2026-11-07",
                 "midi": "klezmer/belzer nigun.mid",
-                "midiHash": "17b5b5ce03",
+                "midiHash": "30b20039c9",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -4849,7 +4849,7 @@ class AbcFileList {
                 "hash": "3934117f25",
                 "added": "2026-11-07",
                 "midi": "klezmer/bessaraber khusidl.mid",
-                "midiHash": "04d384c883",
+                "midiHash": "90c1319fbe",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -4860,7 +4860,7 @@ class AbcFileList {
                 "hash": "72505d0273",
                 "added": "2026-11-07",
                 "midi": "klezmer/billys freilach.mid",
-                "midiHash": "7fd848826a",
+                "midiHash": "5e3768003d",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -4871,7 +4871,7 @@ class AbcFileList {
                 "hash": "7f33199a51",
                 "added": "2026-11-07",
                 "midi": "klezmer/billys khosidl.mid",
-                "midiHash": "ec206c61c9",
+                "midiHash": "086a07e33e",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -4882,7 +4882,7 @@ class AbcFileList {
                 "hash": "e259ba8db7",
                 "added": "2026-11-07",
                 "midi": "klezmer/bobover wedding march.mid",
-                "midiHash": "62aabafb4a",
+                "midiHash": "abc9f89854",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -4893,7 +4893,7 @@ class AbcFileList {
                 "hash": "b9e78af3ff",
                 "added": "2026-11-07",
                 "midi": "klezmer/boibriker freilach.mid",
-                "midiHash": "c44c84d5f4",
+                "midiHash": "fc91fbebbf",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -4904,7 +4904,7 @@ class AbcFileList {
                 "hash": "12ce43d909",
                 "added": "2026-11-07",
                 "midi": "klezmer/boiereasca.mid",
-                "midiHash": "ee5a293cf7",
+                "midiHash": "63a15d0c4d",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -4915,7 +4915,7 @@ class AbcFileList {
                 "hash": "15275dd60d",
                 "added": "2026-11-07",
                 "midi": "klezmer/braneles chasene.mid",
-                "midiHash": "240cb46891",
+                "midiHash": "41016857c5",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -4926,7 +4926,7 @@ class AbcFileList {
                 "hash": "dc78f50f06",
                 "added": "2026-11-07",
                 "midi": "klezmer/broyges tants.mid",
-                "midiHash": "58215873e9",
+                "midiHash": "9b6a79fbc7",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -4937,7 +4937,7 @@ class AbcFileList {
                 "hash": "703268d76c",
                 "added": "2026-11-07",
                 "midi": "klezmer/buhusher chosidl.mid",
-                "midiHash": "28fa9e687f",
+                "midiHash": "14e2de6df1",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -4948,7 +4948,7 @@ class AbcFileList {
                 "hash": "a051cb2b33",
                 "added": "2026-11-07",
                 "midi": "klezmer/bulgar in d.mid",
-                "midiHash": "206c141f36",
+                "midiHash": "3663322e7b",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -4959,7 +4959,7 @@ class AbcFileList {
                 "hash": "756e400110",
                 "added": "2026-11-07",
                 "midi": "klezmer/carpathian tune.mid",
-                "midiHash": "f8f0aa8c8d",
+                "midiHash": "fee83aa642",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -4970,7 +4970,7 @@ class AbcFileList {
                 "hash": "b6dd1d85fb",
                 "added": "2026-11-07",
                 "midi": "klezmer/bulgar charles cormans.mid",
-                "midiHash": "9b488070dd",
+                "midiHash": "96c563dfbb",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -4981,7 +4981,7 @@ class AbcFileList {
                 "hash": "613d3b4d06",
                 "added": "2026-11-07",
                 "midi": "klezmer/chasene valtz.mid",
-                "midiHash": "b1c4159292",
+                "midiHash": "6dfe4c2df6",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated waltz-romantic piano arrangement from ABC chords & melody"
         },
@@ -4992,7 +4992,7 @@ class AbcFileList {
                 "hash": "71acada228",
                 "added": "2026-11-07",
                 "midi": "klezmer/chusidl.mid",
-                "midiHash": "2c327f7c5c",
+                "midiHash": "5928860969",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -5003,7 +5003,7 @@ class AbcFileList {
                 "hash": "f8195d8211",
                 "added": "2026-11-07",
                 "midi": "klezmer/dem milners trern.mid",
-                "midiHash": "6278d3e607",
+                "midiHash": "d99e14623d",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated waltz-romantic piano arrangement from ABC chords & melody"
         },
@@ -5014,7 +5014,7 @@ class AbcFileList {
                 "hash": "0d37278bf9",
                 "added": "2026-11-07",
                 "midi": "klezmer/dem rebns nign.mid",
-                "midiHash": "cb2c3ab9e8",
+                "midiHash": "42f820606c",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -5025,7 +5025,7 @@ class AbcFileList {
                 "hash": "c7a7b55856",
                 "added": "2026-11-07",
                 "midi": "klezmer/dem trisker rebns khusid.mid",
-                "midiHash": "1b3c534d2f",
+                "midiHash": "3553ddecf3",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -5036,7 +5036,7 @@ class AbcFileList {
                 "hash": "5c43cf7c10",
                 "added": "2026-11-07",
                 "midi": "klezmer/der alte tziganer.mid",
-                "midiHash": "d9d0069940",
+                "midiHash": "f549a8407e",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -5047,7 +5047,7 @@ class AbcFileList {
                 "hash": "2722eb1fff",
                 "added": "2026-11-07",
                 "midi": "klezmer/der gasn nigun.mid",
-                "midiHash": "2dae85b25e",
+                "midiHash": "e27aa0aefd",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated waltz-romantic piano arrangement from ABC chords & melody"
         },
@@ -5058,7 +5058,7 @@ class AbcFileList {
                 "hash": "fc5222a23a",
                 "added": "2026-11-07",
                 "midi": "klezmer/der heyser bulgar.mid",
-                "midiHash": "f8a79fb3ee",
+                "midiHash": "cff82929d0",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -5069,7 +5069,7 @@ class AbcFileList {
                 "hash": "9878609fc8",
                 "added": "2026-11-07",
                 "midi": "klezmer/der hoyfzinger.mid",
-                "midiHash": "210bddc795",
+                "midiHash": "2646ccf58f",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated waltz-romantic piano arrangement from ABC chords & melody"
         },
@@ -5080,7 +5080,7 @@ class AbcFileList {
                 "hash": "6a7363f8da",
                 "added": "2026-11-07",
                 "midi": "klezmer/der muvzinikal.mid",
-                "midiHash": "493720243c",
+                "midiHash": "3a712e1c32",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -5091,7 +5091,7 @@ class AbcFileList {
                 "hash": "783b25280e",
                 "added": "2026-11-07",
                 "midi": "klezmer/der shtiller bulgar.mid",
-                "midiHash": "2668f80deb",
+                "midiHash": "adb50111ae",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -5102,7 +5102,7 @@ class AbcFileList {
                 "hash": "5401879e84",
                 "added": "2026-11-07",
                 "midi": "klezmer/di goldene khasene.mid",
-                "midiHash": "1c1b9c6a9f",
+                "midiHash": "99daad40b4",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -5113,7 +5113,7 @@ class AbcFileList {
                 "hash": "c1c7d7729f",
                 "added": "2026-11-07",
                 "midi": "klezmer/di grine kusine.mid",
-                "midiHash": "d0eb07161b",
+                "midiHash": "f1497c64dc",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -5124,7 +5124,7 @@ class AbcFileList {
                 "hash": "46d85e0995",
                 "added": "2026-11-07",
                 "midi": "klezmer/di rayze nukh amerike.mid",
-                "midiHash": "07846fb086",
+                "midiHash": "d91223ec99",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -5135,7 +5135,7 @@ class AbcFileList {
                 "hash": "685fcfafb7",
                 "added": "2026-11-07",
                 "midi": "klezmer/die mame is gegangen in markt areyn.mid",
-                "midiHash": "8455fe5bd6",
+                "midiHash": "9c2a8d38ac",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -5146,7 +5146,7 @@ class AbcFileList {
                 "hash": "c063906ee1",
                 "added": "2026-11-07",
                 "midi": "klezmer/drey dreydlekh.mid",
-                "midiHash": "db91eea2ef",
+                "midiHash": "ae1df0384e",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -5157,7 +5157,7 @@ class AbcFileList {
                 "hash": "12d5ef8f46",
                 "added": "2026-11-07",
                 "midi": "klezmer/drohobitsher khusid.mid",
-                "midiHash": "3127a8997b",
+                "midiHash": "767842c238",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -5168,7 +5168,7 @@ class AbcFileList {
                 "hash": "83400985e5",
                 "added": "2026-11-07",
                 "midi": "klezmer/epstein bulgar.mid",
-                "midiHash": "e191022295",
+                "midiHash": "48d44d978a",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -5179,7 +5179,7 @@ class AbcFileList {
                 "hash": "8647e8f48c",
                 "added": "2026-11-07",
                 "midi": "klezmer/essen esst zich.mid",
-                "midiHash": "b8d75978d1",
+                "midiHash": "1243eb752d",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated waltz-romantic piano arrangement from ABC chords & melody"
         },
@@ -5190,7 +5190,7 @@ class AbcFileList {
                 "hash": "708622b944",
                 "added": "2026-11-07",
                 "midi": "klezmer/fanfara suceava.mid",
-                "midiHash": "0398f46ffc",
+                "midiHash": "9a59163062",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -5201,7 +5201,7 @@ class AbcFileList {
                 "hash": "beb2e9eb3c",
                 "added": "2026-11-07",
                 "midi": "klezmer/firn di mekhutonim aheym.mid",
-                "midiHash": "7bcfdcab03",
+                "midiHash": "82322b02bd",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated waltz-romantic piano arrangement from ABC chords & melody"
         },
@@ -5212,7 +5212,7 @@ class AbcFileList {
                 "hash": "9f97c8e1fb",
                 "added": "2026-11-07",
                 "midi": "klezmer/flatbush waltz.mid",
-                "midiHash": "0063cdd26e",
+                "midiHash": "da810c2e7e",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated waltz-romantic piano arrangement from ABC chords & melody"
         },
@@ -5223,7 +5223,7 @@ class AbcFileList {
                 "hash": "f21ade4585",
                 "added": "2026-11-07",
                 "midi": "klezmer/frailach.mid",
-                "midiHash": "b03134b3f7",
+                "midiHash": "b534e298a6",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -5234,7 +5234,7 @@ class AbcFileList {
                 "hash": "49ae10a92b",
                 "added": "2026-11-07",
                 "midi": "klezmer/freilach the silver wedding 1.mid",
-                "midiHash": "e130a33ce6",
+                "midiHash": "816ff5ffd5",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -5245,7 +5245,7 @@ class AbcFileList {
                 "hash": "192e682e15",
                 "added": "2026-11-07",
                 "midi": "klezmer/freilach the silver wedding 2.mid",
-                "midiHash": "ad331a20b2",
+                "midiHash": "1e0ccdffd8",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -5256,7 +5256,7 @@ class AbcFileList {
                 "hash": "4ade561979",
                 "added": "2026-11-07",
                 "midi": "klezmer/freilag.mid",
-                "midiHash": "8740d9bbc3",
+                "midiHash": "1898ce1602",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -5267,7 +5267,7 @@ class AbcFileList {
                 "hash": "66c6428e08",
                 "added": "2026-11-07",
                 "midi": "klezmer/freilakhs hulye kaptsn.mid",
-                "midiHash": "9b60377e80",
+                "midiHash": "2898c97c14",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -5278,7 +5278,7 @@ class AbcFileList {
                 "hash": "e7bb4710aa",
                 "added": "2026-11-07",
                 "midi": "klezmer/freilakhs shlimazl haysin.mid",
-                "midiHash": "fc6b3efaf4",
+                "midiHash": "9c16bab1cc",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -5289,7 +5289,7 @@ class AbcFileList {
                 "hash": "3176110a00",
                 "added": "2026-11-07",
                 "midi": "klezmer/freilechs von der chuppe.mid",
-                "midiHash": "38e6b8ddd6",
+                "midiHash": "7424578ce9",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -5300,7 +5300,7 @@ class AbcFileList {
                 "hash": "20bdeb4e82",
                 "added": "2026-11-07",
                 "midi": "klezmer/freylachs.mid",
-                "midiHash": "ee895ebc12",
+                "midiHash": "f00b1081da",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -5311,7 +5311,7 @@ class AbcFileList {
                 "hash": "8d6d022b5b",
                 "added": "2026-11-07",
                 "midi": "klezmer/freylachs leybele basyak.mid",
-                "midiHash": "eb8f040ea4",
+                "midiHash": "54b487b467",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -5322,7 +5322,7 @@ class AbcFileList {
                 "hash": "715dbcc541",
                 "added": "2026-11-07",
                 "midi": "klezmer/freylachs in d minor 1.mid",
-                "midiHash": "188ac39800",
+                "midiHash": "aa29dd68e6",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -5333,7 +5333,7 @@ class AbcFileList {
                 "hash": "4a9f818bda",
                 "added": "2026-11-07",
                 "midi": "klezmer/freylachs in d minor 2.mid",
-                "midiHash": "084ee2ff45",
+                "midiHash": "341ad34d80",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -5344,7 +5344,7 @@ class AbcFileList {
                 "hash": "2e82dd564b",
                 "added": "2026-11-07",
                 "midi": "klezmer/freylekhs.mid",
-                "midiHash": "e4247cc051",
+                "midiHash": "8cfa7ee131",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -5355,7 +5355,7 @@ class AbcFileList {
                 "hash": "10bf72dbfb",
                 "added": "2026-11-07",
                 "midi": "klezmer/fun der khupe.mid",
-                "midiHash": "b649aded0a",
+                "midiHash": "b993a18923",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -5366,7 +5366,7 @@ class AbcFileList {
                 "hash": "779d822311",
                 "added": "2026-11-07",
                 "midi": "klezmer/fun tashlikh.mid",
-                "midiHash": "199fdb26cd",
+                "midiHash": "c6fa16abf3",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -5377,7 +5377,7 @@ class AbcFileList {
                 "hash": "0a2903ffeb",
                 "added": "2026-11-07",
                 "midi": "klezmer/garofitsa freylach.mid",
-                "midiHash": "eeda905b55",
+                "midiHash": "680c632524",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -5388,7 +5388,7 @@ class AbcFileList {
                 "hash": "dfbdeb2a10",
                 "added": "2026-11-07",
                 "midi": "klezmer/germans freilachs.mid",
-                "midiHash": "34b9d01079",
+                "midiHash": "a14b5b9208",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -5399,7 +5399,7 @@ class AbcFileList {
                 "hash": "a2a58de51d",
                 "added": "2026-11-07",
                 "midi": "klezmer/glick.mid",
-                "midiHash": "aa8294df37",
+                "midiHash": "130dba6f4d",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated waltz-romantic piano arrangement from ABC chords & melody"
         },
@@ -5410,7 +5410,7 @@ class AbcFileList {
                 "hash": "3cdea16371",
                 "added": "2026-11-07",
                 "midi": "klezmer/goldenshteyn hora.mid",
-                "midiHash": "8436adfba6",
+                "midiHash": "88456cd061",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated waltz-romantic piano arrangement from ABC chords & melody"
         },
@@ -5421,7 +5421,7 @@ class AbcFileList {
                 "hash": "565c4626ef",
                 "added": "2026-11-07",
                 "midi": "klezmer/gut morgn.mid",
-                "midiHash": "9048924578",
+                "midiHash": "f35b318e89",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated waltz-romantic piano arrangement from ABC chords & melody"
         },
@@ -5432,7 +5432,7 @@ class AbcFileList {
                 "hash": "dc428cb640",
                 "added": "2026-11-07",
                 "midi": "klezmer/gypsy bulgar.mid",
-                "midiHash": "e239f9343b",
+                "midiHash": "e503ce3e96",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -5443,7 +5443,7 @@ class AbcFileList {
                 "hash": "38b3fb2ef5",
                 "added": "2026-11-07",
                 "midi": "klezmer/hasidic waltz.mid",
-                "midiHash": "cf1f525aad",
+                "midiHash": "70dc49ab85",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated waltz-romantic piano arrangement from ABC chords & melody"
         },
@@ -5454,7 +5454,7 @@ class AbcFileList {
                 "hash": "9d12e3f406",
                 "added": "2026-11-07",
                 "midi": "klezmer/haynt iz purim brider.mid",
-                "midiHash": "747e19dc8c",
+                "midiHash": "4a873852bb",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -5465,7 +5465,7 @@ class AbcFileList {
                 "hash": "f6a45f1e44",
                 "added": "2026-11-07",
                 "midi": "klezmer/bulgar henry weinsteins.mid",
-                "midiHash": "b9e8168593",
+                "midiHash": "a7e7321480",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -5476,7 +5476,7 @@ class AbcFileList {
                 "hash": "9b19a85b32",
                 "added": "2026-11-07",
                 "midi": "klezmer/hob ich mir an altn dajm.mid",
-                "midiHash": "8d0607283b",
+                "midiHash": "b9e672a4ae",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -5487,7 +5487,7 @@ class AbcFileList {
                 "hash": "27cc35457a",
                 "added": "2026-11-07",
                 "midi": "klezmer/hop mayne homntashn.mid",
-                "midiHash": "942c1acadb",
+                "midiHash": "c14beccfff",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -5498,7 +5498,7 @@ class AbcFileList {
                 "hash": "dc4f814d13",
                 "added": "2026-11-07",
                 "midi": "klezmer/hopkele.mid",
-                "midiHash": "2339217ad7",
+                "midiHash": "506dd721e5",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -5509,7 +5509,7 @@ class AbcFileList {
                 "hash": "ddce0e50eb",
                 "added": "2026-11-07",
                 "midi": "klezmer/hora agadati.mid",
-                "midiHash": "9d28c2bcab",
+                "midiHash": "ef0706756c",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -5520,7 +5520,7 @@ class AbcFileList {
                 "hash": "57c3abf9d6",
                 "added": "2026-11-07",
                 "midi": "klezmer/hora fetelor.mid",
-                "midiHash": "92e17541d4",
+                "midiHash": "605f139d78",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -5531,7 +5531,7 @@ class AbcFileList {
                 "hash": "26525ab2ec",
                 "added": "2026-11-07",
                 "midi": "klezmer/hora la patru.mid",
-                "midiHash": "f215b81eed",
+                "midiHash": "15afdcdd23",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -5542,7 +5542,7 @@ class AbcFileList {
                 "hash": "458898da8b",
                 "added": "2026-11-07",
                 "midi": "klezmer/in odess.mid",
-                "midiHash": "e404f306a9",
+                "midiHash": "beaca2a28f",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -5553,7 +5553,7 @@ class AbcFileList {
                 "hash": "4740bc2cda",
                 "added": "2026-11-07",
                 "midi": "klezmer/iras sher.mid",
-                "midiHash": "3fbb87aa80",
+                "midiHash": "a5a5ea5887",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -5564,7 +5564,7 @@ class AbcFileList {
                 "hash": "feb8518d0e",
                 "added": "2026-11-07",
                 "midi": "klezmer/itamar freilach.mid",
-                "midiHash": "965b12ffad",
+                "midiHash": "1afbbcd49d",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -5575,7 +5575,7 @@ class AbcFileList {
                 "hash": "c123ed2355",
                 "added": "2026-11-07",
                 "midi": "klezmer/itsik hot khasene gehat.mid",
-                "midiHash": "4a7b0321b3",
+                "midiHash": "17de2d5ef1",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -5586,7 +5586,7 @@ class AbcFileList {
                 "hash": "50c114e040",
                 "added": "2026-11-07",
                 "midi": "klezmer/itzikel.mid",
-                "midiHash": "7ecdef6e46",
+                "midiHash": "d99a51a489",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -5597,7 +5597,7 @@ class AbcFileList {
                 "hash": "b1541320e6",
                 "added": "2026-11-07",
                 "midi": "klezmer/jewish freilakhs.mid",
-                "midiHash": "f053445aff",
+                "midiHash": "6305a2803d",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -5608,7 +5608,7 @@ class AbcFileList {
                 "hash": "9efc4bc0ab",
                 "added": "2026-11-07",
                 "midi": "klezmer/bulgar joe kutchers 1.mid",
-                "midiHash": "032bfafa52",
+                "midiHash": "ee500e0e6e",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -5619,7 +5619,7 @@ class AbcFileList {
                 "hash": "232f9ab073",
                 "added": "2026-11-07",
                 "midi": "klezmer/bulgar joe kutchers 2.mid",
-                "midiHash": "f5914fc34b",
+                "midiHash": "1a3fc626d1",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -5630,7 +5630,7 @@ class AbcFileList {
                 "hash": "93757b9f00",
                 "added": "2026-11-07",
                 "midi": "klezmer/kamjensl freilach.mid",
-                "midiHash": "6dc4acebf3",
+                "midiHash": "67c4460d16",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -5641,7 +5641,7 @@ class AbcFileList {
                 "hash": "05234d2b48",
                 "added": "2026-11-07",
                 "midi": "klezmer/kandels hora.mid",
-                "midiHash": "52e717472c",
+                "midiHash": "5fdb56f6e9",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated waltz-romantic piano arrangement from ABC chords & melody"
         },
@@ -5652,7 +5652,7 @@ class AbcFileList {
                 "hash": "fb3988ce4f",
                 "added": "2026-11-07",
                 "midi": "klezmer/karapyet.mid",
-                "midiHash": "7dc807237f",
+                "midiHash": "ec9bb1de10",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -5663,7 +5663,7 @@ class AbcFileList {
                 "hash": "1f164e5bbf",
                 "added": "2026-11-07",
                 "midi": "klezmer/kasatske dg.mid",
-                "midiHash": "1c94837100",
+                "midiHash": "cbac439780",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -5674,7 +5674,7 @@ class AbcFileList {
                 "hash": "6e7f30eca2",
                 "added": "2026-11-07",
                 "midi": "klezmer/keshenever bulgar.mid",
-                "midiHash": "57dd461aa6",
+                "midiHash": "1545c3390e",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -5685,7 +5685,7 @@ class AbcFileList {
                 "hash": "2d72d5d96c",
                 "added": "2026-11-07",
                 "midi": "klezmer/keshever shtikele.mid",
-                "midiHash": "41234771af",
+                "midiHash": "4d047a01ba",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -5696,7 +5696,7 @@ class AbcFileList {
                 "hash": "0c35973449",
                 "added": "2026-11-07",
                 "midi": "klezmer/khasidim tanz.mid",
-                "midiHash": "781b105dad",
+                "midiHash": "f796f0d1b2",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -5707,7 +5707,7 @@ class AbcFileList {
                 "hash": "ac12f55714",
                 "added": "2026-11-07",
                 "midi": "klezmer/khosid dance.mid",
-                "midiHash": "a23af272b7",
+                "midiHash": "97d18a6b49",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -5718,7 +5718,7 @@ class AbcFileList {
                 "hash": "c2fb878943",
                 "added": "2026-11-07",
                 "midi": "klezmer/khosid wedding dance.mid",
-                "midiHash": "1b6b88f9a0",
+                "midiHash": "7d41f0e601",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -5740,7 +5740,7 @@ class AbcFileList {
                 "hash": "b1b4c6b273",
                 "added": "2026-11-07",
                 "midi": "klezmer/khupa tanz 2.mid",
-                "midiHash": "918cda689a",
+                "midiHash": "29bfc58478",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -5751,7 +5751,7 @@ class AbcFileList {
                 "hash": "4f299ebaf0",
                 "added": "2026-11-07",
                 "midi": "klezmer/kishiniever bulgar a bulgar from kishiniev.mid",
-                "midiHash": "677fa712f9",
+                "midiHash": "8c7dccd545",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -5762,7 +5762,7 @@ class AbcFileList {
                 "hash": "f07feb053e",
                 "added": "2026-11-07",
                 "midi": "klezmer/kolomeike 1.mid",
-                "midiHash": "91c320e5f5",
+                "midiHash": "1210d25a24",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -5773,7 +5773,7 @@ class AbcFileList {
                 "hash": "39538a6bbf",
                 "added": "2026-11-07",
                 "midi": "klezmer/kolomeike 2.mid",
-                "midiHash": "ef5e406c37",
+                "midiHash": "df983cc95b",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -5784,7 +5784,7 @@ class AbcFileList {
                 "hash": "4ef6b3df6c",
                 "added": "2026-11-07",
                 "midi": "klezmer/lebedich un freilech.mid",
-                "midiHash": "28c0ee304b",
+                "midiHash": "76d5547e7f",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -5795,7 +5795,7 @@ class AbcFileList {
                 "hash": "d8c791c526",
                 "added": "2026-11-07",
                 "midi": "klezmer/leben zol palestina.mid",
-                "midiHash": "2f0533bcb7",
+                "midiHash": "86356b871e",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -5806,7 +5806,7 @@ class AbcFileList {
                 "hash": "79c75d436f",
                 "added": "2026-11-07",
                 "midi": "klezmer/leybedik russian bulgar.mid",
-                "midiHash": "dff5cab29b",
+                "midiHash": "3c80edb7b7",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -5817,7 +5817,7 @@ class AbcFileList {
                 "hash": "7351ff3417",
                 "added": "2026-11-07",
                 "midi": "klezmer/long live the nigun.mid",
-                "midiHash": "e74e91b512",
+                "midiHash": "09eff82f65",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated waltz-romantic piano arrangement from ABC chords & melody"
         },
@@ -5828,7 +5828,7 @@ class AbcFileList {
                 "hash": "f5fff05a25",
                 "added": "2026-11-07",
                 "midi": "klezmer/mhera.mid",
-                "midiHash": "4b00be483c",
+                "midiHash": "8f39da3cc8",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -5839,7 +5839,7 @@ class AbcFileList {
                 "hash": "a7ca2bd186",
                 "added": "2026-11-07",
                 "midi": "klezmer/mayn rue platz.mid",
-                "midiHash": "96c3278997",
+                "midiHash": "12eab8a987",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated waltz-romantic piano arrangement from ABC chords & melody"
         },
@@ -5850,7 +5850,7 @@ class AbcFileList {
                 "hash": "94ae7bf36a",
                 "added": "2026-11-07",
                 "midi": "klezmer/mazel.mid",
-                "midiHash": "704a014432",
+                "midiHash": "9299caaf50",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated waltz-romantic piano arrangement from ABC chords & melody"
         },
@@ -5872,7 +5872,7 @@ class AbcFileList {
                 "hash": "38c49c671d",
                 "added": "2026-11-07",
                 "midi": "klezmer/mein shtetl yass.mid",
-                "midiHash": "e2426f825f",
+                "midiHash": "548c07f13f",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -5883,7 +5883,7 @@ class AbcFileList {
                 "hash": "3fa83c1c49",
                 "added": "2026-11-07",
                 "midi": "klezmer/melodica bulgar.mid",
-                "midiHash": "b1f4384d2a",
+                "midiHash": "924119804f",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -5894,7 +5894,7 @@ class AbcFileList {
                 "hash": "39d57b5169",
                 "added": "2026-11-07",
                 "midi": "klezmer/mitzvo tants mit der kale.mid",
-                "midiHash": "baa59df6a3",
+                "midiHash": "d014776b57",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -5905,7 +5905,7 @@ class AbcFileList {
                 "hash": "0e4e57b32b",
                 "added": "2026-11-07",
                 "midi": "klezmer/moldavian tants.mid",
-                "midiHash": "37d9858a65",
+                "midiHash": "f51d1b60a4",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -5916,7 +5916,7 @@ class AbcFileList {
                 "hash": "4dffc8925b",
                 "added": "2026-11-07",
                 "midi": "klezmer/monastritch.mid",
-                "midiHash": "8ecdf757f9",
+                "midiHash": "80a3659fd1",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -5927,7 +5927,7 @@ class AbcFileList {
                 "hash": "86db1a1aba",
                 "added": "2026-11-07",
                 "midi": "klezmer/naftule shpil es nokh amol.mid",
-                "midiHash": "09a9297e36",
+                "midiHash": "c13006c937",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -5938,7 +5938,7 @@ class AbcFileList {
                 "hash": "02101ccab9",
                 "added": "2026-11-07",
                 "midi": "klezmer/nakhes fun kinder.mid",
-                "midiHash": "6ba8fc34fd",
+                "midiHash": "cd56e0d817",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -5949,7 +5949,7 @@ class AbcFileList {
                 "hash": "6ff523bfd1",
                 "added": "2026-11-07",
                 "midi": "klezmer/niftys freylekhs.mid",
-                "midiHash": "f32e388059",
+                "midiHash": "c1572ecfbd",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -5960,7 +5960,7 @@ class AbcFileList {
                 "hash": "fd0d655948",
                 "added": "2026-11-07",
                 "midi": "klezmer/nigun sameach.mid",
-                "midiHash": "89f764cbba",
+                "midiHash": "785f928a0d",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -5971,7 +5971,7 @@ class AbcFileList {
                 "hash": "7871ec2d32",
                 "added": "2026-11-07",
                 "midi": "klezmer/noch a bissel.mid",
-                "midiHash": "0c6fd64efc",
+                "midiHash": "ed2dd112db",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -5982,7 +5982,7 @@ class AbcFileList {
                 "hash": "46aeabcddc",
                 "added": "2026-11-07",
                 "midi": "klezmer/odessa bulgar.mid",
-                "midiHash": "ce1c706fd4",
+                "midiHash": "8e96a52b85",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -5993,7 +5993,7 @@ class AbcFileList {
                 "hash": "80d223650d",
                 "added": "2026-11-07",
                 "midi": "klezmer/oi shloimele.mid",
-                "midiHash": "5538684e55",
+                "midiHash": "f237ab4d9e",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated waltz-romantic piano arrangement from ABC chords & melody"
         },
@@ -6004,7 +6004,7 @@ class AbcFileList {
                 "hash": "7d5e5f7fa7",
                 "added": "2026-11-07",
                 "midi": "klezmer/oi tate.mid",
-                "midiHash": "ed0e12cfdd",
+                "midiHash": "42bd29225b",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -6015,7 +6015,7 @@ class AbcFileList {
                 "hash": "b11940477d",
                 "added": "2026-11-07",
                 "midi": "klezmer/oj dortn.mid",
-                "midiHash": "4482126aa5",
+                "midiHash": "607bbdd53c",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated waltz-romantic piano arrangement from ABC chords & melody"
         },
@@ -6026,7 +6026,7 @@ class AbcFileList {
                 "hash": "cac63465fb",
                 "added": "2026-11-07",
                 "midi": "klezmer/ojfn veg stejt a bojm.mid",
-                "midiHash": "350e4b238b",
+                "midiHash": "9513a50419",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated waltz-romantic piano arrangement from ABC chords & melody"
         },
@@ -6037,7 +6037,7 @@ class AbcFileList {
                 "hash": "457c9d4345",
                 "added": "2026-11-07",
                 "midi": "klezmer/ot azoy.mid",
-                "midiHash": "5e8506d932",
+                "midiHash": "c82a5471d6",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -6048,7 +6048,7 @@ class AbcFileList {
                 "hash": "a0f537f52e",
                 "added": "2026-11-07",
                 "midi": "klezmer/patch tanz.mid",
-                "midiHash": "4259e98a10",
+                "midiHash": "bd23e65e7c",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -6059,7 +6059,7 @@ class AbcFileList {
                 "hash": "8fd7e854b5",
                 "added": "2026-11-07",
                 "midi": "klezmer/regndl.mid",
-                "midiHash": "1ce3a0899d",
+                "midiHash": "10584e1ec8",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -6070,7 +6070,7 @@ class AbcFileList {
                 "hash": "a0327463eb",
                 "added": "2026-11-07",
                 "midi": "klezmer/rumanian bulgar.mid",
-                "midiHash": "2f6fd50243",
+                "midiHash": "3c28f2e01b",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -6081,7 +6081,7 @@ class AbcFileList {
                 "hash": "c966f14919",
                 "added": "2026-11-07",
                 "midi": "klezmer/rumanian bulgar freylach.mid",
-                "midiHash": "392bbb70aa",
+                "midiHash": "2ad8833799",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -6092,7 +6092,7 @@ class AbcFileList {
                 "hash": "5153883a2e",
                 "added": "2026-11-07",
                 "midi": "klezmer/rumshinsky bulgur.mid",
-                "midiHash": "a3504b8386",
+                "midiHash": "dc364bc06d",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -6103,7 +6103,7 @@ class AbcFileList {
                 "hash": "7ed4fc9490",
                 "added": "2026-11-07",
                 "midi": "klezmer/russian freilach.mid",
-                "midiHash": "2f47d246e4",
+                "midiHash": "6328d8966b",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -6114,7 +6114,7 @@ class AbcFileList {
                 "hash": "b55b065db7",
                 "added": "2026-11-07",
                 "midi": "klezmer/russian sher.mid",
-                "midiHash": "6c37d1d73c",
+                "midiHash": "4f1a72cff3",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -6125,7 +6125,7 @@ class AbcFileList {
                 "hash": "90d996db0a",
                 "added": "2026-11-07",
                 "midi": "klezmer/sadegurer khosid.mid",
-                "midiHash": "ee1e573506",
+                "midiHash": "62faa6d962",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -6136,7 +6136,7 @@ class AbcFileList {
                 "hash": "bae68103c9",
                 "added": "2026-11-07",
                 "midi": "klezmer/schwartzs sirba.mid",
-                "midiHash": "007faf6fe9",
+                "midiHash": "86d7109e4f",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -6147,7 +6147,7 @@ class AbcFileList {
                 "hash": "be18b9995e",
                 "added": "2026-11-07",
                 "midi": "klezmer/shabes in vilna.mid",
-                "midiHash": "1ef3347d08",
+                "midiHash": "738efce577",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -6158,7 +6158,7 @@ class AbcFileList {
                 "hash": "ed063b0cd7",
                 "added": "2026-11-07",
                 "midi": "klezmer/shapiros korohod.mid",
-                "midiHash": "45d2c8f699",
+                "midiHash": "a82c5cd779",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -6169,7 +6169,7 @@ class AbcFileList {
                 "hash": "b141b2d74d",
                 "added": "2026-11-07",
                 "midi": "klezmer/sher.mid",
-                "midiHash": "7219ffbe2b",
+                "midiHash": "ac432e4536",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -6180,7 +6180,7 @@ class AbcFileList {
                 "hash": "d07d3115d4",
                 "added": "2026-11-07",
                 "midi": "klezmer/sher from khevrisa.mid",
-                "midiHash": "aa9057ee6c",
+                "midiHash": "da776a093c",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -6191,7 +6191,7 @@ class AbcFileList {
                 "hash": "273bd8a4f1",
                 "added": "2026-11-07",
                 "midi": "klezmer/sher 3 philadelphia.mid",
-                "midiHash": "649780ff7e",
+                "midiHash": "cf23df3ba4",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -6202,7 +6202,7 @@ class AbcFileList {
                 "hash": "8f4dd5e186",
                 "added": "2026-11-07",
                 "midi": "klezmer/sherele.mid",
-                "midiHash": "f2ce264152",
+                "midiHash": "e9387b54e4",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -6213,7 +6213,7 @@ class AbcFileList {
                 "hash": "b36cf5df7c",
                 "added": "2026-11-07",
                 "midi": "klezmer/shiroh hora.mid",
-                "midiHash": "d08ae77181",
+                "midiHash": "0c7ab7ee18",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated waltz-romantic piano arrangement from ABC chords & melody"
         },
@@ -6224,7 +6224,7 @@ class AbcFileList {
                 "hash": "f102510a4c",
                 "added": "2026-11-07",
                 "midi": "klezmer/shmelkes nigun.mid",
-                "midiHash": "e87a67acde",
+                "midiHash": "66b866bdd3",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -6235,7 +6235,7 @@ class AbcFileList {
                 "hash": "da49536c69",
                 "added": "2026-11-07",
                 "midi": "klezmer/shnirele perele.mid",
-                "midiHash": "5bcfb31c6f",
+                "midiHash": "d2a76f1dab",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -6246,7 +6246,7 @@ class AbcFileList {
                 "hash": "d15ace6861",
                 "added": "2026-11-07",
                 "midi": "klezmer/sholem zol zajn.mid",
-                "midiHash": "90c1f75919",
+                "midiHash": "76bf08ca71",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -6257,7 +6257,7 @@ class AbcFileList {
                 "hash": "4183e83306",
                 "added": "2026-11-07",
                 "midi": "klezmer/shpil zhe mir a lidele.mid",
-                "midiHash": "273ee3730b",
+                "midiHash": "665eb03689",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -6268,7 +6268,7 @@ class AbcFileList {
                 "hash": "f319864318",
                 "added": "2026-11-07",
                 "midi": "klezmer/shver un shviger.mid",
-                "midiHash": "bb37dda054",
+                "midiHash": "64ddbc04bd",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -6279,7 +6279,7 @@ class AbcFileList {
                 "hash": "96fb060369",
                 "added": "2026-11-07",
                 "midi": "klezmer/sidneys ershte bulgar.mid",
-                "midiHash": "26fc0880d0",
+                "midiHash": "94b7e29dcd",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -6290,7 +6290,7 @@ class AbcFileList {
                 "hash": "3b522590ca",
                 "added": "2026-11-07",
                 "midi": "klezmer/simkhestoyre.mid",
-                "midiHash": "9b29866c95",
+                "midiHash": "e74a2e6983",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -6301,7 +6301,7 @@ class AbcFileList {
                 "hash": "51d3f4549e",
                 "added": "2026-11-07",
                 "midi": "klezmer/soreles bat mitsve.mid",
-                "midiHash": "7cb63c84ef",
+                "midiHash": "64cc375381",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -6312,7 +6312,7 @@ class AbcFileList {
                 "hash": "7f9bd0b110",
                 "added": "2026-11-07",
                 "midi": "klezmer/stanislaver bulgar.mid",
-                "midiHash": "a45e70f81f",
+                "midiHash": "fc405548ba",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -6323,7 +6323,7 @@ class AbcFileList {
                 "hash": "be529ecc2f",
                 "added": "2026-11-07",
                 "midi": "klezmer/sirba from carpati.mid",
-                "midiHash": "23a805d398",
+                "midiHash": "17d3d159ff",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -6334,7 +6334,7 @@ class AbcFileList {
                 "hash": "35e6d165c2",
                 "added": "2026-11-07",
                 "midi": "klezmer/tants tants yidelekh.mid",
-                "midiHash": "0e6f2e6bfa",
+                "midiHash": "31c00a3eae",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -6345,7 +6345,7 @@ class AbcFileList {
                 "hash": "0794071ed0",
                 "added": "2026-11-07",
                 "midi": "klezmer/tiraspoler bulgar.mid",
-                "midiHash": "102174ceef",
+                "midiHash": "be63fe5700",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -6356,7 +6356,7 @@ class AbcFileList {
                 "hash": "6c062b907c",
                 "added": "2026-11-07",
                 "midi": "klezmer/tish nigun.mid",
-                "midiHash": "995b28f1a8",
+                "midiHash": "6b603cb5c9",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -6367,7 +6367,7 @@ class AbcFileList {
                 "hash": "e0817e9deb",
                 "added": "2026-11-07",
                 "midi": "klezmer/tsave.mid",
-                "midiHash": "eef51913cb",
+                "midiHash": "36d976a04f",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -6378,7 +6378,7 @@ class AbcFileList {
                 "hash": "0d1dd73946",
                 "added": "2026-11-07",
                 "midi": "klezmer/unzer toyrele.mid",
-                "midiHash": "26afb5e75d",
+                "midiHash": "42e299dea1",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -6389,7 +6389,7 @@ class AbcFileList {
                 "hash": "8a458244a0",
                 "added": "2026-11-07",
                 "midi": "klezmer/varshaver freylekhs.mid",
-                "midiHash": "c033b57f47",
+                "midiHash": "a698bd7ccb",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -6400,7 +6400,7 @@ class AbcFileList {
                 "hash": "947a559426",
                 "added": "2026-11-07",
                 "midi": "klezmer/vayn a glezele.mid",
-                "midiHash": "506db31394",
+                "midiHash": "f6f545d00d",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -6411,7 +6411,7 @@ class AbcFileList {
                 "hash": "56905336a6",
                 "added": "2026-11-07",
                 "midi": "klezmer/vi shlekht un vi biter.mid",
-                "midiHash": "e999570e40",
+                "midiHash": "d4436241d5",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -6422,7 +6422,7 @@ class AbcFileList {
                 "hash": "1cd876e741",
                 "added": "2026-11-07",
                 "midi": "klezmer/vu bist du geveyn far prohibishn.mid",
-                "midiHash": "85960e68c5",
+                "midiHash": "0f7c46f661",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -6433,7 +6433,7 @@ class AbcFileList {
                 "hash": "bb7eb995e6",
                 "added": "2026-11-07",
                 "midi": "klezmer/wedding hora.mid",
-                "midiHash": "d963822495",
+                "midiHash": "552d9780d6",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -6444,7 +6444,7 @@ class AbcFileList {
                 "hash": "2a8b90a87e",
                 "added": "2026-11-07",
                 "midi": "klezmer/yidl mitn fidl.mid",
-                "midiHash": "ec49c6e61b",
+                "midiHash": "769dc70599",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -6455,7 +6455,7 @@ class AbcFileList {
                 "hash": "56829727ba",
                 "added": "2026-11-07",
                 "midi": "klezmer/yosl yosl.mid",
-                "midiHash": "380bd4463d",
+                "midiHash": "1a94576365",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -6466,7 +6466,7 @@ class AbcFileList {
                 "hash": "93d553074c",
                 "added": "2026-11-07",
                 "midi": "klezmer/yoshke fort avek.mid",
-                "midiHash": "777c8d8398",
+                "midiHash": "91b39547f9",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -6477,7 +6477,7 @@ class AbcFileList {
                 "hash": "f555f917d9",
                 "added": "2026-11-07",
                 "midi": "klezmer/yosis.mid",
-                "midiHash": "e4cc83475f",
+                "midiHash": "01e868dccb",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -6488,7 +6488,7 @@ class AbcFileList {
                 "hash": "99498ad8b6",
                 "added": "2026-11-07",
                 "midi": "klezmer/zhok moldavian dance.mid",
-                "midiHash": "43b3a65530",
+                "midiHash": "7f94a654cd",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -6499,7 +6499,7 @@ class AbcFileList {
                 "hash": "c88d4930c0",
                 "added": "2026-11-07",
                 "midi": "klezmer/zog maran.mid",
-                "midiHash": "317ccc00e4",
+                "midiHash": "9623bec4d2",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated waltz-romantic piano arrangement from ABC chords & melody"
         },
@@ -6510,7 +6510,7 @@ class AbcFileList {
                 "hash": "7b24a7ed3e",
                 "added": "2025-04-02",
                 "midi": "korean/arirang.mid",
-                "midiHash": "ce67ca48e3",
+                "midiHash": "e196d2f86d",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated east-asian-pentatonic piano arrangement from ABC chords & melody"
         },
@@ -6532,7 +6532,7 @@ class AbcFileList {
                 "hash": "44161f621c",
                 "added": "2026-10-11",
                 "midi": "latino/tango/el choclo.mid",
-                "midiHash": "217a98542f",
+                "midiHash": "16816dd5b0",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated tango-habanera piano arrangement from ABC chords & melody"
         },
@@ -6543,7 +6543,7 @@ class AbcFileList {
                 "hash": "4e94f53c36",
                 "added": "2026-10-11",
                 "midi": "latino/tango/la cumparsita.mid",
-                "midiHash": "af28545790",
+                "midiHash": "39690112af",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated tango-habanera piano arrangement from ABC chords & melody"
         },
@@ -6554,7 +6554,7 @@ class AbcFileList {
                 "hash": "8d756b5882",
                 "added": "2026-10-11",
                 "midi": "latino/tango/malena.mid",
-                "midiHash": "c3edcce4f3",
+                "midiHash": "2dd8ebec7e",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated tango-habanera piano arrangement from ABC chords & melody"
         },
@@ -6565,7 +6565,7 @@ class AbcFileList {
                 "hash": "d761eb0708",
                 "added": "2026-10-11",
                 "midi": "latino/tango/por una cabeza.mid",
-                "midiHash": "ecefe32731",
+                "midiHash": "1e851f110e",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated tango-habanera piano arrangement from ABC chords & melody"
         },
@@ -6583,7 +6583,7 @@ class AbcFileList {
                 "hash": "6e9dc499d3",
                 "added": "2026-10-24",
                 "midi": "lithuanian/a a vaikuci.mid",
-                "midiHash": "82bfb86538",
+                "midiHash": "969570baa9",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
         },
@@ -6594,7 +6594,7 @@ class AbcFileList {
                 "hash": "d4adde4d51",
                 "added": "2026-10-24",
                 "midi": "macedonian/oj jano jano.mid",
-                "midiHash": "55166f11f9",
+                "midiHash": "d070aff87c",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -6605,7 +6605,7 @@ class AbcFileList {
                 "hash": "62482f4dc3",
                 "added": "2026-10-24",
                 "midi": "maltese/ongi ongi ongella.mid",
-                "midiHash": "58321cd07a",
+                "midiHash": "9afea7f8f3",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated classical-alberti piano arrangement from ABC chords & melody"
         },
@@ -6616,7 +6616,7 @@ class AbcFileList {
                 "hash": "b3602f1b3c",
                 "added": "2026-11-07",
                 "midi": "manx/mylecharaine.mid",
-                "midiHash": "5a95918c67",
+                "midiHash": "eb9ca42e4e",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated celtic-folk piano arrangement from ABC chords & melody"
         },
@@ -6627,7 +6627,7 @@ class AbcFileList {
                 "hash": "f2a3e70721",
                 "added": "2026-11-07",
                 "midi": "manx/ny kirree fo niaghtey.mid",
-                "midiHash": "81c8b29d25",
+                "midiHash": "979090f5c2",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated celtic-folk piano arrangement from ABC chords & melody"
         },
@@ -6638,7 +6638,7 @@ class AbcFileList {
                 "hash": "dc92fdebd8",
                 "added": "2026-11-07",
                 "midi": "maori/pokarekare ana.mid",
-                "midiHash": "85196fd6af",
+                "midiHash": "56ec7fbc3b",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated waltz-romantic piano arrangement from ABC chords & melody"
         },
@@ -6649,7 +6649,7 @@ class AbcFileList {
                 "hash": "7f1fd1404b",
                 "added": "2025-04-10",
                 "midi": "maori/te hokinga mai.mid",
-                "midiHash": "ebbdcd86cc",
+                "midiHash": "a005626ac6",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
         },
@@ -6660,7 +6660,7 @@ class AbcFileList {
                 "hash": "446cda7010",
                 "added": "2026-12-26",
                 "midi": "medieval/agincourt carol.mid",
-                "midiHash": "7b2644215d",
+                "midiHash": "3c8e02a8ff",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated waltz-romantic piano arrangement from ABC chords & melody"
         },
@@ -6671,7 +6671,7 @@ class AbcFileList {
                 "hash": "633a80e916",
                 "added": "2026-12-26",
                 "midi": "medieval/cantiga 422 madre de deus.mid",
-                "midiHash": "624b043f06",
+                "midiHash": "0ed2f5dbdb",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated classical-alberti piano arrangement from ABC chords & melody"
         },
@@ -6682,7 +6682,7 @@ class AbcFileList {
                 "hash": "806aacf0aa",
                 "added": "2026-12-26",
                 "midi": "medieval/saltarello.mid",
-                "midiHash": "ed48e1d7d7",
+                "midiHash": "793ce615bf",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated barcarolle-68 piano arrangement from ABC chords & melody"
         },
@@ -6693,7 +6693,7 @@ class AbcFileList {
                 "hash": "06f658c1e1",
                 "added": "2026-12-26",
                 "midi": "medieval/stella splendens.mid",
-                "midiHash": "ff69c1ee44",
+                "midiHash": "72e870fda6",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated classical-alberti piano arrangement from ABC chords & melody"
         },
@@ -6704,7 +6704,7 @@ class AbcFileList {
                 "hash": "673f98fb13",
                 "added": "2026-12-26",
                 "midi": "medieval/trotto.mid",
-                "midiHash": "1802f042a2",
+                "midiHash": "c6eedf6908",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated barcarolle-68 piano arrangement from ABC chords & melody"
         },
@@ -6715,7 +6715,7 @@ class AbcFileList {
                 "hash": "26ec7b8986",
                 "added": "2026-08-01",
                 "midi": "mexican/cielito lindo.mid",
-                "midiHash": "c59e58206f",
+                "midiHash": "3fa882506b",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated waltz-romantic piano arrangement from ABC chords & melody"
         },
@@ -6726,7 +6726,7 @@ class AbcFileList {
                 "hash": "29b0c7f28d",
                 "added": "2026-08-20",
                 "midi": "mexican/la cucaracha.mid",
-                "midiHash": "d5219cf2dc",
+                "midiHash": "e97add991d",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated classical-alberti piano arrangement from ABC chords & melody"
         },
@@ -6737,7 +6737,7 @@ class AbcFileList {
                 "hash": "34ff323bcc",
                 "added": "2026-10-24",
                 "midi": "mongolian/dagula.mid",
-                "midiHash": "6b4c112d94",
+                "midiHash": "b7fd420d2f",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated east-asian-pentatonic piano arrangement from ABC chords & melody"
         },
@@ -6748,7 +6748,7 @@ class AbcFileList {
                 "hash": "897005df8a",
                 "added": "2026-08-01",
                 "midi": "moroccan/a ram sam sam.mid",
-                "midiHash": "fb4cfadd8d",
+                "midiHash": "d6f531bb19",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated classical-alberti piano arrangement from ABC chords & melody"
         },
@@ -6759,7 +6759,7 @@ class AbcFileList {
                 "hash": "ece918a663",
                 "added": "2026-10-24",
                 "midi": "namibian/meguru.mid",
-                "midiHash": "06d63f25f6",
+                "midiHash": "a4c495d270",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated classical-alberti piano arrangement from ABC chords & melody"
         },
@@ -6770,7 +6770,7 @@ class AbcFileList {
                 "hash": "f55d674718",
                 "added": "2025-09-28",
                 "midi": "norwegian/bortkomne.mid",
-                "midiHash": "7a9405ff5d",
+                "midiHash": "9bcffde967",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated classical-alberti piano arrangement from ABC chords & melody"
         },
@@ -6781,7 +6781,7 @@ class AbcFileList {
                 "hash": "6035f99989",
                 "added": "2026-10-06",
                 "midi": "norwegian/bruremarsj fra vals\u00f8yfjord.mid",
-                "midiHash": "b3a86d03e7",
+                "midiHash": "cbe989cb90",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
         },
@@ -6792,7 +6792,7 @@ class AbcFileList {
                 "hash": "00066b7b72",
                 "added": "2026-10-06",
                 "midi": "norwegian/ja vi elsker dette landet.mid",
-                "midiHash": "430c09a00d",
+                "midiHash": "e44041634c",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated classical-alberti piano arrangement from ABC chords & melody"
         },
@@ -6803,7 +6803,7 @@ class AbcFileList {
                 "hash": "b312c250aa",
                 "added": "2026-09-22",
                 "midi": "occitan/adiu paure carnaval.mid",
-                "midiHash": "0cd0985a32",
+                "midiHash": "21844943bb",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated waltz-romantic piano arrangement from ABC chords & melody"
         },
@@ -6814,7 +6814,7 @@ class AbcFileList {
                 "hash": "49a5ba6957",
                 "added": "2026-09-22",
                 "midi": "occitan/ai vist lo lop.mid",
-                "midiHash": "3a53c0289e",
+                "midiHash": "72c2798c8d",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -6825,7 +6825,7 @@ class AbcFileList {
                 "hash": "0917a3be62",
                 "added": "2026-09-22",
                 "midi": "occitan/la cambo me fai mau.mid",
-                "midiHash": "ae5a2526a1",
+                "midiHash": "c517d535f5",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -6836,7 +6836,7 @@ class AbcFileList {
                 "hash": "62cdd0872b",
                 "added": "2026-09-22",
                 "midi": "occitan/o magali.mid",
-                "midiHash": "5793b8fe56",
+                "midiHash": "b9967eda6b",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated barcarolle-68 piano arrangement from ABC chords & melody"
         },
@@ -6847,7 +6847,7 @@ class AbcFileList {
                 "hash": "5766e8319f",
                 "added": "2026-09-22",
                 "midi": "occitan/se canta.mid",
-                "midiHash": "e41b492700",
+                "midiHash": "59a676aca2",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated waltz-romantic piano arrangement from ABC chords & melody"
         },
@@ -6858,7 +6858,7 @@ class AbcFileList {
                 "hash": "906ceb832c",
                 "added": "2026-11-07",
                 "midi": "pakistani/hey jamalo.mid",
-                "midiHash": "fde9c0e191",
+                "midiHash": "76dbaf1ac7",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated classical-alberti piano arrangement from ABC chords & melody"
         },
@@ -6869,7 +6869,7 @@ class AbcFileList {
                 "hash": "743142286a",
                 "added": "2025-04-02",
                 "midi": "peruvian/el condor pasa.mid",
-                "midiHash": "4f09418a7b",
+                "midiHash": "5d87c16cf6",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
         },
@@ -6880,7 +6880,7 @@ class AbcFileList {
                 "hash": "1ff95342fa",
                 "added": "2026-08-01",
                 "midi": "philippine/bahay kubo.mid",
-                "midiHash": "f7ff869d66",
+                "midiHash": "05961ae80b",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated waltz-romantic piano arrangement from ABC chords & melody"
         },
@@ -6891,7 +6891,7 @@ class AbcFileList {
                 "hash": "da96c3d6f0",
                 "added": "2026-08-01",
                 "midi": "philippine/dandansoy.mid",
-                "midiHash": "6f532f1d3e",
+                "midiHash": "e67b4f9ff5",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated waltz-romantic piano arrangement from ABC chords & melody"
         },
@@ -6902,7 +6902,7 @@ class AbcFileList {
                 "hash": "eb4abb3d28",
                 "added": "2026-08-01",
                 "midi": "philippine/ili-ili tulog anay.mid",
-                "midiHash": "371ca6f924",
+                "midiHash": "5314299506",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated barcarolle-68 piano arrangement from ABC chords & melody"
         },
@@ -6913,7 +6913,7 @@ class AbcFileList {
                 "hash": "09ddb179ea",
                 "added": "2026-08-01",
                 "midi": "philippine/leron leron sinta.mid",
-                "midiHash": "865c05d320",
+                "midiHash": "e5eb5bbb8e",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated classical-alberti piano arrangement from ABC chords & melody"
         },
@@ -6924,7 +6924,7 @@ class AbcFileList {
                 "hash": "1b16894f45",
                 "added": "2026-08-01",
                 "midi": "philippine/pamulinawen.mid",
-                "midiHash": "932a5b4592",
+                "midiHash": "26a2670259",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated classical-alberti piano arrangement from ABC chords & melody"
         },
@@ -6935,7 +6935,7 @@ class AbcFileList {
                 "hash": "d0d98e1a1e",
                 "added": "2026-08-12",
                 "midi": "philippine/sitsiritsit alibangbang.mid",
-                "midiHash": "64cba02fff",
+                "midiHash": "e96563e864",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
         },
@@ -6946,7 +6946,7 @@ class AbcFileList {
                 "hash": "db54d81619",
                 "added": "2025-04-03",
                 "midi": "polish/dwa serduszka.mid",
-                "midiHash": "4280ffc7ae",
+                "midiHash": "e8ffbd1c0d",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated waltz-romantic piano arrangement from ABC chords & melody"
         },
@@ -6957,7 +6957,7 @@ class AbcFileList {
                 "hash": "0485d81f4d",
                 "added": "2026-10-15",
                 "midi": "pop/derniere danse.mid",
-                "midiHash": "18a5d8a70c",
+                "midiHash": "78935287ca",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated pop-groove piano arrangement from ABC chords & melody"
         },
@@ -6968,7 +6968,7 @@ class AbcFileList {
                 "hash": "00fb4d9ab1",
                 "added": "2026-10-26",
                 "midi": "pop/earth angel.mid",
-                "midiHash": "cfe22b02b3",
+                "midiHash": "60ae48f975",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated barcarolle-68 piano arrangement from ABC chords & melody"
         },
@@ -6979,9 +6979,9 @@ class AbcFileList {
                 "hash": "8d43f6480d",
                 "added": "2026-10-27",
                 "midi": "pop/enjoy the silence.mid",
-                "midiHash": "e87e278b82",
-                "midiOrigin": "midi",
-                "midiSource": "BitMidi (enjoy-the-silence-mid, 89% align)"
+                "midiHash": "b4645fb94e",
+                "midiOrigin": "arranged",
+                "midiSource": "Generated pop-groove piano arrangement from ABC chords & melody"
         },
         {
                 "name": "Forever Young",
@@ -6990,9 +6990,9 @@ class AbcFileList {
                 "hash": "58ff5ba48f",
                 "added": "2026-12-25",
                 "midi": "pop/forever young.mid",
-                "midiHash": "afde745572",
+                "midiHash": "ced9162772",
                 "midiOrigin": "midi",
-                "midiSource": "BitMidi (alphaville-forever-young-l-mid, 79% align)"
+                "midiSource": "Hamienet #368594875343475 Alphaville piano/bass/pad (99% align)"
         },
         {
                 "name": "Mad World",
@@ -7001,7 +7001,7 @@ class AbcFileList {
                 "hash": "240b9adc9e",
                 "added": "2026-10-27",
                 "midi": "pop/mad world.mid",
-                "midiHash": "eeb75215bc",
+                "midiHash": "663ae04860",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated pop-ballad piano arrangement from ABC chords & melody"
         },
@@ -7012,7 +7012,7 @@ class AbcFileList {
                 "hash": "42bcddddd3",
                 "added": "2026-10-26",
                 "midi": "pop/mr sandman.mid",
-                "midiHash": "b3b42b671e",
+                "midiHash": "50a7317eda",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated pop-groove piano arrangement from ABC chords & melody"
         },
@@ -7023,7 +7023,7 @@ class AbcFileList {
                 "hash": "2534665749",
                 "added": "2026-10-27",
                 "midi": "pop/personal jesus.mid",
-                "midiHash": "c0e3277032",
+                "midiHash": "19c7a9aeb5",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated pop-groove piano arrangement from ABC chords & melody"
         },
@@ -7034,9 +7034,9 @@ class AbcFileList {
                 "hash": "aa65b52a6c",
                 "added": "2025-07-20",
                 "midi": "pop/popcorn.mid",
-                "midiHash": "d41db85ab1",
-                "midiOrigin": "midi",
-                "midiSource": "BitMidi (popcorn-1-mid, 93% align)"
+                "midiHash": "1dc8c8d47e",
+                "midiOrigin": "arranged",
+                "midiSource": "Generated pop-groove piano arrangement from ABC chords & melody"
         },
         {
                 "name": "Que Sera, Sera",
@@ -7045,7 +7045,7 @@ class AbcFileList {
                 "hash": "0761d2dcfc",
                 "added": "2026-10-26",
                 "midi": "pop/que sera sera.mid",
-                "midiHash": "80512483f1",
+                "midiHash": "4207b1731e",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated waltz-romantic piano arrangement from ABC chords & melody"
         },
@@ -7056,7 +7056,7 @@ class AbcFileList {
                 "hash": "03ec922d4d",
                 "added": "2025-04-17",
                 "midi": "pop/used to know.mid",
-                "midiHash": "d638b3cb91",
+                "midiHash": "8bf2c8eea5",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated pop-ballad piano arrangement from ABC chords & melody"
         },
@@ -7067,9 +7067,9 @@ class AbcFileList {
                 "hash": "a7ba0b23d5",
                 "added": "2025-04-03",
                 "midi": "pop/tequila.mid",
-                "midiHash": "6839d5c8be",
-                "midiOrigin": "midi",
-                "midiSource": "BitMidi (tequila-1-mid, 92% align)"
+                "midiHash": "3409bd7b9a",
+                "midiOrigin": "arranged",
+                "midiSource": "Generated pop-groove piano arrangement from ABC chords & melody"
         },
         {
                 "name": "The Final Countdown",
@@ -7089,9 +7089,9 @@ class AbcFileList {
                 "hash": "88519b3bc7",
                 "added": "2025-04-24",
                 "midi": "pop/top of the world.mid",
-                "midiHash": "2cbf9a0625",
-                "midiOrigin": "midi",
-                "midiSource": "BitMidi (top-of-the-world-2-mid, 100% align)"
+                "midiHash": "c902fe6ae5",
+                "midiOrigin": "arranged",
+                "midiSource": "Generated pop-ballad piano arrangement from ABC chords & melody"
         },
         {
                 "name": "Yakety Sax",
@@ -7100,7 +7100,7 @@ class AbcFileList {
                 "hash": "a56b03614a",
                 "added": "2025-04-22",
                 "midi": "pop/yakety sax.mid",
-                "midiHash": "468ffce900",
+                "midiHash": "3827f57118",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated pop-groove piano arrangement from ABC chords & melody"
         },
@@ -7111,7 +7111,7 @@ class AbcFileList {
                 "hash": "621216f4e7",
                 "added": "2025-04-24",
                 "midi": "pop/bert kaempfert/a swingin safari.mid",
-                "midiHash": "1d88815936",
+                "midiHash": "3dbfebcb45",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated pop-groove piano arrangement from ABC chords & melody"
         },
@@ -7122,7 +7122,7 @@ class AbcFileList {
                 "hash": "14c38329d0",
                 "added": "2025-04-25",
                 "midi": "pop/bert kaempfert/tootie flutie.mid",
-                "midiHash": "bd6fa538ff",
+                "midiHash": "9f72617185",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated pop-groove piano arrangement from ABC chords & melody"
         },
@@ -7133,7 +7133,7 @@ class AbcFileList {
                 "hash": "050ee601f1",
                 "added": "2026-11-02",
                 "midi": "pop/eric clapton/layla.mid",
-                "midiHash": "bc745835cc",
+                "midiHash": "81ea122c14",
                 "midiOrigin": "midi",
                 "midiSource": "BitMidi (clapton-gordon-layla-k-mid, 88% align)"
         },
@@ -7155,9 +7155,9 @@ class AbcFileList {
                 "hash": "6380398298",
                 "added": "2026-10-15",
                 "midi": "pop/eurythmics/here comes the rain again.mid",
-                "midiHash": "f5f05d5c24",
-                "midiOrigin": "midi",
-                "midiSource": "BitMidi (eurythmics-here-comes-the-rain-again-k-mid, 82% align)"
+                "midiHash": "e558314d40",
+                "midiOrigin": "arranged",
+                "midiSource": "Generated pop-groove piano arrangement from ABC chords & melody"
         },
         {
                 "name": "Love Is a Stranger",
@@ -7166,7 +7166,7 @@ class AbcFileList {
                 "hash": "0e32fb934c",
                 "added": "2026-10-15",
                 "midi": "pop/eurythmics/love is a stranger.mid",
-                "midiHash": "aac1117517",
+                "midiHash": "d0a831877b",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated pop-groove piano arrangement from ABC chords & melody"
         },
@@ -7199,7 +7199,7 @@ class AbcFileList {
                 "hash": "3e442e5bda",
                 "added": "2026-10-15",
                 "midi": "pop/eurythmics/there must be an angel.mid",
-                "midiHash": "a9adfa6c81",
+                "midiHash": "c9965d6f9e",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated pop-groove piano arrangement from ABC chords & melody"
         },
@@ -7221,7 +7221,7 @@ class AbcFileList {
                 "hash": "7ebda0c9d1",
                 "added": "2025-05-03",
                 "midi": "pop/game/mario theme.mid",
-                "midiHash": "323201cd3d",
+                "midiHash": "e6201d754a",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated pop-groove piano arrangement from ABC chords & melody"
         },
@@ -7232,7 +7232,7 @@ class AbcFileList {
                 "hash": "55d63fd90e",
                 "added": "2026-08-21",
                 "midi": "pop/game/monkey island.mid",
-                "midiHash": "64b3f097ae",
+                "midiHash": "9446ed280b",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated pop-groove piano arrangement from ABC chords & melody"
         },
@@ -7243,9 +7243,9 @@ class AbcFileList {
                 "hash": "2a8881d237",
                 "added": "2026-11-02",
                 "midi": "pop/jamiroquai/canned heat.mid",
-                "midiHash": "2d7a74744a",
-                "midiOrigin": "midi",
-                "midiSource": "BitMidi (jamiroquay-canned-heat-k-mid, 94% align)"
+                "midiHash": "92944e173c",
+                "midiOrigin": "arranged",
+                "midiSource": "Generated pop-groove piano arrangement from ABC chords & melody"
         },
         {
                 "name": "Deeper Underground",
@@ -7265,7 +7265,7 @@ class AbcFileList {
                 "hash": "110f6db523",
                 "added": "2026-11-02",
                 "midi": "pop/jamiroquai/love foolosophy.mid",
-                "midiHash": "a72c7c34bf",
+                "midiHash": "989de642cd",
                 "midiOrigin": "midi",
                 "midiSource": "BitMidi (jamiroquay-love-foolosophy-k-mid, 93% align)"
         },
@@ -7287,7 +7287,7 @@ class AbcFileList {
                 "hash": "2f252f899f",
                 "added": "2026-11-02",
                 "midi": "pop/jamiroquai/virtual insanity.mid",
-                "midiHash": "ef349263fa",
+                "midiHash": "e1c6661958",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated pop-ballad piano arrangement from ABC chords & melody"
         },
@@ -7309,7 +7309,7 @@ class AbcFileList {
                 "hash": "a56b1d4854",
                 "added": "2026-11-02",
                 "midi": "pop/queen/who wants to live forever.mid",
-                "midiHash": "6ecd9c8c0f",
+                "midiHash": "e8e6a00d2b",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated pop-ballad piano arrangement from ABC chords & melody"
         },
@@ -7320,7 +7320,7 @@ class AbcFileList {
                 "hash": "822a2d3fc1",
                 "added": "2026-11-02",
                 "midi": "pop/the bangles/eternal flame.mid",
-                "midiHash": "0559eea48d",
+                "midiHash": "7e0bea2a69",
                 "midiOrigin": "midi",
                 "midiSource": "BitMidi (bangles-eternal-flame-mid, 90% align)"
         },
@@ -7342,9 +7342,9 @@ class AbcFileList {
                 "hash": "5333b9cd65",
                 "added": "2026-10-15",
                 "midi": "pop/the police/every breath you take.mid",
-                "midiHash": "7132d1547c",
-                "midiOrigin": "midi",
-                "midiSource": "BitMidi (every-breath-you-take-2-mid, 100% align)"
+                "midiHash": "bfc91deb42",
+                "midiOrigin": "arranged",
+                "midiSource": "Generated pop-groove piano arrangement from ABC chords & melody"
         },
         {
                 "name": "Every Little Thing She Does Is Magic",
@@ -7353,9 +7353,9 @@ class AbcFileList {
                 "hash": "d2a7c1effb",
                 "added": "2026-10-15",
                 "midi": "pop/the police/every little thing she does is magic.mid",
-                "midiHash": "9a39508b21",
-                "midiOrigin": "midi",
-                "midiSource": "BitMidi (every-little-thing-she-does-is-magic-mid, 76% align)"
+                "midiHash": "c5a923b8b7",
+                "midiOrigin": "arranged",
+                "midiSource": "Generated pop-groove piano arrangement from ABC chords & melody"
         },
         {
                 "name": "Message in a Bottle",
@@ -7397,7 +7397,7 @@ class AbcFileList {
                 "hash": "39390d194c",
                 "added": "2026-08-01",
                 "midi": "portuguese/dorme dorme meu menino.mid",
-                "midiHash": "5718809299",
+                "midiHash": "4e687fda5d",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated waltz-romantic piano arrangement from ABC chords & melody"
         },
@@ -7408,7 +7408,7 @@ class AbcFileList {
                 "hash": "9402c1c165",
                 "added": "2025-06-16",
                 "midi": "practice/chromatic_scale.mid",
-                "midiHash": "475d3242ec",
+                "midiHash": "ebc6b18315",
                 "midiOrigin": "arranged-harmonized",
                 "midiSource": "Generated classical-alberti piano arrangement (Viterbi-harmonized from ABC melody)"
         },
@@ -7419,7 +7419,7 @@ class AbcFileList {
                 "hash": "582256cb9c",
                 "added": "2026-10-24",
                 "midi": "puerto rican/duerme mi tesoro.mid",
-                "midiHash": "d359819962",
+                "midiHash": "82afc5477a",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated classical-alberti piano arrangement from ABC chords & melody"
         },
@@ -7430,7 +7430,7 @@ class AbcFileList {
                 "hash": "b7a4c6d4ba",
                 "added": "2026-12-26",
                 "midi": "renaissance/ballet des baccanales.mid",
-                "midiHash": "e03e1e0727",
+                "midiHash": "df4a4aa873",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated classical-alberti piano arrangement from ABC chords & melody"
         },
@@ -7441,7 +7441,7 @@ class AbcFileList {
                 "hash": "30c1efd168",
                 "added": "2026-12-26",
                 "midi": "renaissance/bransle double.mid",
-                "midiHash": "59345b6e75",
+                "midiHash": "866dff6a71",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated classical-alberti piano arrangement from ABC chords & melody"
         },
@@ -7452,7 +7452,7 @@ class AbcFileList {
                 "hash": "bf7ef82b2b",
                 "added": "2026-12-26",
                 "midi": "renaissance/la mourisque.mid",
-                "midiHash": "07b220acb7",
+                "midiHash": "33e77d33fd",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated classical-alberti piano arrangement from ABC chords & melody"
         },
@@ -7463,7 +7463,7 @@ class AbcFileList {
                 "hash": "edf8c68135",
                 "added": "2026-12-26",
                 "midi": "renaissance/la volta.mid",
-                "midiHash": "8dd263e58c",
+                "midiHash": "fa465a2263",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated waltz-romantic piano arrangement from ABC chords & melody"
         },
@@ -7474,7 +7474,7 @@ class AbcFileList {
                 "hash": "b47f7f3cc2",
                 "added": "2026-12-26",
                 "midi": "renaissance/les quatre branles.mid",
-                "midiHash": "d0268dd922",
+                "midiHash": "5f3ef8c1f2",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated classical-alberti piano arrangement from ABC chords & melody"
         },
@@ -7485,7 +7485,7 @@ class AbcFileList {
                 "hash": "c32ebcceae",
                 "added": "2026-10-24",
                 "midi": "romanian/tarancuta.mid",
-                "midiHash": "cbea5f5a96",
+                "midiHash": "76f931457b",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -7496,7 +7496,7 @@ class AbcFileList {
                 "hash": "f91e72ea72",
                 "added": "2025-07-30",
                 "midi": "russian/kalinka.mid",
-                "midiHash": "82284011a7",
+                "midiHash": "37eae90927",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -7507,7 +7507,7 @@ class AbcFileList {
                 "hash": "1a37e97781",
                 "added": "2025-04-03",
                 "midi": "russian/korobeiniki.mid",
-                "midiHash": "38c205c16b",
+                "midiHash": "9a85ce4498",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -7518,7 +7518,7 @@ class AbcFileList {
                 "hash": "423bc95d7c",
                 "added": "2026-06-01",
                 "midi": "russian/russian hymn.mid",
-                "midiHash": "8005fda9d6",
+                "midiHash": "2f6f247d8a",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -7529,7 +7529,7 @@ class AbcFileList {
                 "hash": "17cdae904b",
                 "added": "2026-06-01",
                 "midi": "russian/the red army is the strongest.mid",
-                "midiHash": "abfa8ab9ef",
+                "midiHash": "7ee000a422",
                 "midiOrigin": "arranged-harmonized",
                 "midiSource": "Generated klezmer-oompah piano arrangement (Viterbi-harmonized from ABC melody)"
         },
@@ -7540,7 +7540,7 @@ class AbcFileList {
                 "hash": "4b84a24ad9",
                 "added": "2026-11-07",
                 "midi": "scottish/ae fond kiss.mid",
-                "midiHash": "5647dd8cd2",
+                "midiHash": "3c1dc49daa",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated celtic-folk piano arrangement from ABC chords & melody"
         },
@@ -7551,7 +7551,7 @@ class AbcFileList {
                 "hash": "027e04d949",
                 "added": "2026-11-07",
                 "midi": "scottish/an fhideag airgid.mid",
-                "midiHash": "046bff8c26",
+                "midiHash": "e15cdca47b",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated celtic-folk piano arrangement from ABC chords & melody"
         },
@@ -7562,7 +7562,7 @@ class AbcFileList {
                 "hash": "6b6158bd8e",
                 "added": "2025-06-30",
                 "midi": "scottish/atholl_braes_1.mid",
-                "midiHash": "c4a2f083a2",
+                "midiHash": "ecb6273715",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated celtic-folk piano arrangement from ABC chords & melody"
         },
@@ -7573,7 +7573,7 @@ class AbcFileList {
                 "hash": "d5d7219a7d",
                 "added": "2026-11-07",
                 "midi": "scottish/aye waukin o.mid",
-                "midiHash": "4e2607c240",
+                "midiHash": "2b2dc678bb",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated celtic-folk piano arrangement from ABC chords & melody"
         },
@@ -7584,7 +7584,7 @@ class AbcFileList {
                 "hash": "20cd1cf5ce",
                 "added": "2025-06-30",
                 "midi": "scottish/balquidder_lasses.mid",
-                "midiHash": "d11275d9cd",
+                "midiHash": "15ab7182a2",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated celtic-folk piano arrangement from ABC chords & melody"
         },
@@ -7595,7 +7595,7 @@ class AbcFileList {
                 "hash": "386443edb2",
                 "added": "2025-06-30",
                 "midi": "scottish/birkhall.mid",
-                "midiHash": "c90733a4c0",
+                "midiHash": "f783205695",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated celtic-folk piano arrangement from ABC chords & melody"
         },
@@ -7606,7 +7606,7 @@ class AbcFileList {
                 "hash": "5db51dc364",
                 "added": "2025-06-30",
                 "midi": "scottish/bottom_bowl.mid",
-                "midiHash": "69e6710a34",
+                "midiHash": "59b40ede07",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated celtic-folk piano arrangement from ABC chords & melody"
         },
@@ -7617,7 +7617,7 @@ class AbcFileList {
                 "hash": "42f143f236",
                 "added": "2025-06-30",
                 "midi": "scottish/caber_feigh.mid",
-                "midiHash": "437195f7b1",
+                "midiHash": "f6c1e3618f",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated celtic-folk piano arrangement from ABC chords & melody"
         },
@@ -7628,7 +7628,7 @@ class AbcFileList {
                 "hash": "223990b48d",
                 "added": "2025-06-30",
                 "midi": "scottish/clanranald.mid",
-                "midiHash": "a493e3d472",
+                "midiHash": "b4f13398cc",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated celtic-folk piano arrangement from ABC chords & melody"
         },
@@ -7639,7 +7639,7 @@ class AbcFileList {
                 "hash": "b0da48b370",
                 "added": "2025-07-01",
                 "midi": "scottish/fairy_dance.mid",
-                "midiHash": "16968770b8",
+                "midiHash": "4eac02b761",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated celtic-folk piano arrangement from ABC chords & melody"
         },
@@ -7650,7 +7650,7 @@ class AbcFileList {
                 "hash": "13e84b61c3",
                 "added": "2025-07-01",
                 "midi": "scottish/fang_fiddlers.mid",
-                "midiHash": "3a212ea478",
+                "midiHash": "ada39f863b",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated celtic-folk piano arrangement from ABC chords & melody"
         },
@@ -7661,7 +7661,7 @@ class AbcFileList {
                 "hash": "753a9b9e09",
                 "added": "2025-07-04",
                 "midi": "scottish/francis_robertson.mid",
-                "midiHash": "f599196230",
+                "midiHash": "5ce493c528",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated celtic-folk piano arrangement from ABC chords & melody"
         },
@@ -7672,7 +7672,7 @@ class AbcFileList {
                 "hash": "aeb33c097f",
                 "added": "2025-07-04",
                 "midi": "scottish/franks_reel.mid",
-                "midiHash": "321b02af98",
+                "midiHash": "b398a35cef",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated celtic-folk piano arrangement from ABC chords & melody"
         },
@@ -7683,7 +7683,7 @@ class AbcFileList {
                 "hash": "a7eed4dc21",
                 "added": "2026-11-07",
                 "midi": "scottish/hector the hero.mid",
-                "midiHash": "2ec996fb91",
+                "midiHash": "f9a1d4a184",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated celtic-folk piano arrangement from ABC chords & melody"
         },
@@ -7694,7 +7694,7 @@ class AbcFileList {
                 "hash": "a49f80306d",
                 "added": "2025-07-10",
                 "midi": "scottish/highland_fling.mid",
-                "midiHash": "f64104f455",
+                "midiHash": "c7e865c935",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated celtic-folk piano arrangement from ABC chords & melody"
         },
@@ -7705,7 +7705,7 @@ class AbcFileList {
                 "hash": "e254dd54c5",
                 "added": "2025-08-12",
                 "midi": "scottish/highland_skip.mid",
-                "midiHash": "ef3dd48437",
+                "midiHash": "1028f7b473",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated celtic-folk piano arrangement from ABC chords & melody"
         },
@@ -7716,7 +7716,7 @@ class AbcFileList {
                 "hash": "4628a348ef",
                 "added": "2025-08-12",
                 "midi": "scottish/irving_steeple.mid",
-                "midiHash": "024fc4301e",
+                "midiHash": "0bb8fa178c",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated celtic-folk piano arrangement from ABC chords & melody"
         },
@@ -7727,7 +7727,7 @@ class AbcFileList {
                 "hash": "6645d83286",
                 "added": "2026-11-07",
                 "midi": "scottish/loch lomond.mid",
-                "midiHash": "5efa1978b2",
+                "midiHash": "e8153319d1",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated celtic-folk piano arrangement from ABC chords & melody"
         },
@@ -7738,7 +7738,7 @@ class AbcFileList {
                 "hash": "048071fe71",
                 "added": "2026-11-02",
                 "midi": "scottish/sweet_molly.mid",
-                "midiHash": "9053d7b275",
+                "midiHash": "bb4523761d",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated celtic-folk piano arrangement from ABC chords & melody"
         },
@@ -7749,7 +7749,7 @@ class AbcFileList {
                 "hash": "838d9c6388",
                 "added": "2026-11-07",
                 "midi": "scottish/the skye boat song.mid",
-                "midiHash": "5cd0faf5f0",
+                "midiHash": "e31e85a1bc",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated celtic-folk piano arrangement from ABC chords & melody"
         },
@@ -7771,7 +7771,7 @@ class AbcFileList {
                 "hash": "e56091d96e",
                 "added": "2026-06-01",
                 "midi": "shanty/grogg mayles.mid",
-                "midiHash": "686ff0acb2",
+                "midiHash": "2394d11083",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated celtic-folk piano arrangement from ABC chords & melody"
         },
@@ -7782,7 +7782,7 @@ class AbcFileList {
                 "hash": "e5f1c5357b",
                 "added": "2026-10-24",
                 "midi": "slovenian/marko skace.mid",
-                "midiHash": "525a41147e",
+                "midiHash": "6dd73f757c",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated classical-alberti piano arrangement from ABC chords & melody"
         },
@@ -7793,7 +7793,7 @@ class AbcFileList {
                 "hash": "a65af2d113",
                 "added": "2026-08-01",
                 "midi": "south african/shosholoza.mid",
-                "midiHash": "6dfd2fa5c0",
+                "midiHash": "6355fc18a0",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated classical-alberti piano arrangement from ABC chords & melody"
         },
@@ -7804,7 +7804,7 @@ class AbcFileList {
                 "hash": "49de05440c",
                 "added": "2025-04-02",
                 "midi": "spanish/nanita nana.mid",
-                "midiHash": "b603d84997",
+                "midiHash": "b30e03460c",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated barcarolle-68 piano arrangement from ABC chords & melody"
         },
@@ -7815,7 +7815,7 @@ class AbcFileList {
                 "hash": "46a02c5008",
                 "added": "2026-10-06",
                 "midi": "swedish/ack v\u00e4rmeland du sk\u00f6na.mid",
-                "midiHash": "e5552d413e",
+                "midiHash": "1710a8be9f",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated classical-alberti piano arrangement from ABC chords & melody"
         },
@@ -7826,7 +7826,7 @@ class AbcFileList {
                 "hash": "aec63e7dbe",
                 "added": "2025-04-22",
                 "midi": "swedish/akta dig f\u00f6r flickor.mid",
-                "midiHash": "ba32c78a12",
+                "midiHash": "f95ef44027",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated classical-alberti piano arrangement from ABC chords & melody"
         },
@@ -7837,7 +7837,7 @@ class AbcFileList {
                 "hash": "161b4bc5ca",
                 "added": "2026-10-06",
                 "midi": "swedish/du gamla du fria.mid",
-                "midiHash": "aefdf4165b",
+                "midiHash": "a6f8e17c21",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
         },
@@ -7848,7 +7848,7 @@ class AbcFileList {
                 "hash": "7c601d28a5",
                 "added": "2026-10-06",
                 "midi": "swedish/helan g\u00e5r.mid",
-                "midiHash": "350474e744",
+                "midiHash": "e4b5fbee96",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated classical-alberti piano arrangement from ABC chords & melody"
         },
@@ -7859,7 +7859,7 @@ class AbcFileList {
                 "hash": "98965060a9",
                 "added": "2026-10-06",
                 "midi": "swedish/i sommarens soliga dagar.mid",
-                "midiHash": "ff67135849",
+                "midiHash": "9d31c3a059",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated classical-alberti piano arrangement from ABC chords & melody"
         },
@@ -7870,7 +7870,7 @@ class AbcFileList {
                 "hash": "73f3b557f8",
                 "added": "2026-10-24",
                 "midi": "swiss/holdiridia.mid",
-                "midiHash": "74eccf4b09",
+                "midiHash": "2ba019cb14",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -7881,7 +7881,7 @@ class AbcFileList {
                 "hash": "f95aa040a1",
                 "added": "2026-10-24",
                 "midi": "tanzanian/amezaliwa.mid",
-                "midiHash": "518be1a80d",
+                "midiHash": "4c70556a3a",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated classical-alberti piano arrangement from ABC chords & melody"
         },
@@ -7892,7 +7892,7 @@ class AbcFileList {
                 "hash": "88bd5ad647",
                 "added": "2026-08-03",
                 "midi": "thai/bua kao.mid",
-                "midiHash": "19aa9f209d",
+                "midiHash": "163e68e74d",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated east-asian-pentatonic piano arrangement from ABC chords & melody"
         },
@@ -7903,7 +7903,7 @@ class AbcFileList {
                 "hash": "3a0ac2357d",
                 "added": "2026-08-30",
                 "midi": "trinidadian/jump in the line.mid",
-                "midiHash": "6779232fae",
+                "midiHash": "e084c4674d",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated classical-alberti piano arrangement from ABC chords & melody"
         },
@@ -7914,7 +7914,7 @@ class AbcFileList {
                 "hash": "4640cbb6d9",
                 "added": "2026-08-30",
                 "midi": "trinidadian/matilda.mid",
-                "midiHash": "71f34bb868",
+                "midiHash": "a42cf4b060",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated classical-alberti piano arrangement from ABC chords & melody"
         },
@@ -7925,7 +7925,7 @@ class AbcFileList {
                 "hash": "100c00f6b0",
                 "added": "2026-10-02",
                 "midi": "turkish/dandini dandini dastana.mid",
-                "midiHash": "9b40615145",
+                "midiHash": "c283345679",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -7936,7 +7936,7 @@ class AbcFileList {
                 "hash": "c3dff3ce99",
                 "added": "2026-10-02",
                 "midi": "turkish/tin tin tinimini hanim.mid",
-                "midiHash": "126d0a0fcd",
+                "midiHash": "c01e30296c",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -7947,7 +7947,7 @@ class AbcFileList {
                 "hash": "46c8e45205",
                 "added": "2026-08-01",
                 "midi": "turkish/uskudara gider iken.mid",
-                "midiHash": "8539c3ad15",
+                "midiHash": "142c16364a",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -7980,7 +7980,7 @@ class AbcFileList {
                 "hash": "cc821e32c1",
                 "added": "2026-11-07",
                 "midi": "tv/gummi bears.mid",
-                "midiHash": "2237d62ec8",
+                "midiHash": "b5b2a10c78",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-epic piano arrangement from ABC chords & melody"
         },
@@ -7991,7 +7991,7 @@ class AbcFileList {
                 "hash": "024311f29d",
                 "added": "2026-11-07",
                 "midi": "tv/airwolf.mid",
-                "midiHash": "022578b09c",
+                "midiHash": "47273dc213",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-epic piano arrangement from ABC chords & melody"
         },
@@ -8002,7 +8002,7 @@ class AbcFileList {
                 "hash": "d81a8b7567",
                 "added": "2026-11-07",
                 "midi": "tv/alfred hitchcock presents.mid",
-                "midiHash": "cba422a57b",
+                "midiHash": "bb64eee9f2",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated barcarolle-68 piano arrangement from ABC chords & melody"
         },
@@ -8013,7 +8013,7 @@ class AbcFileList {
                 "hash": "c94638bec1",
                 "added": "2026-11-07",
                 "midi": "tv/taxi.mid",
-                "midiHash": "62c3c53871",
+                "midiHash": "8775057cb4",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-epic piano arrangement from ABC chords & melody"
         },
@@ -8024,9 +8024,9 @@ class AbcFileList {
                 "hash": "f5f71c3422",
                 "added": "2026-11-07",
                 "midi": "tv/bewitched.mid",
-                "midiHash": "5cf259a9a7",
-                "midiOrigin": "midi",
-                "midiSource": "BitMidi (bewitched-3-mid, 100% align)"
+                "midiHash": "205e1a6bf8",
+                "midiOrigin": "arranged",
+                "midiSource": "Generated cinematic-epic piano arrangement from ABC chords & melody"
         },
         {
                 "name": "Biene Maja",
@@ -8035,7 +8035,7 @@ class AbcFileList {
                 "hash": "881c731d2b",
                 "added": "2026-11-12",
                 "midi": "tv/biene maja.mid",
-                "midiHash": "c185905bb8",
+                "midiHash": "94d16e1c70",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
         },
@@ -8046,7 +8046,7 @@ class AbcFileList {
                 "hash": "a612a2ef5f",
                 "added": "2026-11-07",
                 "midi": "tv/blackadder.mid",
-                "midiHash": "412d5eb8e9",
+                "midiHash": "7b94251aac",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-epic piano arrangement from ABC chords & melody"
         },
@@ -8057,7 +8057,7 @@ class AbcFileList {
                 "hash": "117b6aaa66",
                 "added": "2026-11-07",
                 "midi": "tv/casper.mid",
-                "midiHash": "260907f528",
+                "midiHash": "d70bea91dc",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-epic piano arrangement from ABC chords & melody"
         },
@@ -8068,7 +8068,7 @@ class AbcFileList {
                 "hash": "3b2793c22a",
                 "added": "2026-11-07",
                 "midi": "tv/coronation street.mid",
-                "midiHash": "6336d44e56",
+                "midiHash": "3872c6b118",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
         },
@@ -8090,7 +8090,7 @@ class AbcFileList {
                 "hash": "98c8d2cd32",
                 "added": "2026-11-07",
                 "midi": "tv/daniel boone.mid",
-                "midiHash": "738496c0ea",
+                "midiHash": "934222a443",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-epic piano arrangement from ABC chords & melody"
         },
@@ -8101,7 +8101,7 @@ class AbcFileList {
                 "hash": "02b9dfafce",
                 "added": "2025-07-29",
                 "midi": "tv/detective_conan.mid",
-                "midiHash": "3fba2227cd",
+                "midiHash": "1e9ed14ecb",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-epic piano arrangement from ABC chords & melody"
         },
@@ -8112,7 +8112,7 @@ class AbcFileList {
                 "hash": "13b3ce21fa",
                 "added": "2026-11-07",
                 "midi": "tv/diffrent strokes.mid",
-                "midiHash": "b0db0694d3",
+                "midiHash": "66c191345a",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-epic piano arrangement from ABC chords & melody"
         },
@@ -8123,7 +8123,7 @@ class AbcFileList {
                 "hash": "b8225947c4",
                 "added": "2026-11-07",
                 "midi": "tv/doctor who.mid",
-                "midiHash": "a175246771",
+                "midiHash": "a1463ee832",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-epic piano arrangement from ABC chords & melody"
         },
@@ -8145,7 +8145,7 @@ class AbcFileList {
                 "hash": "c5664982a9",
                 "added": "2026-11-07",
                 "midi": "tv/eastenders.mid",
-                "midiHash": "74db845537",
+                "midiHash": "ecbe232bb8",
                 "midiOrigin": "midi",
                 "midiSource": "BitMidi (theme-from-the-eastenders-mid, 98% align)"
         },
@@ -8156,9 +8156,9 @@ class AbcFileList {
                 "hash": "2055412a40",
                 "added": "2026-11-07",
                 "midi": "tv/fame.mid",
-                "midiHash": "cef93133a4",
-                "midiOrigin": "midi",
-                "midiSource": "BitMidi (fame-mid, 79% align)"
+                "midiHash": "b3dd2e5b28",
+                "midiOrigin": "arranged",
+                "midiSource": "Generated cinematic-epic piano arrangement from ABC chords & melody"
         },
         {
                 "name": "Fawlty Towers",
@@ -8189,9 +8189,9 @@ class AbcFileList {
                 "hash": "99d8e8dfcd",
                 "added": "2025-04-07",
                 "midi": "tv/fraggle rock.mid",
-                "midiHash": "7d615e5045",
-                "midiOrigin": "midi",
-                "midiSource": "BitMidi (fraggle-mid, 95% align)"
+                "midiHash": "7d011d925d",
+                "midiOrigin": "arranged",
+                "midiSource": "Generated cinematic-epic piano arrangement from ABC chords & melody"
         },
         {
                 "name": "Futurama",
@@ -8211,7 +8211,7 @@ class AbcFileList {
                 "hash": "a8406a20df",
                 "added": "2026-11-07",
                 "midi": "tv/game of thrones.mid",
-                "midiHash": "758565aed3",
+                "midiHash": "9148af2b3f",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated waltz-romantic piano arrangement from ABC chords & melody"
         },
@@ -8222,7 +8222,7 @@ class AbcFileList {
                 "hash": "1b2727f84b",
                 "added": "2026-11-07",
                 "midi": "tv/get smart.mid",
-                "midiHash": "196ecff512",
+                "midiHash": "d49de3dfcc",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-epic piano arrangement from ABC chords & melody"
         },
@@ -8233,7 +8233,7 @@ class AbcFileList {
                 "hash": "d17cce4210",
                 "added": "2026-11-07",
                 "midi": "tv/happy days.mid",
-                "midiHash": "4536636121",
+                "midiHash": "aa5e616f5d",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-epic piano arrangement from ABC chords & melody"
         },
@@ -8244,7 +8244,7 @@ class AbcFileList {
                 "hash": "2b118e6876",
                 "added": "2026-11-07",
                 "midi": "tv/hawaii five-o.mid",
-                "midiHash": "cc1418707e",
+                "midiHash": "6db1bd6ce0",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-epic piano arrangement from ABC chords & melody"
         },
@@ -8255,7 +8255,7 @@ class AbcFileList {
                 "hash": "407cc244f0",
                 "added": "2026-11-07",
                 "midi": "tv/pippi longstocking.mid",
-                "midiHash": "b5aa665b38",
+                "midiHash": "922de34947",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-epic piano arrangement from ABC chords & melody"
         },
@@ -8266,7 +8266,7 @@ class AbcFileList {
                 "hash": "df51717158",
                 "added": "2026-11-07",
                 "midi": "tv/hogans heroes.mid",
-                "midiHash": "3e9e7ccb06",
+                "midiHash": "dca32c9948",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-epic piano arrangement from ABC chords & melody"
         },
@@ -8277,7 +8277,7 @@ class AbcFileList {
                 "hash": "a146cd1c02",
                 "added": "2026-11-07",
                 "midi": "tv/huckleberry hound.mid",
-                "midiHash": "9b9358bfe5",
+                "midiHash": "80f115bfe8",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-epic piano arrangement from ABC chords & melody"
         },
@@ -8288,7 +8288,7 @@ class AbcFileList {
                 "hash": "5ed5936584",
                 "added": "2026-11-07",
                 "midi": "tv/i dream of jeannie.mid",
-                "midiHash": "11d7133852",
+                "midiHash": "91bced9ff3",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-epic piano arrangement from ABC chords & melody"
         },
@@ -8299,7 +8299,7 @@ class AbcFileList {
                 "hash": "e2596aa852",
                 "added": "2026-11-07",
                 "midi": "tv/friends.mid",
-                "midiHash": "ee401d97a6",
+                "midiHash": "1655afa874",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-epic piano arrangement from ABC chords & melody"
         },
@@ -8310,7 +8310,7 @@ class AbcFileList {
                 "hash": "c8d5950788",
                 "added": "2026-11-07",
                 "midi": "tv/popeye.mid",
-                "midiHash": "c37f57ed4f",
+                "midiHash": "95283ef7d4",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-epic piano arrangement from ABC chords & melody"
         },
@@ -8321,7 +8321,7 @@ class AbcFileList {
                 "hash": "bd6eccd6c3",
                 "added": "2026-11-07",
                 "midi": "tv/knight rider.mid",
-                "midiHash": "33ba36e69e",
+                "midiHash": "84aafe84d7",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-epic piano arrangement from ABC chords & melody"
         },
@@ -8332,7 +8332,7 @@ class AbcFileList {
                 "hash": "4356f61063",
                 "added": "2026-11-07",
                 "midi": "tv/last of the summer wine.mid",
-                "midiHash": "f596f573d2",
+                "midiHash": "c600778b92",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-epic piano arrangement from ABC chords & melody"
         },
@@ -8343,7 +8343,7 @@ class AbcFileList {
                 "hash": "81d19c1121",
                 "added": "2026-11-07",
                 "midi": "tv/magnum pi.mid",
-                "midiHash": "3a7b26ffd8",
+                "midiHash": "0689d4078e",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-epic piano arrangement from ABC chords & melody"
         },
@@ -8354,7 +8354,7 @@ class AbcFileList {
                 "hash": "91de2e2fc7",
                 "added": "2026-11-07",
                 "midi": "tv/laverne and shirley.mid",
-                "midiHash": "a2111b377a",
+                "midiHash": "7655774dd1",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-epic piano arrangement from ABC chords & melody"
         },
@@ -8365,7 +8365,7 @@ class AbcFileList {
                 "hash": "75c50cca66",
                 "added": "2026-11-07",
                 "midi": "tv/the flintstones.mid",
-                "midiHash": "9b015da1c0",
+                "midiHash": "d2468828a5",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-epic piano arrangement from ABC chords & melody"
         },
@@ -8376,7 +8376,7 @@ class AbcFileList {
                 "hash": "422b564296",
                 "added": "2026-11-07",
                 "midi": "tv/mission impossible.mid",
-                "midiHash": "56bedf06a0",
+                "midiHash": "4088a65d43",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-epic piano arrangement from ABC chords & melody"
         },
@@ -8387,7 +8387,7 @@ class AbcFileList {
                 "hash": "f77dfee4b7",
                 "added": "2026-11-07",
                 "midi": "tv/mr bean.mid",
-                "midiHash": "227bcc4a09",
+                "midiHash": "9afb178852",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
         },
@@ -8398,7 +8398,7 @@ class AbcFileList {
                 "hash": "7cf4659260",
                 "added": "2026-11-07",
                 "midi": "tv/pinky and the brain.mid",
-                "midiHash": "b1e024d7f0",
+                "midiHash": "cfb642eb5f",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-epic piano arrangement from ABC chords & melody"
         },
@@ -8409,7 +8409,7 @@ class AbcFileList {
                 "hash": "ea92bf91d6",
                 "added": "2026-11-07",
                 "midi": "tv/rawhide.mid",
-                "midiHash": "898bbd6b73",
+                "midiHash": "06748b692c",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-epic piano arrangement from ABC chords & melody"
         },
@@ -8442,7 +8442,7 @@ class AbcFileList {
                 "hash": "dd6bf8fa57",
                 "added": "2026-11-07",
                 "midi": "tv/sherlock.mid",
-                "midiHash": "bf175b5a3b",
+                "midiHash": "f6eb3c9b0b",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-epic piano arrangement from ABC chords & melody"
         },
@@ -8453,7 +8453,7 @@ class AbcFileList {
                 "hash": "203fe401ec",
                 "added": "2026-11-07",
                 "midi": "tv/spider-man.mid",
-                "midiHash": "d96ed4ff20",
+                "midiHash": "b83b646106",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-epic piano arrangement from ABC chords & melody"
         },
@@ -8464,7 +8464,7 @@ class AbcFileList {
                 "hash": "1c5fe816b6",
                 "added": "2026-11-07",
                 "midi": "tv/star trek.mid",
-                "midiHash": "eded15bb8c",
+                "midiHash": "40810f7ff7",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-epic piano arrangement from ABC chords & melody"
         },
@@ -8475,7 +8475,7 @@ class AbcFileList {
                 "hash": "e5df258fc6",
                 "added": "2026-11-07",
                 "midi": "tv/mash.mid",
-                "midiHash": "4273ac0472",
+                "midiHash": "1b76e74895",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-epic piano arrangement from ABC chords & melody"
         },
@@ -8486,7 +8486,7 @@ class AbcFileList {
                 "hash": "af8ac9a766",
                 "added": "2026-11-07",
                 "midi": "tv/the addams family.mid",
-                "midiHash": "61dee8a0d7",
+                "midiHash": "24b33c7dd1",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-epic piano arrangement from ABC chords & melody"
         },
@@ -8497,7 +8497,7 @@ class AbcFileList {
                 "hash": "c0bcf4b036",
                 "added": "2026-11-07",
                 "midi": "tv/the andy griffith show.mid",
-                "midiHash": "ea146846f6",
+                "midiHash": "43a78187b4",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-epic piano arrangement from ABC chords & melody"
         },
@@ -8508,7 +8508,7 @@ class AbcFileList {
                 "hash": "cb3c443b90",
                 "added": "2026-11-07",
                 "midi": "tv/gilligans island.mid",
-                "midiHash": "b4995c30a3",
+                "midiHash": "77cc71c2db",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-epic piano arrangement from ABC chords & melody"
         },
@@ -8519,7 +8519,7 @@ class AbcFileList {
                 "hash": "385e08f3e4",
                 "added": "2026-11-07",
                 "midi": "tv/the brady bunch.mid",
-                "midiHash": "a0216eb4c3",
+                "midiHash": "4875ff3366",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-epic piano arrangement from ABC chords & melody"
         },
@@ -8530,7 +8530,7 @@ class AbcFileList {
                 "hash": "856edefd06",
                 "added": "2026-11-07",
                 "midi": "tv/the munsters.mid",
-                "midiHash": "6960e72635",
+                "midiHash": "30e6f7f49b",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-epic piano arrangement from ABC chords & melody"
         },
@@ -8552,9 +8552,9 @@ class AbcFileList {
                 "hash": "dda1918242",
                 "added": "2026-11-07",
                 "midi": "tv/the odd couple.mid",
-                "midiHash": "36e26ffe80",
-                "midiOrigin": "midi",
-                "midiSource": "BitMidi (odd-mid, 92% align)"
+                "midiHash": "24828c8eb7",
+                "midiOrigin": "arranged",
+                "midiSource": "Generated cinematic-epic piano arrangement from ABC chords & melody"
         },
         {
                 "name": "The Office Theme",
@@ -8563,7 +8563,7 @@ class AbcFileList {
                 "hash": "acb386cac6",
                 "added": "2026-11-07",
                 "midi": "tv/the office.mid",
-                "midiHash": "4bd05ce4bc",
+                "midiHash": "f1f0e1796e",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-epic piano arrangement from ABC chords & melody"
         },
@@ -8574,7 +8574,7 @@ class AbcFileList {
                 "hash": "ca3bb4e38c",
                 "added": "2026-11-07",
                 "midi": "tv/the simpsons.mid",
-                "midiHash": "144023f16c",
+                "midiHash": "3782341d7b",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-epic piano arrangement from ABC chords & melody"
         },
@@ -8596,7 +8596,7 @@ class AbcFileList {
                 "hash": "7400a2ba6e",
                 "added": "2026-11-07",
                 "midi": "tv/the vicar of dibley.mid",
-                "midiHash": "7f252bd319",
+                "midiHash": "a76a561b89",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-epic piano arrangement from ABC chords & melody"
         },
@@ -8618,7 +8618,7 @@ class AbcFileList {
                 "hash": "f6b77ff936",
                 "added": "2026-11-07",
                 "midi": "tv/the wombles.mid",
-                "midiHash": "c95d75764f",
+                "midiHash": "0dfcf4b7fe",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-epic piano arrangement from ABC chords & melody"
         },
@@ -8629,7 +8629,7 @@ class AbcFileList {
                 "hash": "8e2a34bcb8",
                 "added": "2026-11-07",
                 "midi": "tv/woody woodpecker.mid",
-                "midiHash": "a334d82153",
+                "midiHash": "2dd48f7353",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated barcarolle-68 piano arrangement from ABC chords & melody"
         },
@@ -8640,7 +8640,7 @@ class AbcFileList {
                 "hash": "764bd9bea8",
                 "added": "2026-11-07",
                 "midi": "tv/the x-files.mid",
-                "midiHash": "011dca6b09",
+                "midiHash": "4cc5cc1443",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-epic piano arrangement from ABC chords & melody"
         },
@@ -8662,7 +8662,7 @@ class AbcFileList {
                 "hash": "dd8638b467",
                 "added": "2026-11-07",
                 "midi": "tv/cheers.mid",
-                "midiHash": "dee1282253",
+                "midiHash": "b23b48d812",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
         },
@@ -8684,7 +8684,7 @@ class AbcFileList {
                 "hash": "15d9afe6c9",
                 "added": "2026-11-07",
                 "midi": "tv/yu-gi-oh.mid",
-                "midiHash": "bc68966446",
+                "midiHash": "4c6c1462bd",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-epic piano arrangement from ABC chords & melody"
         },
@@ -8695,7 +8695,7 @@ class AbcFileList {
                 "hash": "5291166290",
                 "added": "2026-08-01",
                 "midi": "ugandan/mwana wa nnyabo.mid",
-                "midiHash": "00180de657",
+                "midiHash": "c7f6ab66ac",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated waltz-romantic piano arrangement from ABC chords & melody"
         },
@@ -8706,7 +8706,7 @@ class AbcFileList {
                 "hash": "422d700276",
                 "added": "2026-08-01",
                 "midi": "ukrainian/nich yaka misyachna.mid",
-                "midiHash": "4fd7ef32a0",
+                "midiHash": "83b5bfc2e0",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated waltz-romantic piano arrangement from ABC chords & melody"
         },
@@ -8724,7 +8724,7 @@ class AbcFileList {
                 "hash": "b9bcfd909a",
                 "added": "2025-04-02",
                 "midi": "unsorted/spin the wheel.mid",
-                "midiHash": "b014aeda57",
+                "midiHash": "f818c6e02e",
                 "midiOrigin": "arranged-harmonized",
                 "midiSource": "Generated classical-alberti piano arrangement (Viterbi-harmonized from ABC melody)"
         },
@@ -8735,7 +8735,7 @@ class AbcFileList {
                 "hash": "19794051cf",
                 "added": "2025-04-02",
                 "midi": "unsorted/people united.mid",
-                "midiHash": "789f214a8d",
+                "midiHash": "e5b3a6f0cd",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated classical-alberti piano arrangement from ABC chords & melody"
         },
@@ -8746,7 +8746,7 @@ class AbcFileList {
                 "hash": "d720a44e37",
                 "added": "2026-10-24",
                 "midi": "uruguayan/chiu chiu chiu.mid",
-                "midiHash": "92a64e2f12",
+                "midiHash": "7445e40a3c",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated tango-habanera piano arrangement from ABC chords & melody"
         },
@@ -8757,7 +8757,7 @@ class AbcFileList {
                 "hash": "2fc26cc919",
                 "added": "2026-11-07",
                 "midi": "venezuelan/alma llanera.mid",
-                "midiHash": "d9862059a9",
+                "midiHash": "baa08eb94a",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated waltz-romantic piano arrangement from ABC chords & melody"
         },
@@ -8768,7 +8768,7 @@ class AbcFileList {
                 "hash": "a3db2e6fb7",
                 "added": "2026-08-01",
                 "midi": "vietnamese/beo dat may troi.mid",
-                "midiHash": "8708b83418",
+                "midiHash": "0f52cd020c",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated east-asian-pentatonic piano arrangement from ABC chords & melody"
         },
@@ -8779,7 +8779,7 @@ class AbcFileList {
                 "hash": "f32ea471c4",
                 "added": "2026-11-07",
                 "midi": "welsh/ar hyd y nos.mid",
-                "midiHash": "8492065ed4",
+                "midiHash": "1b35c79d2a",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated celtic-folk piano arrangement from ABC chords & melody"
         },
@@ -8790,7 +8790,7 @@ class AbcFileList {
                 "hash": "5972833a5c",
                 "added": "2026-11-07",
                 "midi": "welsh/llwyn onn.mid",
-                "midiHash": "c7b5869e9e",
+                "midiHash": "b32479b06a",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated celtic-folk piano arrangement from ABC chords & melody"
         },
@@ -8801,7 +8801,7 @@ class AbcFileList {
                 "hash": "6fead49605",
                 "added": "2026-11-07",
                 "midi": "welsh/suo gan.mid",
-                "midiHash": "1ff17aaa95",
+                "midiHash": "12324acc88",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated celtic-folk piano arrangement from ABC chords & melody"
         },
@@ -8812,7 +8812,7 @@ class AbcFileList {
                 "hash": "40f65626a0",
                 "added": "2026-11-07",
                 "midi": "welsh/tros y garreg.mid",
-                "midiHash": "b414057425",
+                "midiHash": "42e3405e1d",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated celtic-folk piano arrangement from ABC chords & melody"
         },
@@ -8823,7 +8823,7 @@ class AbcFileList {
                 "hash": "ba3411559b",
                 "added": "2026-10-26",
                 "midi": "yiddish/bei mir bist du schon.mid",
-                "midiHash": "7803923002",
+                "midiHash": "2c7ceefe7d",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -8834,7 +8834,7 @@ class AbcFileList {
                 "hash": "e980e660fa",
                 "added": "2025-04-06",
                 "midi": "yiddish/chiribim.mid",
-                "midiHash": "b7260c6a03",
+                "midiHash": "a59d81d890",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -8845,7 +8845,7 @@ class AbcFileList {
                 "hash": "003eb48a90",
                 "added": "2025-04-03",
                 "midi": "yiddish/daloy politsey.mid",
-                "midiHash": "67fa734081",
+                "midiHash": "30de585384",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -8856,7 +8856,7 @@ class AbcFileList {
                 "hash": "ba616c0e57",
                 "added": "2025-04-02",
                 "midi": "yiddish/dos kelbl.mid",
-                "midiHash": "518fbabefe",
+                "midiHash": "7da8a7e38b",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -8867,7 +8867,7 @@ class AbcFileList {
                 "hash": "db274b5a12",
                 "added": "2025-04-03",
                 "midi": "yiddish/in kamf.mid",
-                "midiHash": "a86e819304",
+                "midiHash": "9bdd8d8cc0",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -8878,7 +8878,7 @@ class AbcFileList {
                 "hash": "de088f8ec6",
                 "added": "2026-11-07",
                 "midi": "yiddish/papirossen.mid",
-                "midiHash": "976bb50089",
+                "midiHash": "11cbedcb84",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -8889,7 +8889,7 @@ class AbcFileList {
                 "hash": "dfafa6a4c1",
                 "added": "2026-11-07",
                 "midi": "yiddish/sheyn vi di levone.mid",
-                "midiHash": "64744cd284",
+                "midiHash": "4d1034163e",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
         },
@@ -8900,7 +8900,7 @@ class AbcFileList {
                 "hash": "96047248fa",
                 "added": "2026-08-01",
                 "midi": "zambian/kankuluwe.mid",
-                "midiHash": "2dc316ac30",
+                "midiHash": "a3a0799c89",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
         },
@@ -8911,7 +8911,7 @@ class AbcFileList {
                 "hash": "b68682d154",
                 "added": "2026-10-24",
                 "midi": "zimbabwean/walk with him.mid",
-                "midiHash": "4069c512ec",
+                "midiHash": "92a7f1ba25",
                 "midiOrigin": "arranged",
                 "midiSource": "Generated cinematic-lyrical piano arrangement from ABC chords & melody"
         }

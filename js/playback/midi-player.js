@@ -45,6 +45,10 @@ class MidiPlayer {
         // aborts if a newer action bumped it, so two starts can never overlap.
         this.playSession = 0;
 
+        // Tracks a pending restart() waiting on an in-flight file load so
+        // loadFile()'s own stopPlayback()/init() cannot cancel the user's Backspace
+        this._restartToken = 0;
+
         // Same idea for init(): render() fires it without awaiting, and startup
         // renders twice (saved tune, then the URL's copy 100ms later). The first,
         // cold init -- audio context, soundfonts -- can finish last and would then
@@ -463,6 +467,12 @@ class MidiPlayer {
             // Ensure audio context exists
             this.createAudioContext();
 
+            // Cancel any pending count-in or scheduled start before tearing
+            // down the synth: otherwise a count-in timer that wakes up after
+            // recreateMidiPlayer() would think audio is already scheduled and
+            // start note highlighting in complete silence.
+            this.interruptPendingStart();
+
             // Always start from a fresh CreateSynth instance so no audioBuffers,
             // callbacks, or looper bindings from a previous song can ever linger
             this.stopSeamlessLoop();
@@ -527,8 +537,10 @@ class MidiPlayer {
                 this.autoScrollManager.init(visualObj, adjustedTempo, false);
             }
 
-            // Initialize tuning manager with shared audio context
-            if (!this.tuningManagerInitialized) {
+            // Initialize tuning manager with shared audio context (only when
+            // running so a suspended context before the first user gesture
+            // never blocks init() from completing)
+            if (!this.tuningManagerInitialized && this.audioContext.state === 'running') {
                 await this.tuningManager.init(this.audioContext);
                 this.tuningManagerInitialized = true;
             }
@@ -631,6 +643,7 @@ class MidiPlayer {
         try {
             // Invalidate any in-flight start attempt or pending resume
             this.playSession++;
+            this._restartToken++;
             this._resumeAfterUpdate = false;
 
             await this.midiPlayer.pause();
@@ -818,6 +831,19 @@ class MidiPlayer {
             // session and makes this attempt abort instead of double-starting
             const session = ++this.playSession;
 
+            // Always unlock the AudioContext on playback start (including
+            // non-count-in starts/resumes and anchor starts)
+            if (this.audioContext && this.audioContext.state === 'suspended') {
+                await this.audioContext.resume();
+                if (session !== this.playSession) return false;
+            }
+
+            // Wait for any in-flight file load before reading currentVisualObj
+            while (window.app?.fileManager?._loadPromise) {
+                await window.app.fileManager._loadPromise;
+                if (session !== this.playSession) return false;
+            }
+
             // Get the current visual object to calculate tempo and time signature
             const visualObj = window.app?.renderManager?.currentVisualObj;
 
@@ -827,6 +853,7 @@ class MidiPlayer {
                 const ready = await this.ensureInitialized(visualObj);
                 if (!ready || session !== this.playSession) return false;
             }
+            const initSessionAtStart = this.initSession;
             let adjustedTempo = this.lastTempo;
             let numerator = this.lastTimeSignature;
 
@@ -874,7 +901,7 @@ class MidiPlayer {
                 startedOnSchedule = await this.playCountIn(adjustedTempo, numerator, startFromSec);
 
                 // Abort if canceled or superseded during the count-in
-                if (session !== this.playSession) {
+                if (session !== this.playSession || initSessionAtStart !== this.initSession) {
                     this.isPreparingToPlay = false;
                     this.cancelScheduledStart();
                     if (!this.playbackSettings.metronomeOn) {
@@ -897,13 +924,16 @@ class MidiPlayer {
                 await this.customMetronome.start(adjustedTempo, numerator);
             }
 
-            // Abort if another action superseded this start while waiting
-            if (session !== this.playSession) {
+            // Abort if another action or synth re-init superseded this start while waiting
+            if (session !== this.playSession || initSessionAtStart !== this.initSession) {
                 this.cancelScheduledStart();
                 return false;
             }
 
-            if (!startedOnSchedule) {
+            const audioScheduledAndLive = startedOnSchedule &&
+                (this.isSeamlessLoopActive() || Boolean(this.midiPlayer?.isRunning));
+
+            if (!audioScheduledAndLive) {
                 // Never layer a second audio source over a running one (isRunning
                 // also stays true after a natural end, where stop() is harmless)
                 this.stopSeamlessLoop();
@@ -958,6 +988,13 @@ class MidiPlayer {
      */
     async togglePlay() {
         try {
+            // Unlock AudioContext synchronously within the user gesture so an
+            // in-flight abcjs prime() waiting on resume() never deadlocks
+            if (this.audioContext && this.audioContext.state === 'suspended') {
+                this.audioContext.resume().catch(() => {});
+            }
+            this._restartToken++;
+
             if (!this.midiPlayer) {
                 this.updateStatusDisplay("MIDI player not initialized");
                 return false;
@@ -1187,13 +1224,42 @@ class MidiPlayer {
      */
     async restart() {
         try {
+            // Unlock AudioContext synchronously within the Backspace/hold gesture
+            // so any suspended abcjs prime() or looper immediately wakes up
+            if (this.audioContext && this.audioContext.state === 'suspended') {
+                this.audioContext.resume().catch(() => {});
+            }
+
+            const myRestart = ++this._restartToken;
+
+            // If a new file is mid-load (fetch / stopPlayback / render), wait
+            // for it to finish before restarting so Backspace plays the new tune
+            // cleanly instead of racing loadFile()'s own render() -> init().
+            // Guard with _restartToken (not playSession) because loadFile()
+            // itself bumps playSession during its own cleanup & render().
+            if (window.app?.fileManager?._loadPromise) {
+                this.isPreparingToPlay = true;
+                this.updatePlayButtonState();
+                while (window.app?.fileManager?._loadPromise) {
+                    await window.app.fileManager._loadPromise;
+                }
+                if (myRestart !== this._restartToken) {
+                    return false;
+                }
+                this.isPreparingToPlay = false;
+            }
+
             if (!this.midiPlayer) {
                 this.updateStatusDisplay("MIDI player not initialized");
                 return false;
             }
 
-            // First, fully stop current playback
+            // First, fully stop current playback (preserve any in-flight init
+            // for the freshly loaded tune — stopPlayback only silences audio)
             await this.stopPlayback();
+            if (myRestart !== this._restartToken) {
+                return false;
+            }
 
             // Ensure everything is reset
             this.isPlaying = false;
@@ -1213,17 +1279,20 @@ class MidiPlayer {
             }
 
             // Small delay to ensure complete reset (minimal for looping)
+            const restartSession = ++this.playSession;
             await new Promise(resolve => setTimeout(resolve, this.playbackSettings.loopEnabled ? 5 : 50));
+            if (restartSession !== this.playSession || myRestart !== this._restartToken) {
+                return false;
+            }
 
             // Wait for any in-flight MIDI/Audio backing render so Backspace never
             // starts against a half-primed voice-only buffer
             const visualObj = window.app?.renderManager?.currentVisualObj;
             if (!this.synthInitialized || this._initPromise) {
-                const restartSession = ++this.playSession;
                 this.isPreparingToPlay = true;
                 this.updatePlayButtonState();
                 const ready = await this.ensureInitialized(visualObj);
-                if (!this.isPreparingToPlay || restartSession !== this.playSession) {
+                if (!this.isPreparingToPlay || restartSession !== this.playSession || myRestart !== this._restartToken) {
                     return false;
                 }
                 this.isPreparingToPlay = false;

@@ -520,7 +520,7 @@ class AbcPlayer {
                 if (!isTextEntry(event.target) && !isDialogOpen()) {
                     event.preventDefault();
                     event.stopPropagation();
-                    if (event.type === 'keydown') {
+                    if (event.type === 'keydown' && !event.repeat) {
                         this.midiPlayer.restart();
                     }
                     return false;

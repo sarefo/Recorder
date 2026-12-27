@@ -14,6 +14,7 @@ class FileManager {
         this.currentFilePath = null; // Currently loaded file path (null when loaded from paste/share)
         this._loadRequestId = 0; // Monotonic id to drop stale overlapping loads
         this._pendingFilePath = null; // Target file while loadFile() is in flight
+        this._loadPromise = null; // Active loadFile() promise so Backspace/Play can wait for it
         this.lastOpenRegion = null; // Region left expanded, so reopening the dialog resumes there
         this.noteIndex = AbcNoteIndex.get(); // file path -> written MIDI pitches the tune uses
         this.selectedNotes = new Set(); // MIDI pitches picked in the note filter
@@ -57,6 +58,7 @@ class FileManager {
     async loadFile(filePath) {
         const requestId = ++this._loadRequestId;
         this._pendingFilePath = filePath;
+        const run = async () => {
         try {
             // The content hash lets the service worker answer from its cache
             // at once when that copy is current, instead of asking the network
@@ -136,6 +138,16 @@ class FileManager {
         } finally {
             if (requestId === this._loadRequestId) {
                 this._pendingFilePath = null;
+            }
+        }
+        };
+        const promise = run();
+        this._loadPromise = promise;
+        try {
+            return await promise;
+        } finally {
+            if (this._loadPromise === promise) {
+                this._loadPromise = null;
             }
         }
     }
