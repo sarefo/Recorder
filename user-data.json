@@ -11468,6 +11468,14 @@
         "count": 1,
         "at": "2026-12-27T06:54:59.144Z"
       },
+      "57": {
+        "pitch": "^d",
+        "prev": "c",
+        "pitchSeen": 11,
+        "transSeen": 2,
+        "count": 1,
+        "at": "2026-12-27T07:07:16.093Z"
+      },
       "58": {
         "pitch": "^f",
         "prev": "^d",
@@ -15065,11 +15073,15 @@
       }
     },
     "jazz/corea/childrens song 06.abc": {
-      "at": "2026-12-27T06:54:49.136Z",
+      "at": "2026-12-27T07:07:06.086Z",
       "notes": {
         "6": {
           "state": "red",
           "pitch": "^F"
+        },
+        "57": {
+          "state": "red",
+          "pitch": "^d"
         },
         "58": {
           "state": "red",
