@@ -9519,6 +9519,22 @@
         "transSeen": 1,
         "count": 1,
         "at": "2026-12-27T05:44:39.812Z"
+      },
+      "53": {
+        "pitch": "^G",
+        "prev": "^F",
+        "pitchSeen": 4,
+        "transSeen": 1,
+        "count": 1,
+        "at": "2026-12-27T05:45:46.699Z"
+      },
+      "57": {
+        "pitch": "^c",
+        "prev": "^G",
+        "pitchSeen": 6,
+        "transSeen": 1,
+        "count": 1,
+        "at": "2026-12-27T05:46:00.570Z"
       }
     },
     "film/anything goes.abc": {
@@ -13223,7 +13239,7 @@
       }
     },
     "classical/scriabin/prelude 11.13.abc": {
-      "at": "2026-12-27T05:44:29.808Z",
+      "at": "2026-12-27T05:45:50.565Z",
       "notes": {
         "0": {
           "state": "red",
@@ -13236,6 +13252,14 @@
         "50": {
           "state": "red",
           "pitch": "^C"
+        },
+        "53": {
+          "state": "red",
+          "pitch": "^G"
+        },
+        "57": {
+          "state": "red",
+          "pitch": "^c"
         }
       }
     },
