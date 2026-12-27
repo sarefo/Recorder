@@ -9407,6 +9407,14 @@
         "count": 1,
         "at": "2026-12-27T05:34:04.192Z"
       },
+      "22": {
+        "pitch": "^C",
+        "prev": "A",
+        "pitchSeen": 1,
+        "transSeen": 1,
+        "count": 1,
+        "at": "2026-12-27T05:40:38.821Z"
+      },
       "40": {
         "pitch": "_e",
         "prev": null,
@@ -13068,7 +13076,7 @@
       }
     },
     "classical/scriabin/prelude 11.10.abc": {
-      "at": "2026-12-27T05:38:17.080Z",
+      "at": "2026-12-27T05:40:28.815Z",
       "notes": {
         "3": {
           "state": "red",
@@ -13077,6 +13085,10 @@
         "16": {
           "state": "red",
           "pitch": "_B"
+        },
+        "22": {
+          "state": "red",
+          "pitch": "^C"
         },
         "40": {
           "state": "red",
