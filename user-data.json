@@ -972,12 +972,13 @@
       "updatedAt": "2026-12-27T05:42:26.535Z"
     },
     "classical/scriabin/prelude 11.11.abc": {
-      "status": null,
+      "status": "needs-practice",
       "favorite": false,
       "notes": "",
       "lastPlayed": "2026-12-27T05:42:29.899Z",
       "playCount": 1,
-      "createdAt": "2026-12-27T05:21:57.545Z"
+      "createdAt": "2026-12-27T05:21:57.545Z",
+      "updatedAt": "2026-12-27T05:44:26.325Z"
     },
     "classical/scriabin/prelude 11.13.abc": {
       "status": null,
@@ -8671,6 +8672,11 @@
       "path": "classical/scriabin/prelude 11.10.abc",
       "status": "practicing",
       "at": "2026-12-27T05:42:26.535Z"
+    },
+    {
+      "path": "classical/scriabin/prelude 11.11.abc",
+      "status": "needs-practice",
+      "at": "2026-12-27T05:44:26.325Z"
     }
   ],
   "marks": {
@@ -9446,6 +9452,22 @@
         "transSeen": 0,
         "count": 1,
         "at": "2026-12-27T05:42:40.030Z"
+      },
+      "9": {
+        "pitch": "^A",
+        "prev": "G",
+        "pitchSeen": 9,
+        "transSeen": 2,
+        "count": 1,
+        "at": "2026-12-27T05:43:21.558Z"
+      },
+      "22": {
+        "pitch": "B",
+        "prev": "^F",
+        "pitchSeen": 15,
+        "transSeen": 1,
+        "count": 1,
+        "at": "2026-12-27T05:43:54.506Z"
       },
       "54": {
         "pitch": "^c",
@@ -13141,7 +13163,7 @@
       }
     },
     "classical/scriabin/prelude 11.11.abc": {
-      "at": "2026-12-27T05:43:11.543Z",
+      "at": "2026-12-27T05:43:48.854Z",
       "notes": {
         "0": {
           "state": "red",
@@ -13150,6 +13172,14 @@
         "9": {
           "state": "red",
           "pitch": "^A"
+        },
+        "21": {
+          "state": "green",
+          "pitch": "^F"
+        },
+        "22": {
+          "state": "red",
+          "pitch": "B"
         },
         "54": {
           "state": "red",
