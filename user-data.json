@@ -1073,12 +1073,13 @@
       "createdAt": "2026-12-27T05:21:57.545Z"
     },
     "classical/scriabin/etude 2.01.abc": {
-      "status": null,
-      "favorite": false,
+      "status": "needs-practice",
+      "favorite": true,
       "notes": "",
       "lastPlayed": "2026-12-27T06:20:38.208Z",
       "playCount": 1,
-      "createdAt": "2026-12-26T12:09:31.486Z"
+      "createdAt": "2026-12-26T12:09:31.486Z",
+      "updatedAt": "2026-12-27T06:36:33.267Z"
     },
     "classical/scriabin/impromptu 2.03.abc": {
       "status": "needs-practice",
@@ -1259,8 +1260,8 @@
       "status": null,
       "favorite": false,
       "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
+      "lastPlayed": "2026-12-27T06:36:47.034Z",
+      "playCount": 1,
       "createdAt": "2026-12-27T05:21:57.545Z"
     },
     "classical/shostakovich/waltz 2.abc": {
@@ -6960,6 +6961,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "classical/scriabin/prelude 9.01.abc",
+      "timestamp": "2026-12-27T06:36:47.034Z"
+    },
+    {
       "filePath": "classical/scriabin/etude 2.01.abc",
       "timestamp": "2026-12-27T06:20:38.208Z"
     },
@@ -7034,10 +7039,6 @@
     {
       "filePath": "pop/derniere danse.abc",
       "timestamp": "2026-12-27T05:07:43.079Z"
-    },
-    {
-      "filePath": "trinidadian/jump in the line.abc",
-      "timestamp": "2026-12-27T04:58:58.637Z"
     }
   ],
   "activity": {
@@ -7845,6 +7846,7 @@
       "classical/scriabin/prelude 11.15.abc": 1,
       "classical/scriabin/prelude 11.17.abc": 7,
       "classical/scriabin/prelude 11.22.abc": 1,
+      "classical/scriabin/prelude 9.01.abc": 3,
       "jazz/blue moon.abc": 2,
       "occitan/adiu paure carnaval.abc": 1,
       "occitan/ai vist lo lop.abc": 1,
@@ -8884,6 +8886,11 @@
       "path": "classical/scriabin/prelude 11.02.abc",
       "status": "needs-practice",
       "at": "2026-12-27T06:02:34.882Z"
+    },
+    {
+      "path": "classical/scriabin/etude 2.01.abc",
+      "status": "needs-practice",
+      "at": "2026-12-27T06:36:31.963Z"
     }
   ],
   "marks": {
@@ -9839,6 +9846,24 @@
         "transSeen": 1,
         "count": 1,
         "at": "2026-12-27T06:02:49.221Z"
+      }
+    },
+    "classical/scriabin/prelude 9.01.abc": {
+      "32": {
+        "pitch": "^f",
+        "prev": "e",
+        "pitchSeen": 2,
+        "transSeen": 1,
+        "count": 1,
+        "at": "2026-12-27T06:36:57.161Z"
+      },
+      "40": {
+        "pitch": "^F",
+        "prev": "c",
+        "pitchSeen": 2,
+        "transSeen": 1,
+        "count": 1,
+        "at": "2026-12-27T06:36:57.167Z"
       }
     },
     "film/anything goes.abc": {
@@ -13633,6 +13658,19 @@
         "44": {
           "state": "red",
           "pitch": "_E"
+        }
+      }
+    },
+    "classical/scriabin/prelude 9.01.abc": {
+      "at": "2026-12-27T06:36:47.160Z",
+      "notes": {
+        "32": {
+          "state": "red",
+          "pitch": "^f"
+        },
+        "40": {
+          "state": "red",
+          "pitch": "^F"
         }
       }
     },
