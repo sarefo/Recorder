@@ -576,8 +576,8 @@
       "status": "practicing",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-11-15T05:01:16.232Z",
-      "playCount": 4,
+      "lastPlayed": "2026-12-27T17:13:21.379Z",
+      "playCount": 5,
       "createdAt": "2026-09-07T16:39:38.477Z"
     },
     "classical/bach/chorales/nun bitten wir den heiligen geist.abc": {
@@ -3470,8 +3470,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-12-01T11:26:57.042Z",
-      "playCount": 23,
+      "lastPlayed": "2026-12-27T17:13:46.482Z",
+      "playCount": 24,
       "createdAt": "2026-01-18T20:46:38.366Z"
     },
     "japanese/tinsagu nu hana.abc": {
@@ -7008,6 +7008,14 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "japanese/sakura.abc",
+      "timestamp": "2026-12-27T17:13:46.482Z"
+    },
+    {
+      "filePath": "classical/bach/chorales/meine seele erhebet den herrn.abc",
+      "timestamp": "2026-12-27T17:13:21.379Z"
+    },
+    {
       "filePath": "breton/les filles des forges de paimpont.abc",
       "timestamp": "2026-12-27T17:07:55.708Z"
     },
@@ -7078,14 +7086,6 @@
     {
       "filePath": "classical/chopin/mazurka op 24 no 1.abc",
       "timestamp": "2026-12-27T06:41:53.548Z"
-    },
-    {
-      "filePath": "classical/chopin/funeral march.abc",
-      "timestamp": "2026-12-27T06:41:48.276Z"
-    },
-    {
-      "filePath": "classical/chopin/etude op 10 no 3.abc",
-      "timestamp": "2026-12-27T06:41:27.549Z"
     }
   ],
   "activity": {
@@ -7915,11 +7915,13 @@
       "breton/toutouic.abc": 1,
       "cajun/madame sosthene.abc": 1,
       "chinese/baobao yao shuijiao.abc": 2,
+      "classical/bach/chorales/meine seele erhebet den herrn.abc": 1,
       "film/james bond theme.abc": 1,
       "film/zimmer/rain man.abc": 2,
       "french/belle qui tiens ma vie.abc": 1,
       "french/hymne a l'amour.abc": 1,
       "greek/kritikos syrtos.abc": 1,
+      "japanese/sakura.abc": 1,
       "tv/pippi longstocking.abc": 1,
       "tv/the simpsons.abc": 1
     }
