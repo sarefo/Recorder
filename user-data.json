@@ -2531,8 +2531,8 @@
       "status": "needs-practice",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-12-26T04:24:16.354Z",
-      "playCount": 1,
+      "lastPlayed": "2026-12-27T17:04:42.196Z",
+      "playCount": 2,
       "createdAt": "2026-12-26T04:23:59.343Z",
       "updatedAt": "2026-12-26T04:25:11.784Z"
     },
@@ -7008,6 +7008,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "film/zimmer/rain man.abc",
+      "timestamp": "2026-12-27T17:04:42.196Z"
+    },
+    {
       "filePath": "french/belle qui tiens ma vie.abc",
       "timestamp": "2026-12-27T17:03:54.439Z"
     },
@@ -7082,10 +7086,6 @@
     {
       "filePath": "classical/scriabin/prelude 11.05.abc",
       "timestamp": "2026-12-27T06:03:28.298Z"
-    },
-    {
-      "filePath": "classical/scriabin/prelude 11.04.abc",
-      "timestamp": "2026-12-27T06:02:58.229Z"
     }
   ],
   "activity": {
@@ -7913,6 +7913,7 @@
     "2026-12-28": {
       "chinese/baobao yao shuijiao.abc": 2,
       "film/james bond theme.abc": 1,
+      "film/zimmer/rain man.abc": 1,
       "french/belle qui tiens ma vie.abc": 1,
       "tv/pippi longstocking.abc": 1
     }
