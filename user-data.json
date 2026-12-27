@@ -1076,8 +1076,8 @@
       "status": null,
       "favorite": false,
       "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
+      "lastPlayed": "2026-12-27T06:20:38.208Z",
+      "playCount": 1,
       "createdAt": "2026-12-26T12:09:31.486Z"
     },
     "classical/scriabin/impromptu 2.03.abc": {
@@ -6960,6 +6960,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "classical/scriabin/etude 2.01.abc",
+      "timestamp": "2026-12-27T06:20:38.208Z"
+    },
+    {
       "filePath": "classical/scriabin/prelude 11.17.abc",
       "timestamp": "2026-12-27T06:17:31.594Z"
     },
@@ -7034,10 +7038,6 @@
     {
       "filePath": "trinidadian/jump in the line.abc",
       "timestamp": "2026-12-27T04:58:58.637Z"
-    },
-    {
-      "filePath": "trinidadian/matilda.abc",
-      "timestamp": "2026-12-27T04:55:05.165Z"
     }
   ],
   "activity": {
@@ -7831,6 +7831,7 @@
     },
     "2026-12-27": {
       "classical/scriabin/album leaf 45.01.abc": 2,
+      "classical/scriabin/etude 2.01.abc": 1,
       "classical/scriabin/impromptu 2.03.abc": 1,
       "classical/scriabin/mazurka 3.02.abc": 2,
       "classical/scriabin/nocturne 9.02.abc": 1,
@@ -9494,6 +9495,16 @@
         "transSeen": 3,
         "count": 1,
         "at": "2026-10-25T03:21:36.944Z"
+      }
+    },
+    "classical/scriabin/etude 2.01.abc": {
+      "7": {
+        "pitch": "_B",
+        "prev": "c",
+        "pitchSeen": 17,
+        "transSeen": 3,
+        "count": 1,
+        "at": "2026-12-27T06:20:48.334Z"
       }
     },
     "classical/scriabin/impromptu 2.03.abc": {
@@ -13398,6 +13409,15 @@
         "46": {
           "state": "red",
           "pitch": "B"
+        }
+      }
+    },
+    "classical/scriabin/etude 2.01.abc": {
+      "at": "2026-12-27T06:20:38.328Z",
+      "notes": {
+        "7": {
+          "state": "red",
+          "pitch": "_B"
         }
       }
     },
