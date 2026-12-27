@@ -888,6 +888,14 @@
       "playCount": 1,
       "createdAt": "2026-01-18T20:46:38.366Z"
     },
+    "classical/scriabin/album leaf 45.01.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": "2026-12-27T05:22:12.154Z",
+      "playCount": 1,
+      "createdAt": "2026-12-27T05:21:57.545Z"
+    },
     "classical/scriabin/etude 2.01.abc": {
       "status": null,
       "favorite": false,
@@ -895,6 +903,30 @@
       "lastPlayed": null,
       "playCount": 0,
       "createdAt": "2026-12-26T12:09:31.486Z"
+    },
+    "classical/scriabin/impromptu 2.03.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": "2026-12-27T05:22:48.779Z",
+      "playCount": 1,
+      "createdAt": "2026-12-27T05:21:57.545Z"
+    },
+    "classical/scriabin/mazurka 3.02.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-27T05:21:57.545Z"
+    },
+    "classical/scriabin/nocturne 9.02.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-27T05:21:57.545Z"
     },
     "classical/scriabin/prelude 11.02.abc": {
       "status": null,
@@ -912,6 +944,46 @@
       "playCount": 0,
       "createdAt": "2026-12-26T12:09:31.486Z"
     },
+    "classical/scriabin/prelude 11.05.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-27T05:21:57.545Z"
+    },
+    "classical/scriabin/prelude 11.09.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-27T05:21:57.545Z"
+    },
+    "classical/scriabin/prelude 11.10.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-27T05:21:57.545Z"
+    },
+    "classical/scriabin/prelude 11.11.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-27T05:21:57.545Z"
+    },
+    "classical/scriabin/prelude 11.13.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-27T05:21:57.545Z"
+    },
     "classical/scriabin/prelude 11.15.abc": {
       "status": null,
       "favorite": false,
@@ -919,6 +991,94 @@
       "lastPlayed": "2026-12-26T12:09:53.330Z",
       "playCount": 1,
       "createdAt": "2026-12-26T12:09:31.486Z"
+    },
+    "classical/scriabin/prelude 11.17.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-27T05:21:57.545Z"
+    },
+    "classical/scriabin/prelude 11.22.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-27T05:21:57.545Z"
+    },
+    "classical/scriabin/prelude 13.03.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-27T05:21:57.545Z"
+    },
+    "classical/scriabin/prelude 15.05.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-27T05:21:57.545Z"
+    },
+    "classical/scriabin/prelude 16.03.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-27T05:21:57.545Z"
+    },
+    "classical/scriabin/prelude 16.04.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-27T05:21:57.545Z"
+    },
+    "classical/scriabin/prelude 17.04.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-27T05:21:57.545Z"
+    },
+    "classical/scriabin/prelude 17.06.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-27T05:21:57.545Z"
+    },
+    "classical/scriabin/prelude 22.01.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-27T05:21:57.545Z"
+    },
+    "classical/scriabin/prelude 27.02.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-27T05:21:57.545Z"
+    },
+    "classical/scriabin/prelude 9.01.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": null,
+      "playCount": 0,
+      "createdAt": "2026-12-27T05:21:57.545Z"
     },
     "classical/shostakovich/waltz 2.abc": {
       "status": null,
@@ -6617,6 +6777,14 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "classical/scriabin/impromptu 2.03.abc",
+      "timestamp": "2026-12-27T05:22:48.779Z"
+    },
+    {
+      "filePath": "classical/scriabin/album leaf 45.01.abc",
+      "timestamp": "2026-12-27T05:22:12.154Z"
+    },
+    {
       "filePath": "occitan/ai vist lo lop.abc",
       "timestamp": "2026-12-27T05:17:33.628Z"
     },
@@ -6687,14 +6855,6 @@
     {
       "filePath": "medieval/saltarello.abc",
       "timestamp": "2026-12-26T10:34:24.837Z"
-    },
-    {
-      "filePath": "film/poledouris/flesh and blood.abc",
-      "timestamp": "2026-12-26T09:55:29.813Z"
-    },
-    {
-      "filePath": "brazilian/atirei o pau no gato.abc",
-      "timestamp": "2026-12-26T09:55:17.841Z"
     }
   ],
   "activity": {
@@ -7487,6 +7647,8 @@
       "yiddish/bei mir bist du schon.abc": 2
     },
     "2026-12-27": {
+      "classical/scriabin/album leaf 45.01.abc": 2,
+      "classical/scriabin/impromptu 2.03.abc": 1,
       "classical/scriabin/prelude 11.02.abc": 1,
       "jazz/blue moon.abc": 2,
       "occitan/adiu paure carnaval.abc": 1,
@@ -9093,6 +9255,24 @@
         "transSeen": 3,
         "count": 1,
         "at": "2026-10-25T03:21:36.944Z"
+      }
+    },
+    "classical/scriabin/impromptu 2.03.abc": {
+      "2": {
+        "pitch": "^F",
+        "prev": "E",
+        "pitchSeen": 43,
+        "transSeen": 22,
+        "count": 1,
+        "at": "2026-12-27T05:22:58.914Z"
+      },
+      "7": {
+        "pitch": "^f",
+        "prev": "G",
+        "pitchSeen": 8,
+        "transSeen": 7,
+        "count": 1,
+        "at": "2026-12-27T05:22:58.922Z"
       }
     },
     "classical/scriabin/prelude 11.02.abc": {
@@ -12681,6 +12861,19 @@
         "46": {
           "state": "red",
           "pitch": "B"
+        }
+      }
+    },
+    "classical/scriabin/impromptu 2.03.abc": {
+      "at": "2026-12-27T05:22:48.911Z",
+      "notes": {
+        "2": {
+          "state": "red",
+          "pitch": "^F"
+        },
+        "7": {
+          "state": "red",
+          "pitch": "^f"
         }
       }
     },
