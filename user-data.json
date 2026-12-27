@@ -984,8 +984,8 @@
       "status": null,
       "favorite": false,
       "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
+      "lastPlayed": "2026-12-27T05:44:29.692Z",
+      "playCount": 1,
       "createdAt": "2026-12-27T05:21:57.545Z"
     },
     "classical/scriabin/prelude 11.15.abc": {
@@ -6781,6 +6781,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "classical/scriabin/prelude 11.13.abc",
+      "timestamp": "2026-12-27T05:44:29.692Z"
+    },
+    {
       "filePath": "classical/scriabin/prelude 11.11.abc",
       "timestamp": "2026-12-27T05:42:29.899Z"
     },
@@ -6855,10 +6859,6 @@
     {
       "filePath": "renaissance/ballet des baccanales.abc",
       "timestamp": "2026-12-26T10:37:36.357Z"
-    },
-    {
-      "filePath": "french/douce dame jolie.abc",
-      "timestamp": "2026-12-26T10:37:10.711Z"
     }
   ],
   "activity": {
@@ -7658,6 +7658,7 @@
       "classical/scriabin/prelude 11.02.abc": 1,
       "classical/scriabin/prelude 11.10.abc": 1,
       "classical/scriabin/prelude 11.11.abc": 1,
+      "classical/scriabin/prelude 11.13.abc": 1,
       "jazz/blue moon.abc": 2,
       "occitan/adiu paure carnaval.abc": 1,
       "occitan/ai vist lo lop.abc": 1,
@@ -9492,6 +9493,32 @@
         "transSeen": 1,
         "count": 1,
         "at": "2026-12-27T05:42:40.048Z"
+      }
+    },
+    "classical/scriabin/prelude 11.13.abc": {
+      "0": {
+        "pitch": "^F",
+        "prev": null,
+        "pitchSeen": 19,
+        "transSeen": 0,
+        "count": 1,
+        "at": "2026-12-27T05:44:39.807Z"
+      },
+      "7": {
+        "pitch": "^c",
+        "prev": "B",
+        "pitchSeen": 6,
+        "transSeen": 4,
+        "count": 1,
+        "at": "2026-12-27T05:44:39.810Z"
+      },
+      "50": {
+        "pitch": "^C",
+        "prev": "G",
+        "pitchSeen": 2,
+        "transSeen": 1,
+        "count": 1,
+        "at": "2026-12-27T05:44:39.812Z"
       }
     },
     "film/anything goes.abc": {
@@ -13192,6 +13219,23 @@
         "62": {
           "state": "red",
           "pitch": "^f"
+        }
+      }
+    },
+    "classical/scriabin/prelude 11.13.abc": {
+      "at": "2026-12-27T05:44:29.808Z",
+      "notes": {
+        "0": {
+          "state": "red",
+          "pitch": "^F"
+        },
+        "7": {
+          "state": "red",
+          "pitch": "^c"
+        },
+        "50": {
+          "state": "red",
+          "pitch": "^C"
         }
       }
     },
