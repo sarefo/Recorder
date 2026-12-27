@@ -1,0 +1,30 @@
+X:1
+T:Étude, Op. 8 No. 11
+C:Alexander Scriabin
+O:12 Études, Op. 8, No. 11 (Andante cantabile, in Bb minor)
+N:From 12 Études, Op. 8 (1894), transposed from Bb minor to C minor.
+N:Six extreme notes in bars 15-18 and 51-52 folded an octave into C4-A5.
+N:Melody and harmony from the Mysterium Corpus (Edition Peters).
+M:3/4
+Q:1/4=58
+L:1/8
+%%MIDI gchord fzczcz
+K:Cm
+"Cm"e3/2e/ e2 g/e/ (3g/f/c/ | "Cm"c (3c/_d/=d/ f/ e3- e/ | "C+"f/=ee/ e/_ee/ e/dd/ |
+"Dbmaj7"_d3/2A/ d3 c | "Fm7"=B3/2B/ B2 c2 | "Fm"F3/2G/ A4 |
+"Cm7"A/GG/ B/AA/ G/^FF/ | "G"G3/2G/ G2 z2 | "Cm"e3/2e/ e2 g/e/ (3g/f/c/ |
+"Cm"c- (3c/_d/=d/ e4 | "Ab7"e/dd/ d/cc/ c/=Bc/ | "Ab7"e/dd/ d/cc/ c/=B/d/c/ |
+"Cm7"c/=BB/ B/_BB/ B/=AA/ | "Bb7"=A/_AA/ A/GG/ G/^FD/ | "Ebmaj7"G2- G/A/^F/G/ BB |
+"Eb7"(3E/F/E/ (3D/E/F/ ^F/=B/=a/_a/ a/^f/=F/^F/ | "Bb7"G2- G/A/^F/G/ BB | "Eb7"(3E/F/E/ (3D/E/F/ ^F/_d/=a/_a/ a/^f/F/G/ |
+"E7"A2- A/=A/G/_A/ _d_D | "F#7"(3^F/A/F/ (3=F/^F/A/ B4 | "Ab7"c2- c/_d/=B/_B/ fF |
+"Bb7"(3B/c/B/ (3=A/B/c/ d4 | "G"d2- d/=e/_d/=d/ g/e/ (3d/G/G/ | "Dm7b5"d2 z d ed |
+"G"d2- d/=e/_d/=d/ g/e/ (3d/G/G/ | "Dm7b5"d2 z d ed | "Dm7b5"d2 z d ed |
+"G7"ag ^f=f ed | "Cm7"e3/2e/ e2 g/e/ (3g/f/c/ | "Cm"c (3c/_d/=d/ f/ e3- e/ |
+"Ab"f/=ee/ e/_ee/ e/dd/ | "Dbmaj7"_d3/2A/ d3 c | "Dbmaj7"=B3/2B/ B2 c2 |
+"Fm"F3/2G/ A4 | "Cm7"A/GG/ B/AA/ G/^FF/ | "G7"G3 z3 |
+"Cm7"e3/2e/ e2 g/e/ (3g/f/c/ | "Abmaj7"c (3c/_d/=d/ e4 | "Abmaj7"e/dd/ d/cc/ c/=Bc/ |
+"Ab7"e/dd/ d/cc/ c/=B/d/c/ | "Abmaj7"c2 c2 c2 | "Cm"c3/2d/ e4 |
+"Ab7"A2 A2 A2 | "Ab7"A3/2B/ c4 | "Db"_d3/2e/ f2 z2 |
+z6 | "G7"G2 G2 G2 | "C"G2 z =E EE |
+"G7"G2 G2 G2 | "C"G2 z =E EE/ z/ | "G7"g2 z4 |
+"C"g2 z4 | z6 | z6 |]

@@ -1,0 +1,18 @@
+X:1
+T:Prelude, Op. 11 No. 21
+C:Alexander Scriabin
+M:3/4
+L:1/8
+Q:1/4=108
+N:From 24 Preludes, Op. 11 (1895), transposed from Bb major to F major.
+N:Mixed meter (3/4, 5/4, 6/4) preserved from the original score.
+K:F
+"F"z6 | [M:5/4] "F"F2 B2 z6 | [M:3/4] "C7"E2 F2 G2 |
+[M:6/4] "F"c6- "F7"c6 | [M:3/4] "Bb"z6 | [M:5/4] "Bb"B2 _e2 z6 |
+[M:3/4] "F7"A2 B2 c2 | [M:6/4] "Bb"f6- "Bb7"f4 ed | [M:5/4] "Dm"z4 AG F2 f2 |
+"Am"z3 A GF "C7"E2 e2 | "Gm"z3 G FE "C7"D2 d2 | "C7"C2 c4 A2 G2 |
+[M:3/4] "F"z6 | [M:5/4] "F"F2 B2 z6 | [M:3/4] "C7"E2 F2 G2 |
+[M:6/4] "F"c6- "F7"c6 | [M:3/4] "Bb"z6 | [M:5/4] "Bb"B2 _e2 z6 |
+[M:3/4] "F7"A2 B2 c2 | [M:6/4] "Bb"f6 "Bb7"F6 | [M:5/4] "F"z4 cB A2 a2 |
+"C7"z3 c BA G2 g2 | "C7b9"z3 c BA G2 g2 | "C7"C2 c2 B4 "D7"A2 |
+[M:6/4] "Gm"A2 G2 "C7"f4 ed GA | [M:3/4] "F"cA F2 f2 |]

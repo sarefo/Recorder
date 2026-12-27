@@ -1120,6 +1120,15 @@ class AbcFileList {
                 "midiHash": "20d51942cf"
         },
         {
+                "name": "Prelude, Op. 11 No. 21",
+                "file": "classical/scriabin/prelude 11.21.abc",
+                "category": "classical/scriabin",
+                "hash": "02e1cf77cf",
+                "added": "2026-12-27",
+                "midi": "classical/scriabin/prelude 11.21.mid",
+                "midiHash": "f76d69f0e2"
+        },
+        {
                 "name": "\u00c9tude Op. 2 No. 1",
                 "file": "classical/scriabin/etude 2.01.abc",
                 "category": "classical/scriabin",
@@ -1127,6 +1136,15 @@ class AbcFileList {
                 "added": "2026-12-26",
                 "midi": "classical/scriabin/etude 2.01.mid",
                 "midiHash": "acc6b79150"
+        },
+        {
+                "name": "\u00c9tude, Op. 8 No. 11",
+                "file": "classical/scriabin/etude 8.11.abc",
+                "category": "classical/scriabin",
+                "hash": "5e95279d38",
+                "added": "2026-12-27",
+                "midi": "classical/scriabin/etude 8.11.mid",
+                "midiHash": "c5d03eda95"
         },
         {
                 "name": "Waltz No.2",
@@ -2933,6 +2951,33 @@ class AbcFileList {
                 "category": "jazz",
                 "hash": "67273ae8b7",
                 "added": "2026-10-12"
+        },
+        {
+                "name": "Children's Song No. 1",
+                "file": "jazz/corea/childrens song 01.abc",
+                "category": "jazz/corea",
+                "hash": "6c10816071",
+                "added": "2026-12-27",
+                "midi": "jazz/corea/childrens song 01.mid",
+                "midiHash": "8a8c8676ce"
+        },
+        {
+                "name": "Children's Song No. 14",
+                "file": "jazz/corea/childrens song 14.abc",
+                "category": "jazz/corea",
+                "hash": "a6bc9e3643",
+                "added": "2026-12-27",
+                "midi": "jazz/corea/childrens song 14.mid",
+                "midiHash": "c9b9951799"
+        },
+        {
+                "name": "Children's Song No. 6",
+                "file": "jazz/corea/childrens song 06.abc",
+                "category": "jazz/corea",
+                "hash": "c98092fdeb",
+                "added": "2026-12-27",
+                "midi": "jazz/corea/childrens song 06.mid",
+                "midiHash": "2107ba360e"
         },
         {
                 "name": "Mayila",

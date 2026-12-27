@@ -1,0 +1,14 @@
+X:1
+T:Children's Song No. 14
+C:Chick Corea
+M:4/4
+L:1/8
+Q:1/4=104
+%%MIDI gchord fzffczff
+N:From Children's Songs (1984), main theme transposed from E to D.
+K:D
+"D"z8 | "D"z8 | "D"d4 "C"=c3 "Bb"_B | "A"A4 E4 |
+"D"F4 A4 | "G"G4 D4 | "C"E4 G4 | "F"=F4 =C4 |
+"Bb"D4 "C"E3E | "D"F4 z4 | "D"z8 | "D"d4 "C#"c2 "B"B2 |
+"A"A4 E4 | "D"F4 A4 | "G"B4 d4 | "C"E4 G4 |
+"F"A4 =c4 | "F"=C4 "Bb"D3D | "C"E3E "D"F4 | "D"z8 |]

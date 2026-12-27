@@ -1,0 +1,19 @@
+X:1
+T:Children's Song No. 1
+C:Chick Corea
+M:4/4
+L:1/8
+Q:1/4=128
+%%MIDI gchord fzzczzzz
+N:From Children's Songs (1984), original key of D minor.
+N:Middle bell chords and top of cascade folded 1 octave into C4-A5.
+K:Dm
+"Dm"z8 | "Bb"z8 | "Dm"z8 | "Bb"z6 f2- |
+"Dm"f8 | "Bb"zA e6- | "Dm"e4 za d2- | "Bb"d6 F2- |
+"Dm"F3 {AB=B}c- c4- | "Bb"c8 | "Dm"zf B6- | "Bb"B8 |
+"Dm"z2 A6- | "Bb"A8 | "Dm"A6 d2 | "Bb"{_A}G8- |
+"Dm"G6 {E}F2- | "Bb"F8- | "Dm"F8 | "Bb"z4 e2 d2- |
+"Dm"d4 d4 | "Bb"z4 e2 d2- | "Dm"d4 d4 | "Bb"z4 e2 d2- |
+"Dm"d4 d2 d2- | "Bb"d4 e4 | "Dm"z8 | "Bb"z3 e BAEd |
+"Dm"AGDc GFCB | "Bb"feBa edAg | "Dm"dcGf cBFe | "Bb"BAEG2 A3 |
+"Dm"z6 d2- | "Bb"d8 |]
