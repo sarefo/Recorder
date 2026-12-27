@@ -70,6 +70,7 @@ class ShareManager {
                         ? fileParam : null;
                     fileManager.currentFilePath = filePath;
                     fileManager.metadataUI.updateInlineTagButton(filePath);
+                    this.player.uiControls?.updateBackingSourceControls?.();
                     const steps = filePath ? parseInt(urlParams.get('t'), 10) || 0 : 0;
                     this.player.mobileUI.resetTransposeSteps(steps);
                     this.player.render();

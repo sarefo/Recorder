@@ -61,6 +61,10 @@ class MidiPlayer {
         // First play always gets count-in, loop repeats don't
         this.isFirstPlay = true;
 
+        // In-flight init() promise so clicking Play mid-load waits cleanly instead
+        // of playing a stale buffer or spawning a competing init
+        this._initPromise = null;
+
         // Track whether the current synth was initialized with count-in
         // Used for gapless looping - need to reinitialize once to remove count-in
         this.synthHasCountIn = false;
@@ -329,8 +333,15 @@ class MidiPlayer {
             );
             if (!mixed || session !== this.initSession) return;
 
+            // Replace abcjs's internal audioBuffers[0] directly (where both
+            // CreateSynth.prototype.start() and getAudioBuffer() read from)
+            // without shadowing getAudioBuffer on the instance.
+            if (Array.isArray(this.midiPlayer.audioBuffers)) {
+                this.midiPlayer.audioBuffers[0] = mixed;
+            } else {
+                this.midiPlayer.audioBuffers = [mixed];
+            }
             this.midiPlayer.audioBuffer = mixed;
-            this.midiPlayer.getAudioBuffer = () => mixed;
             if (!(this.midiPlayer.duration > 0)) {
                 this.midiPlayer.duration = mixed.duration;
             }
@@ -423,6 +434,7 @@ class MidiPlayer {
      */
     async init(visualObj) {
         const session = ++this.initSession;
+        const run = async () => {
         try {
             // Validate visual object before proceeding
             if (!visualObj || typeof visualObj !== 'object') {
@@ -441,8 +453,10 @@ class MidiPlayer {
             // Ensure audio context exists
             this.createAudioContext();
 
-            // Create MIDI player if needed
-            this.createMidiPlayer();
+            // Always start from a fresh CreateSynth instance so no audioBuffers,
+            // callbacks, or looper bindings from a previous song can ever linger
+            this.stopSeamlessLoop();
+            this.recreateMidiPlayer();
 
             // Calculate tempo settings
             const { millisecondsPerMeasure } = this.calculateTempoSettings(visualObj);
@@ -518,6 +532,16 @@ class MidiPlayer {
             console.error("Error initializing MIDI player:", error);
             this.updateStatusDisplay("Error initializing audio");
             return false;
+        }
+        };
+        const promise = run();
+        this._initPromise = promise;
+        try {
+            return await promise;
+        } finally {
+            if (this._initPromise === promise) {
+                this._initPromise = null;
+            }
         }
     }
 
@@ -1080,6 +1104,12 @@ class MidiPlayer {
                     if (!this.midiPlayer || !visualObj) {
                         this.updateStatusDisplay("MIDI player not ready");
                         return false;
+                    }
+
+                    // Wait for any in-flight init (e.g. MIDI piano rendering right
+                    // after loading a new tune) before starting playback
+                    if (this._initPromise) {
+                        await this._initPromise;
                     }
 
                     // Ensure MIDI player is initialized. Only init when actually
