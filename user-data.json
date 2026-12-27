@@ -981,19 +981,20 @@
       "updatedAt": "2026-12-27T05:44:26.325Z"
     },
     "classical/scriabin/prelude 11.13.abc": {
-      "status": null,
-      "favorite": false,
+      "status": "needs-practice",
+      "favorite": true,
       "notes": "",
       "lastPlayed": "2026-12-27T05:44:29.692Z",
       "playCount": 1,
-      "createdAt": "2026-12-27T05:21:57.545Z"
+      "createdAt": "2026-12-27T05:21:57.545Z",
+      "updatedAt": "2026-12-27T05:46:41.525Z"
     },
     "classical/scriabin/prelude 11.15.abc": {
       "status": null,
       "favorite": false,
       "notes": "",
-      "lastPlayed": "2026-12-26T12:09:53.330Z",
-      "playCount": 1,
+      "lastPlayed": "2026-12-27T05:46:45.329Z",
+      "playCount": 2,
       "createdAt": "2026-12-26T12:09:31.486Z"
     },
     "classical/scriabin/prelude 11.17.abc": {
@@ -6781,6 +6782,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "classical/scriabin/prelude 11.15.abc",
+      "timestamp": "2026-12-27T05:46:45.329Z"
+    },
+    {
       "filePath": "classical/scriabin/prelude 11.13.abc",
       "timestamp": "2026-12-27T05:44:29.692Z"
     },
@@ -6839,10 +6844,6 @@
     {
       "filePath": "classical/scriabin/prelude 11.02.abc",
       "timestamp": "2026-12-26T12:10:15.583Z"
-    },
-    {
-      "filePath": "classical/scriabin/prelude 11.15.abc",
-      "timestamp": "2026-12-26T12:09:53.330Z"
     },
     {
       "filePath": "renaissance/pavane belle qui tiens ma vie.abc",
@@ -8678,6 +8679,11 @@
       "path": "classical/scriabin/prelude 11.11.abc",
       "status": "needs-practice",
       "at": "2026-12-27T05:44:26.325Z"
+    },
+    {
+      "path": "classical/scriabin/prelude 11.13.abc",
+      "status": "needs-practice",
+      "at": "2026-12-27T05:46:36.781Z"
     }
   ],
   "marks": {
