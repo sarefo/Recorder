@@ -221,6 +221,9 @@ class MobileUI {
 
         if (!keep && this.abcBeforeTranspose !== null &&
             this.abcBeforeTranspose !== this.player.notationParser.currentAbc) {
+            if (this.player.midiPlayer.isPlaying || this.player.midiPlayer.isPreparingToPlay) {
+                this.player.midiPlayer.stopPlayback();
+            }
             this.player.notationParser.currentAbc = this.abcBeforeTranspose;
             this.transposeSteps = this.stepsBeforeTranspose;
             this.player.render();
@@ -235,11 +238,14 @@ class MobileUI {
      */
     restoreOriginalKey() {
         if (!this.transposing || this.abcBeforeTranspose === null) return;
+        this.transposeSteps = this.stepsBeforeTranspose;
         if (this.abcBeforeTranspose !== this.player.notationParser.currentAbc) {
+            if (this.player.midiPlayer.isPlaying || this.player.midiPlayer.isPreparingToPlay) {
+                this.player.midiPlayer.stopPlayback();
+            }
             this.player.notationParser.currentAbc = this.abcBeforeTranspose;
             this.player.render();
         }
-        this.transposeSteps = this.stepsBeforeTranspose;
         this.updateTransposeSaveButton();
         Utils.showFeedback('Original key restored', 1200);
     }

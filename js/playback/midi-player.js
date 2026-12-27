@@ -65,6 +65,11 @@ class MidiPlayer {
         // of playing a stale buffer or spawning a competing init
         this._initPromise = null;
 
+        // Tracks whether an in-flight updatePlaybackSettings() should resume
+        // playback once the latest init() settles (preserved across overlapping
+        // toggles, cleared by explicit stop/pause/song-load)
+        this._resumeAfterUpdate = false;
+
         // Track whether the current synth was initialized with count-in
         // Used for gapless looping - need to reinitialize once to remove count-in
         this.synthHasCountIn = false;
@@ -372,8 +377,13 @@ class MidiPlayer {
             this.playbackSettings.chordsOn = true;
             nextSettings.chordsOn = true;
             window.app?.settingsManager?.set('chordsOn', true);
-            window.app?.uiControls?.updatePlaybackButtons?.();
         }
+
+        // Update UI immediately before async synth/MIDI rendering so the toggle
+        // feels responsive and doesn't invite accidental double-clicks
+        window.app?.uiControls?.updatePlaybackButtons?.();
+        window.app?.uiControls?.updateBackingSourceControls?.();
+        window.app?.uiControls?.checkConstantMetronomeMode?.();
 
         if (visualObj) {
             await this.updatePlaybackSettings(nextSettings, visualObj);
@@ -546,79 +556,34 @@ class MidiPlayer {
     }
 
     /**
+     * Waits for any in-flight init() to settle and initializes the synth if
+     * it is still not ready. Ensures callers never start playback against a
+     * half-primed voice-only buffer while external MIDI/Audio is rendering.
+     * @param {Object} visualObj - The ABC visual object
+     * @returns {Promise<boolean>} Whether the synth is ready for playback
+     */
+    async ensureInitialized(visualObj) {
+        while (this._initPromise) {
+            await this._initPromise;
+        }
+        if (!this.synthInitialized && visualObj) {
+            await this.init(visualObj);
+            while (this._initPromise) {
+                await this._initPromise;
+            }
+        }
+        return Boolean(this.synthInitialized && this.midiPlayer);
+    }
+
+    /**
      * Initializes the MIDI player with a fresh player instance to prevent callback conflicts
      * @param {Object} visualObj - The ABC visual object
      * @returns {Promise<boolean>} Success state
      */
     async initWithNewPlayer(visualObj) {
-        const session = ++this.initSession;
-        try {
-            // Ensure audio context exists
-            this.createAudioContext();
-
-            // Recreate MIDI player to prevent callback conflicts
-            this.recreateMidiPlayer();
-
-            // Calculate tempo settings
-            const { millisecondsPerMeasure } = this.calculateTempoSettings(visualObj);
-
-            // Get playback options
-            const options = this.preparePlaybackOptions();
-
-            // Add onEnded callback to handle playback completion
-            options.onEnded = () => this._handlePlaybackEnded();
-
-            // Initialize MIDI with all current settings
-            this.synthInitialized = false;
-            await this.midiPlayer.init({
-                visualObj: visualObj,
-                audioContext: this.audioContext,
-                millisecondsPerMeasure: millisecondsPerMeasure,
-                options: options
-            });
-            // Synth no longer has count-in (handled by CustomMetronome externally)
-            this.synthHasCountIn = false;
-            if (session !== this.initSession) return false;
-
-            // Update metronome with the current time signature and tempo from the visual object
-            await this.updateMetronome(visualObj);
-            if (session !== this.initSession) return false;
-
-            // Load and prepare the synth
-            await this.midiPlayer.prime();
-            if (session !== this.initSession) return false;
-
-            // Layer optional full MIDI or stretched Audio accompaniment into the synth buffer
-            await this._applyExternalBacking(session);
-            if (session !== this.initSession) return false;
-
-            this.synthInitialized = true;
-
-            // Initialize tuning manager with shared audio context
-            if (!this.tuningManagerInitialized) {
-                await this.tuningManager.init(this.audioContext);
-                this.tuningManagerInitialized = true;
-            }
-
-            // Initialize auto-scroll manager if available
-            if (this.autoScrollManager) {
-                // Pass the adjusted tempo so auto-scroll timing matches playback
-                const baseTempo = visualObj.getBpm ? visualObj.getBpm() : 120;
-                const adjustedTempo = (baseTempo * this.playbackSettings.tempo) / 100;
-                // No count-in in MIDI synth (handled externally by CustomMetronome)
-                this.autoScrollManager.init(visualObj, adjustedTempo, false);
-            }
-
-            // Apply fine tuning after synth is initialized
-            this.applyFineTuning();
-
-            this.updatePlayButtonState(false);
-            return true;
-        } catch (error) {
-            console.error("Error initializing MIDI player with new instance:", error);
-            this.updateStatusDisplay("Error initializing audio");
-            return false;
-        }
+        // init() already stops seamless looping, recreates CreateSynth, and
+        // tracks _initPromise + initSession in one unified path.
+        return this.init(visualObj);
     }
 
     /**
@@ -664,8 +629,9 @@ class MidiPlayer {
      */
     async pausePlayback() {
         try {
-            // Invalidate any in-flight start attempt
+            // Invalidate any in-flight start attempt or pending resume
             this.playSession++;
+            this._resumeAfterUpdate = false;
 
             await this.midiPlayer.pause();
 
@@ -854,6 +820,13 @@ class MidiPlayer {
 
             // Get the current visual object to calculate tempo and time signature
             const visualObj = window.app?.renderManager?.currentVisualObj;
+
+            // Never start against a half-primed buffer (e.g. voice-only while
+            // external MIDI piano backing is still rendering)
+            if (!this.synthInitialized || this._initPromise) {
+                const ready = await this.ensureInitialized(visualObj);
+                if (!ready || session !== this.playSession) return false;
+            }
             let adjustedTempo = this.lastTempo;
             let numerator = this.lastTimeSignature;
 
@@ -1050,6 +1023,7 @@ class MidiPlayer {
                 const isResume = !!this.midiPlayer &&
                     this.midiPlayer.pausedTimeSec !== undefined && this.midiPlayer.pausedTimeSec !== null;
                 const prepDelayMs = isResume ? this.resumeDelayMs : this.preparationDelayMs;
+                const toggleSession = ++this.playSession;
 
                 // Set preparing state and update UI
                 this.isPreparingToPlay = true;
@@ -1060,17 +1034,15 @@ class MidiPlayer {
                 await new Promise((resolve) => {
                     this.preparationTimeout = setTimeout(resolve, prepDelayMs);
                 });
+                this.preparationTimeout = null;
 
-                // Check if preparation was canceled during the delay
-                if (!this.isPreparingToPlay) {
+                // Check if preparation was canceled or superseded during the delay
+                if (!this.isPreparingToPlay || toggleSession !== this.playSession) {
                     return false;
                 }
 
-                // Clear preparation state
-                this.isPreparingToPlay = false;
-                this.preparationTimeout = null;
-
                 if (isConstantMetronomeMode) {
+                    this.isPreparingToPlay = false;
                     // In constant mode, start metronome and note highlighter
                     const visualObj = window.app?.renderManager?.currentVisualObj;
                     if (visualObj && typeof visualObj.getBpm === 'function') {
@@ -1099,24 +1071,27 @@ class MidiPlayer {
                     }
                 } else {
                     // Normal playback mode - ensure proper initialization first
-                    // Check if MIDI player needs initialization
                     const visualObj = window.app?.renderManager?.currentVisualObj;
                     if (!this.midiPlayer || !visualObj) {
+                        this.isPreparingToPlay = false;
+                        this.updatePlayButtonState();
                         this.updateStatusDisplay("MIDI player not ready");
                         return false;
                     }
 
-                    // Wait for any in-flight init (e.g. MIDI piano rendering right
-                    // after loading a new tune) before starting playback
-                    if (this._initPromise) {
-                        await this._initPromise;
+                    // Keep preparing state active while waiting for any in-flight
+                    // MIDI/Audio backing render so Play stays cancelable and can't
+                    // be double-clicked into overlapping starts
+                    const ready = await this.ensureInitialized(visualObj);
+                    if (!this.isPreparingToPlay || toggleSession !== this.playSession) {
+                        return false;
                     }
+                    this.isPreparingToPlay = false;
 
-                    // Ensure MIDI player is initialized. Only init when actually
-                    // needed: re-initializing resets the synth's paused position,
-                    // which would turn every resume into a restart from the top.
-                    if (!this.synthInitialized) {
-                        await this.init(visualObj);
+                    if (!ready) {
+                        this.updatePlayButtonState();
+                        this.updateStatusDisplay("MIDI player not ready");
+                        return false;
                     }
 
                     // Use startPlayback for proper resume functionality
@@ -1124,6 +1099,8 @@ class MidiPlayer {
 
                     if (success) {
                         this.isPlaying = true;
+                        this.updatePlayButtonState();
+                    } else {
                         this.updatePlayButtonState();
                     }
                 }
@@ -1146,12 +1123,17 @@ class MidiPlayer {
 
     /**
      * Stops current playback
+     * @param {Object} [options={}]
+     * @param {boolean} [options.keepPendingResume=false] - Preserve pending resume during internal setting updates
      * @returns {Promise<boolean>} Success state
      */
-    async stopPlayback() {
+    async stopPlayback(options = {}) {
         try {
             // Invalidate any in-flight start attempt
             this.playSession++;
+            if (!options.keepPendingResume) {
+                this._resumeAfterUpdate = false;
+            }
 
             // Cancel any pending preparation
             if (this.isPreparingToPlay) {
@@ -1232,6 +1214,24 @@ class MidiPlayer {
 
             // Small delay to ensure complete reset (minimal for looping)
             await new Promise(resolve => setTimeout(resolve, this.playbackSettings.loopEnabled ? 5 : 50));
+
+            // Wait for any in-flight MIDI/Audio backing render so Backspace never
+            // starts against a half-primed voice-only buffer
+            const visualObj = window.app?.renderManager?.currentVisualObj;
+            if (!this.synthInitialized || this._initPromise) {
+                const restartSession = ++this.playSession;
+                this.isPreparingToPlay = true;
+                this.updatePlayButtonState();
+                const ready = await this.ensureInitialized(visualObj);
+                if (!this.isPreparingToPlay || restartSession !== this.playSession) {
+                    return false;
+                }
+                this.isPreparingToPlay = false;
+                if (!ready) {
+                    this.updatePlayButtonState();
+                    return false;
+                }
+            }
 
             // Start from beginning
             const startSuccess = await this.startPlayback();
@@ -1520,53 +1520,61 @@ class MidiPlayer {
      */
     async updatePlaybackSettings(settings, visualObj) {
         try {
+            const keys = Object.keys(settings || {});
             // Update the settings
             this.playbackSettings = {
                 ...this.playbackSettings,
                 ...settings
             };
 
-            // Track current playback state
-            const wasPlaying = this.isPlaying;
-            const wasLooping = this.playbackSettings.loopEnabled;
-
-            // Temporarily disable looping to prevent restart conflicts during update
-            if (wasLooping) {
-                this.playbackSettings.loopEnabled = false;
-            }
-
-            // Stop playback if currently playing
-            if (wasPlaying) {
-                await this.stopPlayback();
-                // Clear any pending restart attempts
-                this.onEndedCallbackActive = false;
-            }
-
-            // Re-initialize with new settings - recreate player to prevent callback conflicts
-            await this.initWithNewPlayer(visualObj);
-
-            // Restore loop setting
-            if (wasLooping) {
-                this.playbackSettings.loopEnabled = true;
-            }
-
-            // Handle metronome toggle if that setting changed
-            if (settings.hasOwnProperty('metronomeOn')) {
+            // Fast-path: CustomMetronome is completely independent of the synth
+            // buffer, so toggling metronome never needs to stop or re-render MIDI.
+            if (keys.length === 1 && keys[0] === 'metronomeOn') {
                 if (!this.playbackSettings.metronomeOn) {
-                    // Turning metronome off - always stop, regardless of constant mode
                     if (this.customMetronome.isPlaying) {
                         this.customMetronome.stop();
                     }
+                } else if (this.isPlaying && !this.customMetronome.isPlaying) {
+                    await this.customMetronome.start(this.lastTempo, this.lastTimeSignature);
                 }
-                // Note: When turning metronome on, we don't auto-start it
-                // It will only start when playback starts
+                return this.playbackSettings;
             }
 
-            // Resume playback if it was playing before
-            if (wasPlaying) {
-                await this.startPlayback();
-                this.isPlaying = true;
-                this.updatePlayButtonState();
+            // Remember whether playback should resume once the latest update
+            // completes — preserved across rapid overlapping toggles and cleared
+            // if the user explicitly stops, pauses, or loads another song.
+            const shouldResume = this.isPlaying || this._resumeAfterUpdate;
+            this._resumeAfterUpdate = shouldResume;
+
+            // Stop playback if currently playing (without mutating loopEnabled!)
+            if (this.isPlaying) {
+                await this.stopPlayback({ keepPendingResume: true });
+                this.onEndedCallbackActive = false;
+            }
+
+            // Re-initialize with new settings. If a newer toggle or song load
+            // supersedes this init(), init() returns false and we MUST bail
+            // instead of starting playback on the newer tune's half-baked buffer.
+            const ok = await this.init(visualObj);
+            if (!ok) {
+                return this.playbackSettings;
+            }
+
+            // Handle metronome toggle if bundled with other setting changes
+            if (settings && settings.hasOwnProperty('metronomeOn')) {
+                if (!this.playbackSettings.metronomeOn && this.customMetronome.isPlaying) {
+                    this.customMetronome.stop();
+                }
+            }
+
+            // Resume playback only if still requested and nothing superseded us
+            if (this._resumeAfterUpdate) {
+                this._resumeAfterUpdate = false;
+                const started = await this.startPlayback();
+                if (started) {
+                    this.isPlaying = true;
+                    this.updatePlayButtonState();
+                }
             }
 
             return this.playbackSettings;

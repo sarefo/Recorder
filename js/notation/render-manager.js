@@ -455,30 +455,46 @@ class RenderManager {
      * Plays from a specific position in the music
      * @param {number} startMs - The start time in milliseconds
      */
-    playFromPosition(startMs) {
+    async playFromPosition(startMs) {
         const midiPlayer = this.player.midiPlayer;
 
         // Take over playback: abort any in-flight start (preparation delay or
         // count-in) and silence whatever is sounding so sources never stack
         midiPlayer.interruptPendingStart();
+        midiPlayer.stopSeamlessLoop();
         const session = midiPlayer.playSession;
         try {
-            midiPlayer.midiPlayer.stop();
+            midiPlayer.midiPlayer?.stop();
         } catch (e) {
             // stop() before the synth ever started is safe to ignore
         }
 
+        // Wait for any in-flight MIDI/Audio backing render so tapping a note
+        // right after switching songs never plays a half-primed voice-only buffer
+        if (!midiPlayer.synthInitialized || midiPlayer._initPromise) {
+            const ready = await midiPlayer.ensureInitialized(this.currentVisualObj);
+            if (!ready || session !== midiPlayer.playSession) return;
+        }
+
         // Start from this position
-        setTimeout(() => {
-            // Abort if another play/pause action took over in the meantime
-            if (session !== midiPlayer.playSession) return;
+        setTimeout(async () => {
+            // Abort if another play/pause/load action took over in the meantime
+            if (session !== midiPlayer.playSession || !midiPlayer.synthInitialized) return;
+            midiPlayer.stopSeamlessLoop();
             if (midiPlayer.midiPlayer.isRunning) {
                 midiPlayer.midiPlayer.stop();
             }
 
-            // seek() defaults to percent (0-1); pass seconds explicitly
-            midiPlayer.midiPlayer.seek(startMs / 1000, "seconds");
-            midiPlayer.midiPlayer.start();
+            const startSec = startMs / 1000;
+            if (!midiPlayer.startSeamlessLoop(startSec)) {
+                // seek() defaults to percent (0-1); pass seconds explicitly
+                midiPlayer.midiPlayer.seek(startSec, "seconds");
+                midiPlayer.midiPlayer.start();
+            }
+
+            if (midiPlayer.playbackSettings.metronomeOn && !midiPlayer.customMetronome.isPlaying) {
+                await midiPlayer.customMetronome.start(midiPlayer.lastTempo, midiPlayer.lastTimeSignature);
+            }
 
             // Playback is now mid-piece; a later pause/resume must not
             // insert a count-in bar
@@ -488,7 +504,7 @@ class RenderManager {
             const autoScroll = midiPlayer.autoScrollManager;
             if (autoScroll && autoScroll.timingCallbacks) {
                 autoScroll.start();
-                autoScroll.timingCallbacks.setProgress(startMs / 1000, "seconds");
+                autoScroll.timingCallbacks.setProgress(startSec, "seconds");
             }
 
             midiPlayer.isPlaying = true;

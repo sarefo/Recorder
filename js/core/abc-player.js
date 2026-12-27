@@ -126,6 +126,8 @@ class AbcPlayer {
     async pasteFromClipboard() {
         const text = await Utils.readFromClipboard();
         if (text && text.includes('X:') && text.includes('K:')) {
+            await this.midiPlayer.stopPlayback();
+            if (this.midiPlayer.midiPlayer) this.midiPlayer.midiPlayer.pausedTimeSec = undefined;
             this.mobileUI.endTransposeMode(true);
             this.mobileUI.resetTransposeSteps();
             this.notationParser.currentAbc = text;
@@ -169,9 +171,14 @@ class AbcPlayer {
         const transposedAbc = this.transposeManager.transpose(this.notationParser.currentAbc, semitoneShift);
 
         if (transposedAbc !== this.notationParser.currentAbc) {
+            if (this.midiPlayer.isPlaying || this.midiPlayer.isPreparingToPlay) {
+                this.midiPlayer.stopPlayback();
+            }
             this.notationParser.currentAbc = transposedAbc;
-            this.render();
+            // Count transpose step BEFORE render() so external MIDI/Audio
+            // backing renders at the new transposition immediately
             this.mobileUI.countTransposeStep(semitoneShift);
+            this.render();
 
             const key = transposedAbc.match(/^K:\s*(\S+)/m);
             if (key) {
@@ -585,11 +592,13 @@ class AbcPlayer {
                     if (event.type === 'keydown') {
                         if (event.key === 'ArrowLeft') {
                             // Left arrow - previous tune
+                            this.midiPlayer.stopPlayback();
                             this.tuneManager.previousTune();
                             this.render();
                             this.tuneNavigation.updateTuneCountDisplay();
                         } else if (event.key === 'ArrowRight') {
                             // Right arrow - next tune
+                            this.midiPlayer.stopPlayback();
                             this.tuneManager.nextTune();
                             this.render();
                             this.tuneNavigation.updateTuneCountDisplay();

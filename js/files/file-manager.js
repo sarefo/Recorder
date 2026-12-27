@@ -94,16 +94,23 @@ class FileManager {
                 }
 
                 this.player.tuneManager.resetToFirstTune();
+                // Reset tempo to 100% BEFORE render() so render() triggers a
+                // single clean synth/MIDI init at 100% instead of two racing inits
+                if (this.player.midiPlayer.playbackSettings.tempo !== 100) {
+                    this.player.midiPlayer.playbackSettings.tempo = 100;
+                    const slider = document.getElementById('tempo-slider');
+                    if (slider) slider.value = '100';
+                    const value = document.getElementById('tempo-value');
+                    if (value) value.textContent = '100%';
+                    const mobileButton = document.getElementById('mobile-tempo-button');
+                    if (mobileButton) mobileButton.textContent = '100%';
+                    this.player.mobileUI.updateTransposeSaveButton();
+                }
+
                 // Set currentFilePath before render() so MidiPlayer / BackingSourceManager
                 // resolves the new tune's optional MIDI/Audio accompaniment immediately
                 this.currentFilePath = filePath;
                 this.player.render();
-
-                // Each tune starts at its own tempo
-                if (this.player.midiPlayer.playbackSettings.tempo !== 100) {
-                    await this.player.uiControls.resetTempo();
-                    if (requestId !== this._loadRequestId) return false;
-                }
 
                 // Record playback in user data
                 if (this.userDataManager) {

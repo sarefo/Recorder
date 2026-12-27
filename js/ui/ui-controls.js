@@ -750,8 +750,10 @@ class UIControls {
         this.setButtonActiveState(metronomeToggle, this.player.midiPlayer.playbackSettings.metronomeOn);
 
         metronomeToggle.addEventListener('click', async () => {
+            const nextState = !this.player.midiPlayer.playbackSettings.metronomeOn;
+            this.setButtonActiveState(metronomeToggle, nextState);
             const newSettings = await this.player.midiPlayer.updatePlaybackSettings(
-                { metronomeOn: !this.player.midiPlayer.playbackSettings.metronomeOn },
+                { metronomeOn: nextState },
                 this.player.renderManager.currentVisualObj
             );
 
