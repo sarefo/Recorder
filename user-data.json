@@ -11731,6 +11731,16 @@
         "at": "2026-11-07T03:36:43.989Z"
       }
     },
+    "trinidadian/jump in the line.abc": {
+      "46": {
+        "pitch": "e",
+        "prev": "f",
+        "pitchSeen": 7,
+        "transSeen": 1,
+        "count": 1,
+        "at": "2026-12-27T05:00:21.570Z"
+      }
+    },
     "tv/a-team.abc": {
       "8": {
         "pitch": "^F",
@@ -14618,11 +14628,15 @@
       }
     },
     "trinidadian/jump in the line.abc": {
-      "at": "2026-11-05T06:18:11.807Z",
+      "at": "2026-12-27T05:00:11.563Z",
       "notes": {
         "28": {
           "state": "red",
           "pitch": "_B"
+        },
+        "46": {
+          "state": "red",
+          "pitch": "e"
         },
         "48": {
           "state": "red",
