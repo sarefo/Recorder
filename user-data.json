@@ -264,8 +264,8 @@
       "status": "practicing",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-11-20T08:57:06.876Z",
-      "playCount": 12,
+      "lastPlayed": "2026-12-27T17:02:22.075Z",
+      "playCount": 13,
       "createdAt": "2026-07-31T10:42:24.802Z",
       "updatedAt": "2026-10-25T10:39:00.131Z"
     },
@@ -7008,6 +7008,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "chinese/baobao yao shuijiao.abc",
+      "timestamp": "2026-12-27T17:02:22.075Z"
+    },
+    {
       "filePath": "film/james bond theme.abc",
       "timestamp": "2026-12-27T07:35:13.948Z"
     },
@@ -7082,10 +7086,6 @@
     {
       "filePath": "classical/scriabin/prelude 11.02.abc",
       "timestamp": "2026-12-27T06:01:07.908Z"
-    },
-    {
-      "filePath": "classical/scriabin/prelude 11.13.abc",
-      "timestamp": "2026-12-27T05:44:29.692Z"
     }
   ],
   "activity": {
@@ -7911,6 +7911,7 @@
       "trinidadian/matilda.abc": 1
     },
     "2026-12-28": {
+      "chinese/baobao yao shuijiao.abc": 1,
       "film/james bond theme.abc": 1
     }
   },
