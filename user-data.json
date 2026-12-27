@@ -3391,8 +3391,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-12-20T03:45:44.161Z",
-      "playCount": 52,
+      "lastPlayed": "2026-12-27T17:15:33.651Z",
+      "playCount": 53,
       "createdAt": "2026-01-18T20:46:38.366Z"
     },
     "japanese/hanagasa ondo.abc": {
@@ -7008,6 +7008,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "japanese/hana.abc",
+      "timestamp": "2026-12-27T17:15:33.651Z"
+    },
+    {
       "filePath": "french/tourdion.abc",
       "timestamp": "2026-12-27T17:15:24.438Z"
     },
@@ -7082,10 +7086,6 @@
     {
       "filePath": "classical/chopin/nocturne op 15 no 1.abc",
       "timestamp": "2026-12-27T06:42:42.874Z"
-    },
-    {
-      "filePath": "classical/chopin/mazurka op 41 no 2.abc",
-      "timestamp": "2026-12-27T06:42:27.737Z"
     }
   ],
   "activity": {
@@ -7921,7 +7921,9 @@
       "film/zimmer/rain man.abc": 2,
       "french/belle qui tiens ma vie.abc": 1,
       "french/hymne a l'amour.abc": 1,
+      "french/tourdion.abc": 1,
       "greek/kritikos syrtos.abc": 1,
+      "japanese/hana.abc": 1,
       "japanese/sakura.abc": 1,
       "tv/pippi longstocking.abc": 1,
       "tv/the simpsons.abc": 1
