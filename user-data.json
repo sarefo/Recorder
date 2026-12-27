@@ -3193,8 +3193,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-12-08T06:06:27.127Z",
-      "playCount": 10,
+      "lastPlayed": "2026-12-27T04:47:44.876Z",
+      "playCount": 11,
       "createdAt": "2026-10-13T03:57:34.035Z",
       "updatedAt": "2026-11-02T12:21:24.056Z"
     },
@@ -6617,6 +6617,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "jazz/blue moon.abc",
+      "timestamp": "2026-12-27T04:47:44.876Z"
+    },
+    {
       "filePath": "classical/scriabin/prelude 11.02.abc",
       "timestamp": "2026-12-26T12:10:15.583Z"
     },
@@ -6691,10 +6695,6 @@
     {
       "filePath": "scottish/clanranald.abc",
       "timestamp": "2026-12-26T08:50:27.021Z"
-    },
-    {
-      "filePath": "scottish/balquidder_lasses.abc",
-      "timestamp": "2026-12-26T08:50:24.787Z"
     }
   ],
   "activity": {
@@ -7487,7 +7487,8 @@
       "yiddish/bei mir bist du schon.abc": 2
     },
     "2026-12-27": {
-      "classical/scriabin/prelude 11.02.abc": 1
+      "classical/scriabin/prelude 11.02.abc": 1,
+      "jazz/blue moon.abc": 1
     }
   },
   "statusLog": [
