@@ -5842,8 +5842,8 @@
       "status": "practicing",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-11-14T10:43:28.506Z",
-      "playCount": 11,
+      "lastPlayed": "2026-12-27T04:58:58.637Z",
+      "playCount": 12,
       "createdAt": "2026-08-31T03:23:32.148Z",
       "updatedAt": "2026-11-01T04:32:22.445Z"
     },
@@ -6617,6 +6617,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "trinidadian/jump in the line.abc",
+      "timestamp": "2026-12-27T04:58:58.637Z"
+    },
+    {
       "filePath": "trinidadian/matilda.abc",
       "timestamp": "2026-12-27T04:55:05.165Z"
     },
@@ -6691,10 +6695,6 @@
     {
       "filePath": "klezmer/alter sher.abc",
       "timestamp": "2026-12-26T08:56:16.879Z"
-    },
-    {
-      "filePath": "yiddish/bei mir bist du schon.abc",
-      "timestamp": "2026-12-26T08:50:29.157Z"
     }
   ],
   "activity": {
@@ -7489,6 +7489,7 @@
     "2026-12-27": {
       "classical/scriabin/prelude 11.02.abc": 1,
       "jazz/blue moon.abc": 2,
+      "trinidadian/jump in the line.abc": 1,
       "trinidadian/matilda.abc": 1
     }
   },
