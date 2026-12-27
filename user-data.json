@@ -882,12 +882,13 @@
       "createdAt": "2026-12-27T06:01:01.160Z"
     },
     "classical/chopin/nocturne op 15 no 1.abc": {
-      "status": null,
-      "favorite": false,
+      "status": "needs-practice",
+      "favorite": true,
       "notes": "",
       "lastPlayed": "2026-12-27T06:42:42.874Z",
       "playCount": 2,
-      "createdAt": "2026-10-04T07:32:12.381Z"
+      "createdAt": "2026-10-04T07:32:12.381Z",
+      "updatedAt": "2026-12-27T06:43:39.505Z"
     },
     "classical/chopin/nocturne op 15 no 3.abc": {
       "status": null,
@@ -8926,6 +8927,11 @@
       "path": "classical/chopin/mazurka op 41 no 2.abc",
       "status": "needs-practice",
       "at": "2026-12-27T06:42:39.066Z"
+    },
+    {
+      "path": "classical/chopin/nocturne op 15 no 1.abc",
+      "status": "needs-practice",
+      "at": "2026-12-27T06:43:39.505Z"
     }
   ],
   "marks": {
