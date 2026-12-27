@@ -1,0 +1,24 @@
+X:1
+T:Prelude Op. 11 No. 11
+C:Alexander Scriabin
+O:24 Preludes, Op. 11, No. 11 (in B major)
+N:Transposed down a major sixth from B major to D major (C#4-G#5).
+N:The quiet closing tonic note in bars 38-39 (F#3) is played an octave
+N:higher as F#4 to stay within C4-A5.
+N:Melody and chords derived from the Humdrum **kern score in the
+N:Mysterium Corpus (github.com/bel28kent/Mysterium, Edition Peters).
+M:6/8
+Q:3/8=72
+L:1/8
+%%MIDI gchord fzcfzc
+K:D
+"D"F3- "Em7b5"FFE | "Em7b5"G6 | "D7"A3- "Gm"AAG | "Em7b5"^A6 |
+"F#7"^AFE- "Em7b5"EDE | "F#7"^AFE- "Gmaj7"EDF | "Em7"B2 F "Gmaj7"AGF | "Bm7"F3 "A7"E3 |
+"D"F3- "Em7b5"FFE | "Em7b5"G6 | "D7"A3- "Gm"AAG | "Em7b5"^A6 |
+"F#7"^AFE- "Em7b5"EDE | "E7"^A3 "D"=A3 | "F#7"dGF- "Bm"F^AB | "D7"d3 "F#m"c3 |
+"A7"A2 A- "D7"AB/A/D3/4C/4 | "A7"(4:3:4fe^GA c/B/^D/E/G/A/ | "B7"B2 B- "E7"Bc/B/E3/4^D/4 | "B7"(4:3:4^gf^AB ^d/c/=F/^F/A/B/ |
+"G7"d2 d- "G#dim7"d2 d- | "Bm7"dcB AGF | "Em7"G2 D "Gmaj7"F3- | "Gmaj7"F2 E "A7"B2 A |
+"D7"E3 F3- | "Gmaj7"F2 E F2 G | "Em7"B3 "A7"c3 | "Dmaj7"c3 "D"dAF |
+"D7"E3 F3- | "Gmaj7"F2 E F2 G | "Em7"B3 "A7"c3 | "Dmaj7"c3 "D"d2 A |
+"Em7"B3 "A7"c3 | "Dmaj7"c3 "D"d2 A | "Em7"B3 d3- | "Em7"d3 e3 |
+"D7"e6 | "D"f2 z F3 | "D"F6 |]

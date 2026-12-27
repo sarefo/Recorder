@@ -1,0 +1,22 @@
+X:1
+T:Prelude Op. 11 No. 5
+C:Alexander Scriabin
+O:24 Preludes, Op. 11, No. 5 (in D major)
+N:Transposed down a major third from D major to B-flat major (C4-G5).
+N:The high closing phrase (bar 12 beat 3 through bar 13 beat 3) is
+N:played an octave lower to stay within C4-A5; bar 14 is shortened to
+N:half a bar so the half-bar pickup loops cleanly.
+N:Melody and chords derived from the Humdrum **kern score in the
+N:Mysterium Corpus (github.com/bel28kent/Mysterium, Edition Peters).
+M:4/2
+Q:1/4=56
+L:1/8
+%%MIDI gchord fzczczczfzczczcz
+K:Bb
+F4 G4 | "Bbmaj7"A4 B4 "Cm7"F2- (3F=EF G7/2 A/ | "Bbmaj7"A4 B4 "D7"A4 D4 |
+"Cm7"E6 E2 "D7"E2 D2 F2 E2 | "F7"D2 C2 G2 F2 "Cm7"F2- (3F=EF G7/2 A/ |
+"Bbmaj7"A4 B4 "Fm7"B2- (3BAB c7/2 d/ | "Ebmaj7"d4 e4 "G7"d4 G4 |
+"Dm7b5"_A6 (3GAf "G7"e2 d2 _G2 =G2 | "F7"G2 _A2- A2 =A2 "Bbm7"B8- |
+"Ab"B2 A2 c2 B2 "Bbmaj7"g2 f2 e2 d2 | "Gdim7"e2 B2 c2 _d2 "Gm7"=d4 B4 |
+"Dm7"F8 "Bbmaj7"F2- (3F=EF G7/2 A/ | "Bbmaj7"A4 B4 "Cm7"F2- (3F=EF G7/2 A/ |
+"Bbmaj7"A4 B8 "Bb"D4 | "Bb"D8 |]

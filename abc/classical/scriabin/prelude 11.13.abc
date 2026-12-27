@@ -1,0 +1,22 @@
+X:1
+T:Prelude Op. 11 No. 13
+C:Alexander Scriabin
+O:24 Preludes, Op. 11, No. 13 (in G-flat major)
+N:Transposed down a major third from G-flat major to D major so the
+N:entire melody sits cleanly within C#4-E5 with no octave folds.
+N:Melody and chords derived from the Humdrum **kern score in the
+N:Mysterium Corpus (github.com/bel28kent/Mysterium, Edition Peters).
+M:3/4
+Q:1/4=76
+L:1/8
+%%MIDI gchord fzczcz
+K:D
+"D"F4 "Bm"F2 | "E7"A3 "Em7"G FE | "Em"B4 "C#m7b5"c2 | "Em7"e4 "C#m7b5"E2 |
+"B7"FG B2 "Em7"G2 | "F#m7"EF A2 "Bm7"D2 | "Gmaj7"DE A3 "Em7"G | "Em7"FE B "A7"^G BA |
+"D"F4 "Bm"F2 | "E7"A3 "Em7"G FE | "Em"B4 "C#m7b5"c2 | "Em7"e4 "C#m7b5"E2 |
+"B7"FG B2 "Em7"G2 | "F#m7"EF A2 "Bm7"D2 | "Gmaj7"DE A3 "G"G | "F#7"CD F4 |
+"F#7"^G^A B2 "G#m7b5"G2 | "F#"c6 | "D#dim7"^GA =c2 "D#+"B2 | "Cmaj7"FG E4 |
+"A#dim7"^DE G2 "Gm"=D2 | "A#dim7"^DE G2 "A#+"F2 | "G#m7b5"CD F4 | "A7"z2 A2 E2 |
+"D"F4 "Bm"F2 | "E7"A3 "Em7"G FE | "Em"B4 "A7"c2 | "D"d6 |
+"Em"B4 "A7"c2 | "D"d4 "A7"c2 | "D"d6 | "A"z6 |
+"A"z6 | "A7"E2 z4 | "D"F6 |]

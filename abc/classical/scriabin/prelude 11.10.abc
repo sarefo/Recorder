@@ -1,0 +1,19 @@
+X:1
+T:Prelude Op. 11 No. 10
+C:Alexander Scriabin
+O:24 Preludes, Op. 11, No. 10 (in C-sharp minor)
+N:Transposed up a semitone from C-sharp minor to D minor (one flat).
+N:The high-register restatement in bars 5-6 is played an octave lower
+N:so the whole prelude stays cleanly within C#4-A5.
+N:Melody and chords derived from the Humdrum **kern score in the
+N:Mysterium Corpus (github.com/bel28kent/Mysterium, Edition Peters).
+M:6/8
+Q:3/8=64
+L:1/8
+%%MIDI gchord fzcfzc
+K:Dm
+"Dm"z af "E7"_ae z | "Dm"z fd "G#dim7"=BAB | "Am"z cA "Bb7"z BF | "A"z AD A^C^c |
+"Gm"DdB "A7"^cA z | "Gm"z BG "C#dim7"EDE | "Dm"z fd "Eb7"z _eB | "Dm"z dG dAf |
+"Fmaj7"z ae "Dm7"fdc | "C7"z G_A "Fmaj7"=A3 | "Fmaj7"z ae "Dm7"fdc | "C7"z G_A "Am7b5"=A3 |
+"Bbmaj7"z af "E7"_ae z | "Dm"z fd "G#dim7"=BAD | "Ebmaj7"z dB "A7"z ^cA | "Gm"z BG "C#dim7"EDD |
+"Gm"D3 "Bb"D3- | D3 "Em7b5"D3- | "D7"D6- | "D7"D3 z3 |]

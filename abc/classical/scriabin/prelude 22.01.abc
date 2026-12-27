@@ -1,0 +1,22 @@
+X:1
+T:Prelude Op. 22 No. 1
+C:Alexander Scriabin
+O:Four Preludes, Op. 22, No. 1 (in G-sharp minor)
+N:Transposed up a semitone from G-sharp minor to A minor so the melody
+N:sits cleanly within C4-A5. The four low notes in bars 27-28 (B3-A3)
+N:are played an octave higher to stay within C4-A5.
+N:Melody and chords derived from the Humdrum **kern score in the
+N:Mysterium Corpus (github.com/bel28kent/Mysterium, Muzgiz).
+M:3/4
+Q:1/4=66
+L:1/8
+%%MIDI gchord fzczcz
+K:Am
+"A7"e z e7/2 "Am"e/ | "E7"e2 d7/2 "G"c/ | "C"e4 "Fmaj7"A3/2^G/ | "E7"B6 |
+"A7"A z a7/2 "Dm"a/ | "A7"a2 g7/2 "C"f/ | "Fmaj7"a4 "Bbmaj7"d3/2^c/ | "A"e6 |
+"Bbmaj7"d z A7/2 "Dm"A/ | "Edim"A2 G7/2 "G7"F/ | "G7"G2 G7/2 "Gm7"G/ | "A7"G2 F7/2 "Gm7"G/ |
+"F"A4 "Fmaj7"E2 | "B"^D2 B2 "F7"A2 | "A7"A6 | "E"^G6 |
+"F"A2 A7/2 "Dm"A/ | "Edim"A2 G7/2 "G7"F/ | "D7"A2 G7/2 "Gm7"F/ | "Eb7"G6 |
+"C#"F2 F7/2 "Bb7"F/ | "Cdim"F2 ^D7/2 "Eb7"^C/ | "Bb7"F2 ^D7/2 "Ebm7"^C/ | "F7"^D6 |
+"A"^C2 C7/2 "C#m"C/ | "G#"^C2 =C2 "C"c2 | "G"B2 B7/2 "E7"B/ | "C#7"B2 A2 "B7"^d2 |
+"A7"e2 e7/2 "Am"e/ | "Em7"e2 d7/2 c/ | "Fmaj7"e4 A3/2^G/ | "E"B6 |]

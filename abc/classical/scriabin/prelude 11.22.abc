@@ -1,0 +1,19 @@
+X:1
+T:Prelude Op. 11 No. 22
+C:Alexander Scriabin
+O:24 Preludes, Op. 11, No. 22 (in G minor)
+N:Original key (G minor), 25 bars; the entire melody sits cleanly
+N:within C4-Eb5 with no octave folds.
+N:Melody and chords derived from the Humdrum **kern score in the
+N:Mysterium Corpus (github.com/bel28kent/Mysterium, Edition Peters).
+M:3/4
+Q:1/4=76
+L:1/8
+%%MIDI gchord fzczcz
+K:Gm
+"Gm"dc e "F#dim7"B dc | "Dm7"B2 A4 | "Gm"BA B "Dm"F AG | "Cm"G4 "D7"^F2 |
+"G7"G6 | "Db7"G2 _A2 "Fdim7"G2 | "Cm"G2 d2 c2 | "D"B2 A3 A |
+"Dm"AG B "C#dim7"F AG | "Am7"F2 =E4 | "Dm"F=E F "Dm7"C ED | "Gm"D4 "A7"_D2 |
+"D7"D6- | "Ab7"D2 E2 "Adim7"D2 | "Bbmaj7"z2 G4- | "Dbmaj7"G2 _A2 "Db7"G2 |
+"Cm"z2 G2 "Abmaj7"_A2 | "Am7b5"z2 A2 "Ebmaj7"B2 | "Ebmaj7"z2 B2 "Eb7"A_d | "Eb7"_d6 |
+"Ebmaj7"dc e "Cm7"B dc | "Cm7"BA c "Am7b5"G BA | "Cm"G2 z4 | "D"^F2 z4 | "Gm"G4 z2 |]

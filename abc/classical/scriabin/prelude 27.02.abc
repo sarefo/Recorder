@@ -1,0 +1,19 @@
+X:1
+T:Prelude Op. 27 No. 2
+C:Alexander Scriabin
+O:Two Preludes, Op. 27, No. 2 (in B major)
+N:Transposed up a semitone from B major to C major so the melody sits
+N:cleanly within C4-G5. The single low sixteenth-triplet note in bar 19
+N:(A3) is folded up an octave to stay within C4-A5.
+N:Melody and chords derived from the Humdrum **kern score in the
+N:Mysterium Corpus (github.com/bel28kent/Mysterium, Edition Peters).
+M:3/4
+Q:1/4=60
+L:1/8
+%%MIDI gchord fzczcz
+K:C
+"Cmaj7"z2 B3 "Eb+"B | "Dm7"B2 A "Bm7b5"B dc | "Fmaj7"e2 d "Dm7"e (3:2:3gf3/2c/ | "Bm7b5"ed c "G7"B AG |
+"G7"z2 B3 "Eb+"B | "Dm7"B2 A "Bm7b5"B dc | "Fmaj7"e2 d "E7"e gf | "Am"e4 c2 |
+"B7"B4 B2 | "Bm7b5"B6 | "C#m7b5"B4 "A7"B2 | "G+"B4 "F7"A2 |
+"G7"G4 G2 | "G7"G4 "Am7"A2 | "Fmaj7"A4 "G7"B2 | "Em7"B4 "Cmaj7"B2- |
+"Am"Bc A3/2 "Am7"E/ G2- | "Dm7"GA (3:2:3GF3/2C/ E2- | "G7"EF (3:2:3ED3/2A/ C2- | "C"C3/2D/ E4 |]

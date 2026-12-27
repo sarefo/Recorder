@@ -1,0 +1,16 @@
+X:1
+T:Prelude Op. 16 No. 4
+C:Alexander Scriabin
+O:Five Preludes, Op. 16, No. 4 (in E-flat minor)
+N:Transposed down a semitone from E-flat minor to D minor (one flat)
+N:so the entire 12-bar prelude fits D4-Eb5 with no octave folds.
+N:Melody and chords derived from the Humdrum **kern score in the
+N:Mysterium Corpus (github.com/bel28kent/Mysterium, Edition Peters).
+M:3/4
+Q:1/4=44
+L:1/8
+%%MIDI gchord fzczcz
+K:Dm
+"A7"A2 G "F"A (3:2:3cB3/2F/ | "G7"G2 F "Gm"G (3:2:3BA3/2D/ | "Dm"F2 F2 F2 | "C"G2 F "Fmaj7"G (3:2:3BA3/2E/ |
+"Bbmaj7"F2 E "Em7b5"F (3:2:3AG3/2D/ | "A"E2 E2 E2 | "Gm7"F2 E "C7"F (3:2:3GA3/2B/ | "Am7b5"c2 d "F#dim7"_e (3:2:3dc3/2B/ |
+"Ebmaj7"B2 B2 "Bb7"B2 | "Dm"A2 G "F"A (3:2:3cB3/2F/ | "G7"G2 F "Gm"G (3:2:3BA3/2D/ | "Dm"F2 F2 F2 |]

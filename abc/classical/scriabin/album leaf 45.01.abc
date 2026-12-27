@@ -1,0 +1,21 @@
+X:1
+T:Feuillet d'album Op. 45 No. 1
+C:Alexander Scriabin
+O:Three Pieces, Op. 45, No. 1 (in E-flat major)
+N:Transposed down a minor third from E-flat major to C major (C4-G#5).
+N:The high arch in bars 6-7 (through beat 2 of bar 7) is played an
+N:octave lower and the low triplet B3 in bar 8 is folded up an octave.
+N:Melody and chords derived from the Humdrum **kern score in the
+N:Mysterium Corpus (github.com/bel28kent/Mysterium, Edition Peters).
+M:3/4
+Q:1/4=84
+L:1/8
+%%MIDI gchord fzczcz
+K:C
+"G+"z C D ^D EB | "F#m7b5"A^G c3 A | "Fdim"A^G e3 G | "E+"^G=G "C"c4 |
+"Am"z E F "E+"^F Gc | "D7"ED B4- | "D7"BA ^FE BA | "G7"A^G d=G (3BED |
+"G+"z C D ^D EB | "F#m7b5"A^G d3 A | "Fm7b5"A^G ^d3 A | "Em7b5"AG e3 ^A |
+"Gm7b5"(3^A^FG f3 e | "Dm7b5"gf ed c^G | "Fdim"(3^GEF e3 "Fdim7"d | "C"fe d "E+"^F2 G |
+"Cdim"(3BD^D B3 "Cdim7"A | "F#m7b5"A^G c3 "C"=G | "D7"G^F c "G7"=F2 E | "Abmaj7"^G ^D2 "G7"=D F^C |
+"G+"z C D "Cmaj7"^D EB | "F#m7b5"A^G c3 A | "G7"A^G e3 G | "C"^G=G ^g4- |
+"C"^g=g e "Ab+"c ^GE | "C+"^G6 | "C"G4 z2 |]

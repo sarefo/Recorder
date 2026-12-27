@@ -1,0 +1,23 @@
+X:1
+T:Prelude Op. 16 No. 3
+C:Alexander Scriabin
+O:Five Preludes, Op. 16, No. 3 (in G-flat major)
+N:Transposed down a semitone from G-flat major to F major (one flat)
+N:so the entire melody fits C4-A5 exactly with no octave folds.
+N:Melody and chords derived from the Humdrum **kern score in the
+N:Mysterium Corpus (github.com/bel28kent/Mysterium, Edition Peters).
+M:4/4
+Q:1/4=63
+L:1/8
+%%MIDI gchord fzczfzcz
+K:F
+"Dm"z2 f2 "Am7"e2 A2 | "Bb"B2 d2 "Fmaj7"c2 F2 | "Gm"G2 B2 "Dm7"A2 D2 | "A7"E2 F2 "C7"A2 G2 |
+"Dm"z4 "Am7"c2- (3:2:2c2F | "Gm7"(3FGA B2- "Fmaj7"(3BAG (3CFE | "Em7b5"(3DEF G2- "Dm7"(3GFE (3FGA | "Am7"(3cCD (3Ced "C7"(3FcD (3EGA |
+"Bb"F2 B2 "Dm7"A2 D2 | "Am7"E2 F2 "C7"A2 G2 | "F"F2 z2 "Am7"c2- (3:2:2c2F | "Gm7"(3FGA B2- "Fmaj7"(3BAG (3CFE |
+"Em7b5"(3DEF G2- "Dm7"(3GFE (3FGA | "Am7"(3cCD (3Ced "G7"(3cgA (3=Bde | "F"c2 f2 "Am7"e2 A2 | "Em7"=B2 c2 "G7"e2 d2 |
+"Am"c2 z2 "E"(3e_e=e (3gfA | "Bm7b5"(3A=Bd- d4 "Abdim7"d2 | "Am7"c2 =B2 "C7"A2 G2 | "Dm"F2 z2 "A"(3A_A=A (3cBD |
+"Em7b5"(3DEG- G4 "Dbdim7"G2 | "Dm7"F2 E2 "G7"D2 E2 | "C7"C4 G2 A2 |
+"F"F2 z2 "Am7"(3:2:2cd/(3c/d/c/ (3=BcF | "Bb"(5:4:5F/E/F/G/A/ B2- "Fmaj7"(3:2:2BA/(3G/A/G/ (5:4:5C/A/G/F/E/ |
+"Em7b5"(3D/E/_D/(3=D/E/F/ G2- "Dm7"(3GFE (3FGA | "Am7"(3cCD (3Ced "C7"(3FcD (3EGA |
+"Fmaj7"F2 c2 "Dm7"d2 f2 | "Dm7"a2 f2 "Am7"g2 c2- | "Fmaj7"c2 c2 "Dm7"d2 f2 | "Dm7"a2 f2 "Am7"g2 c2- |
+"Fmaj7"c2 c4 "Dm7"c2- | "Dm7"c2 c2 F4- | "Dm7"F4 "C7"G4 | "F"A8 |]

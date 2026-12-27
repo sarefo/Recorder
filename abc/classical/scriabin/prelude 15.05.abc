@@ -1,0 +1,21 @@
+X:1
+T:Prelude Op. 15 No. 5
+C:Alexander Scriabin
+O:Five Preludes, Op. 15, No. 5 (in C-sharp minor)
+N:Transposed down a major third from C-sharp minor to A minor so the
+N:melody stays within C4-A5. Three isolated low notes (bars 2, 26 and
+N:27) are folded up an octave to stay within C4-A5.
+N:Melody and chords derived from the Humdrum **kern score in the
+N:Mysterium Corpus (github.com/bel28kent/Mysterium, Muzgiz).
+M:6/8
+Q:3/8=52
+L:1/8
+%%MIDI gchord fzcfzc
+K:Am
+"B7"z B^A "F7"cB^D | "Am7"E^DG "Fmaj7"FEA | "Bm7"D3 "B7"^D2 B | "E7"A3 ^G3 |
+"E7"z e^d "Bb7"fe^G | "Dm7"A^Gc "Bbmaj7"^A=AD | "Em7"G3 "E7"^G2 e | "A7"d3 ^c^A=A |
+"Am7"c3- "Cm"cBc | "F#dim7"^GA^d =d^c=c | "Ebmaj7"^A3- "Gm7b5"A=A^A | "Edim7"^FG^c =cB^A |
+"F"AcB "F7"cd^d | "Am"ea^g "Am7"=gfe | "E7"fe^d e^AB | "Am"dcB cBA |
+"Am7"c3- "Cm"cBc | "F#dim7"^GA^d =d^c=c | "Ebmaj7"^A3- "Gm7b5"A=A^A | "Edim7"^FG^c =cB^A |
+"F"AcB "F7"cd^d | "Am"ea^g "Am7"=gfe | "E7"fe^d e^AB | "Dm7"dcB "F7"cBA |
+"B7"z B^A "F7"cB^D | "Am7"E^DG "Fmaj7"FEA | "Am"C3 "E"B3 | "Am"C3 A3 |]

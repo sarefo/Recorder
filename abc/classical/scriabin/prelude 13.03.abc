@@ -1,0 +1,19 @@
+X:1
+T:Prelude Op. 13 No. 3
+C:Alexander Scriabin
+O:Six Preludes, Op. 13, No. 3 (in G major)
+N:Transposed down a fifth from G major to C major so the entire melody
+N:sits cleanly within D4-D5 with no octave folds. The silent one-beat
+N:left-hand pickup before bar 1 is omitted.
+N:Melody and chords derived from the Humdrum **kern score in the
+N:Mysterium Corpus (github.com/bel28kent/Mysterium, Edition Peters).
+M:3/4
+Q:1/4=54
+L:1/8
+%%MIDI gchord fzczcz
+K:C
+"G7"G2 D2 E2 | "Am7"G2 c2 A2 | "G7"G2 D2 E2 | "Am7"G2 c2 "Cmaj7"B2 |
+"Fmaj7"A2 F3 "Dm7"E | "Dm7"D2 B2 A2 | "Em"G4 "Em7"G2 | "C"G6 |
+"Abmaj7"c2 ^G3 "Fm7"=G | "Fm7"F2 d2 c2 | "Gm"^A4 "Gm7"A2 | "Eb"^A6 |
+"Gbmaj7"^A2 ^F3 "Ebm7"=F | "Ebm7"^D2 c2 ^A2 | "Fm"^G4 "Fm7"G2 | "Db"^G4 "Dbmaj7"^F2 |
+"C"G4 "Em7"G2 | "C"G4 z2 | "C"z4 E2 | "C"E6- | "C"E6 |]

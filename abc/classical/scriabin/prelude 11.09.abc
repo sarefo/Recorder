@@ -1,0 +1,22 @@
+X:1
+T:Prelude Op. 11 No. 9
+C:Alexander Scriabin
+O:24 Preludes, Op. 11, No. 9 (in E major)
+N:Transposed down a major third from E major to C major so the entire
+N:melody sits cleanly within C4-C5 with no octave folds.
+N:Melody and chords derived from the Humdrum **kern score in the
+N:Mysterium Corpus (github.com/bel28kent/Mysterium, Edition Peters).
+M:3/4
+Q:1/4=66
+L:1/8
+%%MIDI gchord fzczcz
+K:C
+"F"z2 c2 "Dm7"G2 | "Dm7"F6- | "Db7"F2 F2 "G7"G2 | "G7"E2 D4 |
+"Fmaj7"z2 D2 "E7"E2 | "Am"C2 c2 "Cmaj7"B2 | "D7"A2 B2 "F#m7b5"A2 | "Dm7"A2 G2 "Gmaj7"z2 |
+"F"z2 c "Dm7"B (3:2:3AG3/2A/ | "Dm7"F6- | "Db7"F2 F2 "G7"G2 | "G7"E2 D2 "Bm7b5"z2 |
+"Fmaj7"z2 D4 | "Fmaj7"z2 D2 "E7"E2 | "Bbmaj7"z2 G4 | "Bbmaj7"z2 G2 "A7"A2 |
+"Dm"z2 A2 F2 | "Gm7"G6 | "Dm"z2 A2 F2 | "Bm7b5"G2 F2 D2 |
+"Am"z2 E2 C2 | "Dm7"D6 | "Am"z2 E2 C2 | "F"C6 |
+"Fm"z2 C4 | "Dm7b5"D6 | "E7"z2 D4 | "C+"E6 |
+"Dm7"z2 E4 | "F"F4- F z | "F"z2 c "Dm7"B (3:2:3AG3/2A/ | "Dm7"F4 "Am7"(3:2:3AG3/2A/ |
+"Dm7"F6 | "Em"E6 | "C"G6- | "C"G6 |]

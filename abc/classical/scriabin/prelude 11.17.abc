@@ -1,0 +1,19 @@
+X:1
+T:Prelude Op. 11 No. 17
+C:Alexander Scriabin
+O:24 Preludes, Op. 11, No. 17 (in A-flat major)
+N:Transposed down a semitone from A-flat major to G major (one sharp)
+N:so the entire melody sits cleanly within C4-G5 with no octave folds.
+N:Melody and chords derived from the Humdrum **kern score in the
+N:Mysterium Corpus (github.com/bel28kent/Mysterium, Edition Peters).
+M:6/4
+Q:1/4=92
+L:1/8
+%%MIDI gchord fzczczfzczcz
+K:G
+"Em7"d2 e2 g2 "B7"G2 A2 c2 | "Gmaj7"z2 d2 G2 "G"z6 |
+"Cmaj7"B2 c2 e2 "Am7"E2 F2 A2 | "B7"z2 B2 E2 "Em"z6 |
+"C"z2 G2 E2 "Cm"z2 ^D2 A2 | "G"z2 B2 D2 "Am7"z2 C2 e2 |
+"Em7"d2 e2 g2 "B7"G2 A2 c2 | "Gmaj7"z2 d2 G2 "G"z6 |
+"C"z2 G2 E2 "Cm"z2 ^D2 A2 | "G"z2 B2 D2 "Am7"z2 C2 e2 |
+"Em7"d2 e2 g2 "B7"G2 A2 c3/2 z/ | "Gmaj7"z2 d2 G2 "G"z6 |]

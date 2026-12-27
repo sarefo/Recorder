@@ -1,0 +1,22 @@
+X:1
+T:Prelude Op. 9 No. 1
+C:Alexander Scriabin
+O:Two Pieces for the Left Hand, Op. 9, No. 1 (in C-sharp minor)
+N:Transposed up a minor third from C-sharp minor to E minor (one sharp)
+N:so the entire melody sits cleanly within C4-F#5 with no octave folds.
+N:Melody and chords derived from the Humdrum **kern score in the
+N:Mysterium Corpus (github.com/bel28kent/Mysterium, Muzgiz).
+M:3/4
+Q:1/4=66
+L:1/8
+%%MIDI gchord fzczcz
+K:Em
+"C"c3/2c/ c2- "Cmaj7"c/B/d/c/ | "B7"c7/4B/4 B4 | "Bm7b5"B3/2B/ B2- "G#dim7"B/^A/c/B/ | "Am"B7/4A/4 A4 |
+"F"A3/2=f/ f3 "Fmaj7"e | "Dm7"ed z "Bm7b5"^c d^d | "Am"e3 "F#m7b5"e fc | "B"c2 B2 z2 |
+"B7"C3/2c/ c3 F | "Em"A7/4G/4 G3 z | "E7"E3/2e/ e3 B | "Am"d7/4c/4 c3 z |
+"C#7"=F3/2=f/ f3 z | "B7"E/^D^d/ d3 z | "C#7"=F3/2=f/ f3 z | "B7"E/^D^d/ d2 "Bm7"=d2 |
+"F#m"^c2 =c4- | "B7"c6 | "C"c3/2c/ c2- "Cmaj7"c/B/d/c/ | "B7"c7/4B/4 B4 |
+"Bm7b5"B3/2B/ B2- "G#dim7"B/^A/c/B/ | "Am"B7/4A/4 A4 | "F"A3/2=f/ f3 "Fmaj7"e | "Dm7"ed z "Bm7b5"^c d^d |
+"Am"e3 "F#m7"^d fe | "C7"e3 "F#7"^d e^A | "Em"B2- B/^A/c/B/ ^d/e/B/G/ | "Cmaj7"B2- B "F#m7b5"A/^G/ BA/G/ |
+"Cmaj7"B2- B "Am7b5"A/G/ G3/2F/ | "Em"E3 "E7"z3 | "Bm7b5"d7/4B/4 B4 | "Fmaj7"c7/4A/4 A4 |
+"F7"A2- A "Adim"^G BA | "E"^G6 |]

@@ -1,0 +1,31 @@
+X:1
+T:Impromptu à la Mazur Op. 2 No. 3
+C:Alexander Scriabin
+O:Three Pieces, Op. 2, No. 3 (in C major)
+N:Transposed down a fourth from C major to G major (one sharp) so the
+N:melody sits cleanly within C4-A5. Three isolated low eighth notes
+N:(bars 12, 52 and 67) are folded up an octave to stay within C4-A5.
+N:Melody and chords derived from the Humdrum **kern score in the
+N:Mysterium Corpus (github.com/bel28kent/Mysterium, P. Jurgenson).
+M:3/4
+Q:1/4=126
+L:1/8
+%%MIDI gchord fzczcz
+K:G
+"D7"D2 E3 F | "Bm7"FG A "Em7"G fe | "D7"d3/2E/ F2 B2 | "G"A2- A "Em7"G FE |
+"D7"D2 E3 F | "Bm7"FG A "Em7"G fe | "D7"d3/2E/ F2 B2 | "G"G6 |
+"Em"B2 e3 "Em7"d | "Am"(3cdc B "F#m7b5"A GF | "C7"E3 "C"E ^DE | "B7"FB F2 "D#dim"GA |
+"Em"B2 e3 "Em7"d | "Am"(3cdc B "F#m7b5"A GF | "B7"EF F3/2E/ F3/2G/ | "Em"E4 "Am7b5"^D2 |
+"D7"D2 E3 F | "Bm7"FG A "Em7"G fe | "D7"d3/2E/ F2 B2 | "G"A2- A "Em7"G FE |
+"D7"D2 E3 F | "Bm7"FG A "Em7"G fe | "D7"d3/2E/ F2 B2 | "G"G6 |
+"G7"G3/2G/ B2 B2 | "C"c2 G4 | "G7"B2 =F4 | "Am"A2 E4 |
+"G7"G3/2G/ B2 B2 | "C"c2 G4 | "D7"B2 F4 | "G"A2 G4 |
+"G7"G3/2G/ B2 B2 | "C"c2 G4 | "G7"B2 =F4 | "Am"A2 E4 |
+"G7"G3/2G/ B2 B2 | "C"c2 G4 | "G7"A2 D4 | "C"C2 z4 |
+"E7"D2 E3 "D7"F | "Bm7"FG A "Em7b5"G fe | "Em7b5"d3/2E/ F2 "D7"B2 | "Bm7"A2- A "C#m7b5"G FE |
+"Bm"D2 E3 "F#m7b5"F | "Gmaj7"FG A "A#dim7"G fe | "Am7"d3/2E/ F2 "Bm"B2 | "G"G6 |
+"Em"B2 e3 "Em7"d | "F#m7b5"c2 BA GF | "C7"E3 E ^DE | "B7"FB F2 "D#dim"GA |
+"Em"B2 e3 "Em7"d | "F#m7b5"c2 BA GF | "B7"EF FE F3/2G/ | "Em"E4 "Am7b5"^D2 |
+"D7"D2 E3 F | "Gmaj7"FG A "A#dim7"G fe | "Am7"d3/2E/ F2 "Bm"B2 | "G"A2- A "C#dim"G FE |
+"D7"D2 E3 F | "E7"F^G AG =fe | "E7"E2 F3 ^G | "Am"^GA B "A7"A a3/2g/ |
+"A7"fG A3 e | "D7"dD E3 "Am7"c | "D7"BG ^DE BA | "G"G2 z4 |]
