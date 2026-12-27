@@ -1419,8 +1419,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-12-26T03:38:04.098Z",
-      "playCount": 10,
+      "lastPlayed": "2026-12-27T17:14:28.805Z",
+      "playCount": 11,
       "createdAt": "2026-11-01T02:08:18.261Z",
       "updatedAt": "2026-11-01T02:19:13.542Z"
     },
@@ -7008,6 +7008,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "film/anything goes.abc",
+      "timestamp": "2026-12-27T17:14:28.805Z"
+    },
+    {
       "filePath": "japanese/sakura.abc",
       "timestamp": "2026-12-27T17:13:46.482Z"
     },
@@ -7082,10 +7086,6 @@
     {
       "filePath": "classical/chopin/mazurka op 33 no 3.abc",
       "timestamp": "2026-12-27T06:42:08.995Z"
-    },
-    {
-      "filePath": "classical/chopin/mazurka op 24 no 1.abc",
-      "timestamp": "2026-12-27T06:41:53.548Z"
     }
   ],
   "activity": {
