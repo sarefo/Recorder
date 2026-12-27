@@ -1001,8 +1001,8 @@
       "status": null,
       "favorite": false,
       "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
+      "lastPlayed": "2026-12-27T05:47:13.902Z",
+      "playCount": 1,
       "createdAt": "2026-12-27T05:21:57.545Z"
     },
     "classical/scriabin/prelude 11.22.abc": {
@@ -6782,6 +6782,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "classical/scriabin/prelude 11.17.abc",
+      "timestamp": "2026-12-27T05:47:13.902Z"
+    },
+    {
       "filePath": "classical/scriabin/prelude 11.15.abc",
       "timestamp": "2026-12-27T05:46:45.329Z"
     },
@@ -6856,10 +6860,6 @@
     {
       "filePath": "renaissance/bransle double.abc",
       "timestamp": "2026-12-26T10:37:53.140Z"
-    },
-    {
-      "filePath": "renaissance/ballet des baccanales.abc",
-      "timestamp": "2026-12-26T10:37:36.357Z"
     }
   ],
   "activity": {
@@ -7661,6 +7661,7 @@
       "classical/scriabin/prelude 11.11.abc": 1,
       "classical/scriabin/prelude 11.13.abc": 1,
       "classical/scriabin/prelude 11.15.abc": 1,
+      "classical/scriabin/prelude 11.17.abc": 1,
       "jazz/blue moon.abc": 2,
       "occitan/adiu paure carnaval.abc": 1,
       "occitan/ai vist lo lop.abc": 1,
@@ -9542,6 +9543,16 @@
         "transSeen": 1,
         "count": 1,
         "at": "2026-12-27T05:46:00.570Z"
+      }
+    },
+    "classical/scriabin/prelude 11.17.abc": {
+      "14": {
+        "pitch": "^F",
+        "prev": "E",
+        "pitchSeen": 1,
+        "transSeen": 1,
+        "count": 1,
+        "at": "2026-12-27T05:47:24.017Z"
       }
     },
     "film/anything goes.abc": {
@@ -13267,6 +13278,15 @@
         "57": {
           "state": "red",
           "pitch": "^c"
+        }
+      }
+    },
+    "classical/scriabin/prelude 11.17.abc": {
+      "at": "2026-12-27T05:47:14.013Z",
+      "notes": {
+        "14": {
+          "state": "red",
+          "pitch": "^F"
         }
       }
     },
