@@ -1135,8 +1135,8 @@
       "status": null,
       "favorite": false,
       "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
+      "lastPlayed": "2026-12-27T06:07:45.164Z",
+      "playCount": 1,
       "createdAt": "2026-12-27T05:21:57.545Z"
     },
     "classical/scriabin/prelude 11.10.abc": {
@@ -6960,6 +6960,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "classical/scriabin/prelude 11.09.abc",
+      "timestamp": "2026-12-27T06:07:45.164Z"
+    },
+    {
       "filePath": "classical/scriabin/prelude 11.05.abc",
       "timestamp": "2026-12-27T06:03:28.298Z"
     },
@@ -7034,10 +7038,6 @@
     {
       "filePath": "trinidadian/matilda.abc",
       "timestamp": "2026-12-27T04:55:05.165Z"
-    },
-    {
-      "filePath": "jazz/blue moon.abc",
-      "timestamp": "2026-12-27T04:47:44.876Z"
     }
   ],
   "activity": {
@@ -7837,6 +7837,7 @@
       "classical/scriabin/prelude 11.02.abc": 2,
       "classical/scriabin/prelude 11.04.abc": 1,
       "classical/scriabin/prelude 11.05.abc": 1,
+      "classical/scriabin/prelude 11.09.abc": 1,
       "classical/scriabin/prelude 11.10.abc": 1,
       "classical/scriabin/prelude 11.11.abc": 1,
       "classical/scriabin/prelude 11.13.abc": 1,
