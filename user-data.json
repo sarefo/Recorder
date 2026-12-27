@@ -5129,8 +5129,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-11-14T02:29:18.720Z",
-      "playCount": 10,
+      "lastPlayed": "2026-12-27T05:07:43.079Z",
+      "playCount": 11,
       "createdAt": "2026-10-14T17:54:41.333Z",
       "updatedAt": "2026-11-14T02:31:44.969Z"
     },
@@ -6617,6 +6617,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "pop/derniere danse.abc",
+      "timestamp": "2026-12-27T05:07:43.079Z"
+    },
+    {
       "filePath": "trinidadian/jump in the line.abc",
       "timestamp": "2026-12-27T04:58:58.637Z"
     },
@@ -6691,10 +6695,6 @@
     {
       "filePath": "jazz/blue bossa.abc",
       "timestamp": "2026-12-26T09:46:43.134Z"
-    },
-    {
-      "filePath": "klezmer/alter sher.abc",
-      "timestamp": "2026-12-26T08:56:16.879Z"
     }
   ],
   "activity": {
@@ -7489,6 +7489,7 @@
     "2026-12-27": {
       "classical/scriabin/prelude 11.02.abc": 1,
       "jazz/blue moon.abc": 2,
+      "pop/derniere danse.abc": 1,
       "trinidadian/jump in the line.abc": 3,
       "trinidadian/matilda.abc": 1
     }
