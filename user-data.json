@@ -2652,8 +2652,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-12-08T05:54:43.772Z",
-      "playCount": 11,
+      "lastPlayed": "2026-12-27T17:03:54.439Z",
+      "playCount": 12,
       "createdAt": "2026-09-22T12:46:37.240Z",
       "updatedAt": "2026-11-03T05:37:31.626Z"
     },
@@ -6611,8 +6611,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-12-01T11:09:21.108Z",
-      "playCount": 5,
+      "lastPlayed": "2026-12-27T17:03:44.647Z",
+      "playCount": 6,
       "createdAt": "2026-11-07T03:10:49.713Z",
       "updatedAt": "2026-11-15T04:46:13.471Z"
     },
@@ -7008,6 +7008,14 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "french/belle qui tiens ma vie.abc",
+      "timestamp": "2026-12-27T17:03:54.439Z"
+    },
+    {
+      "filePath": "tv/pippi longstocking.abc",
+      "timestamp": "2026-12-27T17:03:44.647Z"
+    },
+    {
       "filePath": "chinese/baobao yao shuijiao.abc",
       "timestamp": "2026-12-27T17:02:22.075Z"
     },
@@ -7078,14 +7086,6 @@
     {
       "filePath": "classical/scriabin/prelude 11.04.abc",
       "timestamp": "2026-12-27T06:02:58.229Z"
-    },
-    {
-      "filePath": "classical/scriabin/prelude 11.22.abc",
-      "timestamp": "2026-12-27T06:02:39.104Z"
-    },
-    {
-      "filePath": "classical/scriabin/prelude 11.02.abc",
-      "timestamp": "2026-12-27T06:01:07.908Z"
     }
   ],
   "activity": {
@@ -7912,7 +7912,9 @@
     },
     "2026-12-28": {
       "chinese/baobao yao shuijiao.abc": 2,
-      "film/james bond theme.abc": 1
+      "film/james bond theme.abc": 1,
+      "french/belle qui tiens ma vie.abc": 1,
+      "tv/pippi longstocking.abc": 1
     }
   },
   "statusLog": [
