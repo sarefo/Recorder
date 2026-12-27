@@ -786,8 +786,8 @@
       "status": null,
       "favorite": false,
       "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
+      "lastPlayed": "2026-12-27T06:41:27.549Z",
+      "playCount": 1,
       "createdAt": "2026-12-27T06:01:01.160Z"
     },
     "classical/chopin/funeral march.abc": {
@@ -802,8 +802,8 @@
       "status": null,
       "favorite": false,
       "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
+      "lastPlayed": "2026-12-27T06:40:51.968Z",
+      "playCount": 1,
       "createdAt": "2026-12-27T06:01:01.160Z"
     },
     "classical/chopin/mazurka op 33 no 3.abc": {
@@ -1168,12 +1168,13 @@
       "updatedAt": "2026-12-27T05:46:41.525Z"
     },
     "classical/scriabin/prelude 11.15.abc": {
-      "status": null,
+      "status": "needs-practice",
       "favorite": false,
       "notes": "",
-      "lastPlayed": "2026-12-27T06:39:00.152Z",
-      "playCount": 3,
-      "createdAt": "2026-12-26T12:09:31.486Z"
+      "lastPlayed": "2026-12-27T06:40:35.241Z",
+      "playCount": 4,
+      "createdAt": "2026-12-26T12:09:31.486Z",
+      "updatedAt": "2026-12-27T06:40:37.225Z"
     },
     "classical/scriabin/prelude 11.17.abc": {
       "status": "good",
@@ -6962,8 +6963,16 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "classical/chopin/etude op 10 no 3.abc",
+      "timestamp": "2026-12-27T06:41:27.549Z"
+    },
+    {
+      "filePath": "classical/chopin/mazurka op 24 no 1.abc",
+      "timestamp": "2026-12-27T06:40:51.968Z"
+    },
+    {
       "filePath": "classical/scriabin/prelude 11.15.abc",
-      "timestamp": "2026-12-27T06:39:00.152Z"
+      "timestamp": "2026-12-27T06:40:35.241Z"
     },
     {
       "filePath": "classical/scriabin/prelude 9.01.abc",
@@ -7032,14 +7041,6 @@
     {
       "filePath": "occitan/la cambo me fai mau.abc",
       "timestamp": "2026-12-27T05:13:51.815Z"
-    },
-    {
-      "filePath": "occitan/adiu paure carnaval.abc",
-      "timestamp": "2026-12-27T05:12:23.632Z"
-    },
-    {
-      "filePath": "pop/derniere danse.abc",
-      "timestamp": "2026-12-27T05:07:43.079Z"
     }
   ],
   "activity": {
@@ -7832,6 +7833,7 @@
       "yiddish/bei mir bist du schon.abc": 2
     },
     "2026-12-27": {
+      "classical/chopin/mazurka op 24 no 1.abc": 1,
       "classical/scriabin/album leaf 45.01.abc": 2,
       "classical/scriabin/etude 2.01.abc": 10,
       "classical/scriabin/impromptu 2.03.abc": 1,
@@ -8897,6 +8899,11 @@
       "path": "classical/scriabin/prelude 9.01.abc",
       "status": "needs-practice",
       "at": "2026-12-27T06:38:47.018Z"
+    },
+    {
+      "path": "classical/scriabin/prelude 11.15.abc",
+      "status": "needs-practice",
+      "at": "2026-12-27T06:40:37.225Z"
     }
   ],
   "marks": {
@@ -9456,6 +9463,24 @@
         "transSeen": 2,
         "count": 1,
         "at": "2026-11-15T05:01:26.341Z"
+      }
+    },
+    "classical/chopin/mazurka op 24 no 1.abc": {
+      "8": {
+        "pitch": "_B",
+        "prev": "A",
+        "pitchSeen": 29,
+        "transSeen": 5,
+        "count": 1,
+        "at": "2026-12-27T06:41:02.131Z"
+      },
+      "12": {
+        "pitch": "_e",
+        "prev": "d",
+        "pitchSeen": 25,
+        "transSeen": 7,
+        "count": 1,
+        "at": "2026-12-27T06:41:02.136Z"
       }
     },
     "classical/fucik/entry of the gladiators.abc": {
@@ -13406,6 +13431,28 @@
         "10": {
           "state": "red",
           "pitch": "_B"
+        }
+      }
+    },
+    "classical/chopin/etude op 10 no 3.abc": {
+      "at": "2026-12-27T06:41:27.669Z",
+      "notes": {
+        "11": {
+          "state": "red",
+          "pitch": "_B"
+        }
+      }
+    },
+    "classical/chopin/mazurka op 24 no 1.abc": {
+      "at": "2026-12-27T06:40:52.132Z",
+      "notes": {
+        "8": {
+          "state": "red",
+          "pitch": "_B"
+        },
+        "12": {
+          "state": "red",
+          "pitch": "_e"
         }
       }
     },
