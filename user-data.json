@@ -5001,8 +5001,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-12-09T07:16:36.481Z",
-      "playCount": 21,
+      "lastPlayed": "2026-12-27T05:13:51.815Z",
+      "playCount": 22,
       "createdAt": "2026-09-22T12:46:37.241Z",
       "updatedAt": "2026-10-20T06:00:14.877Z"
     },
@@ -6617,6 +6617,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "occitan/la cambo me fai mau.abc",
+      "timestamp": "2026-12-27T05:13:51.815Z"
+    },
+    {
       "filePath": "occitan/adiu paure carnaval.abc",
       "timestamp": "2026-12-27T05:12:23.632Z"
     },
@@ -6691,10 +6695,6 @@
     {
       "filePath": "jazz/moon river.abc",
       "timestamp": "2026-12-26T09:51:37.976Z"
-    },
-    {
-      "filePath": "jazz/autumn leaves.abc",
-      "timestamp": "2026-12-26T09:48:51.715Z"
     }
   ],
   "activity": {
@@ -7490,6 +7490,7 @@
       "classical/scriabin/prelude 11.02.abc": 1,
       "jazz/blue moon.abc": 2,
       "occitan/adiu paure carnaval.abc": 1,
+      "occitan/la cambo me fai mau.abc": 1,
       "pop/derniere danse.abc": 1,
       "trinidadian/jump in the line.abc": 3,
       "trinidadian/matilda.abc": 1
