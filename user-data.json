@@ -963,12 +963,13 @@
       "createdAt": "2026-12-27T05:21:57.545Z"
     },
     "classical/scriabin/prelude 11.10.abc": {
-      "status": null,
+      "status": "needs-practice",
       "favorite": false,
       "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-27T05:21:57.545Z"
+      "lastPlayed": "2026-12-27T05:33:54.069Z",
+      "playCount": 1,
+      "createdAt": "2026-12-27T05:21:57.545Z",
+      "updatedAt": "2026-12-27T05:34:35.152Z"
     },
     "classical/scriabin/prelude 11.11.abc": {
       "status": null,
@@ -6779,6 +6780,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "classical/scriabin/prelude 11.10.abc",
+      "timestamp": "2026-12-27T05:33:54.069Z"
+    },
+    {
       "filePath": "classical/scriabin/nocturne 9.02.abc",
       "timestamp": "2026-12-27T05:31:10.413Z"
     },
@@ -6853,10 +6858,6 @@
     {
       "filePath": "medieval/douce dame jolie.abc",
       "timestamp": "2026-12-26T10:36:21.607Z"
-    },
-    {
-      "filePath": "medieval/stella splendens.abc",
-      "timestamp": "2026-12-26T10:35:33.509Z"
     }
   ],
   "activity": {
@@ -7654,6 +7655,7 @@
       "classical/scriabin/mazurka 3.02.abc": 2,
       "classical/scriabin/nocturne 9.02.abc": 1,
       "classical/scriabin/prelude 11.02.abc": 1,
+      "classical/scriabin/prelude 11.10.abc": 1,
       "jazz/blue moon.abc": 2,
       "occitan/adiu paure carnaval.abc": 1,
       "occitan/ai vist lo lop.abc": 1,
@@ -8658,6 +8660,11 @@
       "path": "classical/scriabin/mazurka 3.02.abc",
       "status": "needs-practice",
       "at": "2026-12-27T05:29:28.225Z"
+    },
+    {
+      "path": "classical/scriabin/prelude 11.10.abc",
+      "status": "needs-practice",
+      "at": "2026-12-27T05:34:35.152Z"
     }
   ],
   "marks": {
@@ -9381,6 +9388,16 @@
         "transSeen": 2,
         "count": 1,
         "at": "2026-12-26T12:10:26.606Z"
+      }
+    },
+    "classical/scriabin/prelude 11.10.abc": {
+      "16": {
+        "pitch": "_B",
+        "prev": null,
+        "pitchSeen": 6,
+        "transSeen": 0,
+        "count": 1,
+        "at": "2026-12-27T05:34:04.192Z"
       }
     },
     "film/anything goes.abc": {
@@ -13023,6 +13040,15 @@
         "11": {
           "state": "red",
           "pitch": "^F"
+        }
+      }
+    },
+    "classical/scriabin/prelude 11.10.abc": {
+      "at": "2026-12-27T05:33:54.187Z",
+      "notes": {
+        "16": {
+          "state": "red",
+          "pitch": "_B"
         }
       }
     },
