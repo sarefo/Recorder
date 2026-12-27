@@ -1171,8 +1171,8 @@
       "status": null,
       "favorite": false,
       "notes": "",
-      "lastPlayed": "2026-12-27T05:46:45.329Z",
-      "playCount": 2,
+      "lastPlayed": "2026-12-27T06:39:00.152Z",
+      "playCount": 3,
       "createdAt": "2026-12-26T12:09:31.486Z"
     },
     "classical/scriabin/prelude 11.17.abc": {
@@ -1257,12 +1257,13 @@
       "createdAt": "2026-12-27T05:21:57.545Z"
     },
     "classical/scriabin/prelude 9.01.abc": {
-      "status": null,
-      "favorite": false,
+      "status": "needs-practice",
+      "favorite": true,
       "notes": "",
       "lastPlayed": "2026-12-27T06:36:47.034Z",
       "playCount": 1,
-      "createdAt": "2026-12-27T05:21:57.545Z"
+      "createdAt": "2026-12-27T05:21:57.545Z",
+      "updatedAt": "2026-12-27T06:38:48.178Z"
     },
     "classical/shostakovich/waltz 2.abc": {
       "status": null,
@@ -6961,6 +6962,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "classical/scriabin/prelude 11.15.abc",
+      "timestamp": "2026-12-27T06:39:00.152Z"
+    },
+    {
       "filePath": "classical/scriabin/prelude 9.01.abc",
       "timestamp": "2026-12-27T06:36:47.034Z"
     },
@@ -6991,10 +6996,6 @@
     {
       "filePath": "classical/scriabin/prelude 11.02.abc",
       "timestamp": "2026-12-27T06:01:07.908Z"
-    },
-    {
-      "filePath": "classical/scriabin/prelude 11.15.abc",
-      "timestamp": "2026-12-27T05:46:45.329Z"
     },
     {
       "filePath": "classical/scriabin/prelude 11.13.abc",
@@ -7843,7 +7844,7 @@
       "classical/scriabin/prelude 11.10.abc": 1,
       "classical/scriabin/prelude 11.11.abc": 1,
       "classical/scriabin/prelude 11.13.abc": 1,
-      "classical/scriabin/prelude 11.15.abc": 1,
+      "classical/scriabin/prelude 11.15.abc": 2,
       "classical/scriabin/prelude 11.17.abc": 7,
       "classical/scriabin/prelude 11.22.abc": 1,
       "classical/scriabin/prelude 9.01.abc": 3,
@@ -8891,6 +8892,11 @@
       "path": "classical/scriabin/etude 2.01.abc",
       "status": "needs-practice",
       "at": "2026-12-27T06:36:31.963Z"
+    },
+    {
+      "path": "classical/scriabin/prelude 9.01.abc",
+      "status": "needs-practice",
+      "at": "2026-12-27T06:38:47.018Z"
     }
   ],
   "marks": {
