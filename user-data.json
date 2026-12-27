@@ -926,8 +926,8 @@
       "status": null,
       "favorite": false,
       "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
+      "lastPlayed": "2026-12-27T05:31:10.413Z",
+      "playCount": 1,
       "createdAt": "2026-12-27T05:21:57.545Z"
     },
     "classical/scriabin/prelude 11.02.abc": {
@@ -6779,6 +6779,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "classical/scriabin/nocturne 9.02.abc",
+      "timestamp": "2026-12-27T05:31:10.413Z"
+    },
+    {
       "filePath": "classical/scriabin/mazurka 3.02.abc",
       "timestamp": "2026-12-27T05:27:40.002Z"
     },
@@ -6853,10 +6857,6 @@
     {
       "filePath": "medieval/stella splendens.abc",
       "timestamp": "2026-12-26T10:35:33.509Z"
-    },
-    {
-      "filePath": "medieval/trotto.abc",
-      "timestamp": "2026-12-26T10:34:59.220Z"
     }
   ],
   "activity": {
@@ -7652,6 +7652,7 @@
       "classical/scriabin/album leaf 45.01.abc": 2,
       "classical/scriabin/impromptu 2.03.abc": 1,
       "classical/scriabin/mazurka 3.02.abc": 2,
+      "classical/scriabin/nocturne 9.02.abc": 1,
       "classical/scriabin/prelude 11.02.abc": 1,
       "jazz/blue moon.abc": 2,
       "occitan/adiu paure carnaval.abc": 1,
@@ -12930,6 +12931,35 @@
         "11": {
           "state": "red",
           "pitch": "_e"
+        }
+      }
+    },
+    "classical/scriabin/nocturne 9.02.abc": {
+      "at": "2026-12-27T05:31:10.540Z",
+      "notes": {
+        "3": {
+          "state": "red",
+          "pitch": "^c"
+        },
+        "12": {
+          "state": "red",
+          "pitch": "^F"
+        },
+        "23": {
+          "state": "red",
+          "pitch": "^C"
+        },
+        "27": {
+          "state": "red",
+          "pitch": "^G"
+        },
+        "87": {
+          "state": "red",
+          "pitch": "^g"
+        },
+        "88": {
+          "state": "red",
+          "pitch": "^f"
         }
       }
     },
