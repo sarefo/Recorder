@@ -794,33 +794,36 @@
       "status": null,
       "favorite": false,
       "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
+      "lastPlayed": "2026-12-27T06:41:48.276Z",
+      "playCount": 1,
       "createdAt": "2026-10-04T06:43:58.354Z"
     },
     "classical/chopin/mazurka op 24 no 1.abc": {
-      "status": null,
+      "status": "needs-practice",
       "favorite": false,
       "notes": "",
-      "lastPlayed": "2026-12-27T06:40:51.968Z",
-      "playCount": 1,
-      "createdAt": "2026-12-27T06:01:01.160Z"
+      "lastPlayed": "2026-12-27T06:41:53.548Z",
+      "playCount": 2,
+      "createdAt": "2026-12-27T06:01:01.160Z",
+      "updatedAt": "2026-12-27T06:42:01.098Z"
     },
     "classical/chopin/mazurka op 33 no 3.abc": {
-      "status": null,
+      "status": "needs-practice",
       "favorite": false,
       "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-27T06:01:01.160Z"
+      "lastPlayed": "2026-12-27T06:42:08.995Z",
+      "playCount": 1,
+      "createdAt": "2026-12-27T06:01:01.160Z",
+      "updatedAt": "2026-12-27T06:42:24.946Z"
     },
     "classical/chopin/mazurka op 41 no 2.abc": {
-      "status": null,
+      "status": "needs-practice",
       "favorite": false,
       "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-27T06:01:01.160Z"
+      "lastPlayed": "2026-12-27T06:42:27.737Z",
+      "playCount": 1,
+      "createdAt": "2026-12-27T06:01:01.160Z",
+      "updatedAt": "2026-12-27T06:42:39.066Z"
     },
     "classical/chopin/mazurka op 6 no 4.abc": {
       "status": null,
@@ -882,8 +885,8 @@
       "status": null,
       "favorite": false,
       "notes": "",
-      "lastPlayed": "2026-10-04T10:31:56.413Z",
-      "playCount": 1,
+      "lastPlayed": "2026-12-27T06:42:42.874Z",
+      "playCount": 2,
       "createdAt": "2026-10-04T07:32:12.381Z"
     },
     "classical/chopin/nocturne op 15 no 3.abc": {
@@ -6963,12 +6966,28 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
-      "filePath": "classical/chopin/etude op 10 no 3.abc",
-      "timestamp": "2026-12-27T06:41:27.549Z"
+      "filePath": "classical/chopin/nocturne op 15 no 1.abc",
+      "timestamp": "2026-12-27T06:42:42.874Z"
+    },
+    {
+      "filePath": "classical/chopin/mazurka op 41 no 2.abc",
+      "timestamp": "2026-12-27T06:42:27.737Z"
+    },
+    {
+      "filePath": "classical/chopin/mazurka op 33 no 3.abc",
+      "timestamp": "2026-12-27T06:42:08.995Z"
     },
     {
       "filePath": "classical/chopin/mazurka op 24 no 1.abc",
-      "timestamp": "2026-12-27T06:40:51.968Z"
+      "timestamp": "2026-12-27T06:41:53.548Z"
+    },
+    {
+      "filePath": "classical/chopin/funeral march.abc",
+      "timestamp": "2026-12-27T06:41:48.276Z"
+    },
+    {
+      "filePath": "classical/chopin/etude op 10 no 3.abc",
+      "timestamp": "2026-12-27T06:41:27.549Z"
     },
     {
       "filePath": "classical/scriabin/prelude 11.15.abc",
@@ -7025,22 +7044,6 @@
     {
       "filePath": "classical/scriabin/mazurka 3.02.abc",
       "timestamp": "2026-12-27T05:27:40.002Z"
-    },
-    {
-      "filePath": "classical/scriabin/impromptu 2.03.abc",
-      "timestamp": "2026-12-27T05:22:48.779Z"
-    },
-    {
-      "filePath": "classical/scriabin/album leaf 45.01.abc",
-      "timestamp": "2026-12-27T05:22:12.154Z"
-    },
-    {
-      "filePath": "occitan/ai vist lo lop.abc",
-      "timestamp": "2026-12-27T05:17:33.628Z"
-    },
-    {
-      "filePath": "occitan/la cambo me fai mau.abc",
-      "timestamp": "2026-12-27T05:13:51.815Z"
     }
   ],
   "activity": {
@@ -7834,7 +7837,10 @@
     },
     "2026-12-27": {
       "classical/chopin/etude op 10 no 3.abc": 1,
-      "classical/chopin/mazurka op 24 no 1.abc": 1,
+      "classical/chopin/mazurka op 24 no 1.abc": 2,
+      "classical/chopin/mazurka op 33 no 3.abc": 1,
+      "classical/chopin/mazurka op 41 no 2.abc": 1,
+      "classical/chopin/nocturne op 15 no 1.abc": 1,
       "classical/scriabin/album leaf 45.01.abc": 2,
       "classical/scriabin/etude 2.01.abc": 10,
       "classical/scriabin/impromptu 2.03.abc": 1,
@@ -8905,6 +8911,21 @@
       "path": "classical/scriabin/prelude 11.15.abc",
       "status": "needs-practice",
       "at": "2026-12-27T06:40:37.225Z"
+    },
+    {
+      "path": "classical/chopin/mazurka op 24 no 1.abc",
+      "status": "needs-practice",
+      "at": "2026-12-27T06:42:01.098Z"
+    },
+    {
+      "path": "classical/chopin/mazurka op 33 no 3.abc",
+      "status": "needs-practice",
+      "at": "2026-12-27T06:42:24.946Z"
+    },
+    {
+      "path": "classical/chopin/mazurka op 41 no 2.abc",
+      "status": "needs-practice",
+      "at": "2026-12-27T06:42:39.066Z"
     }
   ],
   "marks": {
@@ -9492,6 +9513,60 @@
         "transSeen": 7,
         "count": 1,
         "at": "2026-12-27T06:41:02.136Z"
+      }
+    },
+    "classical/chopin/mazurka op 33 no 3.abc": {
+      "4": {
+        "pitch": "_B",
+        "prev": "c",
+        "pitchSeen": 38,
+        "transSeen": 8,
+        "count": 1,
+        "at": "2026-12-27T06:42:19.112Z"
+      },
+      "77": {
+        "pitch": "_e",
+        "prev": "=d",
+        "pitchSeen": 2,
+        "transSeen": 2,
+        "count": 1,
+        "at": "2026-12-27T06:42:19.115Z"
+      },
+      "93": {
+        "pitch": "_E",
+        "prev": "=B",
+        "pitchSeen": 1,
+        "transSeen": 1,
+        "count": 1,
+        "at": "2026-12-27T06:42:19.116Z"
+      }
+    },
+    "classical/chopin/mazurka op 41 no 2.abc": {
+      "8": {
+        "pitch": "^F",
+        "prev": "A",
+        "pitchSeen": 20,
+        "transSeen": 2,
+        "count": 1,
+        "at": "2026-12-27T06:42:37.895Z"
+      }
+    },
+    "classical/chopin/nocturne op 15 no 1.abc": {
+      "1": {
+        "pitch": "_B",
+        "prev": "F",
+        "pitchSeen": 14,
+        "transSeen": 3,
+        "count": 1,
+        "at": "2026-12-27T06:42:52.996Z"
+      },
+      "40": {
+        "pitch": "_e",
+        "prev": "d",
+        "pitchSeen": 2,
+        "transSeen": 1,
+        "count": 1,
+        "at": "2026-12-27T06:42:53.001Z"
       }
     },
     "classical/fucik/entry of the gladiators.abc": {
@@ -13454,6 +13529,27 @@
         }
       }
     },
+    "classical/chopin/funeral march.abc": {
+      "at": "2026-12-27T06:41:48.405Z",
+      "notes": {
+        "12": {
+          "state": "red",
+          "pitch": "_E"
+        },
+        "31": {
+          "state": "red",
+          "pitch": "_B"
+        },
+        "32": {
+          "state": "red",
+          "pitch": "_A"
+        },
+        "83": {
+          "state": "red",
+          "pitch": "_e"
+        }
+      }
+    },
     "classical/chopin/mazurka op 24 no 1.abc": {
       "at": "2026-12-27T06:40:52.132Z",
       "notes": {
@@ -13462,6 +13558,45 @@
           "pitch": "_B"
         },
         "12": {
+          "state": "red",
+          "pitch": "_e"
+        }
+      }
+    },
+    "classical/chopin/mazurka op 33 no 3.abc": {
+      "at": "2026-12-27T06:42:09.115Z",
+      "notes": {
+        "4": {
+          "state": "red",
+          "pitch": "_B"
+        },
+        "77": {
+          "state": "red",
+          "pitch": "_e"
+        },
+        "93": {
+          "state": "red",
+          "pitch": "_E"
+        }
+      }
+    },
+    "classical/chopin/mazurka op 41 no 2.abc": {
+      "at": "2026-12-27T06:42:27.893Z",
+      "notes": {
+        "8": {
+          "state": "red",
+          "pitch": "^F"
+        }
+      }
+    },
+    "classical/chopin/nocturne op 15 no 1.abc": {
+      "at": "2026-12-27T06:42:42.984Z",
+      "notes": {
+        "1": {
+          "state": "red",
+          "pitch": "_B"
+        },
+        "40": {
           "state": "red",
           "pitch": "_e"
         }
