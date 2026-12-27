@@ -1715,8 +1715,8 @@
       "status": "needs-practice",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-12-25T19:27:50.852Z",
-      "playCount": 1,
+      "lastPlayed": "2026-12-27T07:35:13.948Z",
+      "playCount": 2,
       "createdAt": "2026-12-25T17:56:50.869Z",
       "updatedAt": "2026-12-25T19:28:54.636Z"
     },
@@ -7008,6 +7008,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "film/james bond theme.abc",
+      "timestamp": "2026-12-27T07:35:13.948Z"
+    },
+    {
       "filePath": "jazz/corea/childrens song 06.abc",
       "timestamp": "2026-12-27T06:54:49.012Z"
     },
@@ -7082,10 +7086,6 @@
     {
       "filePath": "classical/scriabin/prelude 11.13.abc",
       "timestamp": "2026-12-27T05:44:29.692Z"
-    },
-    {
-      "filePath": "classical/scriabin/prelude 11.11.abc",
-      "timestamp": "2026-12-27T05:42:29.899Z"
     }
   ],
   "activity": {
@@ -7900,6 +7900,7 @@
       "classical/scriabin/prelude 11.17.abc": 7,
       "classical/scriabin/prelude 11.22.abc": 1,
       "classical/scriabin/prelude 9.01.abc": 3,
+      "film/james bond theme.abc": 1,
       "jazz/blue moon.abc": 2,
       "jazz/corea/childrens song 06.abc": 2,
       "occitan/adiu paure carnaval.abc": 1,
@@ -10385,6 +10386,14 @@
         "transSeen": 5,
         "count": 1,
         "at": "2026-12-25T19:28:01.029Z"
+      },
+      "56": {
+        "pitch": "_A",
+        "prev": "A",
+        "pitchSeen": 1,
+        "transSeen": 1,
+        "count": 1,
+        "at": "2026-12-27T07:35:58.574Z"
       }
     },
     "film/lets call the whole thing off.abc": {
@@ -14238,7 +14247,7 @@
       }
     },
     "film/james bond theme.abc": {
-      "at": "2026-12-25T19:27:51.027Z",
+      "at": "2026-12-27T07:35:48.567Z",
       "notes": {
         "1": {
           "state": "red",
@@ -14247,6 +14256,10 @@
         "14": {
           "state": "red",
           "pitch": "_B"
+        },
+        "56": {
+          "state": "red",
+          "pitch": "_A"
         }
       }
     },
