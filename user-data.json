@@ -3590,12 +3590,13 @@
       "createdAt": "2026-12-27T06:54:40.097Z"
     },
     "jazz/corea/childrens song 06.abc": {
-      "status": null,
-      "favorite": false,
+      "status": "needs-practice",
+      "favorite": true,
       "notes": "",
       "lastPlayed": "2026-12-27T06:54:49.012Z",
       "playCount": 1,
-      "createdAt": "2026-12-27T06:54:40.097Z"
+      "createdAt": "2026-12-27T06:54:40.097Z",
+      "updatedAt": "2026-12-27T06:55:51.072Z"
     },
     "jazz/corea/childrens song 14.abc": {
       "status": null,
@@ -8974,6 +8975,11 @@
       "path": "classical/chopin/nocturne op 15 no 1.abc",
       "status": "needs-practice",
       "at": "2026-12-27T06:43:39.505Z"
+    },
+    {
+      "path": "jazz/corea/childrens song 06.abc",
+      "status": "needs-practice",
+      "at": "2026-12-27T06:55:49.767Z"
     }
   ],
   "marks": {
