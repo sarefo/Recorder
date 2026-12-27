@@ -668,11 +668,88 @@ class AbcFileList {
                 "added": "2026-10-04"
         },
         {
+                "name": "Etude Op. 10 No. 3 (Tristesse)",
+                "file": "classical/chopin/etude op 10 no 3.abc",
+                "category": "classical/chopin",
+                "hash": "69d7f052d8",
+                "added": "2026-12-27"
+        },
+        {
                 "name": "Funeral March",
                 "file": "classical/chopin/funeral march.abc",
                 "category": "classical/chopin",
                 "hash": "d30b67a983",
                 "added": "2026-10-04"
+        },
+        {
+                "name": "Mazurka Op. 24 No. 1",
+                "file": "classical/chopin/mazurka op 24 no 1.abc",
+                "category": "classical/chopin",
+                "hash": "0f53562bba",
+                "added": "2026-12-27"
+        },
+        {
+                "name": "Mazurka Op. 33 No. 3",
+                "file": "classical/chopin/mazurka op 33 no 3.abc",
+                "category": "classical/chopin",
+                "hash": "002a38ac99",
+                "added": "2026-12-27"
+        },
+        {
+                "name": "Mazurka Op. 41 No. 2",
+                "file": "classical/chopin/mazurka op 41 no 2.abc",
+                "category": "classical/chopin",
+                "hash": "bc4df8bc34",
+                "added": "2026-12-27"
+        },
+        {
+                "name": "Mazurka Op. 6 No. 4",
+                "file": "classical/chopin/mazurka op 6 no 4.abc",
+                "category": "classical/chopin",
+                "hash": "3a700ef717",
+                "added": "2026-12-27"
+        },
+        {
+                "name": "Mazurka Op. 67 No. 2",
+                "file": "classical/chopin/mazurka op 67 no 2.abc",
+                "category": "classical/chopin",
+                "hash": "b1fce00715",
+                "added": "2026-12-27"
+        },
+        {
+                "name": "Mazurka Op. 67 No. 3",
+                "file": "classical/chopin/mazurka op 67 no 3.abc",
+                "category": "classical/chopin",
+                "hash": "5e28cc834e",
+                "added": "2026-12-27"
+        },
+        {
+                "name": "Mazurka Op. 68 No. 2",
+                "file": "classical/chopin/mazurka op 68 no 2.abc",
+                "category": "classical/chopin",
+                "hash": "25aa8a8bf6",
+                "added": "2026-12-27"
+        },
+        {
+                "name": "Mazurka Op. 68 No. 3",
+                "file": "classical/chopin/mazurka op 68 no 3.abc",
+                "category": "classical/chopin",
+                "hash": "4dce5ece59",
+                "added": "2026-12-27"
+        },
+        {
+                "name": "Mazurka Op. 68 No. 4",
+                "file": "classical/chopin/mazurka op 68 no 4.abc",
+                "category": "classical/chopin",
+                "hash": "8b9c189ae5",
+                "added": "2026-12-27"
+        },
+        {
+                "name": "Mazurka Op. 7 No. 2",
+                "file": "classical/chopin/mazurka op 7 no 2.abc",
+                "category": "classical/chopin",
+                "hash": "af0681d8db",
+                "added": "2026-12-27"
         },
         {
                 "name": "Nocturne Op. 15 No. 1",
@@ -710,6 +787,76 @@ class AbcFileList {
                 "added": "2026-10-04"
         },
         {
+                "name": "Prelude Op. 28 No. 11",
+                "file": "classical/chopin/prelude op 28 no 11.abc",
+                "category": "classical/chopin",
+                "hash": "76f024f4e3",
+                "added": "2026-12-27"
+        },
+        {
+                "name": "Prelude Op. 28 No. 13",
+                "file": "classical/chopin/prelude op 28 no 13.abc",
+                "category": "classical/chopin",
+                "hash": "469bb6cce1",
+                "added": "2026-12-27"
+        },
+        {
+                "name": "Prelude Op. 28 No. 15 (Raindrop)",
+                "file": "classical/chopin/prelude op 28 no 15.abc",
+                "category": "classical/chopin",
+                "hash": "9909a552d9",
+                "added": "2026-12-27"
+        },
+        {
+                "name": "Prelude Op. 28 No. 20",
+                "file": "classical/chopin/prelude op 28 no 20.abc",
+                "category": "classical/chopin",
+                "hash": "d540503bb5",
+                "added": "2026-12-27"
+        },
+        {
+                "name": "Prelude Op. 28 No. 4",
+                "file": "classical/chopin/prelude op 28 no 4.abc",
+                "category": "classical/chopin",
+                "hash": "3a2f854f53",
+                "added": "2026-12-27"
+        },
+        {
+                "name": "Prelude Op. 28 No. 7",
+                "file": "classical/chopin/prelude op 28 no 7.abc",
+                "category": "classical/chopin",
+                "hash": "847d994136",
+                "added": "2026-12-27"
+        },
+        {
+                "name": "Prelude Op. 28 No. 9",
+                "file": "classical/chopin/prelude op 28 no 9.abc",
+                "category": "classical/chopin",
+                "hash": "000891ab3d",
+                "added": "2026-12-27"
+        },
+        {
+                "name": "Valse Op. 34 No. 2",
+                "file": "classical/chopin/valse op 34 no 2.abc",
+                "category": "classical/chopin",
+                "hash": "f0f3dc7b25",
+                "added": "2026-12-27"
+        },
+        {
+                "name": "Valse Op. 64 No. 2",
+                "file": "classical/chopin/valse op 64 no 2.abc",
+                "category": "classical/chopin",
+                "hash": "ad9fa4e48e",
+                "added": "2026-12-27"
+        },
+        {
+                "name": "Valse Op. 69 No. 1 (L'Adieu)",
+                "file": "classical/chopin/valse op 69 no 1.abc",
+                "category": "classical/chopin",
+                "hash": "5e13bd45b4",
+                "added": "2026-12-27"
+        },
+        {
                 "name": "Valse Op. 69 No. 2",
                 "file": "classical/chopin/valse op 69 no 2.abc",
                 "category": "classical/chopin",
@@ -722,6 +869,13 @@ class AbcFileList {
                 "category": "classical/chopin",
                 "hash": "0db4ef6a15",
                 "added": "2026-10-04"
+        },
+        {
+                "name": "\u017byczenie (The Maiden's Wish) Op. 74 No. 1",
+                "file": "classical/chopin/zyczenie op 74 no 1.abc",
+                "category": "classical/chopin",
+                "hash": "3642c83d18",
+                "added": "2026-12-27"
         },
         {
                 "name": "10. M. John Langtons Pavan",

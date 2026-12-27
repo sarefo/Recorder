@@ -1,0 +1,17 @@
+X:1
+T:Prelude Op. 28 No. 7
+C:Frédéric Chopin
+O:24 Preludes, Op. 28, No. 7 (in A major)
+N:Complete 16-bar prelude, transposed down a major third from A major
+N:to F major so the melody spans exactly C4-A5 with no octave folds.
+N:The final bar stops after 2 beats to meet the 1-beat pickup on loop.
+N:Melody and chords from craigsapp/chopin-preludes (**kern).
+M:3/4
+Q:1/4=96
+L:1/8
+%%MIDI gchord fzczcz
+K:F
+C2 | "C7"A3/2B/ G2 G2 | "C7"G4 d2 | "F"=B3/2c/ f2 f2 | "F"f4 A2 |
+"C7"^F3/2G/ B2 B2 | "C7"B4 E2 | "Fmaj7"E3/2F/ A2 A2 | "F"A4 C2 |
+"C7"A3/2B/ G2 G2 | "C7"G4 d2 | "F"=B3/2c/ a2 a2 | "D7"a4 A2 |
+"Gm7"A3/2B/ d2 d2 | "C7"d4 E2 | "F"G3/2F/ f2 f2 | "F"f4 |]

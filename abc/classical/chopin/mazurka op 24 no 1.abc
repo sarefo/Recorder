@@ -1,0 +1,29 @@
+X:1
+T:Mazurka Op. 24 No. 1
+C:Frédéric Chopin
+O:Four Mazurkas, Op. 24, No. 1 (in G minor)
+N:Complete 64-bar mazurka (repeats played once) in the original key
+N:(G minor); the entire melody fits C#4-G5 with no octave folds.
+N:Last bar stops after 2 beats for the pickup; grace notes omitted.
+N:Melody and chords from craigsapp/chopin-mazurkas (**kern).
+M:3/4
+Q:1/4=108
+L:1/8
+%%MIDI gchord fzczcz
+K:Gm
+A2- | "D7"A z/ ^F/ D2 F2 | "Gm"G4 AB | "Cm"c z/ d/ e2 ^f2 | "Gm"g d3 B2 |
+"D7"A z/ ^F/ D2 F2 | "Gm"G4 d3/2_d/ | "Bbdim7"B z/ A/ G2 ^F2 | D4 A2- |
+"D7"A^F D2 B3/2A/ | "Gm"G4 AB | "Cm"c z/ d/ e2 ^f2 | "Gm"g d3 B2 |
+"D7"A z/ ^F/ D2 F2 | "Gm"G4 d3/2_d/ | "A7"BA G2 ^F2 | D6 |
+"F7"F2 (3GAG F2 | "F7"(3GAG F2 g2 | "F7"(3fgf =e3 _e | "Bb"(3efe d4 |
+"F7"F2 (3GAG F2 | "F7"(3GAG F2 e2 | "F7"(3ded _d3 c | "Bbmaj7"(3cdc B2 AG |
+"F7"F2 (3GAG F2 | "F7"(3GAG F2 g2 | "F7"(3fgf =e3 _e | "Bb"(3efe d4 |
+"F7"F2 (3GAG F2 | "F7"(3GAG F2 e2 | "F7"(3ded _d3 c | "Bb"(3cdc B3 =B |
+"Bb7"c z/ B/ _A3 c | "Eb"c z/ B/ G3 c | "Bb7"c z/ B/ _A3 c | "Eb"c z/ B/ e2 g2 |
+"Eb"f3/2e/ c2 e2 | "Eb"f z/ e/ c2 e2 | "Ebmaj7"c3/2B/ _A3 c | "Eb"c3/2B/ G4 |
+"Bb7"c z/ B/ _A3 c | "Eb"c z/ B/ G3 B | "Bb7"c z/ B/ _A3 c | "Eb"c z/ B/ e2 g2 |
+"Eb"f3/2e/ c2 e2 | "Eb"f z/ e/ c2 e2 | "Ebmaj7"c3/2B/ _A3 c | "Eb7"c3/2B/ G4 |
+"D7"AC/^F/ D2 F2 | "Gm"G4 AB | "Cm"c z/ d/ e2 ^f2 | "Gm"g d3 B2 |
+"D7"A z/ ^F/ D2 F2 | "Gm"G4 d3/2_d/ | "A7"BA G2 ^F2 | D4 A2- |
+"D7"A z/ ^F/ _D=D B3/2A/ | "Gm"G4 AB | "Cm"c z/ d/ e2 ^f2 | "Gm"g d3 B2 |
+"D7"A z/ ^F/ D2 F2 | "Gm"G3 d e z/ d/ | "D7"_d=d A2 BA | "Gm"G2 g2 |]

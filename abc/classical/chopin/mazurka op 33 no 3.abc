@@ -1,0 +1,25 @@
+X:1
+T:Mazurka Op. 33 No. 3
+C:Frédéric Chopin
+O:Four Mazurkas, Op. 33, No. 3 (in C major)
+N:Complete 48-bar mazurka, transposed down a whole tone from C major
+N:to B-flat major (C4-A5). Only the single high Bb5 octave jump in
+N:bar 16 is folded down an octave; grace notes are omitted.
+N:Melody and chords from craigsapp/chopin-mazurkas (**kern).
+M:3/4
+Q:1/4=120
+L:1/8
+%%MIDI gchord fzczcz
+K:Bb
+F2 | "F7"c2 d3 c | "Bbmaj7"B3/2A/ B3 =B | "F7"c3/2_d/ =d3 c | "Bbmaj7"B3/2A/ B4 |
+"D7"A2 B3 A | "G7"G3/2^F/ G3 A | "C7"B3/2=B/ d3 c | "F7"=BA/c/ f4 |
+"F7"c2 d3 c | "Bbmaj7"B3/2A/ B3 =B | "F7"c3/2_d/ =d3 c | "Bbmaj7"B3/2A/ B4 |
+"Cm7"G2 A3 G | "F7"F3/2=E/ F3 G | "F7"AF/B/ d3 c | "Bbmaj7"AD/B/ B2 B2- |
+"Bm"B_A ^F2 D2 | "Gbmaj7"C_D F2 ^F2 | "Db7"G_A B2 =B2 | "Gbdim7"c4 _d2- |
+"Db7"_d=d e3 _d | "Gb"=B_B =B3 _B | "Db7"AB =B3 _B | "Gb"_A^F A2 F2 |
+"Db7"B=B E2 F2 | "Gbmaj7"C_D F2 ^F2 | "Db7"G_A B2 =B2 | "Gbdim7"c4 _d2 |
+"Db7"_d=d e3 _d | "Gb"=B_B =B2 _B2 | "Db7"AB =B3 _B | "Gb"_A^F A3 F |
+"F7"c2 d3 c | "Bbmaj7"B3/2A/ B3 =B | "F7"c3/2_d/ =d3 c | "Bbmaj7"B3/2A/ B4 |
+"D7"A2 B3 A | "G7"G3/2^F/ G3 A | "C7"B3/2=B/ d3 c | "F7"=BA/c/ f4 |
+"F7"c2 d3 c | "Bbmaj7"B3/2A/ B3 =B | "F7"c3/2_d/ =d3 c | "Bbmaj7"B3/2A/ B4 |
+"Cm7"G2 A3 G | "F7"F3/2=E/ F3 G | "F7"AF/B/ d3 c | "Bbmaj7"AD/B/ B2 |]

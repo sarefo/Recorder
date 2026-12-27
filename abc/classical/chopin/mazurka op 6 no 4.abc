@@ -1,0 +1,19 @@
+X:1
+T:Mazurka Op. 6 No. 4
+C:Frédéric Chopin
+O:Four Mazurkas, Op. 6, No. 4 (in E-flat minor)
+N:Complete 24-bar mazurka, transposed down a semitone from E-flat
+N:minor to D minor (one flat) so the melody fits C#4-D5 with no
+N:octave folds. Last bar stops after 2 beats for the pickup on loop.
+N:Melody and chords from craigsapp/chopin-mazurkas (**kern).
+M:3/4
+Q:1/4=144
+L:1/8
+%%MIDI gchord fzczcz
+K:Dm
+A2- | "D7"Ad c2 BA | "Em7b5"GB E2 A2- | "D7"Ad c2 BA | "Gm7"GE _D2 =D2 |
+"D7"Ad c2 BA | "Em7b5"G B3 A2 | "D7"Ad c2 BA | "Em7b5"G E3 D2 |
+"G7"A2 (3=BcB AB | "Cm"dc G2 A2 | "Bb"cB F2 G2 | "A7"BA E2 D2 |
+"G7"A2 (3=BcB AB | "F7"dE/c/ GA GA | "Bb"cB FG FG | "A7"B_D/A/ E2 =D2 |
+"D7"Ad c2 BA | "Em7b5"GB E2 A2- | "D7"Ad c2 BA | "Gm7"GE _D2 =D2 |
+"D7"Ad c2 BA | "Em7b5"G B3 A2- | "D7"Ad c2 BA | "Gdim7"G E3 |]

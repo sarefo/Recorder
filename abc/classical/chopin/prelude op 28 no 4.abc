@@ -1,0 +1,21 @@
+X:1
+T:Prelude Op. 28 No. 4
+C:Frédéric Chopin
+O:24 Preludes, Op. 28, No. 4 (in E minor)
+N:Complete 25-bar prelude, transposed up a semitone from E minor to
+N:F minor so the melody stays in C4-Ab5. Only the single climax peak
+N:in bar 17 (Db6) is folded down an octave to Db5; the final bar
+N:stops after 3 beats for the looping pickup.
+N:Melody and chords from craigsapp/chopin-preludes (**kern).
+M:2/2
+Q:1/2=42
+L:1/8
+%%MIDI gchord fcccfccc
+K:Fm
+C3/2c/ | "Fm"c6 "Dbmaj7"d2 | "Gm7"c6 "Gdim7"d2 | "Gb7"c6 "Gbdim7"d2 | "F7"c6 "Fm7"=B2 |
+"Bbm7"B6 "Gm7b5"c2 | "Gm7b5"B6 "Edim7"c2 | "Eb7"B6 c3/2B/ | "Ebm7"B6 "Ebdim7"=A2- |
+"Db+"=A2 Bc "Bbm"ed FB | "C7"G6 "Gm7b5"B2 | "C7"G6 "Gm7b5"B2 | "C7"AG DC "C"=EG (3edc |
+"Fm"c6 "Dbmaj7"d2 | "Gm7"c6 "Gb7"d2 | "Gbdim7"c6 "F7"d2 | "Fdim7"c3/2=B/ B2 "Ddim7"a2 g3/2f/ |
+"C7"f=e de "Ab+"ef ac | "Bbm"ed (3fFB "C7"G3 B | "C7"G6 "Gm7b5"B2 | "C7"G6- G3/2"C7"F/ |
+"Db"F6 "Db7"G2 | "Fm"F6 "C7"G2 | "Db7"F4 z4 | "C7"F4 "C"C4 |
+"Fm"F6 |]

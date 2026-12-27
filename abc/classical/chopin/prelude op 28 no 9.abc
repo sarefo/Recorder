@@ -1,0 +1,17 @@
+X:1
+T:Prelude Op. 28 No. 9
+C:Frédéric Chopin
+O:24 Preludes, Op. 28, No. 9 (in E major)
+N:Complete 12-bar prelude, transposed up a fourth from E major to
+N:A major so the chorale melody fits C#4-C#5 with no octave folds.
+N:Inner triplet accompaniment is carried by the chord symbols.
+N:Melody and chords from craigsapp/chopin-preludes (**kern).
+M:4/4
+Q:1/4=46
+L:1/8
+%%MIDI gchord bzzzbzzz
+K:A
+"Amaj7"E2 E3/2E/ "A"E2 F2 | "Bm"F2 G3/2G/ "E"G2 G2 | "F#m7"A2 A3/2A/ "E"A2 G3/2G/ |
+"F#m7"G2 G3/2F/ "G#m7b5"F2 F3/2E/ | "Amaj7"(3:2:2C2C E3/2E/ "C7"E2 E3/2E/ | "Am7b5"=F2 =G2 "F7"A2 A3/2A/ |
+"D7"A2 A3/2A/ "Cm7b5"_B2 =c2 | "G#7"cG G3/2F/ "C#m"=F3/2E/ E3/2E/ | "Amaj7"E2 E7/4E/4 "A"E2 =F2 |
+"A#maj7"=F2 F7/4F/4 "D#maj7"F2 =G3/2G/ | "Cm"=G2 G7/4G/4 "Cmaj7"G2 ^G7/4A/4 | "A"A2 A7/4A/4 A4 |]

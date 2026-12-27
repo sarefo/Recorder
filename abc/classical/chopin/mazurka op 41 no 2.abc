@@ -1,0 +1,29 @@
+X:1
+T:Mazurka Op. 41 No. 2
+C:Frédéric Chopin
+O:Four Mazurkas, Op. 41, No. 2 (in E minor)
+N:Complete 68-bar mazurka in the original key (E minor); the entire
+N:melody fits D#4-E5 with no octave folds. Grace notes are omitted.
+N:Melody and chords from craigsapp/chopin-mazurkas (**kern).
+M:3/4
+Q:1/4=96
+L:1/8
+%%MIDI gchord fzczcz
+K:Em
+"E7"B2 B2 c3/2B/ | "Am"B2 A3/2^G/ A2 | "B7"F2 F2 G3/2F/ | "Em"FE E^D E2 |
+"E7"B2 B2 c3/2B/ | "Am"eB A^G A2 | "C"cG =F2 E3/2G/ | "Em"E4 B2 |
+"E7"B2 B2 c3/2B/ | "Am"B2 A3/2^G/ A2 | "B7"F2 F2 G3/2F/ | "Em"FE E^D EG |
+"E7"B2 B2 c3/2B/ | "Am"eB A^G A2 | "C"cG =F2 E3/2G/ | "Em"E6 |
+"B"^D4 E2 | "B"F2 ^d3- d/d/ | "Bmaj7"^d4 d2 | "Bmaj7"^d4 d2 |
+"Bmaj7"^d2 ^DE _B^G | "B"F2 ^d3- d/d/ | "D#m"^d4 d2 | "D#m"^d4 d2 |
+"B"^d2 ^D2 E2 | "B"F2 ^d3- d/d/ | "Bmaj7"^d4 d2 | "Bmaj7"^d4 d2 |
+"Bmaj7"^d2 ^DE (3_B^GF | "B"F2 ^d3- d/d/ | "D#m"^d4 d2 | "D#m"^d4 d2 |
+"G#7"^d2 e3 d | "C#m7"^c=c ^c4 | "F#7"^d^c ^GF Bc | "Bmaj7"^d6 |
+"Fm7b5"B2 ^c3 B | "A#7"_BA B4 | "Gdim7"_B2 =B3 G | "G#m7"_BA ^G2 FE |
+"B"^D4 E2 | "B"F2 ^d3- d/d/ | "Bmaj7"^d4 d2 | "Bmaj7"^d4 d2 |
+"Bmaj7"^d2 ^DE _B^G | "B"F2 ^d3- d/d/ | "D#m"^d4 d2 | "D#m"^d4 d2 |
+"B"^d2 ^D2 E2 | "B"F2 ^d3- d/d/ | "Bmaj7"^d4 d2 | "Bmaj7"^d4 d2 |
+"Bmaj7"^d2 ^DE (3_B^GF | "B"F2 ^d3- d/d/ | "D#m"^d4 d2 | "D#m"^d4 d2 |
+"E7"e2 e2 e2 | "Am"e6 | "B7"B2 B2 B2 | "Em"B6 |
+"E7"e2 e2 e2 | "Am"e6 | "C"cG =F2 E3/2G/ | "Em"E4- E3/2G/ |
+"Em"E4- E3/2G/ | "Am7"E4 G2 | "C"cG =F2 E3/2G/ | "Em"E6 |]

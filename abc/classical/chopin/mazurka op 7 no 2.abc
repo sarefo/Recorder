@@ -1,0 +1,22 @@
+X:1
+T:Mazurka Op. 7 No. 2
+C:Frédéric Chopin
+O:Five Mazurkas, Op. 7, No. 2 (in A minor)
+N:Complete minor main section (bars 1-32, omitting the A-major trio),
+N:transposed down a whole tone from A minor to G minor (two flats)
+N:so the entire melody fits C#4-Ab5 with no octave folds. Last bar
+N:stops after 2 beats for the pickup; grace notes are omitted.
+N:Melody and chords from craigsapp/chopin-mazurkas (**kern).
+M:3/4
+Q:1/4=132
+L:1/8
+%%MIDI gchord fzczcz
+K:Gm
+d2 | "Cm"e3/2d/ c2 e2 | "Ebmaj7"e4 d2 | "D7"(3c/d/c/ =B c_d =dA | "C7"c4 B2 |
+"Gm"(3GAG ^F2 G2 | "Dm"A2 d4 | "F+"AF DA _D2 | "Dm"D4 d2 |
+"Cm"e3/2d/ c2 e2 | "Ebmaj7"e4 d2 | "D7"(3c/d/c/ =B c_d =dA | "Cm7"c4 B2 |
+"Eb7"(3G_AG F2 G2 | "Ab"_A2 c2 z2 | "D7"G3/2^F/ D2 F2 | "Gm"G4 A2 |
+"F#7"Bc _d2 d3/2e/ | "C#+"_d4 c2 | "F#7"Bc _d2 d3/2e/ | "Ebm7b5"_d4 c2 |
+"Abdim7"_a4 =B2 | "Gm7"g4 B2 | "F#dim7"^f4 A2 | "Fdim7"f3 _A Gd |
+"Cm"ed c2 e2 | "Ebmaj7"e4 d2 | "D7"(3c/d/c/ =B c_d =dA | "Cm7"c4 B2 |
+"Eb7"(3G_AG F2 G2 | "Ab"_A2 c2 z2 | "D7"G3/2^F/ D2 F2 | "G"G4 |]

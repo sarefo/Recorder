@@ -1,0 +1,20 @@
+X:1
+T:Mazurka Op. 68 No. 3
+C:Frédéric Chopin
+O:Four Mazurkas, Op. 68, No. 3 (in F major, posth.)
+N:Opening A and B sections (bars 1-32) in the original key (F major),
+N:omitting the high rustic trio. Fits C4-A5 with no octave folds.
+N:Melody and chords from craigsapp/chopin-mazurkas (**kern).
+M:3/4
+Q:1/4=132
+L:1/8
+%%MIDI gchord fzczcz
+K:F
+"F"c3/2c/ c2 f2 | "Cmaj7"e3/2d/ c4 | "Dm"A3/2A/ A2 d2 | "Am"c3/2B/ A4 |
+"Bb"F3/2F/ F2 B2 | "F"A3/2G/ F2 B2 | "G7"A3/2G/ F2 G2 | "C"E3/2D/ C4 |
+"F"c3/2c/ c2 f2 | "Cmaj7"e3/2d/ c4 | "Dm"A3/2A/ A2 d2 | "Am"c3/2B/ A4 |
+"Bb"F3/2F/ F2 B2 | "F"A3/2G/ F2 B2 | "Gm7"A3/2G/ F2 G2 | "Dm7"DE F4 |
+"Dm"a3/2a/ a2 f2 | "Dbm7"e3/2d/ e2 _d2 | "Dm"a3/2a/ a2 f2 | "Dbm7"e3/2d/ =B4 |
+"Dm"a3/2a/ a2 f2 | "Dbm7"e3/2d/ e2 _d2 | "Dm"a3/2a/ a2 f2 | "A"e3/2_d/ A4 |
+"C7"c3/2c/ c2 f2 | "Cmaj7"e3/2d/ c4 | "Dm"A3/2A/ A2 d2 | "Am"c3/2B/ A4 |
+"Bb"F3/2F/ F2 B2 | "F"A3/2G/ F2 B2 | "Gm7"A3/2G/ F2 G2 | "Dm7"DE F4 |]

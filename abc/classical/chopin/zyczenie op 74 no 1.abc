@@ -1,0 +1,19 @@
+X:1
+T:Życzenie (The Maiden's Wish) Op. 74 No. 1
+C:Frédéric Chopin
+O:17 Polish Songs, Op. 74, No. 1 (in G major)
+N:Complete strophic vocal melody (bars 9-29, one verse), transposed
+N:up a whole tone from G major to A major so the entire song fits
+N:C#4-E5 with no octave folds.
+N:Melody and chords from craigsapp/chopin-humdrum-nifc (first ed.).
+M:3/4
+Q:1/4=126
+L:1/8
+%%MIDI gchord fzczcz
+K:A
+"D#dim7"A2 G2 F2 | "A"F4 E2 | "E7"Ed d2 d2 | "A"c2 e2 z2 |
+"D#dim7"A2 G2 F2 | "A"F3 E E2 | "E7"Ed F2 G2 | "A"B2 A2 z2 |
+"C#"G3 =F C2 | "F#m"F3 G A2 | "C#"G3 =F C2 | "F#m"F3 G A2 |
+"B7"A2 c3 B | "B7"A2 G2 F2 | "E7"F4 E2 | "E7"Ed d2 d2 |
+"A"c4 e2 | "D#dim7"A2 G2 F2 | "A"F4 E2 | "E7"Ed F2 G2 |
+"A"B2 A2 z2 |]

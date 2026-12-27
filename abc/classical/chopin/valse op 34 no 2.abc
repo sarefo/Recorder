@@ -1,0 +1,25 @@
+X:1
+T:Valse Op. 34 No. 2
+C:Frédéric Chopin
+O:Waltz in A minor, Op. 34, No. 2
+N:Opening cantabile themes (bars 1-44) in the original key (A minor).
+N:Bars 1-16 present the singing left-hand cello melody raised an
+N:octave (D4-E5); bars 17-44 follow the right hand (D4-A5) with no
+N:octave folds. Grace notes are omitted.
+N:Melody and chords from craigsapp/chopin-humdrum-nifc (first ed.).
+M:3/4
+Q:1/4=126
+L:1/8
+%%MIDI gchord fzczcz
+K:Am
+"Am"E4 DE | "Bm7b5"F4 GF | "Am"E4 DE | "Bm7b5"F4 GF |
+"Am"E4 ^DE | "F#m7b5"c4 BA | "E7"B2 cB _B=B | "E7"e4 E2 |
+"Am"E4 DE | "Bm7b5"F4 GF | "Am"E4 DE | "Bm7b5"F4 GF |
+"Am"E4 ^DE | "F#m7b5"c4 BA | "E7"B4 cB | "Am"A2 z4 |
+"Am"e2 A3 B | "E7"z2 A2 ^G2 | "Bdim7"f2 B3 c | "F"z2 B2 A2 |
+"A7"a3 g (3gfe | "Dm7"gf AB cd | "Fmaj7"ed DA cB | "E7"A^G (7:4:7Bcd^degf |
+"Am"(7:6:7^de^DEcBA | "E7"A2 ^G2 G2 | "Bdim7"Ff (3_B=Bc (3Bdc | "F"B2 A2 A2 |
+"A7"a4 fe | "Dm"a6 | "A7"a6 | "F+"a- a4- a |
+"E7"e4 cB | "Am"e6 | "E7"e6 | "Am"A2 z2 A2 |
+"Bm7b5"A2 GB df | "C"a2 g2 g2 | "G7"G2 ^F=F ed- | "C"d2 c2 c2 |
+"E7"F2 E^G Bd | "Am"f2 e2 e2 | "E7"E2 ^D=D cB- | "Am"B2 A2 A2 |]

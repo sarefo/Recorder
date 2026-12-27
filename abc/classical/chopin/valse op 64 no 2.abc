@@ -1,0 +1,21 @@
+X:1
+T:Valse Op. 64 No. 2
+C:Frédéric Chopin
+O:Waltz in C-sharp minor, Op. 64, No. 2
+N:Opening cantabile A section (bars 1-32), transposed up a semitone
+N:from C-sharp minor to D minor (one flat, D4-A5). Only the single
+N:low A3 drop in bar 31 is folded up an octave; grace notes omitted.
+N:Melody and chords from craigsapp/chopin-humdrum-nifc (first ed.).
+M:3/4
+Q:1/4=138
+L:1/8
+%%MIDI gchord fzczcz
+K:Dm
+"Dm"f6 | "E7"e6 | "A7"z A B z/ A/ e2 | "Dm"z A B z/ A/ d2 |
+"Bb"d6 | "Edim7"_d6 | "F7"z F G z/ F/ c2 | "Bb"z F G z/ F/ B2 |
+"A7"B4 A2- | "Dm"AA AB B=B | "C7"d4 c2- | "F7"cc cd d_e |
+"Am"_e=e ea a_a | "E7"_ag g^f f=f | "A7"fe e_e ed | "Bbm"d_d dc cB |
+"Dm"f6 | "E7"e6 | "A7"z A B z/ A/ e2 | "Dm"z A B z/ A/ d2 |
+"Bb"d6 | "Edim7"_d6 | "F7"z F G z/ F/ c2 | "Bb"z F G z/ F/ B2 |
+"A7"B4 A2- | "D7"A=B Bc c_d | "G7"e4 d2 | "C7"dG GA AB |
+"F7"d4 c2 | "Gm7"cB AG FG | "A7"_A=A AF FE | "Dm"D2 z2 A2 |]

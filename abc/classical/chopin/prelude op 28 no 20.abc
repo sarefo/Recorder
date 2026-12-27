@@ -1,0 +1,19 @@
+X:1
+T:Prelude Op. 28 No. 20
+C:Frédéric Chopin
+O:24 Preludes, Op. 28, No. 20 (in C minor)
+N:Complete 13-bar chord prelude in the original key (C minor); the
+N:entire melody sits cleanly in C4-Eb5 with no octave folds.
+N:Melody and chords from craigsapp/chopin-preludes (**kern).
+M:4/4
+Q:1/4=52
+L:1/8
+%%MIDI gchord bzbzbzbz
+K:Cm
+"Cm"G2 "Fm"A2 "G7"G3/2F/ "Cm"E2 | "Ab"E2 "Db"F2 "Eb7"E3/2_D/ "Ab"C2 |
+"G7"D2 "C7"=E2 "Fm"G3/2F/ "Cm"_E2 | "D7"D2 "G"G2 "D7"=B3/2=A/ "G"G2 |
+"Cm"e2 "Ab"e2 "Ddim7"d2 "Gm"d2 | "Am7"c2 "Ab7"d2 "G"=B3/2=A/ "G7"G2 |
+"Cm"c2 "Fm"A2 "G7"G3/2F/ "Cm"E2 | "Ab"E2 "Db"F2 "G7"E3/2D/ "Cm"C2 |
+"Cm"e2 "Ab"e2 "Ddim7"d2 "Gm"d2 | "Am7"c2 "Ab7"d2 "G"=B3/2=A/ "G7"G2 |
+"Cm"c2 "Fm"A2 "G7"G3/2F/ "Cm"E2 | "Ab"E2 "Db"F2 "G7"E3/2D/ "Cm"C2 |
+"Cm"c8 |]

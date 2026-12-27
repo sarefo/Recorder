@@ -1,0 +1,29 @@
+X:1
+T:Mazurka Op. 68 No. 2
+C:Frédéric Chopin
+O:Four Mazurkas, Op. 68, No. 2 (in A minor, posth.)
+N:Complete 64-bar mazurka (repeats played once), transposed down a
+N:whole tone from A minor to G minor (two flats) so the entire melody
+N:fits D4-G5 with no octave folds. Last bar stops to meet the pickup.
+N:Melody and chords from craigsapp/chopin-mazurkas (**kern).
+M:3/4
+Q:1/4=116
+L:1/8
+%%MIDI gchord fzczcz
+K:Gm
+D/G3/2 B/ | "Gm"d3/2d/ B2 _d2 | "Gm"d3/2d/ G2 B2 | "D7"A3/2A/ =E2 ^F2 | "Gm"G z/ D/ G z/ D/ G z/ B/ |
+"Gm"d z/ d/ B2 _d2 | "Gm"d3/2d/ G2 B2 | "D7"A3/2A/ =E2 ^F2 | "Gm"g2 z3/2 D/ G3/2B/ |
+"Gm"d3/2d/ B2 _d2 | "Gm"d3/2d/ G2 B2 | "D7"A3/2A/ =E2 ^F2 | "Gm"G z/ D/ G z/ D/ G z/ B/ |
+"Gm"d z/ d/ B2 _d2 | "Gm"d3/2d/ G2 B2 | "D7"A3/2A/ =E2 ^F2 | "Gm7"g2 z3/2 F/ B3/2d/ |
+"Bb"f3/2f/ d2 =e2 | "Bb"f3/2f/ d2 =e2 | "Bb"f z/ f/ B2 c2 | "Bb"d6 |
+"Gm"d3/2d/ B2 _d2 | "Gm"d3/2d/ G2 B2 | "D7"A3/2A/ =E2 ^F2 | "Gm"G z/ D/ G z/ D/ G z/ B/ |
+"Gm"d z/ d/ B2 _d2 | "Gm"d3/2d/ G2 B2 | "D7"A3/2A/ =E2 ^F2 | "Gm"g2 z3/2 D/ D3/2D/ |
+"G"=B3/2B/ D2 G2 | "G"=B3/2B/ D2 G2 | "G"d3/2_d/ =e3 =d | "G"d3/2_d/ =e3 =d |
+"G"=B3/2B/ D2 G2 | "G"=B3/2B/ D2 G2 | "F#7"=B3/2_B/ _d3 =B | "F#7"=B3/2_B/ _d2 =B2 |
+"D7"c3/2c/ A2 d2 | "G"=B3/2B/ D2 G2 | "Am7"A3/2A/ A2 A2 | "G"=B3/2B/ D2 G2 |
+"Am7"c3/2c/ A2 d2 | "G"=B3/2B/ D2 G2 | "Am7"A3/2A/ A2 A2 | "G"=B3/2B/ D2 G2 |
+"Gm"d3/2d/ B2 _d2 | "Gm"d3/2d/ G2 B2 | "D7"A3/2A/ =E2 ^F2 | "Gm"G z/ D/ G z/ D/ G z/ B/ |
+"Gm"d z/ d/ B2 _d2 | "Gm"d3/2d/ G2 B2 | "D7"A3/2A/ =E2 ^F2 | "Gm7"g2 z3/2 F/ B3/2d/ |
+"Bb"f3/2f/ d2 =e2 | "Bb"f3/2f/ d2 =e2 | "Bb"f z/ f/ B2 c2 | "Bb"d6 |
+"Gm"d3/2d/ B2 _d2 | "Gm"d3/2d/ G2 B2 | "D7"A3/2A/ =E2 ^F2 | "Gm"G z/ D/ G z/ D/ G z/ B/ |
+"Gm"d z/ d/ B2 _d2 | "Gm"d3/2d/ G2 B2 | "D7"A3/2A/ =E2 ^F2 | "Gm"g2 z3/2 |]

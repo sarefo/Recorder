@@ -1,0 +1,32 @@
+X:1
+T:Prelude Op. 28 No. 13
+C:Frédéric Chopin
+O:24 Preludes, Op. 28, No. 13 (in F-sharp major)
+N:Complete 38-bar nocturne-like prelude, transposed down a semitone
+N:from F-sharp major to F major (one flat, D4-G5). The low inner-voice
+N:echo in bar 37 (A3) is played an octave higher (A4).
+N:Melody and chords from craigsapp/chopin-preludes (**kern).
+M:6/4
+Q:1/4=60
+L:1/8
+%%MIDI gchord fzczczfzczcz
+K:F
+"Fmaj7"A6 A6 | "Fmaj7"A6 "C7"B4G2 |
+"Fmaj7"A6 A4A2 | "Fmaj7"(5:6:5ABAGA "C7"c2B2 z G |
+"Fmaj7"A6 c6 | "Dm"f6 "Am7"e6 |
+"G7"d6 "C"c4 z2 | "Gm7"z12 |
+"Fmaj7"A6 A6 | "Fmaj7"A6 "C7"B4-B3/2G/ |
+"Fmaj7"A6 A2- (3AAA (3AAA | "Fmaj7"A2BAGA "C7"c2B2 z G |
+"F7"A6 A4-A3/2B/ | "F7"c6 d4-d3/2c/ |
+"F7"c6 "Gm"B6 | "D7"A6 "Gm"B4-B3/2G/ |
+"C7"G6 "Cmaj7"A6 | "F"F4 z2 "Bb"B6 |
+"C7"G6 A6 | "Dm7"F8 "Fmaj7"z4 |
+"Dm"f6 "Dm7"A4=B2 | "Cmaj7"=B4-B/c/e/d/ "C"c6 |
+"Cm"_e6 "Cm7"G4A2 | "Bbmaj7"A4-A/B/d/c/ B4A2 |
+"Dm7"A2G2-G/A/c/B/ "Bbmaj7"A2G2-G/A/c/B/ | "Gm7"A2 G6- G"Bbmaj7"AcA |
+"Dm"F2F2F2 "C7"G4G2 | "Fmaj7"G2A2G2 A6 |
+"F7"A6 A4-A3/2B/ | "F7"c6 f6 |
+"F7"f6 "Bb"d6 | "D7"d6 "Gm"B4-B3/2G/ |
+"C7"e12 | "F"f6 "Bbdim7"g6 |
+"C7"e8- e2-e3/2f/ | "F"f12 |
+"Dm"z AAADA "F"A4_A/=A/c/B/ | "F"A12 |]

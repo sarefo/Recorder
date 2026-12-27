@@ -1,0 +1,22 @@
+X:1
+T:Prelude Op. 28 No. 15 (Raindrop)
+C:Frédéric Chopin
+O:24 Preludes, Op. 28, No. 15 (in D-flat major)
+N:The complete opening cantabile section (bars 1-27), omitting the
+N:stormy C-sharp minor middle section. Transposed down a minor sixth
+N:from D-flat major to F major (C4-C5, one flat) with no octave folds.
+N:Melody and chords from craigsapp/chopin-preludes (**kern).
+M:4/4
+Q:1/4=72
+L:1/8
+%%MIDI gchord fcccfccc
+K:F
+"F"A3/2F/ C4 "Dm7"D2 | "C7"E6 "Dm7"F2 | "C7"G3/2A/ B4 "F"A2 |
+"C7"A3 G F2 (7:4:7G/A/G/^F/G/A/B/ | "F"A3/2F/ C4 D2 | "C7"E6 "Dm7"F2 |
+"C7"G3/2A/ B4 "F"A2 | "C7"A3 G "Fmaj7"F2 EF | "C"G2 G4 "F7"A2 |
+"Bbmaj7"BA GF "F"A4 | "Cm"G_E DC "G7"D2 D3/2E/ | "Cm"C2 G2 "Dm7b5"F2 _A2 |
+"Cm"G2 G4 "Am7b5"A2 | "Gm7"BA GF "Dm"A4- | "Dm"AF ED "A7"E2 EF |
+"Dm"D2 A2 "A7"G2 B2 | "Dm"AF ED "A7"E2 E3/2F/ | "A7"D2 G2 A2 G2 |
+"F"A6 "Am7"G2 | "F"A3/2F/ C4 "Dm7"D2 | "C7"E6 "Dm7"F2 |
+"C7"G3/2A/ B4 "F"A2 | "C7"A3 G "Fmaj7"F2 (7:4:7^F/G/_A/=A/c/=B/_B/ | "F"A3/2F/ C4 D2 |
+"C7"E6 "Dm7"F2 | "C7"G3/2A/ B4 E2 | "C7"G4 z4 |]

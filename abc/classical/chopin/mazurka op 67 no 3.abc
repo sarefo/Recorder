@@ -1,0 +1,27 @@
+X:1
+T:Mazurka Op. 67 No. 3
+C:Frédéric Chopin
+O:Four Mazurkas, Op. 67, No. 3 (in C major, posth.)
+N:Complete 56-bar mazurka, transposed down a whole tone from C major
+N:to B-flat major so the melody sits in C4-G5 with no octave folds.
+N:The last bar stops after 2 beats for the pickup.
+N:Melody and chords from craigsapp/chopin-mazurkas (**kern).
+M:3/4
+Q:1/4=138
+L:1/8
+%%MIDI gchord fzczcz
+K:Bb
+F2 | "Bb"d3 _d e=d | "C7"c=B d2 c2 | "Cm7b5"c3 =B dc | "Bbmaj7"B z/ A/ c2 B2 |
+"C7"G3 ^F AG | "Bb"F z/ B/ d4- | "F7"dc =Bc de | "Bbdim7"g4 f2 |
+"Bb"d3 _d e=d | "C7"c=B d2 c2 | "Cm7b5"c3 =B dc | "Bbmaj7"BA c2 B2 |
+"Ebmaj7"G3 ^F AG | "Bb"F z/ B/ d4- | "F7"dc =Bc e z/ d/ | "Bb"c z/ d/ B2 F2 |
+"Bb"d3 _d e=d | "C7"c=B d2 c2 | "Cm7b5"c3 =B dc | "Bbmaj7"B z/ A/ c2 B2 |
+"C7"G3 ^F AG | "Bb"F z/ B/ d4- | "F7"dc =Bc de | "Bbdim7"g4 f2 |
+"Bb"d3 _d e=d | "C7"c=B d2 c2 | "Cm7b5"c3 =B dc | "Bbmaj7"BA c2 B2 |
+"Ebmaj7"G3 ^F AG | "Bb"F z/ B/ d4- | "F7"dc =Bc e z/ d/ | "Bb"c z/ d/ B4 |
+"C7"C3 G AB | "Dm7"AB c2 d2 | "C7"C3 G AB | "Dm7b5"AG F4 |
+"C7"C3 G AB | "Dm7"AB c2 d2 | "C7"C3 G AB | "F7"AB c2 F2 |
+"Bb"d3 _d e=d | "C7"c=B d2 c2 | "Cm7b5"c3 =B dc | "Bbmaj7"B z/ A/ c2 B2 |
+"C7"G3 ^F AG | "Bb"F z/ B/ d4- | "F7"dc =Bc de | "Bbdim7"g4 f2 |
+"Bb"d3 _d e=d | "C7"c=B d2 c2 | "Cm7b5"c3 =B dc | "Bbmaj7"BA c2 B2 |
+"Ebmaj7"G3 ^F AG | "Bb"F z/ B/ d4- | "F7"dc =Bc e z/ d/ | "Bb"c z/ d/ B2 |]

@@ -1,0 +1,28 @@
+X:1
+T:Mazurka Op. 67 No. 2
+C:Frédéric Chopin
+O:Four Mazurkas, Op. 67, No. 2 (in G minor, posth.)
+N:Complete 56-bar mazurka, transposed down a whole tone from G minor
+N:to F minor (C4-Ab5). Only the final high Ab6 arpeggio note in bar
+N:32 is folded down an octave; the last bar stops after 2 beats for
+N:the pickup. Grace notes are omitted.
+N:Melody and chords from craigsapp/chopin-mazurkas (**kern).
+M:3/4
+Q:1/4=132
+L:1/8
+%%MIDI gchord fzczcz
+K:Fm
+C2 | "C7"cd c2 G2 | "Fm"A3 F cd | "Eb7"ef e2 B2 | "Ab"c2 z2 cc |
+"C7"cd c2 G2 | "Fm"AG F2 B2 | "Bbm7"FG A2 B2 | "Bbm7"FG A2 B2 |
+"C7"cd c2 G2 | "Fm"A3 F cd | "Eb7"ef e2 B2 | "Ab"c2 z2 cc |
+"C7"cd c2 G2 | "Fm"A2 Fa gf | "C7"fe dd cB | "Fm"AG F4 |
+"Fm7"F6 | "Abmaj7"(3GFE A2 c2 | "Fm7"F6 | "Dbmaj7"(3GFE A2 cd |
+"Fm7"(3efe =d2 Bc | "Ab7"(3ded c2 A2 | "Dbm7"(3=BdB _B2 ^FA | "E7"(3=A=BA _A2 =E2 |
+"Bb7"F6 | "Abmaj7"(3GFE A2 c2 | "Bb7"F6 | "Abmaj7"(3GFE A2 cd |
+"Fm7"(3efe =d2 Bc | "Ab7"(3ded c2 AB | "Ddim7"(3=BdB _B2 cB | "Ab"A2 a2 a2 |
+CD C2 G2 | "Dbm"F2 =E3 D | CD C2 G2 | "Dbdim"(3FGF =E2 D2 |
+"Bbm"CD C2 B2 | "F"=A_A G2 ^F=F | "C"=E=B c3 d | cd cd cd |
+"C7"cd c2 G2 | "Fm"A3 F cd | "Eb7"ef e2 B2 | "Ab"c2 z2 cc |
+"C7"cd c2 G2 | "Fm"AG F2 B2 | "Bbm7"FG A2 B2 | "Bbm7"FG A2 B2 |
+"C7"cd c2 G2 | "Fm"A3 F cd | "Eb7"ef e2 B2 | "Ab"c2 z2 cc |
+"C7"cd c2 G2 | "Fm"A2 Fa gf | "C7"fe dd cB | "Fm"AG F2 |]

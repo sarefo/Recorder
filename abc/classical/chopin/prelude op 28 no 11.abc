@@ -1,0 +1,19 @@
+X:1
+T:Prelude Op. 28 No. 11
+C:Frédéric Chopin
+O:24 Preludes, Op. 28, No. 11 (in B major)
+N:Complete 27-bar prelude, transposed down a whole tone from B major
+N:to A major so the entire melody fits C#4-A5 with no octave folds.
+N:Melody and chords from craigsapp/chopin-preludes (**kern).
+M:6/8
+Q:3/8=72
+L:1/8
+%%MIDI gchord fzcfzc
+K:A
+e6 | "F#7"^def e=dc | "E7"BEF EEc | "E7"BEF EEc |
+"A"BEA EcE | "F#m7"^def e=dc | "E7"BEF EEc | "E7"BEF EEc |
+"A"BEA EcE | "F#m7"eE=f =F^f^F | "F#m"aAd cAa | "C#m"gcG AGe |
+"D"A4- AB | "A"c6 | "E7"BEF EEc | "E7"BEF EEc |
+"A"BEA EcE | "F#m7"^def e=dc | "E7"BEF EEc | "E7"BEF EEe |
+"A"e6 | "F#7"^def e=dc | "C#maj7"c3 =c^cd | "F#m7"cBA cBA |
+"A"A6 | "A"E6 | "A"C6 |]

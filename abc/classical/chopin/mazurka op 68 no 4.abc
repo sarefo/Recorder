@@ -1,0 +1,23 @@
+X:1
+T:Mazurka Op. 68 No. 4
+C:Frédéric Chopin
+O:Four Mazurkas, Op. 68, No. 4 (in F minor, posth.)
+N:Chopin's last composition (bars 1-39, looping seamlessly back to
+N:bar 1 as Chopin marked "dal segno senza fine"). Original key (Fm,
+N:C4-A5); only the single B5 peak in bar 32 is folded down an octave.
+N:Melody and chords from craigsapp/chopin-mazurkas (**kern).
+M:3/4
+Q:1/4=112
+L:1/8
+%%MIDI gchord fzczcz
+K:Fm
+"Dbmaj7"c3 d dc | "G7"=B_B =B2 g2 | "Cm7b5"B3 c cB | "F7"=A_A =A2 f2 |
+"Abdim7"A3 B BA | "Gbmaj7"G^F G2 d2 | "C7"c3 B AG | "Db7"BA FG A=B |
+"Dbmaj7"c3 d =Bd | "G7"cB =Ba gB | "Bbdim7"B3 c cB | "Fm7b5"BA =A^f =fA |
+"Abdim7"A3 =B _BA | "Em7b5"G2 A=A B=B | "Amaj7"d=d e=e =a_a | "Bm7"^f=e =dA =A=B |
+"Amaj7"d=d e=e =a_a | "Bm7"^f=e =dA =A=B | "F7"d2 =Bc f=e | "Bbdim7"e=d _d=E FG |
+"Fm"AB =Bc f=e | "Bbm7"e=d _d=E FG | "Fm"F=E F4 | "Eb7"B4 cG |
+"Ab"AC EA =Bc | "G7"=d2 eg f=B | "Cm"c4 G2 | "G7"=d4 e=B |
+"Cm"c2 =Bc =de | "Dm7b5"f2 =ef ga | "G"g6- | "D7"g2 ^fg =B=a |
+"Cmaj7"=d2 f4- | "Dbdim7"f2 =ef =ag | "F7"c2 e4- | "Bdim7"e2 =de gf |
+"Eb7"B2 d4 | "Ebdim7"=A2 c4 | "Ddim7"A2 =B4 |]
