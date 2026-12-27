@@ -68,6 +68,9 @@ class MidiPlayer {
         // Auto-scroll manager reference (will be set by AbcPlayer)
         this.autoScrollManager = null;
 
+        // Optional backing source manager for ABC / MIDI / Audio accompaniment (set by AbcPlayer)
+        this.backingSourceManager = null;
+
         // Schedules loop repeats on the audio clock so the seam stays in time
         // (see SeamlessLooper); created lazily per synth instance
         this.looper = null;
@@ -254,6 +257,121 @@ class MidiPlayer {
     }
 
     /**
+     * Resolves the current tune's backing mode and whether external MIDI/Audio
+     * accompaniment should replace abcjs's built-in gchord playback.
+     * @returns {{ filePath: string|null, mode: 'abc'|'midi'|'audio', useExternalBacking: boolean }}
+     * @private
+     */
+    _getActiveBackingContext() {
+        const filePath = window.app?.fileManager?.currentFilePath || null;
+        const mode = this.backingSourceManager
+            ? this.backingSourceManager.getModeForFile(filePath)
+            : 'abc';
+        return {
+            filePath,
+            mode,
+            useExternalBacking: Boolean(this.playbackSettings.chordsOn && mode !== 'abc')
+        };
+    }
+
+    /**
+     * Mixes the active MIDI or stretched Audio backing track into the primed
+     * abcjs synth buffer so SeamlessLooper, count-in, anchors, seeking and
+     * auto-scroll stay sample-accurately locked to one AudioBuffer.
+     * @param {number} session - Active initSession token
+     * @returns {Promise<void>}
+     * @private
+     */
+    async _applyExternalBacking(session) {
+        const { filePath, mode, useExternalBacking } = this._getActiveBackingContext();
+        if (!useExternalBacking || !this.backingSourceManager || !this.midiPlayer || !this.audioContext) {
+            return;
+        }
+
+        try {
+            const manualSteps = window.app?.mobileUI?.transposeSteps || 0;
+            const isDizi = window.app?.fingeringManager?.currentFingeringSystem === 'diziD';
+            const diziShift = isDizi
+                ? (window.app?.transposeManager?.getFingeringSystemShift('baroque', 'diziD') || 0)
+                : 0;
+            const fineTuningCents = this.tuningManager ? (this.tuningManager.getTuningOffset() || 0) : 0;
+
+            const melodyBuffer = this.midiPlayer.getAudioBuffer ? this.midiPlayer.getAudioBuffer() : null;
+            const targetDurationSec = (typeof this.midiPlayer.duration === 'number' && this.midiPlayer.duration > 0)
+                ? this.midiPlayer.duration
+                : (melodyBuffer ? melodyBuffer.duration : null);
+
+            this.updateStatusDisplay(mode === 'audio' ? 'Loading audio backing…' : 'Rendering MIDI piano…');
+
+            const backingBuffer = await this.backingSourceManager.getBackingBuffer(
+                this.audioContext,
+                filePath,
+                {
+                    tempoPercent: this.playbackSettings.tempo,
+                    transposeSemitones: manualSteps + diziShift,
+                    fineTuningCents,
+                    targetDurationSec
+                }
+            );
+            if (session !== this.initSession) return;
+            if (!backingBuffer) return;
+
+            const mixed = BackingSourceManager.mixBuffers(
+                this.audioContext,
+                melodyBuffer,
+                backingBuffer,
+                {
+                    includeMelody: this.playbackSettings.voicesOn,
+                    melodyGain: 0.85,
+                    backingGain: 1.0,
+                    targetDurationSec
+                }
+            );
+            if (!mixed || session !== this.initSession) return;
+
+            this.midiPlayer.audioBuffer = mixed;
+            this.midiPlayer.getAudioBuffer = () => mixed;
+            if (!(this.midiPlayer.duration > 0)) {
+                this.midiPlayer.duration = mixed.duration;
+            }
+            this.updateStatusDisplay('');
+        } catch (error) {
+            if (session !== this.initSession) return;
+            console.warn(`[MidiPlayer] Failed to load ${mode} backing, falling back:`, error);
+            this.updateStatusDisplay(`${BackingSourceManager.getModeLabel(mode)} backing unavailable`);
+        }
+    }
+
+    /**
+     * Switches the active backing source ('abc', 'midi', or 'audio') for the
+     * current tune and refreshes playback cleanly.
+     * @param {'abc'|'midi'|'audio'} mode
+     * @param {Object} visualObj
+     * @returns {Promise<'abc'|'midi'|'audio'>} Effective mode applied
+     */
+    async setBackingMode(mode, visualObj) {
+        const filePath = window.app?.fileManager?.currentFilePath || null;
+        if (!this.backingSourceManager) return 'abc';
+
+        const effective = this.backingSourceManager.setModeForFile(filePath, mode);
+
+        // Selecting MIDI or Audio implies wanting accompaniment audible
+        const nextSettings = {};
+        if (effective !== 'abc' && !this.playbackSettings.chordsOn) {
+            this.playbackSettings.chordsOn = true;
+            nextSettings.chordsOn = true;
+            window.app?.settingsManager?.set('chordsOn', true);
+            window.app?.uiControls?.updatePlaybackButtons?.();
+        }
+
+        if (visualObj) {
+            await this.updatePlaybackSettings(nextSettings, visualObj);
+        }
+        window.app?.uiControls?.updateBackingSourceControls?.();
+        return effective;
+    }
+
+    /**
      * Prepares playback options based on current settings
      * @returns {Object} MIDI playback options
      */
@@ -270,6 +388,8 @@ class MidiPlayer {
             }
         }
 
+        const { useExternalBacking } = this._getActiveBackingContext();
+
         const options = {
             // https://en.wikipedia.org/wiki/General_MIDI#Program_change_events
             program: 13, // Marimba for melody/voices
@@ -277,7 +397,7 @@ class MidiPlayer {
             chordprog: 106, // chords: Electric Piano 1 
             bassprog: 34, // bass notes (first beat): electric bass
             midiTranspose: totalTranspose,
-            chordsOff: !this.playbackSettings.chordsOn,
+            chordsOff: !this.playbackSettings.chordsOn || useExternalBacking,
             voicesOff: !this.playbackSettings.voicesOn,
             drum: "", // Disable ABCJS drum - using CustomMetronome instead
             drumBars: 1,
@@ -367,6 +487,11 @@ class MidiPlayer {
                 return false;
             }
             if (session !== this.initSession) return false;
+
+            // Layer optional full MIDI or stretched Audio accompaniment into the synth buffer
+            await this._applyExternalBacking(session);
+            if (session !== this.initSession) return false;
+
             this.synthInitialized = true;
 
             // Initialize auto-scroll manager if available
@@ -438,6 +563,11 @@ class MidiPlayer {
             // Load and prepare the synth
             await this.midiPlayer.prime();
             if (session !== this.initSession) return false;
+
+            // Layer optional full MIDI or stretched Audio accompaniment into the synth buffer
+            await this._applyExternalBacking(session);
+            if (session !== this.initSession) return false;
+
             this.synthInitialized = true;
 
             // Initialize tuning manager with shared audio context

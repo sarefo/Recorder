@@ -917,168 +917,216 @@ class AbcFileList {
                 "file": "classical/scriabin/album leaf 45.01.abc",
                 "category": "classical/scriabin",
                 "hash": "251b17537d",
-                "added": "2026-12-27"
+                "added": "2026-12-27",
+                "midi": "classical/scriabin/album leaf 45.01.mid",
+                "midiHash": "078d0a2377"
         },
         {
                 "name": "Impromptu \u00e0 la Mazur Op. 2 No. 3",
                 "file": "classical/scriabin/impromptu 2.03.abc",
                 "category": "classical/scriabin",
                 "hash": "e6b99b6187",
-                "added": "2026-12-27"
+                "added": "2026-12-27",
+                "midi": "classical/scriabin/impromptu 2.03.mid",
+                "midiHash": "ebc06a5d25"
         },
         {
                 "name": "Mazurka Op. 3 No. 2",
                 "file": "classical/scriabin/mazurka 3.02.abc",
                 "category": "classical/scriabin",
                 "hash": "9316cbb79d",
-                "added": "2026-12-27"
+                "added": "2026-12-27",
+                "midi": "classical/scriabin/mazurka 3.02.mid",
+                "midiHash": "89a8e2ad3f"
         },
         {
                 "name": "Nocturne Op. 9 No. 2",
                 "file": "classical/scriabin/nocturne 9.02.abc",
                 "category": "classical/scriabin",
                 "hash": "ba457dd30c",
-                "added": "2026-12-27"
+                "added": "2026-12-27",
+                "midi": "classical/scriabin/nocturne 9.02.mid",
+                "midiHash": "69b41ef98c"
         },
         {
                 "name": "Prelude Op. 11 No. 10",
                 "file": "classical/scriabin/prelude 11.10.abc",
                 "category": "classical/scriabin",
                 "hash": "8aa8dfddeb",
-                "added": "2026-12-27"
+                "added": "2026-12-27",
+                "midi": "classical/scriabin/prelude 11.10.mid",
+                "midiHash": "13efd0fe57"
         },
         {
                 "name": "Prelude Op. 11 No. 11",
                 "file": "classical/scriabin/prelude 11.11.abc",
                 "category": "classical/scriabin",
                 "hash": "7bd689cb3e",
-                "added": "2026-12-27"
+                "added": "2026-12-27",
+                "midi": "classical/scriabin/prelude 11.11.mid",
+                "midiHash": "5745fa838a"
         },
         {
                 "name": "Prelude Op. 11 No. 13",
                 "file": "classical/scriabin/prelude 11.13.abc",
                 "category": "classical/scriabin",
                 "hash": "3a9fce45f3",
-                "added": "2026-12-27"
+                "added": "2026-12-27",
+                "midi": "classical/scriabin/prelude 11.13.mid",
+                "midiHash": "9dc1ca6801"
         },
         {
                 "name": "Prelude Op. 11 No. 15",
                 "file": "classical/scriabin/prelude 11.15.abc",
                 "category": "classical/scriabin",
                 "hash": "ecfaf1faa5",
-                "added": "2026-12-26"
+                "added": "2026-12-26",
+                "midi": "classical/scriabin/prelude 11.15.mid",
+                "midiHash": "95cfa648d4"
         },
         {
                 "name": "Prelude Op. 11 No. 17",
                 "file": "classical/scriabin/prelude 11.17.abc",
                 "category": "classical/scriabin",
                 "hash": "d144b9032a",
-                "added": "2026-12-27"
+                "added": "2026-12-27",
+                "midi": "classical/scriabin/prelude 11.17.mid",
+                "midiHash": "65afba5109"
         },
         {
                 "name": "Prelude Op. 11 No. 2",
                 "file": "classical/scriabin/prelude 11.02.abc",
                 "category": "classical/scriabin",
                 "hash": "f0d2f73f4c",
-                "added": "2025-04-25"
+                "added": "2025-04-25",
+                "midi": "classical/scriabin/prelude 11.02.mid",
+                "midiHash": "cf774cc9a7"
         },
         {
                 "name": "Prelude Op. 11 No. 22",
                 "file": "classical/scriabin/prelude 11.22.abc",
                 "category": "classical/scriabin",
                 "hash": "50e47d79cd",
-                "added": "2026-12-27"
+                "added": "2026-12-27",
+                "midi": "classical/scriabin/prelude 11.22.mid",
+                "midiHash": "8a07ad926b"
         },
         {
                 "name": "Prelude Op. 11 No. 4",
                 "file": "classical/scriabin/prelude 11.04.abc",
                 "category": "classical/scriabin",
                 "hash": "44b23b00b4",
-                "added": "2026-12-26"
+                "added": "2026-12-26",
+                "midi": "classical/scriabin/prelude 11.04.mid",
+                "midiHash": "205f72b913"
         },
         {
                 "name": "Prelude Op. 11 No. 5",
                 "file": "classical/scriabin/prelude 11.05.abc",
                 "category": "classical/scriabin",
                 "hash": "0f5c4fc480",
-                "added": "2026-12-27"
+                "added": "2026-12-27",
+                "midi": "classical/scriabin/prelude 11.05.mid",
+                "midiHash": "477e276f79"
         },
         {
                 "name": "Prelude Op. 11 No. 9",
                 "file": "classical/scriabin/prelude 11.09.abc",
                 "category": "classical/scriabin",
                 "hash": "b7927d2669",
-                "added": "2026-12-27"
+                "added": "2026-12-27",
+                "midi": "classical/scriabin/prelude 11.09.mid",
+                "midiHash": "9abcfab236"
         },
         {
                 "name": "Prelude Op. 13 No. 3",
                 "file": "classical/scriabin/prelude 13.03.abc",
                 "category": "classical/scriabin",
                 "hash": "a587078609",
-                "added": "2026-12-27"
+                "added": "2026-12-27",
+                "midi": "classical/scriabin/prelude 13.03.mid",
+                "midiHash": "65bf917840"
         },
         {
                 "name": "Prelude Op. 15 No. 5",
                 "file": "classical/scriabin/prelude 15.05.abc",
                 "category": "classical/scriabin",
                 "hash": "fbdbb09966",
-                "added": "2026-12-27"
+                "added": "2026-12-27",
+                "midi": "classical/scriabin/prelude 15.05.mid",
+                "midiHash": "78cac1a60f"
         },
         {
                 "name": "Prelude Op. 16 No. 3",
                 "file": "classical/scriabin/prelude 16.03.abc",
                 "category": "classical/scriabin",
                 "hash": "2041699c53",
-                "added": "2026-12-27"
+                "added": "2026-12-27",
+                "midi": "classical/scriabin/prelude 16.03.mid",
+                "midiHash": "4ef321504f"
         },
         {
                 "name": "Prelude Op. 16 No. 4",
                 "file": "classical/scriabin/prelude 16.04.abc",
                 "category": "classical/scriabin",
                 "hash": "94277d7ba8",
-                "added": "2026-12-27"
+                "added": "2026-12-27",
+                "midi": "classical/scriabin/prelude 16.04.mid",
+                "midiHash": "54c521f073"
         },
         {
                 "name": "Prelude Op. 17 No. 4",
                 "file": "classical/scriabin/prelude 17.04.abc",
                 "category": "classical/scriabin",
                 "hash": "9196679eb6",
-                "added": "2026-12-27"
+                "added": "2026-12-27",
+                "midi": "classical/scriabin/prelude 17.04.mid",
+                "midiHash": "4cb95ae00d"
         },
         {
                 "name": "Prelude Op. 17 No. 6",
                 "file": "classical/scriabin/prelude 17.06.abc",
                 "category": "classical/scriabin",
                 "hash": "c64ccd83e1",
-                "added": "2026-12-27"
+                "added": "2026-12-27",
+                "midi": "classical/scriabin/prelude 17.06.mid",
+                "midiHash": "c5eef37e6e"
         },
         {
                 "name": "Prelude Op. 22 No. 1",
                 "file": "classical/scriabin/prelude 22.01.abc",
                 "category": "classical/scriabin",
                 "hash": "1bb470efe6",
-                "added": "2026-12-27"
+                "added": "2026-12-27",
+                "midi": "classical/scriabin/prelude 22.01.mid",
+                "midiHash": "b41931e7b7"
         },
         {
                 "name": "Prelude Op. 27 No. 2",
                 "file": "classical/scriabin/prelude 27.02.abc",
                 "category": "classical/scriabin",
                 "hash": "665a313240",
-                "added": "2026-12-27"
+                "added": "2026-12-27",
+                "midi": "classical/scriabin/prelude 27.02.mid",
+                "midiHash": "a02e278789"
         },
         {
                 "name": "Prelude Op. 9 No. 1",
                 "file": "classical/scriabin/prelude 9.01.abc",
                 "category": "classical/scriabin",
                 "hash": "e8303a78dc",
-                "added": "2026-12-27"
+                "added": "2026-12-27",
+                "midi": "classical/scriabin/prelude 9.01.mid",
+                "midiHash": "20d51942cf"
         },
         {
                 "name": "\u00c9tude Op. 2 No. 1",
                 "file": "classical/scriabin/etude 2.01.abc",
                 "category": "classical/scriabin",
                 "hash": "4dcfa9337f",
-                "added": "2026-12-26"
+                "added": "2026-12-26",
+                "midi": "classical/scriabin/etude 2.01.mid",
+                "midiHash": "acc6b79150"
         },
         {
                 "name": "Waltz No.2",

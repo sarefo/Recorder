@@ -14,7 +14,8 @@ class SettingsManager {
             scaleHighlightNotes: false,
             scaleStaffVisible: false,
             scaleChordOrder: 'pitch',   // 'pitch' (C to B) or 'play' (order of appearance)
-            theme: 'auto'   // 'auto' follows the OS; 'light' / 'dark' override it
+            theme: 'auto',   // 'auto' follows the OS; 'light' / 'dark' override it
+            backingSourcesByFile: {}   // per-tune backing preference: 'abc' | 'midi' | 'audio'
         };
         this.settings = {};
         this.urlParams = {};

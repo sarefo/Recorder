@@ -47,7 +47,9 @@ class AbcPlayer {
         this.fingeringManager = new FingeringManager(this.fingeringConfig);
         this.transposeManager = new TransposeManager();
         this.githubSync = new GitHubSync(this);
+        this.backingSourceManager = new BackingSourceManager(this.settingsManager);
         this.midiPlayer = new MidiPlayer();
+        this.midiPlayer.backingSourceManager = this.backingSourceManager;
         this.autoScrollManager = new AutoScrollManager(this);
         this.midiPlayer.autoScrollManager = this.autoScrollManager;
 
@@ -129,6 +131,7 @@ class AbcPlayer {
             this.notationParser.currentAbc = text;
             this.fileManager.currentFilePath = null;
             this.fileManager.metadataUI.updateInlineTagButton(null);
+            this.uiControls?.updateBackingSourceControls?.();
             // The pasted text is a fresh set of tunes, so the old index may be out
             // of range. abcjs returns an EMPTY array from renderAbc() when
             // startingTune >= tune count, so currentVisualObj would come back

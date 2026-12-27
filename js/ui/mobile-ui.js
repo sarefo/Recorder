@@ -545,6 +545,7 @@ class MobileUI {
             byId('show-fingering'), byId('system-toggle'),
             this.createIconButton('mobile-transpose-button', MobileUI.ICONS.transpose,
                 'Transpose', () => this.toggleTransposeMode()),
+            byId('backing-source-pill'),
         ]);
 
         const spacer = document.createElement('div');
@@ -588,6 +589,7 @@ class MobileUI {
         group([document.querySelector('.tempo-control')]).classList.add('mobile-overlay-wide');
         group([byId('chart-toggle'), byId('scale-toggle'), byId('tuning-button'), byId('dashboard-button')]);
         group([byId('chords-toggle'), byId('voices-toggle'), byId('metronome-toggle')]);
+        group([byId('backing-source-control')]);
 
         // Song: status/favorite, practice notes, note marks
         const player = this.player;

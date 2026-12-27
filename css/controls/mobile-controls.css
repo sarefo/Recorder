@@ -562,3 +562,39 @@ body.mobile-controls-active .control-container,
 body.mobile-controls-active #midi-status {
     display: none;
 }
+
+/* ----- Backing source toggle (ABC / MIDI / Audio) ----- */
+#mobile-control-bar #backing-source-pill {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    min-width: 44px;
+    padding: 0 8px;
+}
+
+#mobile-control-bar #backing-source-pill.hidden {
+    display: none;
+}
+
+#mobile-control-bar #backing-source-pill.active {
+    background-color: var(--color-primary);
+    color: var(--color-on-primary, #fff);
+    border-color: var(--color-primary);
+}
+
+#mobile-overlay .backing-source-control {
+    display: flex;
+    flex: 1 1 auto;
+    gap: var(--space-1);
+    width: 100%;
+}
+
+#mobile-overlay .backing-source-control button {
+    flex: 1 1 0;
+    font-weight: 600;
+}
+
+#mobile-overlay .backing-source-control button:disabled {
+    opacity: 0.38;
+    cursor: not-allowed;
+}

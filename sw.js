@@ -3,7 +3,7 @@
  * Handles offline caching of app shell and ABC music files
  */
 
-const CACHE_VERSION = 'abc-player-v3-2026-12-27-3';
+const CACHE_VERSION = 'abc-player-v3-2026-12-27-4';
 const APP_SHELL_CACHE = `${CACHE_VERSION}-app-shell`;
 // Not keyed by CACHE_VERSION: a deploy used to wipe every cached tune, so
 // after each one all tunes were downloaded again and a tune the user opened
@@ -12,6 +12,7 @@ const APP_SHELL_CACHE = `${CACHE_VERSION}-app-shell`;
 const ABC_FILES_CACHE = 'abc-player-abc-files';
 const ABC_HASH_HEADER = 'X-Abc-Hash';
 const SOUNDFONT_CACHE = 'abc-player-soundfonts';
+const BACKING_CACHE = 'abc-player-backing-files';
 
 // App shell files to cache on install
 const APP_SHELL_FILES = [
@@ -35,6 +36,9 @@ const APP_SHELL_FILES = [
     '/Recorder/js/notation/transpose-manager.js',
     '/Recorder/js/fingering/fingering-manager.js',
     '/Recorder/js/fingering/diagram-renderer.js',
+    '/Recorder/js/playback/audio-stretcher.js',
+    '/Recorder/js/playback/midi-accompaniment-synth.js',
+    '/Recorder/js/playback/backing-source-manager.js',
     '/Recorder/js/playback/midi-player.js',
     '/Recorder/js/playback/seamless-looper.js',
     '/Recorder/js/playback/auto-scroll-manager.js',
@@ -110,7 +114,8 @@ self.addEventListener('activate', (event) => {
                         if (cacheName.startsWith('abc-player-') &&
                             cacheName !== APP_SHELL_CACHE &&
                             cacheName !== ABC_FILES_CACHE &&
-                            cacheName !== SOUNDFONT_CACHE) {
+                            cacheName !== SOUNDFONT_CACHE &&
+                            cacheName !== BACKING_CACHE) {
                             console.log('[Service Worker] Deleting old cache:', cacheName);
                             return caches.delete(cacheName);
                         }
@@ -135,6 +140,12 @@ self.addEventListener('fetch', (event) => {
     // Handle ABC file requests (see abcFileStrategy)
     if (url.pathname.includes('/Recorder/abc/')) {
         event.respondWith(abcFileStrategy(event));
+        return;
+    }
+
+    // Handle optional MIDI and baked audio accompaniment assets (content-hashed via ?v=)
+    if (url.pathname.includes('/Recorder/midi/') || url.pathname.includes('/Recorder/audio/')) {
+        event.respondWith(cacheFirstStrategy(request, BACKING_CACHE));
         return;
     }
 

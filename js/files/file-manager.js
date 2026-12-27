@@ -94,6 +94,9 @@ class FileManager {
                 }
 
                 this.player.tuneManager.resetToFirstTune();
+                // Set currentFilePath before render() so MidiPlayer / BackingSourceManager
+                // resolves the new tune's optional MIDI/Audio accompaniment immediately
+                this.currentFilePath = filePath;
                 this.player.render();
 
                 // Each tune starts at its own tempo
@@ -107,10 +110,9 @@ class FileManager {
                     this.userDataManager.recordPlayback(filePath);
                 }
 
-                this.currentFilePath = filePath;
-
-                // Update inline tag button
+                // Update inline tag button and backing source controls
                 this.metadataUI.updateInlineTagButton(filePath);
+                this.player.uiControls?.updateBackingSourceControls?.();
 
                 // Extract filename for feedback
                 const filename = filePath.split('/').pop();

@@ -77,6 +77,9 @@ def generate_abc_file_list():
     script_dir = os.path.dirname(os.path.abspath(__file__))
     project_dir = os.path.dirname(script_dir)
     abc_dir = os.path.join(project_dir, 'abc')
+    midi_dir = os.path.join(project_dir, 'midi')
+    audio_dir = os.path.join(project_dir, 'audio')
+    audio_exts = ('.opus', '.mp3', '.m4a', '.ogg', '.wav')
     added_dates = git_added_dates(project_dir)
     today = datetime.date.today().isoformat()
     
@@ -87,6 +90,8 @@ def generate_abc_file_list():
     
     # Get all .abc files including in subfolders
     file_list = []
+    midi_count = 0
+    audio_count = 0
     for root, dirs, files in os.walk(abc_dir):
         for file in files:
             if file.endswith('.abc'):
@@ -107,15 +112,35 @@ def generate_abc_file_list():
                 if category == '.':
                     category = 'General'  # Default category for files in root
                 
-                file_list.append({
+                rel_url = rel_path.replace('\\', '/')
+                stem = rel_url[:-4]  # strip .abc
+                entry = {
                     "name": title,
-                    "file": rel_path.replace('\\', '/'),  # Use forward slashes for URLs
+                    "file": rel_url,  # Use forward slashes for URLs
                     "category": category,
                     "hash": content_hash(full_path),
                     # When the tune joined the repertoire; tunes not yet
                     # committed count as added today
-                    "added": added_dates.get(rel_path.replace('\\', '/'), today)
-                })
+                    "added": added_dates.get(rel_url, today)
+                }
+
+                # Optional full MIDI accompaniment sidecar: midi/<stem>.mid
+                midi_full = os.path.join(midi_dir, *stem.split('/')) + '.mid'
+                if os.path.isfile(midi_full):
+                    entry["midi"] = stem + '.mid'
+                    entry["midiHash"] = content_hash(midi_full)
+                    midi_count += 1
+
+                # Optional baked audio backing sidecar: audio/<stem>.(opus|mp3|m4a|ogg|wav)
+                for ext in audio_exts:
+                    audio_full = os.path.join(audio_dir, *stem.split('/')) + ext
+                    if os.path.isfile(audio_full):
+                        entry["audio"] = stem + ext
+                        entry["audioHash"] = content_hash(audio_full)
+                        audio_count += 1
+                        break
+
+                file_list.append(entry)
     
     # Sort alphabetically by category then name
     file_list.sort(key=lambda x: (x["category"], x["name"]))
@@ -132,7 +157,7 @@ def generate_abc_file_list():
         js_file.write("    }\n")
         js_file.write("}\n")
     
-    print(f"Generated file list with {len(file_list)} ABC files")
+    print(f"Generated file list with {len(file_list)} ABC files ({midi_count} MIDI, {audio_count} audio)")
     generate_abc_bundle(project_dir, abc_dir, file_list)
 
 

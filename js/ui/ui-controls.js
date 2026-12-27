@@ -472,6 +472,8 @@ class UIControls {
         playbackSection.appendChild(this.createChordsToggleButton());
         playbackSection.appendChild(this.createVoicesToggleButton());
         playbackSection.appendChild(this.createMetronomeToggleButton());
+        playbackSection.appendChild(this.createBackingSourceControl());
+        playbackSection.appendChild(this.createBackingSourcePill());
         // Auto-scroll toggle removed - now automatic based on screen size
 
         // Add tempo control (desktop slider)
@@ -660,6 +662,7 @@ class UIControls {
                 
                 // Ensure button state matches final result (in case of error)
                 this.setButtonActiveState(chordsToggle, newSettings.chordsOn);
+                this.updateBackingSourceControls();
                 this.checkConstantMetronomeMode();
             } catch (error) {
                 console.error('Error updating chords setting:', error);
@@ -1361,6 +1364,129 @@ class UIControls {
         const loopButton = document.getElementById('loop-button');
         if (loopButton) {
             this.updateLoopButtonAppearance(loopButton, this.player.midiPlayer.playbackSettings.loopEnabled);
+        }
+
+        // Update backing source toggle (ABC / MIDI / Audio)
+        this.updateBackingSourceControls();
+    }
+
+    /**
+     * Creates the segmented ABC / MIDI / Audio backing source selector shown
+     * in the playback overlay. Unavailable modes for the current tune are disabled.
+     * @returns {HTMLElement}
+     */
+    createBackingSourceControl() {
+        const wrapper = document.createElement('div');
+        wrapper.id = 'backing-source-control';
+        wrapper.className = 'backing-source-control';
+        wrapper.setAttribute('role', 'group');
+        wrapper.setAttribute('aria-label', 'Accompaniment source');
+
+        const modes = [
+            { id: 'abc',   label: 'ABC',   desc: 'ABC chord accompaniment' },
+            { id: 'midi',  label: 'MIDI',  desc: 'Full expressive MIDI piano accompaniment' },
+            { id: 'audio', label: 'Audio', desc: 'Baked realistic audio backing (time-stretchable)' }
+        ];
+
+        modes.forEach(({ id, label, desc }) => {
+            const btn = document.createElement('button');
+            btn.type = 'button';
+            btn.dataset.backingMode = id;
+            btn.textContent = label;
+            btn.title = desc;
+            btn.addEventListener('click', async () => {
+                if (btn.disabled) return;
+                const visualObj = this.player.renderManager?.currentVisualObj;
+                const effective = await this.player.midiPlayer.setBackingMode(id, visualObj);
+                this.checkConstantMetronomeMode();
+                Utils.showFeedback(`Backing: ${BackingSourceManager.getModeLabel(effective)}`, 1400);
+            });
+            wrapper.appendChild(btn);
+        });
+
+        return wrapper;
+    }
+
+    /**
+     * Creates a compact bar pill that appears ONLY when the current tune has
+     * MIDI or Audio backing available, letting the player flip sources in one tap.
+     * @returns {HTMLElement}
+     */
+    createBackingSourcePill() {
+        const pill = document.createElement('button');
+        pill.id = 'backing-source-pill';
+        pill.type = 'button';
+        pill.className = 'backing-source-pill hidden';
+        pill.textContent = 'MIDI';
+        pill.title = 'Cycle accompaniment source (ABC / MIDI / Audio)';
+
+        pill.addEventListener('click', async () => {
+            const mgr = this.player.backingSourceManager;
+            const filePath = this.player.fileManager?.currentFilePath || null;
+            if (!mgr) return;
+            const available = mgr.getAvailableModes(filePath);
+            if (available.length <= 1) return;
+            const cur = mgr.getModeForFile(filePath);
+            const next = available[(available.indexOf(cur) + 1) % available.length];
+            const visualObj = this.player.renderManager?.currentVisualObj;
+            const effective = await this.player.midiPlayer.setBackingMode(next, visualObj);
+            this.checkConstantMetronomeMode();
+            Utils.showFeedback(`Backing: ${BackingSourceManager.getModeLabel(effective)}`, 1400);
+        });
+
+        return pill;
+    }
+
+    /**
+     * Syncs the ABC / MIDI / Audio segmented toggle and main-bar pill to the
+     * currently loaded tune's available sources and active selection.
+     */
+    updateBackingSourceControls() {
+        const mgr = this.player.backingSourceManager;
+        if (!mgr) return;
+
+        const filePath = this.player.fileManager?.currentFilePath || null;
+        const available = mgr.getAvailableModes(filePath);
+        const active = mgr.getModeForFile(filePath);
+        const hasRich = available.length > 1;
+        const chordsOn = this.player.midiPlayer?.playbackSettings?.chordsOn;
+
+        // Update segmented selector in the More overlay
+        const control = document.getElementById('backing-source-control');
+        if (control) {
+            control.querySelectorAll('button[data-backing-mode]').forEach(btn => {
+                const mode = btn.dataset.backingMode;
+                const isAvail = available.includes(mode);
+                const isSelected = mode === active;
+                btn.disabled = !isAvail;
+                btn.classList.toggle('active', isSelected);
+                btn.setAttribute('aria-pressed', String(isSelected));
+                if (!isAvail) {
+                    btn.title = `No ${BackingSourceManager.getModeLabel(mode)} backing available for this tune`;
+                } else if (mode === 'midi') {
+                    btn.title = 'Full expressive MIDI piano accompaniment';
+                } else if (mode === 'audio') {
+                    btn.title = 'Baked realistic audio backing (supports tempo & key stretching)';
+                } else {
+                    btn.title = 'Built-in ABC chord accompaniment';
+                }
+            });
+        }
+
+        // Update compact main-bar pill (only visible when MIDI or Audio exists for this tune)
+        const pill = document.getElementById('backing-source-pill');
+        if (pill) {
+            pill.classList.toggle('hidden', !hasRich);
+            pill.textContent = BackingSourceManager.getModeLabel(active);
+            pill.dataset.backingMode = active;
+            pill.classList.toggle('active', active !== 'abc' && Boolean(chordsOn));
+            pill.title = `Backing: ${BackingSourceManager.getModeLabel(active)} (click to cycle ${available.map(BackingSourceManager.getModeLabel).join(' / ')})`;
+        }
+
+        // Update Chords button label subtly when rich backing is active
+        const chordsBtn = document.getElementById('chords-toggle');
+        if (chordsBtn) {
+            chordsBtn.textContent = active === 'midi' ? 'Piano' : (active === 'audio' ? 'Audio' : 'Chords');
         }
     }
 
