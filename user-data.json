@@ -5375,8 +5375,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-12-27T05:12:23.632Z",
-      "playCount": 21,
+      "lastPlayed": "2026-12-28T04:07:59.780Z",
+      "playCount": 22,
       "createdAt": "2026-09-22T12:46:37.241Z"
     },
     "occitan/ai vist lo lop.abc": {
@@ -7008,6 +7008,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "occitan/adiu paure carnaval.abc",
+      "timestamp": "2026-12-28T04:07:59.780Z"
+    },
+    {
       "filePath": "occitan/la cambo me fai mau.abc",
       "timestamp": "2026-12-28T04:05:56.582Z"
     },
@@ -7082,10 +7086,6 @@
     {
       "filePath": "tv/pippi longstocking.abc",
       "timestamp": "2026-12-27T17:03:44.647Z"
-    },
-    {
-      "filePath": "chinese/baobao yao shuijiao.abc",
-      "timestamp": "2026-12-27T17:02:22.075Z"
     }
   ],
   "activity": {
@@ -7927,6 +7927,7 @@
       "japanese/haru no ogawa.abc": 1,
       "japanese/hashire kotaro.abc": 1,
       "japanese/sakura.abc": 2,
+      "occitan/adiu paure carnaval.abc": 1,
       "occitan/ai vist lo lop.abc": 2,
       "occitan/la cambo me fai mau.abc": 2,
       "pop/forever young.abc": 1,
