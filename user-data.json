@@ -9750,6 +9750,14 @@
         "transSeen": 1,
         "count": 1,
         "at": "2026-12-23T09:53:07.393Z"
+      },
+      "41": {
+        "pitch": "^c",
+        "prev": "B",
+        "pitchSeen": 19,
+        "transSeen": 1,
+        "count": 1,
+        "at": "2026-12-28T04:28:36.961Z"
       }
     },
     "classical/schubert/forelle.abc": {
@@ -13815,7 +13823,7 @@
       }
     },
     "classical/fucik/entry of the gladiators.abc": {
-      "at": "2026-12-25T04:05:24.968Z",
+      "at": "2026-12-28T04:28:26.956Z",
       "notes": {
         "1": {
           "state": "red",
@@ -13832,6 +13840,10 @@
         "30": {
           "state": "red",
           "pitch": "^C"
+        },
+        "41": {
+          "state": "red",
+          "pitch": "^c"
         }
       }
     },
