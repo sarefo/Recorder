@@ -1669,8 +1669,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-11-14T10:58:08.556Z",
-      "playCount": 2,
+      "lastPlayed": "2026-12-28T08:08:44.005Z",
+      "playCount": 3,
       "createdAt": "2026-10-24T11:46:54.432Z",
       "updatedAt": "2026-10-25T05:17:12.965Z"
     },
@@ -3168,6 +3168,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "japanese/hama chidori.abc",
+      "timestamp": "2026-12-28T08:08:44.005Z"
+    },
+    {
       "filePath": "pop/jamiroquai/canned heat.abc",
       "timestamp": "2026-12-28T08:07:37.617Z"
     },
@@ -3242,10 +3246,6 @@
     {
       "filePath": "classical/scriabin/prelude 11.17.abc",
       "timestamp": "2026-12-28T04:26:30.562Z"
-    },
-    {
-      "filePath": "chinese/molihua.abc",
-      "timestamp": "2026-12-28T04:24:24.753Z"
     }
   ],
   "activity": {
@@ -4088,6 +4088,7 @@
       "french/tourdion.abc": 1,
       "greek/kritikos syrtos.abc": 1,
       "irish/johnny i hardly knew ya.abc": 1,
+      "japanese/hama chidori.abc": 1,
       "japanese/hana.abc": 3,
       "japanese/haru no ogawa.abc": 1,
       "japanese/hashire kotaro.abc": 1,
