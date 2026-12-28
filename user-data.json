@@ -9064,6 +9064,30 @@
         "count": 1,
         "at": "2026-11-10T12:14:51.543Z"
       },
+      "87": {
+        "pitch": "e",
+        "prev": "f",
+        "pitchSeen": 30,
+        "transSeen": 6,
+        "count": 1,
+        "at": "2026-12-28T06:52:38.396Z"
+      },
+      "88": {
+        "pitch": "d",
+        "prev": "e",
+        "pitchSeen": 27,
+        "transSeen": 8,
+        "count": 1,
+        "at": "2026-12-28T06:52:38.968Z"
+      },
+      "90": {
+        "pitch": "^G",
+        "prev": "e",
+        "pitchSeen": 3,
+        "transSeen": 2,
+        "count": 1,
+        "at": "2026-12-28T06:53:03.584Z"
+      },
       "135": {
         "pitch": "^A",
         "prev": null,
@@ -12302,11 +12326,23 @@
       }
     },
     "tv/detective_conan.abc": {
-      "at": "2026-11-10T12:14:41.543Z",
+      "at": "2026-12-28T06:52:53.580Z",
       "notes": {
         "5": {
           "state": "red",
           "pitch": "^F"
+        },
+        "87": {
+          "state": "red",
+          "pitch": "e"
+        },
+        "88": {
+          "state": "red",
+          "pitch": "d"
+        },
+        "90": {
+          "state": "red",
+          "pitch": "^G"
         },
         "135": {
           "state": "red",
