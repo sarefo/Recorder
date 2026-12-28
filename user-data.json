@@ -2194,8 +2194,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-12-28T04:35:39.920Z",
-      "playCount": 26,
+      "lastPlayed": "2026-12-28T06:58:09.566Z",
+      "playCount": 27,
       "createdAt": "2026-08-01T05:59:20.044Z",
       "updatedAt": "2026-11-01T10:05:28.377Z"
     },
@@ -3168,16 +3168,16 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "philippine/bahay kubo.abc",
+      "timestamp": "2026-12-28T06:58:09.566Z"
+    },
+    {
       "filePath": "tv/detective_conan.abc",
       "timestamp": "2026-12-28T04:39:12.754Z"
     },
     {
       "filePath": "tv/the simpsons.abc",
       "timestamp": "2026-12-28T04:37:47.653Z"
-    },
-    {
-      "filePath": "philippine/bahay kubo.abc",
-      "timestamp": "2026-12-28T04:35:39.920Z"
     },
     {
       "filePath": "philippine/dandansoy.abc",
@@ -4095,14 +4095,14 @@
       "occitan/adiu paure carnaval.abc": 1,
       "occitan/ai vist lo lop.abc": 2,
       "occitan/la cambo me fai mau.abc": 2,
-      "philippine/bahay kubo.abc": 6,
+      "philippine/bahay kubo.abc": 7,
       "philippine/dandansoy.abc": 1,
       "philippine/ili-ili tulog anay.abc": 1,
       "pop/forever young.abc": 2,
       "russian/korobeiniki.abc": 3,
       "scottish/birkhall.abc": 1,
       "scottish/bottom_bowl.abc": 1,
-      "tv/detective_conan.abc": 3,
+      "tv/detective_conan.abc": 7,
       "tv/pippi longstocking.abc": 1,
       "tv/the simpsons.abc": 3
     }
@@ -9143,6 +9143,14 @@
         "transSeen": 3,
         "count": 1,
         "at": "2026-10-25T10:08:05.630Z"
+      },
+      "175": {
+        "pitch": "^f",
+        "prev": null,
+        "pitchSeen": 8,
+        "transSeen": 0,
+        "count": 1,
+        "at": "2026-12-28T06:57:06.904Z"
       }
     },
     "tv/doraemon.abc": {
@@ -12334,7 +12342,7 @@
       }
     },
     "tv/detective_conan.abc": {
-      "at": "2026-12-28T06:53:49.140Z",
+      "at": "2026-12-28T06:56:56.899Z",
       "notes": {
         "5": {
           "state": "red",
@@ -12379,6 +12387,10 @@
         "168": {
           "state": "red",
           "pitch": "d"
+        },
+        "175": {
+          "state": "red",
+          "pitch": "^f"
         }
       }
     },
