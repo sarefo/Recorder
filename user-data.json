@@ -3391,8 +3391,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-12-27T17:15:33.651Z",
-      "playCount": 53,
+      "lastPlayed": "2026-12-28T03:58:09.767Z",
+      "playCount": 54,
       "createdAt": "2026-01-18T20:46:38.366Z"
     },
     "japanese/hanagasa ondo.abc": {
@@ -7008,16 +7008,16 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "japanese/hana.abc",
+      "timestamp": "2026-12-28T03:58:09.767Z"
+    },
+    {
       "filePath": "japanese/haru no ogawa.abc",
       "timestamp": "2026-12-27T17:16:27.238Z"
     },
     {
       "filePath": "pop/forever young.abc",
       "timestamp": "2026-12-27T17:16:01.542Z"
-    },
-    {
-      "filePath": "japanese/hana.abc",
-      "timestamp": "2026-12-27T17:15:33.651Z"
     },
     {
       "filePath": "french/tourdion.abc",
@@ -7923,7 +7923,7 @@
       "french/hymne a l'amour.abc": 1,
       "french/tourdion.abc": 1,
       "greek/kritikos syrtos.abc": 1,
-      "japanese/hana.abc": 1,
+      "japanese/hana.abc": 2,
       "japanese/haru no ogawa.abc": 1,
       "japanese/sakura.abc": 1,
       "pop/forever young.abc": 1,
