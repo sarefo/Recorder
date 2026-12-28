@@ -3470,8 +3470,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-12-27T17:13:46.482Z",
-      "playCount": 24,
+      "lastPlayed": "2026-12-28T04:01:28.776Z",
+      "playCount": 25,
       "createdAt": "2026-01-18T20:46:38.366Z"
     },
     "japanese/tinsagu nu hana.abc": {
@@ -7008,6 +7008,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "japanese/sakura.abc",
+      "timestamp": "2026-12-28T04:01:28.776Z"
+    },
+    {
       "filePath": "japanese/hashire kotaro.abc",
       "timestamp": "2026-12-28T04:00:01.770Z"
     },
@@ -7030,10 +7034,6 @@
     {
       "filePath": "film/anything goes.abc",
       "timestamp": "2026-12-27T17:14:28.805Z"
-    },
-    {
-      "filePath": "japanese/sakura.abc",
-      "timestamp": "2026-12-27T17:13:46.482Z"
     },
     {
       "filePath": "classical/bach/chorales/meine seele erhebet den herrn.abc",
@@ -7926,7 +7926,7 @@
       "japanese/hana.abc": 3,
       "japanese/haru no ogawa.abc": 1,
       "japanese/hashire kotaro.abc": 1,
-      "japanese/sakura.abc": 1,
+      "japanese/sakura.abc": 2,
       "pop/forever young.abc": 1,
       "tv/pippi longstocking.abc": 1,
       "tv/the simpsons.abc": 1
