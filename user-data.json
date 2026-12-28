@@ -1766,8 +1766,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-12-28T04:01:28.776Z",
-      "playCount": 25,
+      "lastPlayed": "2026-12-28T07:05:55.746Z",
+      "playCount": 27,
       "createdAt": "2026-01-18T20:46:38.366Z"
     },
     "japanese/tinsagu nu hana.abc": {
@@ -2627,8 +2627,8 @@
       "status": "practicing",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-12-28T04:17:16.668Z",
-      "playCount": 27,
+      "lastPlayed": "2026-12-28T07:05:58.761Z",
+      "playCount": 28,
       "createdAt": "2026-01-18T20:46:38.367Z",
       "updatedAt": "2026-10-16T07:25:54.141Z"
     },
@@ -3168,6 +3168,14 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "scottish/birkhall.abc",
+      "timestamp": "2026-12-28T07:05:58.761Z"
+    },
+    {
+      "filePath": "japanese/sakura.abc",
+      "timestamp": "2026-12-28T07:05:55.746Z"
+    },
+    {
       "filePath": "tv/detective_conan.abc",
       "timestamp": "2026-12-28T07:03:06.974Z"
     },
@@ -3212,10 +3220,6 @@
       "timestamp": "2026-12-28T04:18:08.677Z"
     },
     {
-      "filePath": "scottish/birkhall.abc",
-      "timestamp": "2026-12-28T04:17:16.668Z"
-    },
-    {
       "filePath": "scottish/bottom_bowl.abc",
       "timestamp": "2026-12-28T04:16:44.129Z"
     },
@@ -3242,10 +3246,6 @@
     {
       "filePath": "occitan/ai vist lo lop.abc",
       "timestamp": "2026-12-28T04:02:54.915Z"
-    },
-    {
-      "filePath": "japanese/sakura.abc",
-      "timestamp": "2026-12-28T04:01:28.776Z"
     }
   ],
   "activity": {
@@ -4100,7 +4100,7 @@
       "philippine/ili-ili tulog anay.abc": 3,
       "pop/forever young.abc": 2,
       "russian/korobeiniki.abc": 3,
-      "scottish/birkhall.abc": 1,
+      "scottish/birkhall.abc": 2,
       "scottish/bottom_bowl.abc": 1,
       "tv/detective_conan.abc": 10,
       "tv/pippi longstocking.abc": 1,
