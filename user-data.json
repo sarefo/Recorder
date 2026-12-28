@@ -330,8 +330,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-12-09T07:07:41.512Z",
-      "playCount": 38,
+      "lastPlayed": "2026-12-28T04:24:24.753Z",
+      "playCount": 39,
       "createdAt": "2026-07-31T10:42:24.803Z"
     },
     "chinese/na jiushi wo.abc": {
@@ -7008,6 +7008,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "chinese/molihua.abc",
+      "timestamp": "2026-12-28T04:24:24.753Z"
+    },
+    {
       "filePath": "chinese/zou xikou.abc",
       "timestamp": "2026-12-28T04:22:50.846Z"
     },
@@ -7082,10 +7086,6 @@
     {
       "filePath": "classical/bach/chorales/meine seele erhebet den herrn.abc",
       "timestamp": "2026-12-27T17:13:21.379Z"
-    },
-    {
-      "filePath": "breton/les filles des forges de paimpont.abc",
-      "timestamp": "2026-12-27T17:07:55.708Z"
     }
   ],
   "activity": {
@@ -7915,6 +7915,7 @@
       "breton/toutouic.abc": 1,
       "cajun/madame sosthene.abc": 1,
       "chinese/baobao yao shuijiao.abc": 2,
+      "chinese/molihua.abc": 1,
       "chinese/zou xikou.abc": 1,
       "classical/bach/chorales/meine seele erhebet den herrn.abc": 1,
       "film/anything goes.abc": 2,
