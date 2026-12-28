@@ -5434,8 +5434,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-12-17T14:58:48.986Z",
-      "playCount": 21,
+      "lastPlayed": "2026-12-28T04:22:05.253Z",
+      "playCount": 22,
       "createdAt": "2026-08-01T05:59:20.044Z",
       "updatedAt": "2026-11-01T10:05:28.377Z"
     },
@@ -5449,13 +5449,13 @@
       "updatedAt": "2026-10-11T05:02:18.446Z"
     },
     "philippine/ili-ili tulog anay.abc": {
-      "status": "practicing",
+      "status": "good",
       "favorite": true,
       "notes": "",
       "lastPlayed": "2026-12-28T04:20:23.049Z",
       "playCount": 7,
       "createdAt": "2026-08-01T05:59:20.044Z",
-      "updatedAt": "2026-10-08T07:07:55.162Z"
+      "updatedAt": "2026-12-28T04:22:00.528Z"
     },
     "philippine/leron leron sinta.abc": {
       "status": "practicing",
@@ -7008,6 +7008,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "philippine/bahay kubo.abc",
+      "timestamp": "2026-12-28T04:22:05.253Z"
+    },
+    {
       "filePath": "philippine/ili-ili tulog anay.abc",
       "timestamp": "2026-12-28T04:20:23.049Z"
     },
@@ -7082,10 +7086,6 @@
     {
       "filePath": "greek/kritikos syrtos.abc",
       "timestamp": "2026-12-27T17:07:48.766Z"
-    },
-    {
-      "filePath": "french/hymne a l'amour.abc",
-      "timestamp": "2026-12-27T17:07:39.395Z"
     }
   ],
   "activity": {
@@ -7931,6 +7931,7 @@
       "occitan/adiu paure carnaval.abc": 1,
       "occitan/ai vist lo lop.abc": 2,
       "occitan/la cambo me fai mau.abc": 2,
+      "philippine/bahay kubo.abc": 1,
       "philippine/ili-ili tulog anay.abc": 1,
       "pop/forever young.abc": 2,
       "russian/korobeiniki.abc": 3,
@@ -9015,6 +9016,11 @@
       "path": "pop/forever young.abc",
       "status": "practicing",
       "at": "2026-12-28T04:12:45.606Z"
+    },
+    {
+      "path": "philippine/ili-ili tulog anay.abc",
+      "status": "good",
+      "at": "2026-12-28T04:22:00.528Z"
     }
   ],
   "marks": {
