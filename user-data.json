@@ -1899,8 +1899,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-12-26T09:51:37.976Z",
-      "playCount": 22,
+      "lastPlayed": "2026-12-28T07:25:29.602Z",
+      "playCount": 23,
       "createdAt": "2026-11-03T12:52:58.238Z",
       "updatedAt": "2026-11-04T01:54:06.152Z"
     },
@@ -3168,6 +3168,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "jazz/moon river.abc",
+      "timestamp": "2026-12-28T07:25:29.602Z"
+    },
+    {
       "filePath": "scottish/birkhall.abc",
       "timestamp": "2026-12-28T07:05:58.761Z"
     },
@@ -3242,10 +3246,6 @@
     {
       "filePath": "occitan/la cambo me fai mau.abc",
       "timestamp": "2026-12-28T04:05:56.582Z"
-    },
-    {
-      "filePath": "occitan/ai vist lo lop.abc",
-      "timestamp": "2026-12-28T04:02:54.915Z"
     }
   ],
   "activity": {
@@ -4092,6 +4092,7 @@
       "japanese/haru no ogawa.abc": 1,
       "japanese/hashire kotaro.abc": 1,
       "japanese/sakura.abc": 2,
+      "jazz/moon river.abc": 1,
       "occitan/adiu paure carnaval.abc": 1,
       "occitan/ai vist lo lop.abc": 2,
       "occitan/la cambo me fai mau.abc": 2,
