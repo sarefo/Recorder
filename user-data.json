@@ -6753,8 +6753,8 @@
       "status": "practicing",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-12-28T04:12:56.469Z",
-      "playCount": 3,
+      "lastPlayed": "2026-12-28T04:37:47.653Z",
+      "playCount": 4,
       "createdAt": "2026-11-07T03:10:49.713Z",
       "updatedAt": "2026-11-10T12:08:24.793Z"
     },
@@ -7008,6 +7008,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "tv/the simpsons.abc",
+      "timestamp": "2026-12-28T04:37:47.653Z"
+    },
+    {
       "filePath": "philippine/bahay kubo.abc",
       "timestamp": "2026-12-28T04:35:39.920Z"
     },
@@ -7054,10 +7058,6 @@
     {
       "filePath": "irish/johnny i hardly knew ya.abc",
       "timestamp": "2026-12-28T04:13:44.249Z"
-    },
-    {
-      "filePath": "tv/the simpsons.abc",
-      "timestamp": "2026-12-28T04:12:56.469Z"
     },
     {
       "filePath": "pop/forever young.abc",
@@ -7943,7 +7943,7 @@
       "scottish/birkhall.abc": 1,
       "scottish/bottom_bowl.abc": 1,
       "tv/pippi longstocking.abc": 1,
-      "tv/the simpsons.abc": 2
+      "tv/the simpsons.abc": 3
     }
   },
   "statusLog": [
