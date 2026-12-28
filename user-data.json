@@ -6378,8 +6378,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-11-10T12:14:41.359Z",
-      "playCount": 54,
+      "lastPlayed": "2026-12-28T04:39:12.754Z",
+      "playCount": 55,
       "createdAt": "2026-01-18T20:46:38.367Z"
     },
     "tv/diffrent strokes.abc": {
@@ -7008,6 +7008,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "tv/detective_conan.abc",
+      "timestamp": "2026-12-28T04:39:12.754Z"
+    },
+    {
       "filePath": "tv/the simpsons.abc",
       "timestamp": "2026-12-28T04:37:47.653Z"
     },
@@ -7082,10 +7086,6 @@
     {
       "filePath": "japanese/sakura.abc",
       "timestamp": "2026-12-28T04:01:28.776Z"
-    },
-    {
-      "filePath": "japanese/hashire kotaro.abc",
-      "timestamp": "2026-12-28T04:00:01.770Z"
     }
   ],
   "activity": {
@@ -7942,6 +7942,7 @@
       "russian/korobeiniki.abc": 3,
       "scottish/birkhall.abc": 1,
       "scottish/bottom_bowl.abc": 1,
+      "tv/detective_conan.abc": 1,
       "tv/pippi longstocking.abc": 1,
       "tv/the simpsons.abc": 3
     }
