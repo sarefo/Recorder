@@ -2464,8 +2464,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-12-20T06:20:29.953Z",
-      "playCount": 10,
+      "lastPlayed": "2026-12-28T08:09:43.549Z",
+      "playCount": 11,
       "createdAt": "2026-11-02T13:15:10.953Z",
       "updatedAt": "2026-11-02T13:26:44.368Z"
     },
@@ -3168,6 +3168,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "pop/the bangles/eternal flame.abc",
+      "timestamp": "2026-12-28T08:09:43.549Z"
+    },
+    {
       "filePath": "japanese/hama chidori.abc",
       "timestamp": "2026-12-28T08:08:44.005Z"
     },
@@ -3242,10 +3246,6 @@
     {
       "filePath": "classical/scriabin/prelude 11.02.abc",
       "timestamp": "2026-12-28T04:27:27.954Z"
-    },
-    {
-      "filePath": "classical/scriabin/prelude 11.17.abc",
-      "timestamp": "2026-12-28T04:26:30.562Z"
     }
   ],
   "activity": {
@@ -4088,7 +4088,7 @@
       "french/tourdion.abc": 1,
       "greek/kritikos syrtos.abc": 1,
       "irish/johnny i hardly knew ya.abc": 1,
-      "japanese/hama chidori.abc": 1,
+      "japanese/hama chidori.abc": 2,
       "japanese/hana.abc": 3,
       "japanese/haru no ogawa.abc": 1,
       "japanese/hashire kotaro.abc": 1,
@@ -4104,6 +4104,7 @@
       "pop/forever young.abc": 2,
       "pop/game/monkey island.abc": 1,
       "pop/jamiroquai/canned heat.abc": 1,
+      "pop/the bangles/eternal flame.abc": 1,
       "russian/korobeiniki.abc": 3,
       "scottish/birkhall.abc": 2,
       "scottish/bottom_bowl.abc": 1,
