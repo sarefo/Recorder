@@ -3417,8 +3417,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-12-20T03:52:04.933Z",
-      "playCount": 16,
+      "lastPlayed": "2026-12-28T04:00:01.770Z",
+      "playCount": 17,
       "createdAt": "2026-08-31T18:32:58.388Z",
       "updatedAt": "2026-10-17T05:30:22.284Z"
     },
@@ -7008,6 +7008,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "japanese/hashire kotaro.abc",
+      "timestamp": "2026-12-28T04:00:01.770Z"
+    },
+    {
       "filePath": "japanese/hana.abc",
       "timestamp": "2026-12-28T03:58:09.767Z"
     },
@@ -7082,10 +7086,6 @@
     {
       "filePath": "jazz/corea/childrens song 06.abc",
       "timestamp": "2026-12-27T06:54:49.012Z"
-    },
-    {
-      "filePath": "breton/son ar chistr.abc",
-      "timestamp": "2026-12-27T06:44:44.227Z"
     }
   ],
   "activity": {
@@ -7925,6 +7925,7 @@
       "greek/kritikos syrtos.abc": 1,
       "japanese/hana.abc": 3,
       "japanese/haru no ogawa.abc": 1,
+      "japanese/hashire kotaro.abc": 1,
       "japanese/sakura.abc": 1,
       "pop/forever young.abc": 1,
       "tv/pippi longstocking.abc": 1,
