@@ -779,7 +779,7 @@ class AbcNoteIndex {
         "tv/the muppet show.abc": [60,62,64,65,67,69,71,72],
         "tv/the odd couple.abc": [64,69,71,72,74,76,77,79,81],
         "tv/the office.abc": [60,62,64,65,67,69,71,72,74],
-        "tv/the simpsons.abc": [66,67,69,70,72,76,78,79,81],
+        "tv/the simpsons.abc": [60,62,63,64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,81],
         "tv/the smurfs.abc": [64,65,67,69,70,71,72,74,77],
         "tv/the vicar of dibley.abc": [62,65,70,72,74,75,77,79],
         "tv/the waltons.abc": [0,15,48,60,65,67,69,70,71,72,74],

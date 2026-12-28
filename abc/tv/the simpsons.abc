@@ -1,11 +1,22 @@
 X: 1
 T: The Simpsons
 O: Danny Elfman, 1989
-N: Opening four bars, from a hamienet.com MIDI (id 353188464525983), +12.
-N: Agrees with a second MIDI (id 324649287975565). Chords are fitted.
+N: Full concert arrangement of the Main Title Theme, transcribed from the
+N: orchestral MIDI (BitMidi simpsons-4, 4/4, 171 BPM): main theme in C Lydian,
+N: E-Lydian bridge, main theme return with Lisa's sax solo break (the 16th B3
+N: grace in bar 12 is simplified to C4 for recorder range), B-Lydian theme (+12)
+N: with rising build-up, C-major circus interlude, Eb-Lydian bridge, and the
+N: finale with 4-note tag (returned to C Lydian, -1, to stay within C4-A5).
 L: 1/8
-Q: 1/4=175
+Q: 1/4=171
 M: 4/4
 %%MIDI gchord bzzczbzc
 K: C
-|:"C"c3 e2 ^f2 a |"Am7"g2 e2 c2 A2 |"G7"^FF F G4- G |"Bb"^FF FG _B3 z :|
+"C"c3 e2 ^f2 a |g3 e2 c2 A |^FF F G4 z |"C7"z^F FF G _B3 |
+"E"E4 ^G4- |^G4 "E/F#"^A2 ^c2 |"E"B4 ^G2 E2 |"E7"^G2 E2 ^G2 D2 |
+"C"c3 e2 ^f2 a |"C#dim7"g3 e2 c2 A |"F"^FF F "E"G3 EF |
+"C"G^F E C4 E- |E ^F2 A G3 E- |E C2 c ^dc =dc |
+"B7"B3 ^d2 f2 ^g |^f3 ^d2 B2 ^G |FF F ^F4 z |z^c cc ^dd ff |
+"C"cB AG AG ^FE |AG ^FE DE FE |G^F G6 |
+"Eb"_E4 G4- |G4 A2 c2 |_B4 G2 _E2 |"Eb7"AA AA zA AA |
+"C"c3 e2 ^f2 a |g3 e2 c2 A |^FF F G4 z |"C7"z^F FF G _B3 |"C"cc cc z4 |]
