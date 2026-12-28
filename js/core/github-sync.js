@@ -13,6 +13,7 @@ class GitHubSync {
 
     /** Saved tunes shown from local copy until the redeploy catches up */
     static RECENT_SAVES_KEY = 'githubRecentSaves';
+    static RECENT_MIDI_SAVES_KEY = 'githubRecentMidiSaves';
     static RECENT_SAVE_MS = 15 * 60 * 1000;
 
     /**
@@ -20,6 +21,7 @@ class GitHubSync {
      */
     constructor(player) {
         this.player = player;
+        this._recentMidiMemory = new Map();
     }
 
     /**
@@ -154,18 +156,164 @@ class GitHubSync {
             parts.push(`tempo ${bpm}`);
         }
 
-        await this.request(url, {
-            method: 'PUT',
-            body: JSON.stringify({
-                message: `${semitones !== 0 ? 'Transpose' : 'Set'} ${title} ${parts.join(', ')}`,
-                content: GitHubSync.encodeBase64Utf8(text),
-                sha: file.sha,
-                branch: GitHubSync.BRANCH
-            })
-        });
+        const commitMessage = `${semitones !== 0 ? 'Transpose' : 'Set'} ${title} ${parts.join(', ')}`;
+
+        // Keep paired midi/<path>.mid in sync with key & tempo changes in one atomic commit
+        const midiPath = this.player.backingSourceManager?.getEntry(filePath)?.midi || null;
+        let transformedMidi = null;
+        if (midiPath && typeof MidiAccompanimentSynth?.transformMidi === 'function') {
+            try {
+                const midiFile = await this.request(`${this.repoFileUrl(`midi/${midiPath}`)}?ref=${GitHubSync.BRANCH}`);
+                const rawMidi = GitHubSync.decodeBase64Bytes(midiFile.content);
+                transformedMidi = MidiAccompanimentSynth.transformMidi(rawMidi, { semitones, tempoPercent });
+            } catch (e) {
+                if (e.status !== 404) {
+                    console.warn(`[GitHubSync] Could not fetch/transform midi/${midiPath}:`, e);
+                }
+            }
+        }
+
+        if (transformedMidi) {
+            await this.commitFiles([
+                { path: `abc/${filePath}`, contentBase64: GitHubSync.encodeBase64Utf8(text) },
+                { path: `midi/${midiPath}`, contentBase64: GitHubSync.encodeBase64Bytes(transformedMidi) }
+            ], commitMessage);
+            this.rememberMidiSave(midiPath, transformedMidi);
+            this.player.backingSourceManager?.invalidateFile(filePath);
+        } else {
+            await this.request(url, {
+                method: 'PUT',
+                body: JSON.stringify({
+                    message: commitMessage,
+                    content: GitHubSync.encodeBase64Utf8(text),
+                    sha: file.sha,
+                    branch: GitHubSync.BRANCH
+                })
+            });
+        }
 
         this.rememberSave(filePath, text);
         return { key, bpm };
+    }
+
+    /**
+     * Commits multiple files to BRANCH in a single atomic commit using the
+     * GitHub Git Data API (blobs -> tree -> commit -> ref update).
+     * @param {Array<{path: string, contentBase64: string}>} files
+     * @param {string} message
+     * @private
+     */
+    async commitFiles(files, message) {
+        const base = `https://api.github.com/repos/${GitHubSync.REPO}/git`;
+        const ref = await this.request(`${base}/ref/heads/${GitHubSync.BRANCH}`);
+        const parentSha = ref.object.sha;
+        const parentCommit = await this.request(`${base}/commits/${parentSha}`);
+        const baseTreeSha = parentCommit.tree.sha;
+
+        const treeEntries = [];
+        for (const f of files) {
+            const blob = await this.request(`${base}/blobs`, {
+                method: 'POST',
+                body: JSON.stringify({ content: f.contentBase64, encoding: 'base64' })
+            });
+            treeEntries.push({
+                path: f.path,
+                mode: '100644',
+                type: 'blob',
+                sha: blob.sha
+            });
+        }
+
+        const tree = await this.request(`${base}/trees`, {
+            method: 'POST',
+            body: JSON.stringify({ base_tree: baseTreeSha, tree: treeEntries })
+        });
+        const commit = await this.request(`${base}/commits`, {
+            method: 'POST',
+            body: JSON.stringify({ message, tree: tree.sha, parents: [parentSha] })
+        });
+        await this.request(`${base}/refs/heads/${GitHubSync.BRANCH}`, {
+            method: 'PATCH',
+            body: JSON.stringify({ sha: commit.sha })
+        });
+    }
+
+    /**
+     * Returns recently saved MIDI bytes while GitHub Pages may still serve the
+     * previous copy, or null once expired / matched on the server.
+     * @param {string} midiPath - Path under midi/
+     * @param {ArrayBuffer|null} fetchedBuffer - Bytes just fetched from server
+     * @returns {ArrayBuffer|null}
+     */
+    recentMidiSave(midiPath, fetchedBuffer) {
+        if (!midiPath) return null;
+        let entry = this._recentMidiMemory.get(midiPath) || null;
+        if (!entry) {
+            const stored = this.readRecentMidiSaves()[midiPath];
+            if (stored) {
+                try {
+                    entry = { bytes: GitHubSync.decodeBase64Bytes(stored.base64), savedAt: stored.savedAt };
+                    this._recentMidiMemory.set(midiPath, entry);
+                } catch (e) {
+                    entry = null;
+                }
+            }
+        }
+        if (!entry) return null;
+
+        const expired = Date.now() - entry.savedAt > GitHubSync.RECENT_SAVE_MS;
+        let sameAsServer = false;
+        if (fetchedBuffer && fetchedBuffer.byteLength === entry.bytes.byteLength) {
+            const fetched = new Uint8Array(fetchedBuffer);
+            sameAsServer = true;
+            for (let i = 0; i < fetched.length; i++) {
+                if (fetched[i] !== entry.bytes[i]) { sameAsServer = false; break; }
+            }
+        }
+
+        if (expired || sameAsServer) {
+            this._recentMidiMemory.delete(midiPath);
+            const saves = this.readRecentMidiSaves();
+            if (saves[midiPath]) {
+                delete saves[midiPath];
+                this.writeRecentMidiSaves(saves);
+            }
+            return null;
+        }
+        return entry.bytes.slice().buffer;
+    }
+
+    /**
+     * @param {string} midiPath - Path under midi/
+     * @param {Uint8Array} bytes - Saved MIDI bytes
+     * @private
+     */
+    rememberMidiSave(midiPath, bytes) {
+        const copy = bytes instanceof Uint8Array ? bytes.slice() : new Uint8Array(bytes);
+        const savedAt = Date.now();
+        this._recentMidiMemory.set(midiPath, { bytes: copy, savedAt });
+        const saves = this.readRecentMidiSaves();
+        saves[midiPath] = { base64: GitHubSync.encodeBase64Bytes(copy), savedAt };
+        this.writeRecentMidiSaves(saves);
+    }
+
+    /** @private */
+    readRecentMidiSaves() {
+        try {
+            return JSON.parse(localStorage.getItem(GitHubSync.RECENT_MIDI_SAVES_KEY)) || {};
+        } catch (e) {
+            return {};
+        }
+    }
+
+    /** @private */
+    writeRecentMidiSaves(saves) {
+        try {
+            localStorage.setItem(GitHubSync.RECENT_MIDI_SAVES_KEY, JSON.stringify(saves));
+        } catch (e) {
+            // Memory cache still serves this session even if localStorage is tight
+            console.warn('Could not persist recent MIDI saves:', e);
+        }
     }
 
     /**
@@ -317,13 +465,32 @@ class GitHubSync {
     }
 
     /**
+     * @param {string} base64 - Base64 string (may contain whitespace)
+     * @returns {Uint8Array} Decoded raw bytes
+     */
+    static decodeBase64Bytes(base64) {
+        const binary = atob(base64.replace(/\s/g, ''));
+        return Uint8Array.from(binary, c => c.charCodeAt(0));
+    }
+
+    /**
+     * @param {Uint8Array} bytes - Raw bytes
+     * @returns {string} Base64
+     */
+    static encodeBase64Bytes(bytes) {
+        let binary = '';
+        for (let i = 0; i < bytes.length; i++) {
+            binary += String.fromCharCode(bytes[i]);
+        }
+        return btoa(binary);
+    }
+
+    /**
      * @param {string} base64 - Base64 as the contents API returns it (with line breaks)
      * @returns {string} Decoded UTF-8 text
      */
     static decodeBase64Utf8(base64) {
-        const binary = atob(base64.replace(/\s/g, ''));
-        const bytes = Uint8Array.from(binary, c => c.charCodeAt(0));
-        return new TextDecoder().decode(bytes);
+        return new TextDecoder().decode(GitHubSync.decodeBase64Bytes(base64));
     }
 
     /**
@@ -331,11 +498,6 @@ class GitHubSync {
      * @returns {string} Base64
      */
     static encodeBase64Utf8(text) {
-        const bytes = new TextEncoder().encode(text);
-        let binary = '';
-        for (const byte of bytes) {
-            binary += String.fromCharCode(byte);
-        }
-        return btoa(binary);
+        return GitHubSync.encodeBase64Bytes(new TextEncoder().encode(text));
     }
 }

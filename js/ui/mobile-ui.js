@@ -303,11 +303,16 @@ class MobileUI {
             const tempoFallback = GitHubSync.tempoOf(this.player.renderManager.currentVisualObj);
             const { key, bpm } = await this.player.githubSync.saveChanges(filePath,
                 { semitones, tempoPercent, tempoFallback });
-            if (bpm !== null) {
-                await this.applySavedTempo(tempoPercent, tempoFallback);
-            }
+            // Reset transpose steps BEFORE re-rendering/re-initializing so the
+            // newly saved (and already transformed) MIDI backing plays at shift=0
             this.endTransposeMode(true);
             this.resetTransposeSteps();
+            if (bpm !== null) {
+                await this.applySavedTempo(tempoPercent, tempoFallback);
+            } else if (this.player.renderManager.currentVisualObj) {
+                await midiPlayer.init(this.player.renderManager.currentVisualObj);
+            }
+            this.player.shareManager?.updateUrlWithCurrentContent();
             const saved = [semitones !== 0 ? `in ${key}` : '', bpm !== null ? `at tempo ${bpm}` : '']
                 .filter(Boolean).join(' ');
             Utils.showFeedback(`Saved ${saved}, live on all devices in about a minute`, 3500);

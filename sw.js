@@ -3,7 +3,7 @@
  * Handles offline caching of app shell and ABC music files
  */
 
-const CACHE_VERSION = 'abc-player-v3-2026-12-28-4';
+const CACHE_VERSION = 'abc-player-v3-2026-12-28-5';
 const APP_SHELL_CACHE = `${CACHE_VERSION}-app-shell`;
 // Not keyed by CACHE_VERSION: a deploy used to wipe every cached tune, so
 // after each one all tunes were downloaded again and a tune the user opened
@@ -169,14 +169,21 @@ self.addEventListener('fetch', (event) => {
 
     const url = new URL(request.url);
 
-    // Handle ABC file requests (see abcFileStrategy)
+    // Handle ABC file requests (see hashedFileStrategy)
     if (url.pathname.includes('/Recorder/abc/')) {
-        event.respondWith(abcFileStrategy(event));
+        event.respondWith(hashedFileStrategy(event, ABC_FILES_CACHE));
         return;
     }
 
-    // Handle optional MIDI and baked audio accompaniment assets (content-hashed via ?v=)
-    if (url.pathname.includes('/Recorder/midi/') || url.pathname.includes('/Recorder/audio/')) {
+    // Handle MIDI accompaniment files with stale-while-revalidate so transpositions
+    // saved from the app via GitHub API propagate even before midiHash changes
+    if (url.pathname.includes('/Recorder/midi/')) {
+        event.respondWith(hashedFileStrategy(event, BACKING_CACHE));
+        return;
+    }
+
+    // Handle optional baked audio accompaniment assets (content-hashed via ?v=)
+    if (url.pathname.includes('/Recorder/audio/')) {
         event.respondWith(cacheFirstStrategy(request, BACKING_CACHE));
         return;
     }
@@ -262,20 +269,21 @@ async function putAbcFile(cache, key, response, hash) {
 }
 
 /**
- * ABC files: the app asks for abc/<file>?v=<hash>. When the cached copy has
- * that hash it is current, so it answers at once and the network is only
- * asked in the background (a tune saved from the phone through the GitHub
- * API changes without a new hash). Otherwise the copy is missing or stale
- * and this falls through to network-first with the cache as fallback.
+ * ABC and MIDI files: the app asks for <dir>/<file>?v=<hash>. When the cached
+ * copy has that hash it is current, so it answers at once and the network is
+ * only asked in the background (a tune saved from the phone through the GitHub
+ * API changes without a new hash). Otherwise the copy is missing or stale and
+ * this falls through to network-first with the cache as fallback.
  * @param {FetchEvent} event
+ * @param {string} cacheName
  */
-async function abcFileStrategy(event) {
+async function hashedFileStrategy(event, cacheName) {
     const url = new URL(event.request.url);
     const hash = url.searchParams.get('v');
     url.search = '';
     const key = url.href;
 
-    const cache = await caches.open(ABC_FILES_CACHE);
+    const cache = await caches.open(cacheName);
     const cachedResponse = await cache.match(key);
     const cachedHash = cachedResponse?.headers.get(ABC_HASH_HEADER) ?? null;
 

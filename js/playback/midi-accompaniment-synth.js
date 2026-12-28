@@ -280,6 +280,173 @@ class MidiAccompanimentSynth {
     }
 
     /**
+     * Transforms a Standard MIDI File binary by transposing non-percussion
+     * notes and/or scaling tempo meta events, returning a valid SMF Uint8Array
+     * that preserves all tracks, sustain/soft pedals, velocities, and timing.
+     *
+     * @param {ArrayBuffer|Uint8Array} input - Raw .mid bytes
+     * @param {Object} [options={}]
+     * @param {number} [options.semitones=0] - Semitone shift for non-percussion notes
+     * @param {number} [options.tempoPercent=100] - Tempo scale percentage (e.g. 120 = 20% faster)
+     * @returns {Uint8Array}
+     */
+    static transformMidi(input, { semitones = 0, tempoPercent = 100 } = {}) {
+        const shift = Math.round(semitones || 0);
+        const pct = tempoPercent || 100;
+        const scaleTempo = Math.abs(pct - 100) > 0.01;
+        const src = input instanceof Uint8Array ? input : new Uint8Array(input);
+        if (shift === 0 && !scaleTempo) return src.slice();
+
+        const view = new DataView(src.buffer, src.byteOffset, src.byteLength);
+        const len = src.byteLength;
+        let offset = 0;
+
+        const readStr = (n) => {
+            let s = '';
+            for (let i = 0; i < n && offset < len; i++) s += String.fromCharCode(src[offset++]);
+            return s;
+        };
+        const readU32 = () => { const v = view.getUint32(offset); offset += 4; return v; };
+        const readVLQ = () => {
+            let val = 0;
+            while (offset < len) {
+                const b = src[offset++];
+                val = (val << 7) | (b & 0x7f);
+                if ((b & 0x80) === 0) break;
+            }
+            return val;
+        };
+        const pushVLQ = (out, val) => {
+            let v = Math.max(0, Math.floor(val));
+            const bytes = [v & 0x7f];
+            v >>= 7;
+            while (v > 0) {
+                bytes.push((v & 0x7f) | 0x80);
+                v >>= 7;
+            }
+            for (let i = bytes.length - 1; i >= 0; i--) out.push(bytes[i]);
+        };
+
+        if (len < 14 || readStr(4) !== 'MThd') {
+            throw new Error('Invalid MIDI file: missing MThd header');
+        }
+        const headerLen = readU32();
+        const headerChunk = src.slice(0, 8 + headerLen);
+        const numTracks = view.getUint16(10);
+        offset = 8 + headerLen;
+
+        const chunks = [];
+        let foundTempo = false;
+
+        for (let t = 0; t < numTracks && offset + 8 <= len; t++) {
+            const chunkStart = offset;
+            const chunkId = readStr(4);
+            const chunkLen = readU32();
+            const chunkEnd = Math.min(len, offset + chunkLen);
+
+            if (chunkId !== 'MTrk') {
+                chunks.push({ type: chunkId, raw: src.slice(chunkStart, chunkEnd) });
+                offset = chunkEnd;
+                continue;
+            }
+
+            const out = [];
+            let runningStatus = 0;
+
+            while (offset < chunkEnd) {
+                const delta = readVLQ();
+                if (offset >= chunkEnd) break;
+                pushVLQ(out, delta);
+
+                let status = src[offset];
+                if (status < 0x80) {
+                    status = runningStatus;
+                } else {
+                    offset++;
+                    if (status < 0xf0) runningStatus = status;
+                }
+
+                if (status === 0xff) {
+                    if (offset >= chunkEnd) break;
+                    const metaType = src[offset++];
+                    const metaLen = readVLQ();
+                    const dataEnd = Math.min(chunkEnd, offset + metaLen);
+                    out.push(0xff, metaType);
+                    if (metaType === 0x51 && metaLen === 3 && offset + 3 <= chunkEnd && scaleTempo) {
+                        const us = (src[offset] << 16) | (src[offset + 1] << 8) | src[offset + 2];
+                        const newUs = Math.max(1, Math.min(0xffffff, Math.round(us * 100 / pct)));
+                        out.push(0x03, (newUs >> 16) & 0xff, (newUs >> 8) & 0xff, newUs & 0xff);
+                        foundTempo = true;
+                    } else {
+                        pushVLQ(out, dataEnd - offset);
+                        for (let i = offset; i < dataEnd; i++) out.push(src[i]);
+                    }
+                    offset = dataEnd;
+                } else if (status === 0xf0 || status === 0xf7) {
+                    const syxLen = readVLQ();
+                    const dataEnd = Math.min(chunkEnd, offset + syxLen);
+                    out.push(status);
+                    pushVLQ(out, dataEnd - offset);
+                    for (let i = offset; i < dataEnd; i++) out.push(src[i]);
+                    offset = dataEnd;
+                } else {
+                    const evType = status & 0xf0;
+                    const ch = status & 0x0f;
+                    if (evType === 0xc0 || evType === 0xd0) {
+                        if (offset + 1 > chunkEnd) break;
+                        out.push(status, src[offset++]);
+                    } else {
+                        if (offset + 2 > chunkEnd) break;
+                        let d1 = src[offset++];
+                        const d2 = src[offset++];
+                        if (shift !== 0 && ch !== 9 && (evType === 0x80 || evType === 0x90 || evType === 0xa0)) {
+                            d1 = Math.max(21, Math.min(108, d1 + shift));
+                        }
+                        out.push(status, d1, d2);
+                    }
+                }
+            }
+
+            chunks.push({ type: 'MTrk', body: out });
+            offset = chunkEnd;
+        }
+
+        // If tempo was scaled on a file without any tempo meta event, prepend one to track 0
+        if (scaleTempo && !foundTempo) {
+            const firstTrack = chunks.find(c => c.type === 'MTrk');
+            if (firstTrack) {
+                const newUs = Math.max(1, Math.min(0xffffff, Math.round(500000 * 100 / pct)));
+                firstTrack.body.unshift(0x00, 0xff, 0x51, 0x03, (newUs >> 16) & 0xff, (newUs >> 8) & 0xff, newUs & 0xff);
+            }
+        }
+
+        let totalSize = headerChunk.byteLength;
+        for (const c of chunks) {
+            totalSize += c.raw ? c.raw.byteLength : 8 + c.body.length;
+        }
+
+        const result = new Uint8Array(totalSize);
+        const outView = new DataView(result.buffer);
+        let pos = 0;
+        result.set(headerChunk, pos);
+        pos += headerChunk.byteLength;
+
+        for (const c of chunks) {
+            if (c.raw) {
+                result.set(c.raw, pos);
+                pos += c.raw.byteLength;
+            } else {
+                result[pos++] = 0x4d; result[pos++] = 0x54; result[pos++] = 0x72; result[pos++] = 0x6b;
+                outView.setUint32(pos, c.body.length);
+                pos += 4;
+                result.set(c.body, pos);
+                pos += c.body.length;
+            }
+        }
+        return result;
+    }
+
+    /**
      * Fetches and decodes grand piano MP3 samples for all requested MIDI pitches,
      * caching them in memory (and in the Service Worker's SOUNDFONT_CACHE).
      *

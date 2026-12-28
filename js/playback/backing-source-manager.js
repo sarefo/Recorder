@@ -198,7 +198,7 @@ class BackingSourceManager {
             let buffer = null;
             if (mode === 'midi' && entry.midi) {
                 const url = entry.midiHash ? `midi/${entry.midi}?v=${entry.midiHash}` : `midi/${entry.midi}`;
-                const bytes = await this._fetchMidiBytes(url);
+                const bytes = await this._fetchMidiBytes(url, entry.midi);
                 buffer = await MidiAccompanimentSynth.render(audioContext, bytes, {
                     tempoPercent,
                     transposeSemitones,
@@ -312,14 +312,47 @@ class BackingSourceManager {
     }
 
     /**
+     * Clears cached raw assets and rendered buffers for a tune (e.g. after
+     * saving a transposed/tempo-scaled MIDI file back to GitHub).
+     * @param {string|null} filePath
+     */
+    invalidateFile(filePath) {
+        if (!filePath) return;
+        const prefix = `${filePath}|`;
+        for (const key of [...this._renderedCache.keys()]) {
+            if (key.startsWith(prefix)) this._renderedCache.delete(key);
+        }
+        const entry = this.getEntry(filePath);
+        if (entry?.midi) {
+            const needle = `midi/${entry.midi}`;
+            for (const key of [...this._midiBytesCache.keys()]) {
+                if (key === needle || key.startsWith(`${needle}?`)) {
+                    this._midiBytesCache.delete(key);
+                }
+            }
+        }
+        if (entry?.audio) {
+            const needle = `audio/${entry.audio}`;
+            for (const key of [...this._audioBufferCache.keys()]) {
+                if (key === needle || key.startsWith(`${needle}?`)) {
+                    this._audioBufferCache.delete(key);
+                }
+            }
+        }
+    }
+
+    /**
      * Fetches and caches raw .mid bytes.
      * @param {string} url
+     * @param {string} [midiPath] - Repo-relative MIDI path for recent-save overrides
      * @returns {Promise<ArrayBuffer>}
      * @private
      */
-    async _fetchMidiBytes(url) {
+    async _fetchMidiBytes(url, midiPath = null) {
         if (this._midiBytesCache.has(url)) {
             const hit = this._midiBytesCache.get(url);
+            const override = midiPath ? window.app?.githubSync?.recentMidiSave(midiPath, hit) : null;
+            if (override) return override;
             this._midiBytesCache.delete(url);
             this._midiBytesCache.set(url, hit);
             return hit;
@@ -332,9 +365,11 @@ class BackingSourceManager {
             if (!resp.ok) {
                 throw new Error(`Failed to fetch MIDI ${url} (HTTP ${resp.status})`);
             }
-            const buf = await resp.arrayBuffer();
-            this._putBounded(this._midiBytesCache, this._maxMidiBytesCache, url, buf);
-            return buf;
+            const fetched = await resp.arrayBuffer();
+            const override = midiPath ? window.app?.githubSync?.recentMidiSave(midiPath, fetched) : null;
+            if (override) return override;
+            this._putBounded(this._midiBytesCache, this._maxMidiBytesCache, url, fetched);
+            return fetched;
         })().finally(() => this._inflightMidi.delete(url));
         this._inflightMidi.set(url, p);
         return p;

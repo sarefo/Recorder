@@ -277,7 +277,11 @@ class MidiPlayer {
      */
     _getActiveBackingContext() {
         const filePath = window.app?.fileManager?.currentFilePath || null;
-        const mode = this.backingSourceManager
+        const tuneIndex = window.app?.tuneManager?.currentTuneIndex || 0;
+        // External midi/ and audio/ files correspond to Tune 0 of a file;
+        // secondary tunes in multi-tune files (e.g. alternate keys in
+        // detective_conan.abc or tune collections) use built-in ABC chords.
+        const mode = (tuneIndex === 0 && this.backingSourceManager)
             ? this.backingSourceManager.getModeForFile(filePath)
             : 'abc';
         return {

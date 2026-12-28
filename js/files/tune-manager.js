@@ -77,7 +77,7 @@ class TuneManager {
      */
     getCurrentTuneTitle() {
         // Match all tune headers anchored to start of line
-        const tuneRegex = /(^X:\s*\d+[\s\S]*?)(?=^X:\s*\d+|$)/gm;
+        const tuneRegex = /(^X:\s*\d+[\s\S]*?)(?=^X:\s*\d+|(?![\s\S]))/gm;
         const matches = [...this.player.notationParser.currentAbc.matchAll(tuneRegex)];
 
         if (matches.length > this.currentTuneIndex) {
@@ -99,7 +99,7 @@ class TuneManager {
      */
     getCurrentTuneAbc() {
         // Match all tune headers anchored to start of line
-        const tuneRegex = /(^X:\s*\d+[\s\S]*?)(?=^X:\s*\d+|$)/gm;
+        const tuneRegex = /(^X:\s*\d+[\s\S]*?)(?=^X:\s*\d+|(?![\s\S]))/gm;
         const matches = [...this.player.notationParser.currentAbc.matchAll(tuneRegex)];
 
         if (matches.length > this.currentTuneIndex) {

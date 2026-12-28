@@ -1464,9 +1464,10 @@ class UIControls {
         if (!mgr) return;
 
         const filePath = this.player.fileManager?.currentFilePath || null;
+        const tuneIndex = this.player.tuneManager?.currentTuneIndex || 0;
         const entry = mgr.getEntry(filePath);
-        const available = mgr.getAvailableModes(filePath);
-        const active = mgr.getModeForFile(filePath);
+        const available = tuneIndex === 0 ? mgr.getAvailableModes(filePath) : ['abc'];
+        const active = tuneIndex === 0 ? mgr.getModeForFile(filePath) : 'abc';
         const hasRich = available.length > 1;
         const chordsOn = this.player.midiPlayer?.playbackSettings?.chordsOn;
         const midiSourceHint = entry?.midiSource ? ` — ${entry.midiSource}` : '';

@@ -155,7 +155,8 @@ class AbcPlayer {
      */
     transpose(direction) {
         if (direction === 'top' || direction === 'bottom') {
-            this.applyTranspose(this.transposeManager.getShiftToEdge(this.notationParser.currentAbc, direction));
+            const activeAbc = this.tuneManager?.getCurrentTuneAbc?.() || this.notationParser.currentAbc;
+            this.applyTranspose(this.transposeManager.getShiftToEdge(activeAbc, direction));
         } else {
             this.applyTranspose(direction === 'up' ? 1 : -1);
         }
@@ -222,6 +223,9 @@ class AbcPlayer {
 
         const shift = this.transposeManager.getFingeringSystemShift(previousSystem, newSystem);
         if (shift !== 0) {
+            if (this.midiPlayer.isPlaying || this.midiPlayer.isPreparingToPlay) {
+                this.midiPlayer.stopPlayback();
+            }
             this.applyAutoTransposition(previousSystem, newSystem);
             this.render();
         } else {
@@ -636,6 +640,7 @@ class AbcPlayer {
                         }
                         this.render();
                         this.tuneNavigation.updateTuneCountDisplay();
+                        this.uiControls?.updateBackingSourceControls?.();
                     }
                     return false;
                 }

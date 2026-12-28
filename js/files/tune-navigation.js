@@ -26,6 +26,7 @@ class TuneNavigation {
             this.player.tuneManager.previousTune();
             this.player.render();
             this.updateTuneCountDisplay();
+            this.player.uiControls?.updateBackingSourceControls?.();
         });
 
         // Tune count display
@@ -46,6 +47,7 @@ class TuneNavigation {
             this.player.tuneManager.nextTune();
             this.player.render();
             this.updateTuneCountDisplay();
+            this.player.uiControls?.updateBackingSourceControls?.();
         });
 
         navContainer.appendChild(prevButton);
