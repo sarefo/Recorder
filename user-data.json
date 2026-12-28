@@ -2367,8 +2367,8 @@
       "status": "needs-practice",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-12-01T11:33:47.459Z",
-      "playCount": 4,
+      "lastPlayed": "2026-12-28T08:07:37.617Z",
+      "playCount": 5,
       "createdAt": "2026-11-02T12:53:18.132Z",
       "updatedAt": "2026-11-02T13:06:05.893Z"
     },
@@ -2619,8 +2619,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-12-26T08:50:24.787Z",
-      "playCount": 60,
+      "lastPlayed": "2026-12-28T08:07:35.787Z",
+      "playCount": 61,
       "createdAt": "2026-01-18T20:46:38.367Z"
     },
     "scottish/birkhall.abc": {
@@ -3168,6 +3168,14 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "pop/jamiroquai/canned heat.abc",
+      "timestamp": "2026-12-28T08:07:37.617Z"
+    },
+    {
+      "filePath": "scottish/balquidder_lasses.abc",
+      "timestamp": "2026-12-28T08:07:35.787Z"
+    },
+    {
       "filePath": "yiddish/bei mir bist du schon.abc",
       "timestamp": "2026-12-28T08:05:20.812Z"
     },
@@ -3238,14 +3246,6 @@
     {
       "filePath": "chinese/molihua.abc",
       "timestamp": "2026-12-28T04:24:24.753Z"
-    },
-    {
-      "filePath": "chinese/zou xikou.abc",
-      "timestamp": "2026-12-28T04:22:50.846Z"
-    },
-    {
-      "filePath": "russian/korobeiniki.abc",
-      "timestamp": "2026-12-28T04:18:08.677Z"
     }
   ],
   "activity": {
@@ -4102,6 +4102,7 @@
       "pop/eric clapton/tears in heaven.abc": 1,
       "pop/forever young.abc": 2,
       "pop/game/monkey island.abc": 1,
+      "pop/jamiroquai/canned heat.abc": 1,
       "russian/korobeiniki.abc": 3,
       "scottish/birkhall.abc": 2,
       "scottish/bottom_bowl.abc": 1,
