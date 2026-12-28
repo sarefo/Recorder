@@ -1192,8 +1192,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-12-27T06:17:31.594Z",
-      "playCount": 2,
+      "lastPlayed": "2026-12-28T04:26:30.562Z",
+      "playCount": 3,
       "createdAt": "2026-12-27T05:21:57.545Z",
       "updatedAt": "2026-12-27T06:00:19.403Z"
     },
@@ -7008,6 +7008,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "classical/scriabin/prelude 11.17.abc",
+      "timestamp": "2026-12-28T04:26:30.562Z"
+    },
+    {
       "filePath": "chinese/molihua.abc",
       "timestamp": "2026-12-28T04:24:24.753Z"
     },
@@ -7082,10 +7086,6 @@
     {
       "filePath": "french/tourdion.abc",
       "timestamp": "2026-12-27T17:15:24.438Z"
-    },
-    {
-      "filePath": "classical/bach/chorales/meine seele erhebet den herrn.abc",
-      "timestamp": "2026-12-27T17:13:21.379Z"
     }
   ],
   "activity": {
@@ -7918,6 +7918,7 @@
       "chinese/molihua.abc": 1,
       "chinese/zou xikou.abc": 1,
       "classical/bach/chorales/meine seele erhebet den herrn.abc": 1,
+      "classical/scriabin/prelude 11.17.abc": 1,
       "film/anything goes.abc": 2,
       "film/james bond theme.abc": 1,
       "film/zimmer/rain man.abc": 2,
