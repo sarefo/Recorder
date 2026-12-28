@@ -5434,8 +5434,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-12-28T04:22:05.253Z",
-      "playCount": 22,
+      "lastPlayed": "2026-12-28T04:30:18.996Z",
+      "playCount": 24,
       "createdAt": "2026-08-01T05:59:20.044Z",
       "updatedAt": "2026-11-01T10:05:28.377Z"
     },
@@ -7008,6 +7008,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "philippine/bahay kubo.abc",
+      "timestamp": "2026-12-28T04:30:18.996Z"
+    },
+    {
       "filePath": "classical/fucik/entry of the gladiators.abc",
       "timestamp": "2026-12-28T04:27:47.526Z"
     },
@@ -7026,10 +7030,6 @@
     {
       "filePath": "chinese/zou xikou.abc",
       "timestamp": "2026-12-28T04:22:50.846Z"
-    },
-    {
-      "filePath": "philippine/bahay kubo.abc",
-      "timestamp": "2026-12-28T04:22:05.253Z"
     },
     {
       "filePath": "philippine/ili-ili tulog anay.abc",
@@ -7935,7 +7935,7 @@
       "occitan/adiu paure carnaval.abc": 1,
       "occitan/ai vist lo lop.abc": 2,
       "occitan/la cambo me fai mau.abc": 2,
-      "philippine/bahay kubo.abc": 1,
+      "philippine/bahay kubo.abc": 2,
       "philippine/ili-ili tulog anay.abc": 1,
       "pop/forever young.abc": 2,
       "russian/korobeiniki.abc": 3,
