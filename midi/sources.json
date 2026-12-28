@@ -1981,11 +1981,9 @@
     "style": "east-asian-pentatonic"
   },
   "japanese/hama chidori": {
-    "matchPct": 100,
-    "mode": "global",
-    "origin": "midi",
-    "source": "BitMidi (hama-mid, 100% align)",
-    "url": "https://bitmidi.com/hama-mid"
+    "origin": "arranged",
+    "source": "Generated east-asian-pentatonic piano arrangement from ABC chords & melody",
+    "style": "east-asian-pentatonic"
   },
   "japanese/hamabe no uta": {
     "origin": "arranged",
