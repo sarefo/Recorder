@@ -28,6 +28,8 @@ class BackingSourceManager {
         // Cached rendered backing AudioBuffers keyed by composite render key
         this._renderedCache = new Map();
         this._maxRenderedCache = 8;
+        // Latest requested render key so superseded renders abort cooperatively
+        this._activeRenderKey = null;
 
         // Fast lookup: abc file path -> AbcFileList entry
         this._fileEntryMap = new Map();
@@ -180,9 +182,13 @@ class BackingSourceManager {
         const tempoPercent = Math.round((options.tempoPercent || 100) * 10) / 10;
         const transposeSemitones = Math.round(options.transposeSemitones || 0);
         const fineTuningCents = Math.round(options.fineTuningCents || 0);
-        const targetDurationSec = options.targetDurationSec || null;
 
-        const cacheKey = `${filePath}|${mode}|${tempoPercent}|${transposeSemitones}|${fineTuningCents}|${targetDurationSec ? targetDurationSec.toFixed(2) : 'auto'}`;
+        // Omit targetDurationSec from the cache key because mixBuffers() trims/pads
+        // to exact targetDurationSec; this lets preloading start before abcjs.init()
+        // finishes and reuses the rendered piano buffer across Voices on/off toggles.
+        const cacheKey = `${filePath}|${mode}|${tempoPercent}|${transposeSemitones}|${fineTuningCents}`;
+        this._activeRenderKey = cacheKey;
+
         if (this._renderedCache.has(cacheKey)) {
             // Refresh LRU order on cache hit
             const hit = this._renderedCache.get(cacheKey);
@@ -194,21 +200,25 @@ class BackingSourceManager {
             return this._inflightRender.get(cacheKey);
         }
 
+        const shouldAbort = () => this._activeRenderKey !== cacheKey;
+
         const renderPromise = (async () => {
             let buffer = null;
             if (mode === 'midi' && entry.midi) {
                 const url = entry.midiHash ? `midi/${entry.midi}?v=${entry.midiHash}` : `midi/${entry.midi}`;
                 const bytes = await this._fetchMidiBytes(url, entry.midi);
+                if (shouldAbort()) return null;
                 buffer = await MidiAccompanimentSynth.render(audioContext, bytes, {
                     tempoPercent,
                     transposeSemitones,
                     fineTuningCents,
-                    targetDurationSec,
-                    gain: 0.90
+                    gain: 0.90,
+                    shouldAbort
                 });
             } else if (mode === 'audio' && entry.audio) {
                 const url = entry.audioHash ? `audio/${entry.audio}?v=${entry.audioHash}` : `audio/${entry.audio}`;
                 const rawBuffer = await this._fetchAudioBuffer(audioContext, url);
+                if (shouldAbort()) return null;
                 const totalShift = transposeSemitones + fineTuningCents / 100;
                 buffer = AudioStretcher.stretch(audioContext, rawBuffer, tempoPercent, totalShift);
             }

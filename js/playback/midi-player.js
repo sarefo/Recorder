@@ -4,7 +4,7 @@
 class MidiPlayer {
     // Lead before the count-in's first click, long enough for the scheduler to
     // place it and for the synth buffer to be handed to the audio thread
-    static COUNT_IN_LEAD_SEC = 0.12;
+    static COUNT_IN_LEAD_SEC = 0.06;
 
     constructor() {
         this.midiPlayer = null;
@@ -292,77 +292,111 @@ class MidiPlayer {
     }
 
     /**
-     * Mixes the active MIDI or stretched Audio backing track into the primed
+     * Kicks off fetching/rendering the external MIDI or Audio backing track
+     * immediately in parallel with abcjs init/prime. Does NOT require a running
+     * AudioContext, so cold page loads finish preloading while the user is
+     * looking at the sheet music instead of stalling when Play/Backspace is pressed.
+     * @param {number} session - Active initSession token
+     * @returns {Promise<{ mode: string, buffer: AudioBuffer|null, error: Error|null }|null>}
+     * @private
+     */
+    _preloadExternalBacking(session) {
+        const { filePath, mode, useExternalBacking } = this._getActiveBackingContext();
+        if (!useExternalBacking || !this.backingSourceManager || !this.audioContext) {
+            return null;
+        }
+
+        const manualSteps = window.app?.mobileUI?.transposeSteps || 0;
+        const isDizi = window.app?.fingeringManager?.currentFingeringSystem === 'diziD';
+        const diziShift = isDizi
+            ? (window.app?.transposeManager?.getFingeringSystemShift('baroque', 'diziD') || 0)
+            : 0;
+        const fineTuningCents = this.tuningManager ? (this.tuningManager.getTuningOffset() || 0) : 0;
+
+        // Only display a loading status if preloading actually takes noticeably
+        // longer than an instant cache hit (avoids status-bar flicker)
+        let statusShown = false;
+        const statusTimer = setTimeout(() => {
+            if (session === this.initSession) {
+                statusShown = true;
+                this.updateStatusDisplay(mode === 'audio' ? 'Loading audio backing…' : 'Loading MIDI piano…');
+            }
+        }, 150);
+
+        return this.backingSourceManager.getBackingBuffer(
+            this.audioContext,
+            filePath,
+            {
+                tempoPercent: this.playbackSettings.tempo,
+                transposeSemitones: manualSteps + diziShift,
+                fineTuningCents
+            }
+        ).then((buffer) => {
+            clearTimeout(statusTimer);
+            if (statusShown && session === this.initSession) {
+                this.updateStatusDisplay('');
+            }
+            return { mode, buffer, error: null };
+        }).catch((error) => {
+            clearTimeout(statusTimer);
+            return { mode, buffer: null, error };
+        });
+    }
+
+    /**
+     * Mixes a preloaded MIDI or stretched Audio backing track into the primed
      * abcjs synth buffer so SeamlessLooper, count-in, anchors, seeking and
      * auto-scroll stay sample-accurately locked to one AudioBuffer.
      * @param {number} session - Active initSession token
+     * @param {Promise|null} preloadPromise - Promise returned by _preloadExternalBacking()
      * @returns {Promise<void>}
      * @private
      */
-    async _applyExternalBacking(session) {
-        const { filePath, mode, useExternalBacking } = this._getActiveBackingContext();
-        if (!useExternalBacking || !this.backingSourceManager || !this.midiPlayer || !this.audioContext) {
+    async _applyExternalBacking(session, preloadPromise = null) {
+        const promise = preloadPromise || this._preloadExternalBacking(session);
+        if (!promise || !this.midiPlayer || !this.audioContext) {
             return;
         }
 
-        try {
-            const manualSteps = window.app?.mobileUI?.transposeSteps || 0;
-            const isDizi = window.app?.fingeringManager?.currentFingeringSystem === 'diziD';
-            const diziShift = isDizi
-                ? (window.app?.transposeManager?.getFingeringSystemShift('baroque', 'diziD') || 0)
-                : 0;
-            const fineTuningCents = this.tuningManager ? (this.tuningManager.getTuningOffset() || 0) : 0;
+        const result = await promise;
+        if (!result || session !== this.initSession) return;
 
-            const melodyBuffer = this.midiPlayer.getAudioBuffer ? this.midiPlayer.getAudioBuffer() : null;
-            const targetDurationSec = (typeof this.midiPlayer.duration === 'number' && this.midiPlayer.duration > 0)
-                ? this.midiPlayer.duration
-                : (melodyBuffer ? melodyBuffer.duration : null);
+        if (result.error) {
+            console.warn(`[MidiPlayer] Failed to load ${result.mode} backing, falling back:`, result.error);
+            this.updateStatusDisplay(`${BackingSourceManager.getModeLabel(result.mode)} backing unavailable`);
+            return;
+        }
+        if (!result.buffer) return;
 
-            this.updateStatusDisplay(mode === 'audio' ? 'Loading audio backing…' : 'Rendering MIDI piano…');
+        const melodyBuffer = this.midiPlayer.getAudioBuffer ? this.midiPlayer.getAudioBuffer() : null;
+        const targetDurationSec = (typeof this.midiPlayer.duration === 'number' && this.midiPlayer.duration > 0)
+            ? this.midiPlayer.duration
+            : (melodyBuffer ? melodyBuffer.duration : null);
 
-            const backingBuffer = await this.backingSourceManager.getBackingBuffer(
-                this.audioContext,
-                filePath,
-                {
-                    tempoPercent: this.playbackSettings.tempo,
-                    transposeSemitones: manualSteps + diziShift,
-                    fineTuningCents,
-                    targetDurationSec
-                }
-            );
-            if (session !== this.initSession) return;
-            if (!backingBuffer) return;
-
-            const mixed = BackingSourceManager.mixBuffers(
-                this.audioContext,
-                melodyBuffer,
-                backingBuffer,
-                {
-                    includeMelody: this.playbackSettings.voicesOn,
-                    melodyGain: 0.85,
-                    backingGain: 1.0,
-                    targetDurationSec
-                }
-            );
-            if (!mixed || session !== this.initSession) return;
-
-            // Replace abcjs's internal audioBuffers[0] directly (where both
-            // CreateSynth.prototype.start() and getAudioBuffer() read from)
-            // without shadowing getAudioBuffer on the instance.
-            if (Array.isArray(this.midiPlayer.audioBuffers)) {
-                this.midiPlayer.audioBuffers[0] = mixed;
-            } else {
-                this.midiPlayer.audioBuffers = [mixed];
+        const mixed = BackingSourceManager.mixBuffers(
+            this.audioContext,
+            melodyBuffer,
+            result.buffer,
+            {
+                includeMelody: this.playbackSettings.voicesOn,
+                melodyGain: 0.85,
+                backingGain: 1.0,
+                targetDurationSec
             }
-            this.midiPlayer.audioBuffer = mixed;
-            if (!(this.midiPlayer.duration > 0)) {
-                this.midiPlayer.duration = mixed.duration;
-            }
-            this.updateStatusDisplay('');
-        } catch (error) {
-            if (session !== this.initSession) return;
-            console.warn(`[MidiPlayer] Failed to load ${mode} backing, falling back:`, error);
-            this.updateStatusDisplay(`${BackingSourceManager.getModeLabel(mode)} backing unavailable`);
+        );
+        if (!mixed || session !== this.initSession) return;
+
+        // Replace abcjs's internal audioBuffers[0] directly (where both
+        // CreateSynth.prototype.start() and getAudioBuffer() read from)
+        // without shadowing getAudioBuffer on the instance.
+        if (Array.isArray(this.midiPlayer.audioBuffers)) {
+            this.midiPlayer.audioBuffers[0] = mixed;
+        } else {
+            this.midiPlayer.audioBuffers = [mixed];
+        }
+        this.midiPlayer.audioBuffer = mixed;
+        if (!(this.midiPlayer.duration > 0)) {
+            this.midiPlayer.duration = mixed.duration;
         }
     }
 
@@ -482,6 +516,12 @@ class MidiPlayer {
             this.stopSeamlessLoop();
             this.recreateMidiPlayer();
 
+            // Kick off MIDI/Audio backing fetch, sample decode, and synthesis
+            // immediately in parallel with abcjs init/prime — this also runs to
+            // completion while AudioContext is suspended on cold page loads
+            // (where abcjs prime() parks waiting for audioContext.resume()).
+            const backingPromise = this._preloadExternalBacking(session);
+
             // Calculate tempo settings
             const { millisecondsPerMeasure } = this.calculateTempoSettings(visualObj);
 
@@ -527,7 +567,7 @@ class MidiPlayer {
             if (session !== this.initSession) return false;
 
             // Layer optional full MIDI or stretched Audio accompaniment into the synth buffer
-            await this._applyExternalBacking(session);
+            await this._applyExternalBacking(session, backingPromise);
             if (session !== this.initSession) return false;
 
             this.synthInitialized = true;
@@ -1212,6 +1252,14 @@ class MidiPlayer {
                 this._resumeAfterUpdate = false;
             }
 
+            const wasSounding = Boolean(
+                this.isPlaying ||
+                this.isPreparingToPlay ||
+                this.scheduledStartSec !== null ||
+                this.isSeamlessLoopActive() ||
+                this.midiPlayer?.isRunning
+            );
+
             this._cancelPendingWaits();
             this.isPreparingToPlay = false;
             this.isPlaying = false;
@@ -1236,7 +1284,10 @@ class MidiPlayer {
             if (synth) {
                 await synth.stop();
                 if (session !== this.playSession) return true;
-                await new Promise(resolve => setTimeout(resolve, 50));
+                // Only settle after silencing live audio; skip dead sleep when already stopped
+                if (wasSounding) {
+                    await new Promise(resolve => setTimeout(resolve, 50));
+                }
             }
 
             return true;
@@ -1284,6 +1335,13 @@ class MidiPlayer {
 
             // First, fully stop current playback (preserve any in-flight init
             // for the freshly loaded tune — stopPlayback only silences audio)
+            const wasActive = Boolean(
+                this.isPlaying ||
+                this.isPreparingToPlay ||
+                this.scheduledStartSec !== null ||
+                this.isSeamlessLoopActive() ||
+                this.midiPlayer?.isRunning
+            );
             await this.stopPlayback();
             if (myRestart !== this._restartToken) {
                 return false;
@@ -1306,11 +1364,13 @@ class MidiPlayer {
                 this.autoScrollManager.reset();
             }
 
-            // Small delay to ensure complete reset (minimal for looping)
+            // Small delay only when interrupting active playback (skip dead wait on fresh start)
             const restartSession = ++this.playSession;
-            await new Promise(resolve => setTimeout(resolve, this.playbackSettings.loopEnabled ? 5 : 50));
-            if (restartSession !== this.playSession || myRestart !== this._restartToken) {
-                return false;
+            if (wasActive) {
+                await new Promise(resolve => setTimeout(resolve, this.playbackSettings.loopEnabled ? 5 : 50));
+                if (restartSession !== this.playSession || myRestart !== this._restartToken) {
+                    return false;
+                }
             }
 
             // Wait for any in-flight MIDI/Audio backing render so Backspace never

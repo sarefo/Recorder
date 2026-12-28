@@ -240,6 +240,9 @@ class CustomMetronome {
         if (this.interval) {
             clearInterval(this.interval);
         }
+        // Schedule the first click immediately instead of waiting a full
+        // interval tick before placing it on the audio clock
+        this.scheduleClicks();
         // Start scheduler interval
         this.interval = setInterval(() => this.scheduleClicks(), this.clickSchedulerInterval);
     }
