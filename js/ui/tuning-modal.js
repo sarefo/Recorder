@@ -42,9 +42,29 @@ class TuningModal {
 
         // Show modal
         this.modal.style.display = 'flex';
+        this._bindEscape();
 
         // Initialize tuning if not already done
         this._initialize();
+    }
+
+    _bindEscape() {
+        if (this._onEscape) return;
+        this._onEscape = (e) => {
+            if (e.key === 'Escape') {
+                e.preventDefault();
+                e.stopImmediatePropagation();
+                this.close();
+            }
+        };
+        document.addEventListener('keydown', this._onEscape, true);
+    }
+
+    _unbindEscape() {
+        if (this._onEscape) {
+            document.removeEventListener('keydown', this._onEscape, true);
+            this._onEscape = null;
+        }
     }
 
     /**
@@ -210,10 +230,10 @@ class TuningModal {
         const tuningManager = this.player.midiPlayer.tuningManager;
         const offset = tuningManager.applyTuning();
 
-        // Reinitialize MIDI player with new tuning
+        // Reinitialize MIDI player cleanly through updatePlaybackSettings (stops live playback if needed)
         if (this.player.renderManager.currentVisualObj) {
             try {
-                await this.player.midiPlayer.init(this.player.renderManager.currentVisualObj);
+                await this.player.midiPlayer.updatePlaybackSettings({}, this.player.renderManager.currentVisualObj);
                 document.getElementById('tuning-status').textContent =
                     `Tuning applied: ${offset.toFixed(1)} cents - MIDI reinitialized`;
                 Utils.showFeedback(`Tuning applied: ${offset.toFixed(1)} cents`);
@@ -236,10 +256,10 @@ class TuningModal {
         const tuningManager = this.player.midiPlayer.tuningManager;
         tuningManager.resetTuning();
 
-        // Reinitialize MIDI player with reset tuning
+        // Reinitialize MIDI player cleanly through updatePlaybackSettings
         if (this.player.renderManager.currentVisualObj) {
             try {
-                await this.player.midiPlayer.init(this.player.renderManager.currentVisualObj);
+                await this.player.midiPlayer.updatePlaybackSettings({}, this.player.renderManager.currentVisualObj);
                 document.getElementById('tuning-status').textContent = 'Reset to A880 - MIDI reinitialized';
                 Utils.showFeedback('Tuning reset to A880');
             } catch (error) {
@@ -306,12 +326,11 @@ class TuningModal {
      * Close tuning modal
      */
     close() {
+        this._unbindEscape();
         if (this.modal) {
             // Stop tuning if active
             const tuningManager = this.player.midiPlayer.tuningManager;
-            if (tuningManager.isListening) {
-                tuningManager.stopTuning();
-            }
+            tuningManager.stopTuning();
 
             this.modal.style.display = 'none';
         }

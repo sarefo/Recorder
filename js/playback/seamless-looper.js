@@ -135,12 +135,15 @@ class SeamlessLooper {
         this.active = false;
         this.window = null;
         this._clearTimers();
-        this.voices.concat(this.retiring).forEach(({ source }) => {
+        this.voices.concat(this.retiring).forEach(({ source, gain }) => {
             try {
+                source.onended = null;
                 source.stop();
             } catch (e) {
                 // Already stopped or never started — nothing to clean up
             }
+            try { source.disconnect(); } catch (e) { /* ignore */ }
+            try { gain.disconnect(); } catch (e) { /* ignore */ }
         });
         this.voices = [];
         this.retiring = [];
@@ -203,21 +206,27 @@ class SeamlessLooper {
         this.retiring = this.retiring.concat(outgoing);
         this._publishVoices();
 
+        const now = this.audioContext.currentTime;
         // Never schedule in the past: on a very short loop the seam can be
         // closer than a full fade, in which case we fade over what is left
-        const fadeFrom = Math.max(this.audioContext.currentTime, seamSec - this.fadeOutSec);
+        const fadeFrom = Math.max(now, seamSec - this.fadeOutSec);
 
         outgoing.forEach(voice => {
             const { source, gain } = voice;
             try {
                 gain.gain.cancelScheduledValues(fadeFrom);
-                gain.gain.setValueAtTime(gain.gain.value, fadeFrom);
-                gain.gain.linearRampToValueAtTime(0, seamSec);
-                source.stop(seamSec + 0.01);
+                // If fadeFrom is in the future (before fade-in completed, gain.value may still be 0),
+                // anchor at 1 so we smoothly ramp 1 -> 0 instead of snapping to silence with a click
+                const anchorGain = fadeFrom <= now + 0.002 ? gain.gain.value : 1;
+                gain.gain.setValueAtTime(anchorGain, fadeFrom);
+                gain.gain.linearRampToValueAtTime(0, Math.max(fadeFrom + 0.005, seamSec));
+                source.stop(Math.max(fadeFrom + 0.015, seamSec + 0.01));
             } catch (e) {
                 // A source that already stopped is fine to skip
             }
             source.onended = () => {
+                try { source.disconnect(); } catch (e) { /* ignore */ }
+                try { gain.disconnect(); } catch (e) { /* ignore */ }
                 this.retiring = this.retiring.filter(v => v !== voice);
                 if (this.active) this._publishVoices();
             };
@@ -247,22 +256,35 @@ class SeamlessLooper {
     _wrap() {
         if (!this.active || !this.window) return;
 
-        const at = this.nextWrapAt;
+        const now = this.audioContext.currentTime;
         const loopWindow = this.window;
+        const period = loopWindow.end - loopWindow.start;
+
+        // If the tab was backgrounded/throttled and missed one or more seams,
+        // re-anchor cleanly at now + 30ms instead of spawning a catch-up storm
+        let at = this.nextWrapAt;
+        if (at < now) {
+            at = now + 0.03;
+        }
 
         this._startVoice(loopWindow.start, at);
         this._retireOldVoices(at);
 
         // The sound is scheduled; the bookkeeping and the score highlighting
         // catch up at the moment the seam actually passes
+        if (this.visualTimer) {
+            clearTimeout(this.visualTimer);
+            this.visualTimer = null;
+        }
         const seamDelayMs = Math.max(0, (at - this.audioContext.currentTime) * 1000);
         this.visualTimer = setTimeout(() => {
+            this.visualTimer = null;
             if (!this.active) return;
             this._adoptSynthClock(at, loopWindow.start);
             if (this.onWrap) this.onWrap(loopWindow.start);
         }, seamDelayMs);
 
-        this.nextWrapAt = at + (loopWindow.end - loopWindow.start);
+        this.nextWrapAt = at + period;
         this._scheduleWrap();
     }
 }

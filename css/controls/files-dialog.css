@@ -268,7 +268,8 @@
     touch-action: manipulation;
 }
 
-.file-item:hover {
+.file-item:hover,
+.file-item.kbd-active {
     background: var(--color-primary-soft);
     border-color: var(--color-primary);
     box-shadow: var(--shadow-sm);
@@ -278,8 +279,8 @@
 
 .file-item.long-pressing {
     animation: longPressIndicator 0.5s ease-out;
-    background: #fff3cd;
-    border-color: #ffc107;
+    background: var(--color-warning-soft);
+    border-color: var(--color-warning);
 }
 
 @keyframes longPressIndicator {
@@ -494,9 +495,23 @@
     font-size: var(--font-size-sm);
 }
 
-@media (max-width: 600px) {
+@media (max-width: 600px), (max-height: 500px) {
+    .files-dialog {
+        width: 100%;
+        height: 100%;
+        border-radius: 0;
+    }
+
     .note-picker {
         padding: var(--space-2) var(--space-3);
+    }
+
+    .note-keyboard {
+        height: 56px;
+    }
+
+    .note-fingerings {
+        max-height: 110px;
     }
 
     .files-note-toggle {

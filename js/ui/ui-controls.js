@@ -587,12 +587,19 @@ class UIControls {
             endPress(e);
         };
 
-        // Add event listeners for both mouse and touch
+        // Add event listeners for mouse, touch, and keyboard accessibility
         playButton.addEventListener('mousedown', startPress);
         playButton.addEventListener('mouseup', endPress);
-        playButton.addEventListener('mouseleave', cancelPress); // Cancel if mouse leaves
+        playButton.addEventListener('mouseleave', cancelPress);
         playButton.addEventListener('touchstart', handleTouchStart, { passive: true });
         playButton.addEventListener('touchend', handleTouchEnd, { passive: true });
+        playButton.addEventListener('touchcancel', cancelPress, { passive: true });
+        playButton.addEventListener('keydown', async (e) => {
+            if (e.key === 'Enter' || e.key === ' ') {
+                e.preventDefault();
+                await this.player.midiPlayer.togglePlay();
+            }
+        });
 
         return playButton;
     }
@@ -830,30 +837,62 @@ class UIControls {
 
         // Add click event to label to reset tempo to 100%
         tempoLabel.addEventListener('click', async () => {
-            // Reset slider value
             tempoSlider.value = '100';
-
-            // Update display
             tempoValue.textContent = '100%';
+            this._syncBarTempoDisplay(100);
 
-            // Update playback settings
             await this.player.midiPlayer.updatePlaybackSettings(
                 { tempo: 100 },
                 this.player.renderManager.currentVisualObj
             );
             this.player.mobileUI.updateTransposeSaveButton();
-
-            // Force update metronome if it's running
-            if (this.player.midiPlayer.playbackSettings.metronomeOn &&
-                this.player.midiPlayer.customMetronome.isPlaying) {
-
-                await this.player.midiPlayer.customMetronome.setTempo(
-                    this.player.midiPlayer.lastTempo
-                );
-            }
         });
 
         return tempoControl;
+    }
+
+    /**
+     * Syncs the compact inline laptop bar tempo badge with the tempo slider
+     * @param {number|string} value - Tempo percent
+     */
+    _syncBarTempoDisplay(value) {
+        const badge = document.getElementById('bar-tempo-value');
+        if (badge) badge.textContent = `${value}%`;
+    }
+
+    /**
+     * Creates a compact inline tempo stepper (- 100% +) for the desktop top bar
+     * @returns {HTMLElement}
+     */
+    createBarTempoControl() {
+        const wrap = document.createElement('div');
+        wrap.id = 'bar-tempo-control';
+        wrap.className = 'bar-tempo-control';
+
+        const minus = document.createElement('button');
+        minus.type = 'button';
+        minus.className = 'bar-tempo-step';
+        minus.textContent = '−';
+        minus.title = 'Slower −10% ([)';
+        minus.addEventListener('click', () => this.player.nudgeTempo(-10));
+
+        const val = document.createElement('button');
+        val.type = 'button';
+        val.id = 'bar-tempo-value';
+        val.className = 'bar-tempo-value';
+        val.textContent = '100%';
+        val.title = 'Reset tempo to 100% (0)';
+        val.addEventListener('click', () => this.player.nudgeTempo(null));
+
+        const plus = document.createElement('button');
+        plus.type = 'button';
+        plus.className = 'bar-tempo-step';
+        plus.textContent = '+';
+        plus.title = 'Faster +10% (])';
+        plus.addEventListener('click', () => this.player.nudgeTempo(10));
+
+        wrap.append(minus, val, plus);
+        return wrap;
     }
 
     /**
@@ -881,12 +920,14 @@ class UIControls {
         tempoSlider.addEventListener('input', () => {
             const value = tempoSlider.value;
             tempoValue.textContent = `${value}%`;
+            this._syncBarTempoDisplay(value);
         });
 
         const commit = () => tempoSlider.dispatchEvent(new Event('change'));
         const setValue = (value) => {
             tempoSlider.value = String(Math.max(50, Math.min(200, value)));
             tempoValue.textContent = `${tempoSlider.value}%`;
+            this._syncBarTempoDisplay(tempoSlider.value);
         };
 
         // Pointer drag replaces the native one: snaps to 10%, and holding
@@ -963,20 +1004,12 @@ class UIControls {
 
         tempoSlider.addEventListener('change', async () => {
             const value = parseInt(tempoSlider.value, 10);
+            this._syncBarTempoDisplay(value);
             await this.player.midiPlayer.updatePlaybackSettings(
                 { tempo: value },
                 this.player.renderManager.currentVisualObj
             );
             this.player.mobileUI.updateTransposeSaveButton();
-
-            // Force update metronome if it's running
-            if (this.player.midiPlayer.playbackSettings.metronomeOn &&
-                this.player.midiPlayer.customMetronome.isPlaying) {
-
-                await this.player.midiPlayer.customMetronome.setTempo(
-                    this.player.midiPlayer.lastTempo
-                );
-            }
         });
     }
 
@@ -1164,38 +1197,24 @@ class UIControls {
                 // Apply tempo change from overlay
                 overlay.classList.remove('active');
                 button.textContent = `${currentTempo}%`;
+                this._syncBarTempoDisplay(currentTempo);
 
                 await this.player.midiPlayer.updatePlaybackSettings(
                     { tempo: currentTempo },
                     this.player.renderManager.currentVisualObj
                 );
                 this.player.mobileUI.updateTransposeSaveButton();
-
-                // Force update metronome if it's running
-                if (this.player.midiPlayer.playbackSettings.metronomeOn &&
-                    this.player.midiPlayer.customMetronome.isPlaying) {
-                    await this.player.midiPlayer.customMetronome.setTempo(
-                        this.player.midiPlayer.lastTempo
-                    );
-                }
             } else {
                 // Quick tap without overlay showing - reset to 100%
                 currentTempo = 100;
                 button.textContent = '100%';
+                this._syncBarTempoDisplay(100);
 
                 await this.player.midiPlayer.updatePlaybackSettings(
                     { tempo: 100 },
                     this.player.renderManager.currentVisualObj
                 );
                 this.player.mobileUI.updateTransposeSaveButton();
-
-                // Force update metronome if it's running
-                if (this.player.midiPlayer.playbackSettings.metronomeOn &&
-                    this.player.midiPlayer.customMetronome.isPlaying) {
-                    await this.player.midiPlayer.customMetronome.setTempo(
-                        this.player.midiPlayer.lastTempo
-                    );
-                }
 
                 // Haptic feedback for reset
                 if (navigator.vibrate) {
@@ -1226,10 +1245,7 @@ class UIControls {
         if (value) value.textContent = '100%';
         const mobileButton = document.getElementById('mobile-tempo-button');
         if (mobileButton) mobileButton.textContent = '100%';
-
-        if (midiPlayer.playbackSettings.metronomeOn && midiPlayer.customMetronome.isPlaying) {
-            await midiPlayer.customMetronome.setTempo(midiPlayer.lastTempo);
-        }
+        this._syncBarTempoDisplay(100);
         this.player.mobileUI.updateTransposeSaveButton();
     }
 

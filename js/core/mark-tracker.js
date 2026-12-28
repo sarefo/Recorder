@@ -88,13 +88,20 @@ class MarkTracker {
     }
 
     /**
+     * Cancels pending dwell timers without altering marks (used on tune switch)
+     */
+    cancelTimers() {
+        this.timers.forEach(timer => clearTimeout(timer));
+        this.timers.clear();
+    }
+
+    /**
      * Removes every mark from the open tune, on screen and in the saved data.
      * The trouble record is kept.
      * @returns {number} How many notes were cleared
      */
     clearAll() {
-        this.timers.forEach(timer => clearTimeout(timer));
-        this.timers.clear();
+        this.cancelTimers();
         this.bulk = true;
         let cleared;
         try {
@@ -116,8 +123,8 @@ class MarkTracker {
      */
     commit(path, noteIndex) {
         this.timers.delete(noteIndex);
-        // The tune changed or the mark was changed in the meantime
-        if (this.player.fileManager.currentFilePath !== path) return;
+        // The tune (or tune index in a multi-tune file) or mark changed in the meantime
+        if (this.persistablePath() !== path) return;
         const zone = document.querySelector(`.note-marker-zone[data-note-index="${noteIndex}"]`);
         if (zone?.getAttribute('data-state') !== 'red') return;
 

@@ -455,8 +455,14 @@ class MidiAccompanimentSynth {
         // keeps OfflineAudioContext node count O(1) instead of O(notes), making
         // rendering ~30x faster on mobile while keeping identical warm tone & width!
         const panValues = [-0.24, -0.12, 0.0, 0.12, 0.24];
+        let fallbackBus = null;
+        if (!hasStereoPanner) {
+            fallbackBus = offline.createGain();
+            fallbackBus.connect(dryBus);
+            fallbackBus.connect(reverbSend);
+        }
         const panBuses = panValues.map(pv => {
-            if (!hasStereoPanner) return dryBus;
+            if (!hasStereoPanner) return fallbackBus;
             const p = offline.createStereoPanner();
             p.pan.value = pv;
             p.connect(dryBus);
@@ -477,6 +483,7 @@ class MidiAccompanimentSynth {
             })
         );
 
+        let scheduledNotes = 0;
         for (const n of parsed.notes) {
             const pitch = Math.max(21, Math.min(108, n.pitch + shift));
             const noteName = MidiAccompanimentSynth.midiToNoteName(pitch);
@@ -485,7 +492,14 @@ class MidiAccompanimentSynth {
 
             const startSec = n.startSec * timeScale;
             const endSec = Math.max(startSec + 0.04, n.endSec * timeScale);
-            if (startSec >= renderDur) continue;
+            if (startSec >= renderDur - 0.008) continue;
+
+            // Velocity-coupled warmth tier + musical amplitude curve
+            const normVel = Math.max(0.05, Math.min(1.0, n.vel / 127));
+            const velGain = Math.pow(normVel, 1.5) * (n.gainScale ?? 1.0) * (n.unaCorda ? 0.78 : 1.0);
+            // MusyngKite piano MP3s sit around -16 dBFS, so give healthy per-note headroom
+            const noteAmp = velGain * 1.45;
+            if (noteAmp <= 0.0002) continue;
 
             const src = offline.createBufferSource();
             src.buffer = sampleBuf;
@@ -493,23 +507,23 @@ class MidiAccompanimentSynth {
                 src.detune.value = fineTuningCents;
             }
 
-            // Velocity-coupled warmth tier + musical amplitude curve
-            const normVel = Math.max(0.05, Math.min(1.0, n.vel / 127));
-            const velGain = Math.pow(normVel, 1.5) * (n.gainScale ?? 1.0) * (n.unaCorda ? 0.78 : 1.0);
             const effVel = n.unaCorda ? normVel * 0.65 : normVel;
             const velTier = effVel < 0.36 ? 0 : (effVel < 0.56 ? 1 : (effVel < 0.76 ? 2 : 3));
             const panIdx = Math.max(0, Math.min(4, Math.floor(((pitch - 28) / 68) * 5)));
 
             // Smooth attack (4ms) + natural piano damper release (110..210ms)
+            // Enforce strictly monotonic AudioParam timestamps within renderDur
             const env = offline.createGain();
             const releaseSec = Math.min(0.22, 0.11 + (1 - Math.min(1, (pitch - 21) / 87)) * 0.10);
-            const stopAt = Math.min(renderDur, endSec + releaseSec + 0.02);
+            const attackEnd = Math.min(renderDur - 0.004, startSec + 0.004);
+            const holdEnd = Math.max(attackEnd, Math.min(endSec, renderDur - 0.002));
+            const stopAt = Math.max(holdEnd + 0.002, Math.min(renderDur, endSec + releaseSec + 0.02));
 
-            // MusyngKite piano MP3s sit around -16 dBFS, so give healthy per-note headroom
-            const noteAmp = velGain * 1.45;
             env.gain.setValueAtTime(0.0001, startSec);
-            env.gain.linearRampToValueAtTime(noteAmp, startSec + 0.004);
-            env.gain.setValueAtTime(noteAmp, Math.min(endSec, renderDur));
+            env.gain.linearRampToValueAtTime(noteAmp, attackEnd);
+            if (holdEnd > attackEnd) {
+                env.gain.setValueAtTime(noteAmp, holdEnd);
+            }
             env.gain.exponentialRampToValueAtTime(0.0001, stopAt);
 
             src.connect(env);
@@ -517,6 +531,13 @@ class MidiAccompanimentSynth {
 
             src.start(startSec);
             src.stop(stopAt + 0.01);
+            scheduledNotes++;
+        }
+
+        // If piano samples failed to load (e.g. offline without soundfont cache),
+        // throw so BackingSourceManager falls back to abcjs instead of caching silence!
+        if (parsed.notes.length > 0 && scheduledNotes === 0) {
+            throw new Error('Piano samples unavailable (offline or load failed)');
         }
 
         let out = await offline.startRendering();

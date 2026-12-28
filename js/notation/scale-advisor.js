@@ -167,10 +167,16 @@ class ScaleAdvisor {
             }
             const voice = staff?.voices?.[0] || [];
             for (const el of voice) {
-                const chord = el.chord?.find(c => c.position === 'default' && c.name)?.name
-                    || el.chord?.[0]?.name;
-                if (chord && typeof el.startChar === 'number') {
-                    entries.push({ chord, startChar: el.startChar, time, melody: new Map() });
+                if (el.el_type === 'key') {
+                    keyAcc = {};
+                    for (const a of el.accidentals || []) {
+                        keyAcc[String(a.note).toUpperCase()] = a.acc === 'flat' ? -1 : a.acc === 'sharp' ? 1 : 0;
+                    }
+                    continue;
+                }
+                const chord = el.chord?.find(c => c.position === 'default' && c.name)?.name;
+                if (chord && /^[A-G][#b♯♭]?(?:maj|min|dim|aug|sus|add|alt|m|M|Δ|∆|ø|°|o|\+|-|\d|\(|\)|[#b♯♭]|\/[A-G][#b♯♭]?)*$/.test(chord.trim()) && typeof el.startChar === 'number') {
+                    entries.push({ chord: chord.trim(), startChar: el.startChar, time, melody: new Map() });
                 }
                 if (el.el_type === 'bar') carried = new Map();
                 if (el.el_type === 'note' && typeof el.duration === 'number') {
@@ -400,7 +406,7 @@ class ScaleAdvisor {
         if (/^(m|min|-)7/.test(q) || /^(m|min|-)(9|11|13)/.test(q)) return 'm7';
         if (/^(m|min|-)/.test(q)) return 'm';
         if (/^(aug|\+)/.test(q)) return 'aug';
-        if (/^sus/.test(q)) return 'sus';
+        if (/^(?:7|9|11|13)?sus/.test(q)) return 'sus';
         if (/^6/.test(q)) return 'maj6';
         if (/^(7|9|11|13)/.test(q)) {
             return /(b9|#9|b13|#5|b5|#11|alt|♭|♯)/.test(q) ? 'domAlt' : 'dom';
@@ -422,7 +428,7 @@ class ScaleAdvisor {
     static suggest(chordName, keyPcs, melody = null) {
         const root = ScaleAdvisor.parseRoot(chordName);
         if (!root) return null;
-        const rest = chordName.slice(root.length).replace(/\/[A-G][#b]?$/, '');
+        const rest = chordName.slice(root.length).replace(/\/[A-G][#b♯♭]?$/, '');
         const cls = ScaleAdvisor.classify(rest);
         const [candidates, chordTones] = ScaleAdvisor.CLASSES[cls];
         const rootPc = (ScaleAdvisor.LETTER_PC[root.letter] + root.acc + 12) % 12;

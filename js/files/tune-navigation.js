@@ -19,7 +19,10 @@ class TuneNavigation {
         prevButton.id = 'prev-tune';
         prevButton.title = 'Previous tune';
         prevButton.textContent = '◀';
-        prevButton.addEventListener('click', () => {
+        prevButton.addEventListener('click', async () => {
+            if (this.player.tuneManager.getTuneCount() <= 1) return;
+            await this.player.midiPlayer.stopPlayback();
+            this.player.markTracker?.cancelTimers();
             this.player.tuneManager.previousTune();
             this.player.render();
             this.updateTuneCountDisplay();
@@ -36,7 +39,10 @@ class TuneNavigation {
         nextButton.id = 'next-tune';
         nextButton.title = 'Next tune';
         nextButton.textContent = '▶';
-        nextButton.addEventListener('click', () => {
+        nextButton.addEventListener('click', async () => {
+            if (this.player.tuneManager.getTuneCount() <= 1) return;
+            await this.player.midiPlayer.stopPlayback();
+            this.player.markTracker?.cancelTimers();
             this.player.tuneManager.nextTune();
             this.player.render();
             this.updateTuneCountDisplay();

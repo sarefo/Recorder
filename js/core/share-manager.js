@@ -30,8 +30,8 @@ class ShareManager {
         const abcNotation = this.player.tuneManager.getCurrentTuneAbc();
         const encodedAbc = ShareManager.encodeAbc(abcNotation);
 
-        // Create URL with the encoded ABC as a parameter
-        const url = new URL(window.location.href.split('?')[0]);
+        // Preserve non-tune query params (e.g. theme, style, voices)
+        const url = new URL(window.location.href);
         url.searchParams.set('abc', encodedAbc);
 
         // Remember which file the tune came from, so a reload can still tag
@@ -43,7 +43,12 @@ class ShareManager {
             const steps = this.player.mobileUI?.transposeSteps;
             if (steps) {
                 url.searchParams.set('t', steps);
+            } else {
+                url.searchParams.delete('t');
             }
+        } else {
+            url.searchParams.delete('file');
+            url.searchParams.delete('t');
         }
 
         // Update browser URL without reloading the page

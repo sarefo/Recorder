@@ -16,7 +16,7 @@
     align-items: center;
     padding: var(--space-2) var(--space-3);
     background-color: var(--color-primary-soft);
-    border: 1px solid #6cb0f5;
+    border: 1px solid var(--color-primary);
     color: var(--color-primary);
     border-radius: var(--radius-sm);
     cursor: pointer;
@@ -31,7 +31,7 @@
 .control-bar .files-button:hover,
 .mobile-main-row .files-button:hover,
 .mobile-extras-row .files-button:hover {
-    background-color: #d0e7ff;
+    background-color: var(--color-surface-alt);
     transform: translateY(-1px);
     box-shadow: var(--shadow-sm);
 }

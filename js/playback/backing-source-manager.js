@@ -14,9 +14,16 @@ class BackingSourceManager {
     constructor(settingsManager) {
         this.settingsManager = settingsManager;
 
-        // Cached raw assets keyed by URL
+        // LRU-bounded raw asset caches keyed by URL
         this._midiBytesCache = new Map();
+        this._maxMidiBytesCache = 24;
         this._audioBufferCache = new Map();
+        this._maxAudioBufferCache = 4;
+
+        // In-flight promise deduplication maps
+        this._inflightMidi = new Map();
+        this._inflightAudio = new Map();
+        this._inflightRender = new Map();
 
         // Cached rendered backing AudioBuffers keyed by composite render key
         this._renderedCache = new Map();
@@ -177,31 +184,45 @@ class BackingSourceManager {
 
         const cacheKey = `${filePath}|${mode}|${tempoPercent}|${transposeSemitones}|${fineTuningCents}|${targetDurationSec ? targetDurationSec.toFixed(2) : 'auto'}`;
         if (this._renderedCache.has(cacheKey)) {
-            return this._renderedCache.get(cacheKey);
+            // Refresh LRU order on cache hit
+            const hit = this._renderedCache.get(cacheKey);
+            this._renderedCache.delete(cacheKey);
+            this._renderedCache.set(cacheKey, hit);
+            return hit;
+        }
+        if (this._inflightRender.has(cacheKey)) {
+            return this._inflightRender.get(cacheKey);
         }
 
-        let buffer = null;
-        if (mode === 'midi' && entry.midi) {
-            const url = entry.midiHash ? `midi/${entry.midi}?v=${entry.midiHash}` : `midi/${entry.midi}`;
-            const bytes = await this._fetchMidiBytes(url);
-            buffer = await MidiAccompanimentSynth.render(audioContext, bytes, {
-                tempoPercent,
-                transposeSemitones,
-                fineTuningCents,
-                targetDurationSec,
-                gain: 0.90
-            });
-        } else if (mode === 'audio' && entry.audio) {
-            const url = entry.audioHash ? `audio/${entry.audio}?v=${entry.audioHash}` : `audio/${entry.audio}`;
-            const rawBuffer = await this._fetchAudioBuffer(audioContext, url);
-            const totalShift = transposeSemitones + fineTuningCents / 100;
-            buffer = AudioStretcher.stretch(audioContext, rawBuffer, tempoPercent, totalShift);
-        }
+        const renderPromise = (async () => {
+            let buffer = null;
+            if (mode === 'midi' && entry.midi) {
+                const url = entry.midiHash ? `midi/${entry.midi}?v=${entry.midiHash}` : `midi/${entry.midi}`;
+                const bytes = await this._fetchMidiBytes(url);
+                buffer = await MidiAccompanimentSynth.render(audioContext, bytes, {
+                    tempoPercent,
+                    transposeSemitones,
+                    fineTuningCents,
+                    targetDurationSec,
+                    gain: 0.90
+                });
+            } else if (mode === 'audio' && entry.audio) {
+                const url = entry.audioHash ? `audio/${entry.audio}?v=${entry.audioHash}` : `audio/${entry.audio}`;
+                const rawBuffer = await this._fetchAudioBuffer(audioContext, url);
+                const totalShift = transposeSemitones + fineTuningCents / 100;
+                buffer = AudioStretcher.stretch(audioContext, rawBuffer, tempoPercent, totalShift);
+            }
 
-        if (buffer) {
-            this._putRenderedCache(cacheKey, buffer);
-        }
-        return buffer;
+            if (buffer) {
+                this._putRenderedCache(cacheKey, buffer);
+            }
+            return buffer;
+        })().finally(() => {
+            this._inflightRender.delete(cacheKey);
+        });
+
+        this._inflightRender.set(cacheKey, renderPromise);
+        return renderPromise;
     }
 
     /**
@@ -298,15 +319,25 @@ class BackingSourceManager {
      */
     async _fetchMidiBytes(url) {
         if (this._midiBytesCache.has(url)) {
-            return this._midiBytesCache.get(url);
+            const hit = this._midiBytesCache.get(url);
+            this._midiBytesCache.delete(url);
+            this._midiBytesCache.set(url, hit);
+            return hit;
         }
-        const resp = await fetch(url);
-        if (!resp.ok) {
-            throw new Error(`Failed to fetch MIDI ${url} (HTTP ${resp.status})`);
+        if (this._inflightMidi.has(url)) {
+            return this._inflightMidi.get(url);
         }
-        const buf = await resp.arrayBuffer();
-        this._midiBytesCache.set(url, buf);
-        return buf;
+        const p = (async () => {
+            const resp = await fetch(url);
+            if (!resp.ok) {
+                throw new Error(`Failed to fetch MIDI ${url} (HTTP ${resp.status})`);
+            }
+            const buf = await resp.arrayBuffer();
+            this._putBounded(this._midiBytesCache, this._maxMidiBytesCache, url, buf);
+            return buf;
+        })().finally(() => this._inflightMidi.delete(url));
+        this._inflightMidi.set(url, p);
+        return p;
     }
 
     /**
@@ -318,16 +349,39 @@ class BackingSourceManager {
      */
     async _fetchAudioBuffer(audioContext, url) {
         if (this._audioBufferCache.has(url)) {
-            return this._audioBufferCache.get(url);
+            const hit = this._audioBufferCache.get(url);
+            this._audioBufferCache.delete(url);
+            this._audioBufferCache.set(url, hit);
+            return hit;
         }
-        const resp = await fetch(url);
-        if (!resp.ok) {
-            throw new Error(`Failed to fetch audio ${url} (HTTP ${resp.status})`);
+        if (this._inflightAudio.has(url)) {
+            return this._inflightAudio.get(url);
         }
-        const raw = await resp.arrayBuffer();
-        const decoded = await audioContext.decodeAudioData(raw);
-        this._audioBufferCache.set(url, decoded);
-        return decoded;
+        const p = (async () => {
+            const resp = await fetch(url);
+            if (!resp.ok) {
+                throw new Error(`Failed to fetch audio ${url} (HTTP ${resp.status})`);
+            }
+            const raw = await resp.arrayBuffer();
+            const decoded = await audioContext.decodeAudioData(raw);
+            this._putBounded(this._audioBufferCache, this._maxAudioBufferCache, url, decoded);
+            return decoded;
+        })().finally(() => this._inflightAudio.delete(url));
+        this._inflightAudio.set(url, p);
+        return p;
+    }
+
+    /**
+     * Generic LRU insertion into a Map with max size.
+     * @private
+     */
+    _putBounded(map, maxSize, key, value) {
+        if (map.has(key)) map.delete(key);
+        map.set(key, value);
+        while (map.size > maxSize) {
+            const oldestKey = map.keys().next().value;
+            map.delete(oldestKey);
+        }
     }
 
     /**

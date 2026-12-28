@@ -13,7 +13,7 @@
     background: transparent;
     resize: none;
     outline: none;
-    min-height: 200px;
+    min-height: 120px;
 }
 
 .notes-dialog-textarea::placeholder {
@@ -73,9 +73,9 @@
     box-shadow: var(--shadow-focus);
 }
 
-@media (max-width: 768px) {
+@media (max-width: 768px), (max-height: 500px) {
     .notes-dialog-header {
-        padding: var(--space-4);
+        padding: var(--space-3) var(--space-4);
     }
 
     .notes-dialog-header h3 {
@@ -83,12 +83,13 @@
     }
 
     .notes-dialog-textarea {
-        padding: var(--space-4);
-        font-size: var(--font-size-md); /* Prevent iOS zoom on focus */
+        padding: var(--space-3) var(--space-4);
+        font-size: 16px; /* Prevent mobile browser zoom on focus */
+        min-height: 76px;
     }
 
     .notes-dialog-buttons {
-        padding: var(--space-4);
+        padding: var(--space-3) var(--space-4);
         gap: var(--space-2);
     }
 }

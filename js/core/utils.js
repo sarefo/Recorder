@@ -14,16 +14,20 @@ const Utils = {
         };
     },
 
-    showFeedback(message, duration = 2000) {
+    showFeedback(message, durationOrIsError = 2000) {
         const feedback = document.getElementById('feedback');
+        if (!feedback) return;
+        const isError = durationOrIsError === true;
+        const duration = typeof durationOrIsError === 'number' ? durationOrIsError : (isError ? 2800 : 2000);
         feedback.textContent = message;
+        feedback.classList.toggle('error', isError);
         feedback.classList.remove('hidden');
         feedback.classList.add('visible');
         // A newer message must not be hidden by an older message's timer
         clearTimeout(this.feedbackTimer);
         this.feedbackTimer = setTimeout(() => {
             feedback.classList.add('hidden');
-            feedback.classList.remove('visible');
+            feedback.classList.remove('visible', 'error');
         }, duration);
     },
 

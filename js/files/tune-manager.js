@@ -12,7 +12,7 @@ class TuneManager {
      * @returns {number} The number of tunes
      */
     getTuneCount() {
-        const matches = this.player.notationParser.currentAbc.match(/X:\s*\d+/g);
+        const matches = this.player.notationParser.currentAbc.match(/^X:\s*\d+/gm);
         return matches ? matches.length : 1;
     }
 
@@ -76,15 +76,15 @@ class TuneManager {
      * @returns {string} The title of the current tune
      */
     getCurrentTuneTitle() {
-        // Match all tune headers
-        const tuneRegex = /(X:\s*\d+[\s\S]*?)(?=X:\s*\d+|$)/g;
+        // Match all tune headers anchored to start of line
+        const tuneRegex = /(^X:\s*\d+[\s\S]*?)(?=^X:\s*\d+|$)/gm;
         const matches = [...this.player.notationParser.currentAbc.matchAll(tuneRegex)];
 
         if (matches.length > this.currentTuneIndex) {
             const currentTuneContent = matches[this.currentTuneIndex][0];
 
             // Extract title
-            const titleMatch = currentTuneContent.match(/T:([^\r\n]+)/);
+            const titleMatch = currentTuneContent.match(/^T:([^\r\n]+)/m);
             if (titleMatch && titleMatch[1]) {
                 return titleMatch[1].trim();
             }
@@ -98,8 +98,8 @@ class TuneManager {
      * @returns {string} The ABC content for the current tune only
      */
     getCurrentTuneAbc() {
-        // Match all tune headers
-        const tuneRegex = /(X:\s*\d+[\s\S]*?)(?=X:\s*\d+|$)/g;
+        // Match all tune headers anchored to start of line
+        const tuneRegex = /(^X:\s*\d+[\s\S]*?)(?=^X:\s*\d+|$)/gm;
         const matches = [...this.player.notationParser.currentAbc.matchAll(tuneRegex)];
 
         if (matches.length > this.currentTuneIndex) {

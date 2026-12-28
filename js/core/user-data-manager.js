@@ -41,12 +41,19 @@ class UserDataManager {
         // Entries from before sync have no updatedAt; the last play is the best guess
         const changedAt = song => time(song.updatedAt || song.lastPlayed || song.createdAt);
 
+        const localSongs = (local && local.songs) || {};
+        const remoteSongs = (remote && remote.songs) || {};
+        const isEmptyStub = s => !s || (s.status == null && !s.favorite && !s.notes && !s.lastPlayed && !(s.playCount > 0));
         const songs = {};
-        for (const path of [...new Set([...Object.keys(local.songs), ...Object.keys(remote.songs)])].sort()) {
-            // A song on one side only goes through the same steps, so a later
-            // merge with an identical copy changes nothing
-            const l = local.songs[path] || remote.songs[path];
-            const r = remote.songs[path] || l;
+        for (const path of [...new Set([...Object.keys(localSongs), ...Object.keys(remoteSongs)])].sort()) {
+            const lRaw = localSongs[path];
+            const rRaw = remoteSongs[path];
+            const lEmpty = isEmptyStub(lRaw);
+            const rEmpty = isEmptyStub(rRaw);
+            if (lEmpty && rEmpty) continue;
+            // A real entry always beats an accidental empty stub created on read
+            const l = !lEmpty ? lRaw : rRaw;
+            const r = !rEmpty ? rRaw : l;
             const newer = changedAt(r) > changedAt(l) ? r : l;
             // Fixed key order, so both devices write the same text for the same data
             songs[path] = {
@@ -62,30 +69,33 @@ class UserDataManager {
             if (updatedAt) songs[path].updatedAt = updatedAt;
         }
 
-        const localDeleted = local.deletedCollections || {};
-        const remoteDeleted = remote.deletedCollections || {};
+        const localDeleted = (local && local.deletedCollections) || {};
+        const remoteDeleted = (remote && remote.deletedCollections) || {};
         const deletedCollections = {};
         for (const id of [...new Set([...Object.keys(localDeleted), ...Object.keys(remoteDeleted)])].sort()) {
             deletedCollections[id] = later(localDeleted[id], remoteDeleted[id]);
         }
         const collectionTime = c => time(c.updatedAt || c.createdAt);
+        const localCollections = (local && local.collections) || {};
+        const remoteCollections = (remote && remote.collections) || {};
         const collections = {};
-        for (const id of [...new Set([...Object.keys(local.collections), ...Object.keys(remote.collections)])].sort()) {
-            const l = local.collections[id];
-            const r = remote.collections[id];
+        for (const id of [...new Set([...Object.keys(localCollections), ...Object.keys(remoteCollections)])].sort()) {
+            const l = localCollections[id];
+            const r = remoteCollections[id];
             const newer = !l ? r : !r ? l : collectionTime(r) > collectionTime(l) ? r : l;
             if (deletedCollections[id] && time(deletedCollections[id]) >= collectionTime(newer)) continue;
             collections[id] = { ...newer, songPaths: [...(newer.songPaths || [])] };
         }
 
         const recent = new Map();
-        for (const item of [...local.recentlyPlayed, ...remote.recentlyPlayed]) {
+        for (const item of [...((local && local.recentlyPlayed) || []), ...((remote && remote.recentlyPlayed) || [])]) {
+            if (!item || !item.filePath) continue;
             const existing = recent.get(item.filePath);
             if (!existing || time(item.timestamp) > time(existing.timestamp)) {
                 recent.set(item.filePath, item);
             }
         }
-        const maxRecent = local.settings.maxRecentSongs || 20;
+        const maxRecent = (local && local.settings && local.settings.maxRecentSongs) || 20;
         const recentlyPlayed = [...recent.values()]
             .sort((a, b) => time(b.timestamp) - time(a.timestamp) || a.filePath.localeCompare(b.filePath))
             .slice(0, maxRecent);
@@ -112,12 +122,14 @@ class UserDataManager {
      * @param {Object} [b] - The other calendar
      * @returns {Object} Merged calendar, dates and paths in sorted order
      */
-    static mergeActivity(a = {}, b = {}) {
+    static mergeActivity(a, b) {
+        const objA = a || {};
+        const objB = b || {};
         const merged = {};
-        for (const date of [...new Set([...Object.keys(a), ...Object.keys(b)])].sort()) {
+        for (const date of [...new Set([...Object.keys(objA), ...Object.keys(objB)])].sort()) {
             const day = {};
-            const dayA = a[date] || {};
-            const dayB = b[date] || {};
+            const dayA = objA[date] || {};
+            const dayB = objB[date] || {};
             for (const path of [...new Set([...Object.keys(dayA), ...Object.keys(dayB)])].sort()) {
                 day[path] = Math.max(dayA[path] || 0, dayB[path] || 0);
             }
@@ -133,9 +145,10 @@ class UserDataManager {
      * @param {Array} [b] - The other log
      * @returns {Array} Merged log, oldest first
      */
-    static mergeStatusLog(a = [], b = []) {
+    static mergeStatusLog(a, b) {
         const entries = new Map();
-        for (const entry of [...a, ...b]) {
+        for (const entry of [...(a || []), ...(b || [])]) {
+            if (!entry) continue;
             entries.set(`${entry.path}|${entry.status}|${entry.at}`, entry);
         }
         return [...entries.values()].sort((x, y) =>
@@ -149,9 +162,10 @@ class UserDataManager {
      * @param {Array} [b] - The other log
      * @returns {Array} Merged log, oldest first
      */
-    static mergeCleanRuns(a = [], b = []) {
+    static mergeCleanRuns(a, b) {
         const runs = new Map();
-        for (const run of [...a, ...b]) {
+        for (const run of [...(a || []), ...(b || [])]) {
+            if (!run) continue;
             runs.set(`${run.path}|${run.at}`, run);
         }
         return [...runs.values()].sort((x, y) =>
@@ -207,12 +221,14 @@ class UserDataManager {
      * @param {Object} [b] - The other set
      * @returns {Object} Merged marks, paths and indexes in sorted order
      */
-    static mergeMarks(a = {}, b = {}) {
+    static mergeMarks(a, b) {
+        const objA = a || {};
+        const objB = b || {};
         const time = value => (value ? Date.parse(value) || 0 : 0);
         const merged = {};
-        for (const path of [...new Set([...Object.keys(a), ...Object.keys(b)])].sort()) {
-            const markA = a[path] || {};
-            const markB = b[path] || {};
+        for (const path of [...new Set([...Object.keys(objA), ...Object.keys(objB)])].sort()) {
+            const markA = objA[path] || {};
+            const markB = objB[path] || {};
             merged[path] = {};
             const indexes = [...new Set([...Object.keys(markA), ...Object.keys(markB)])]
                 .sort((x, y) => Number(x) - Number(y));
@@ -238,12 +254,14 @@ class UserDataManager {
      * @param {Object} [b] - The other set
      * @returns {Object} Merged marks, paths in sorted order
      */
-    static mergeMarkStates(a = {}, b = {}) {
+    static mergeMarkStates(a, b) {
+        const objA = a || {};
+        const objB = b || {};
         const time = value => (value ? Date.parse(value) || 0 : 0);
         const merged = {};
-        for (const path of [...new Set([...Object.keys(a), ...Object.keys(b)])].sort()) {
-            const l = a[path];
-            const r = b[path];
+        for (const path of [...new Set([...Object.keys(objA), ...Object.keys(objB)])].sort()) {
+            const l = objA[path];
+            const r = objB[path];
             merged[path] = !l ? r : !r ? l : time(r.at) > time(l.at) ? r : l;
         }
         return merged;
@@ -293,6 +311,15 @@ class UserDataManager {
         data.marks = data.marks || {};
         data.markStates = data.markStates || {};
         data.cleanRuns = data.cleanRuns || [];
+        // Prune any empty default song stubs left over by older versions
+        if (data.songs && typeof data.songs === 'object') {
+            for (const [path, song] of Object.entries(data.songs)) {
+                if (!song || (song.status == null && !song.favorite && !song.notes &&
+                    !song.lastPlayed && !(song.playCount > 0))) {
+                    delete data.songs[path];
+                }
+            }
+        }
         return data;
     }
 
@@ -324,12 +351,13 @@ class UserDataManager {
      * @returns {boolean} True if valid
      */
     validateData(data) {
-        return data &&
+        return !!(data &&
+               typeof data === 'object' &&
                data.version &&
-               typeof data.songs === 'object' &&
-               typeof data.collections === 'object' &&
+               data.songs && typeof data.songs === 'object' && !Array.isArray(data.songs) &&
+               data.collections && typeof data.collections === 'object' && !Array.isArray(data.collections) &&
                Array.isArray(data.recentlyPlayed) &&
-               typeof data.settings === 'object';
+               data.settings && typeof data.settings === 'object' && !Array.isArray(data.settings));
     }
 
     /**
@@ -338,12 +366,12 @@ class UserDataManager {
      * @returns {boolean} True if successful
      */
     saveData(isLocalChange = true) {
-        if (isLocalChange && this.onChange) {
-            this.onChange();
-        }
         try {
             const json = JSON.stringify(this.data);
             localStorage.setItem(this.storageKey, json);
+            if (isLocalChange && this.onChange) {
+                this.onChange();
+            }
             return true;
         } catch (error) {
             if (error.name === 'QuotaExceededError') {
@@ -360,21 +388,49 @@ class UserDataManager {
      * Handle localStorage quota exceeded
      */
     handleQuotaExceeded() {
-        // Trim old recently played entries
-        if (this.data.recentlyPlayed.length > 10) {
-            this.data.recentlyPlayed = this.data.recentlyPlayed.slice(0, 10);
-            this.saveData();
+        if (this._handlingQuota) return;
+        this._handlingQuota = true;
+        try {
+            // Trim old recently played entries and try once more
+            if (this.data.recentlyPlayed.length > 10) {
+                this.data.recentlyPlayed = this.data.recentlyPlayed.slice(0, 10);
+                try {
+                    localStorage.setItem(this.storageKey, JSON.stringify(this.data));
+                } catch (e) {
+                    console.error('Still over quota after trimming:', e);
+                }
+            }
+            Utils.showFeedback('Storage quota exceeded — consider exporting a backup.', true);
+        } finally {
+            this._handlingQuota = false;
         }
-
-        alert('Storage quota exceeded. Some old data has been removed. Consider exporting your data as a backup.');
     }
 
+    static EMPTY_SONG_DATA = Object.freeze({
+        status: null,
+        favorite: false,
+        notes: "",
+        lastPlayed: null,
+        playCount: 0,
+        createdAt: null
+    });
+
     /**
-     * Get song metadata
+     * Read-only song metadata lookup (does not mutate this.data.songs)
      * @param {string} filePath - Path to the song file
      * @returns {Object} Song metadata
      */
     getSongData(filePath) {
+        return this.data.songs[filePath] || UserDataManager.EMPTY_SONG_DATA;
+    }
+
+    /**
+     * Returns mutable song metadata entry, creating it if absent (for write paths only)
+     * @param {string} filePath - Path to the song file
+     * @returns {Object} Mutable song metadata
+     * @private
+     */
+    ensureSongData(filePath) {
         if (!this.data.songs[filePath]) {
             this.data.songs[filePath] = {
                 status: null,
@@ -400,7 +456,7 @@ class UserDataManager {
             return;
         }
 
-        const songData = this.getSongData(filePath);
+        const songData = this.ensureSongData(filePath);
         const now = new Date().toISOString();
         if (songData.status !== status) {
             this.data.statusLog.push({ path: filePath, status, at: now });
@@ -428,7 +484,7 @@ class UserDataManager {
      * @returns {boolean} New favorite state
      */
     toggleFavorite(filePath) {
-        const songData = this.getSongData(filePath);
+        const songData = this.ensureSongData(filePath);
         songData.favorite = !songData.favorite;
         songData.updatedAt = new Date().toISOString();
         this.saveData();
@@ -441,7 +497,7 @@ class UserDataManager {
      * @param {string} notes - Practice notes
      */
     setSongNotes(filePath, notes) {
-        const songData = this.getSongData(filePath);
+        const songData = this.ensureSongData(filePath);
         songData.notes = notes || "";
         songData.updatedAt = new Date().toISOString();
         this.saveData();
@@ -452,7 +508,7 @@ class UserDataManager {
      * @param {string} filePath - Path to the song file
      */
     recordPlayback(filePath) {
-        const songData = this.getSongData(filePath);
+        const songData = this.ensureSongData(filePath);
         songData.lastPlayed = new Date().toISOString();
         songData.playCount = (songData.playCount || 0) + 1;
 
@@ -695,32 +751,11 @@ class UserDataManager {
             }
 
             if (merge) {
-                // Merge songs
-                Object.assign(this.data.songs, importedData.songs);
-
-                // Merge collections
-                Object.assign(this.data.collections, importedData.collections);
-
-                // Merge recently played (remove duplicates, keep most recent)
-                const recentMap = new Map();
-                [...this.data.recentlyPlayed, ...importedData.recentlyPlayed].forEach(item => {
-                    const existing = recentMap.get(item.filePath);
-                    if (!existing || new Date(item.timestamp) > new Date(existing.timestamp)) {
-                        recentMap.set(item.filePath, item);
-                    }
-                });
-                this.data.recentlyPlayed = Array.from(recentMap.values())
-                    .sort((a, b) => new Date(b.timestamp) - new Date(a.timestamp))
-                    .slice(0, this.data.settings.maxRecentSongs);
-
-                this.data.activity = UserDataManager.mergeActivity(this.data.activity, importedData.activity);
-                this.data.statusLog = UserDataManager.mergeStatusLog(this.data.statusLog, importedData.statusLog);
-                this.data.marks = UserDataManager.mergeMarks(this.data.marks, importedData.marks);
-                this.data.markStates = UserDataManager.mergeMarkStates(this.data.markStates, importedData.markStates);
-                this.data.cleanRuns = UserDataManager.mergeCleanRuns(this.data.cleanRuns, importedData.cleanRuns);
-
-                // Merge settings
-                Object.assign(this.data.settings, importedData.settings);
+                const normalizedImport = this.withHistory(importedData);
+                this.data = UserDataManager.merge(this.data, normalizedImport);
+                if (normalizedImport.settings) {
+                    Object.assign(this.data.settings, normalizedImport.settings);
+                }
             } else {
                 // Replace all data
                 this.data = this.withHistory(importedData);

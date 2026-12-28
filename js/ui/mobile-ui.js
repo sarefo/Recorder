@@ -558,6 +558,10 @@ class MobileUI {
         spacer.className = 'mobile-bar-spacer';
         mainRow.appendChild(spacer);
 
+        // Compact inline tempo stepper shown on wide desktop/laptop screens (>= 1024px)
+        const barTempo = this.player.uiControls?.createBarTempoControl?.();
+        if (barTempo) mainRow.appendChild(barTempo);
+
         mainRow.appendChild(this.createIconButton('mobile-more-toggle', MobileUI.ICONS.more,
             'More controls', () => this.setOverlayOpen(!this.overlayOpen)));
 
@@ -617,12 +621,22 @@ class MobileUI {
         group([byId('inline-tag-button'), notesButton, clearButton]);
 
         // Display and files
+        const shortcutsButton = document.createElement('button');
+        shortcutsButton.id = 'shortcuts-help-button';
+        shortcutsButton.type = 'button';
+        shortcutsButton.textContent = '⌨';
+        shortcutsButton.title = 'Keyboard shortcuts (?)';
+        shortcutsButton.addEventListener('click', () => {
+            this.setOverlayOpen(false);
+            player.toggleShortcutsHelp();
+        });
         group([
             byId('theme-toggle'),
             this.createIconButton('mobile-position-toggle', MobileUI.ICONS.barLeft, '',
                 () => this.setBarPosition(this.barPosition === 'left' ? 'top' : 'left')),
             this.createIconButton('mobile-hide-toggle', MobileUI.ICONS.hide,
-                'Hide controls', () => this.setBarHidden(true)),
+                'Hide controls (H)', () => this.setBarHidden(true)),
+            shortcutsButton,
             byId('help-button'),
         ]);
         // App-level buttons in a group of their own beside the clipboard group

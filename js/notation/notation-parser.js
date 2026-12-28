@@ -192,32 +192,27 @@ z A, ^A, B, |C ^C D ^D | E F ^F G | ^G A ^A B |c ^c d ^d | e f ^f g |^g a z2 |`;
      * @param {Object} keyAccidentals - Object with key signature accidentals
      */
     _processNoteElement(element, notes, measureAccidentals, keyAccidentals) {
-        element.pitches.forEach(pitch => {
-            // FIXED: Properly extract just the letter from the note name
-            // First, remove any accidentals from the beginning
-            const baseName = pitch.name.replace(/^[=^_]+/, '');
-            // Then get the first character (the note letter)
-            const noteLetter = baseName.charAt(0).toUpperCase();
+        if (!element.pitches || element.pitches.length === 0) return;
 
-            const accidental = this._determineNoteAccidental(pitch, noteLetter, measureAccidentals, keyAccidentals);
+        // abcjs creates ONE selectable (data-index) per note abcelem, even for
+        // chorded notes like [dB]. Emit exactly one entry (the top/melody pitch)
+        // so data-index stays 1:1 aligned for the rest of the tune.
+        const pitch = element.pitches[element.pitches.length - 1];
+        const baseName = pitch.name.replace(/^[=^_]+/, '');
+        const noteLetter = baseName.charAt(0).toUpperCase();
 
-            // Create the full note name
-            const noteName = this._createNoteName(accidental, pitch, noteLetter, keyAccidentals);
+        const accidental = this._determineNoteAccidental(pitch, noteLetter, measureAccidentals, keyAccidentals);
+        const noteName = this._createNoteName(accidental, pitch, noteLetter, keyAccidentals);
 
-            // Check if this note is tied to the next note
-            const isTieStart = element.startTie || element.startSlur;
-            const isTieEnd = element.endTie || element.endSlur;
+        const isTieStart = element.startTie || pitch.startTie || element.startSlur;
+        const isTieEnd = element.endTie || pitch.endTie || element.endSlur;
+        const suppressDiagram = this._shouldSuppressFingeringDiagram(notes, noteName, isTieEnd);
 
-            // Determine if this note should have its fingering diagram suppressed
-            // Suppress diagrams for tied continuation notes (notes that end a tie but aren't the first note)
-            const suppressDiagram = this._shouldSuppressFingeringDiagram(notes, noteName, isTieEnd);
-
-            notes.push({
-                name: noteName,
-                suppressDiagram: suppressDiagram,
-                isTieStart: isTieStart,
-                isTieEnd: isTieEnd
-            });
+        notes.push({
+            name: noteName,
+            suppressDiagram: suppressDiagram,
+            isTieStart: isTieStart,
+            isTieEnd: isTieEnd
         });
     }
 
@@ -905,17 +900,16 @@ z A, ^A, B, |C ^C D ^D | E F ^F G | ^G A ^A B |c ^c d ^d | e f ^f g |^g a z2 |`;
                             }
 
                             if (element.el_type === "note" && !element.rest) {
-                                // Process note element with pitches
-                                if (element.pitches) {
-                                    element.pitches.forEach(pitch => {
-                                        if (element.startTie || pitch.startTie) {
-                                            startIndices.add(noteIndex);
-                                        }
-                                        if (element.endTie || pitch.endTie) {
-                                            continuationIndices.add(noteIndex);
-                                        }
-                                        noteIndex++;
-                                    });
+                                // Match _processNoteElement: one index per note element (top pitch for chords)
+                                if (element.pitches && element.pitches.length > 0) {
+                                    const pitch = element.pitches[element.pitches.length - 1];
+                                    if (element.startTie || pitch.startTie) {
+                                        startIndices.add(noteIndex);
+                                    }
+                                    if (element.endTie || pitch.endTie) {
+                                        continuationIndices.add(noteIndex);
+                                    }
+                                    noteIndex++;
                                 }
                             } else if (element.el_type === "note" && element.rest) {
                                 // Handle rest notes
@@ -954,10 +948,16 @@ z A, ^A, B, |C ^C D ^D | E F ^F G | ^G A ^A B |c ^c d ^d | e f ^f g |^g a z2 |`;
      */
     extractCleanedNotes() {
         try {
-            // Use abcjs for clean note extraction, then add tie info using a simple pattern check
-            if (window.app && window.app.renderManager && window.app.renderManager.currentVisualObj) {
-                const abcjsNotes = this.extractNotesUsingAbcjs(window.app.renderManager.currentVisualObj);
-                return this.addTieSuppressionToAbcjsNotes(abcjsNotes);
+            const visualObj = window.app?.renderManager?.currentVisualObj;
+            if (visualObj) {
+                if (!this._notesCache) this._notesCache = new WeakMap();
+                const cached = this._notesCache.get(visualObj);
+                if (cached) return cached;
+
+                const abcjsNotes = this.extractNotesUsingAbcjs(visualObj);
+                const result = this.addTieSuppressionToAbcjsNotes(abcjsNotes);
+                this._notesCache.set(visualObj, result);
+                return result;
             }
 
             // Fallback to regex method

@@ -29,6 +29,9 @@ class CustomMetronome {
         // Create gain nodes for different accent levels
         this.accentedClickGain = null;
         this.normalClickGain = null;
+        this._ownsContext = false;
+        this._startToken = 0;
+        this._visualTimers = new Set();
     }
 
     /**
@@ -38,6 +41,7 @@ class CustomMetronome {
         // Create audio context if it doesn't exist yet
         if (!this.audioContext) {
             this.audioContext = new (window.AudioContext || window.webkitAudioContext)();
+            this._ownsContext = true;
         }
         if (!this.accentedClickGain) {
             // Create gain nodes for accented and normal beats. The clicks sit
@@ -61,7 +65,13 @@ class CustomMetronome {
     useAudioContext(context) {
         if (!context || this.audioContext === context) return;
 
-        // Nodes belong to the context that created them
+        // Clean up old gain nodes and close any standalone context we owned
+        try { this.accentedClickGain?.disconnect(); } catch (e) { /* ignore */ }
+        try { this.normalClickGain?.disconnect(); } catch (e) { /* ignore */ }
+        if (this._ownsContext && this.audioContext && this.audioContext.state !== 'closed') {
+            this.audioContext.close().catch(() => {});
+        }
+        this._ownsContext = false;
         this.accentedClickGain = null;
         this.normalClickGain = null;
         this.audioContext = context;
@@ -115,9 +125,13 @@ class CustomMetronome {
         // Schedule visual feedback if callback is set
         if (this.visualCallback) {
             const visualDelay = (time - this.audioContext.currentTime) * 1000;
-            setTimeout(() => {
-                this.visualCallback(isAccented);
+            const timerId = setTimeout(() => {
+                this._visualTimers.delete(timerId);
+                if (this.isPlaying && this.visualCallback) {
+                    this.visualCallback(isAccented);
+                }
             }, Math.max(0, visualDelay));
+            this._visualTimers.add(timerId);
         }
     }
 
@@ -125,6 +139,7 @@ class CustomMetronome {
      * Schedule the upcoming metronome clicks
      */
     scheduleClicks() {
+        if (!this.isPlaying || !(this.tempo > 0) || !this.audioContext) return;
         // Calculate beat length in seconds based on tempo
         const secondsPerBeat = 60.0 / this.tempo;
         const now = this.audioContext.currentTime;
@@ -201,10 +216,12 @@ class CustomMetronome {
      */
     async start(bpm, timeSignatureNumerator = 4) {
         if (this.isPlaying) return;
+        if (!(bpm > 0)) return;
 
+        const token = ++this._startToken;
         this.init();
         this.tempo = bpm;
-        this.beatsPerMeasure = timeSignatureNumerator;
+        this.beatsPerMeasure = Math.max(1, timeSignatureNumerator || 4);
         this.isPlaying = true;
         this.currentBeat = 0;
 
@@ -213,10 +230,16 @@ class CustomMetronome {
             await this.audioContext.resume();
         }
 
+        // Abort if stop() or another start() ran while awaiting resume()
+        if (token !== this._startToken || !this.isPlaying) return;
+
         // Start scheduling from current time (after audio context is ready)
         this.nextNoteTime = this.audioContext.currentTime;
         this.lastScheduledTime = -Infinity;
 
+        if (this.interval) {
+            clearInterval(this.interval);
+        }
         // Start scheduler interval
         this.interval = setInterval(() => this.scheduleClicks(), this.clickSchedulerInterval);
     }
@@ -225,9 +248,15 @@ class CustomMetronome {
      * Stop the metronome
      */
     stop() {
-        if (!this.isPlaying) return;
-
-        clearInterval(this.interval);
+        this._startToken++;
+        if (this.interval) {
+            clearInterval(this.interval);
+            this.interval = null;
+        }
+        for (const id of this._visualTimers) {
+            clearTimeout(id);
+        }
+        this._visualTimers.clear();
         this.isPlaying = false;
     }
 
@@ -236,6 +265,9 @@ class CustomMetronome {
      * @param {number} bpm - Tempo in beats per minute
      */
     async setTempo(bpm) {
+        if (!(bpm > 0)) return;
+        // No-op when tempo is unchanged (avoids double-click stutter on redundant calls)
+        if (Math.abs(bpm - this.tempo) < 0.01) return;
         this.tempo = bpm;
 
         // If already playing, restart with new tempo

@@ -143,11 +143,9 @@
     position: fixed;
     inset: 0;
     background-color: var(--color-overlay);
-    z-index: var(--z-modal-backdrop);
+    z-index: var(--z-modal-nested);
     justify-content: center;
     align-items: center;
-    backdrop-filter: blur(2px);
-    -webkit-backdrop-filter: blur(2px);
 }
 
 .modal.show,
@@ -163,9 +161,12 @@
     box-shadow: var(--shadow-xl);
     max-width: 500px;
     width: 90%;
-    min-height: 400px;
+    min-height: 0;
+    max-height: 92dvh;
+    display: flex;
+    flex-direction: column;
     overflow: hidden;
-    z-index: var(--z-modal);
+    z-index: var(--z-modal-nested);
     animation: dialog-panel-in var(--motion-slow) var(--ease-emphasis);
 }
 
@@ -211,6 +212,8 @@
 
 .modal-body {
     padding: var(--space-5);
+    overflow-y: auto;
+    flex: 1 1 auto;
 }
 
 /* Notes dialog (.notes-dialog-overlay / .notes-dialog / .notes-dialog-header / .notes-dialog-close) */
@@ -221,9 +224,7 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    z-index: var(--z-orientation-overlay);
-    backdrop-filter: blur(2px);
-    -webkit-backdrop-filter: blur(2px);
+    z-index: var(--z-modal-nested);
     animation: dialog-overlay-in var(--motion-base) var(--ease-standard);
 }
 
@@ -234,7 +235,7 @@
     padding: 0;
     max-width: 500px;
     width: 90%;
-    max-height: 80vh;
+    max-height: 92dvh;
     display: flex;
     flex-direction: column;
     box-shadow: var(--shadow-xl);
@@ -278,12 +279,101 @@
 
 .notes-dialog-close:hover {
     color: var(--color-text);
-    background-color: rgba(0, 0, 0, 0.06);
+    background-color: var(--color-surface);
 }
 
 .notes-dialog-close:focus-visible {
     outline: none;
     box-shadow: var(--shadow-focus);
+}
+
+/* Keyboard shortcuts cheat sheet (.shortcuts-dialog-overlay) */
+.shortcuts-dialog-overlay {
+    position: fixed;
+    inset: 0;
+    background: var(--color-overlay);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: var(--z-modal-nested);
+    padding: var(--space-3);
+}
+
+.shortcuts-dialog {
+    background: var(--color-bg);
+    color: var(--color-text);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-xl);
+    width: 100%;
+    max-width: 460px;
+    max-height: 90dvh;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.shortcuts-dialog-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: var(--space-4) var(--space-5);
+    border-bottom: 1px solid var(--color-border-subtle);
+}
+
+.shortcuts-dialog-header h3 {
+    margin: 0;
+    font-size: var(--font-size-lg);
+}
+
+.shortcuts-dialog-close {
+    background: none;
+    border: none;
+    font-size: 26px;
+    line-height: 1;
+    cursor: pointer;
+    color: var(--color-text-muted);
+    width: 34px;
+    height: 34px;
+    border-radius: var(--radius-full);
+}
+
+.shortcuts-dialog-close:hover {
+    color: var(--color-text);
+    background-color: var(--color-surface);
+}
+
+.shortcuts-dialog-body {
+    overflow-y: auto;
+    padding: var(--space-3) var(--space-5) var(--space-4);
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+}
+
+.shortcut-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-3);
+    font-size: var(--font-size-sm);
+    padding: 3px 0;
+    border-bottom: 1px solid var(--color-border-subtle);
+}
+
+.shortcut-row:last-child {
+    border-bottom: none;
+}
+
+.shortcut-row kbd {
+    font-family: var(--font-family-mono);
+    font-size: 12px;
+    padding: 2px 7px;
+    border-radius: var(--radius-xs);
+    background: var(--color-surface);
+    border: 1px solid var(--color-border-strong);
+    color: var(--color-text);
+    white-space: nowrap;
 }
 
 /* Files dialog (.files-dialog-overlay / .files-dialog / .files-dialog-header / .files-dialog-close) */
@@ -295,8 +385,6 @@
     justify-content: center;
     align-items: center;
     z-index: var(--z-modal);
-    backdrop-filter: blur(2px);
-    -webkit-backdrop-filter: blur(2px);
     animation: dialog-overlay-in var(--motion-base) var(--ease-standard);
 }
 
@@ -334,7 +422,7 @@
 
 .files-dialog-close:hover {
     color: var(--color-text);
-    background-color: rgba(0, 0, 0, 0.06);
+    background-color: var(--color-surface);
 }
 
 .files-dialog-close:focus-visible {

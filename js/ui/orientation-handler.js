@@ -15,8 +15,9 @@ class OrientationHandler {
      */
     isMobileDevice() {
         const userAgent = /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent);
-        const screenSize = Math.min(window.innerWidth, window.innerHeight) <= 600;
-        return userAgent || screenSize;
+        const coarse = window.matchMedia?.('(pointer: coarse)')?.matches || false;
+        const smallTouch = coarse && Math.min(window.innerWidth, window.innerHeight) <= 600;
+        return userAgent || smallTouch;
     }
 
     /**
@@ -48,8 +49,21 @@ class OrientationHandler {
                     <li><strong>iOS:</strong> Tap share (⎙) → "Add to Home Screen"</li>
                 </ul>
                 <p class="orientation-dismiss">The app will open in landscape automatically when installed.</p>
+                <button type="button" class="orientation-continue-btn" id="orientation-continue-btn">Continue in portrait</button>
             </div>
         `;
+
+        this.overlay.querySelector('#orientation-continue-btn')?.addEventListener('click', () => {
+            try { sessionStorage.setItem('abc-player-portrait-ok', '1'); } catch (e) { /* ignore */ }
+            this.dismissed = true;
+            this.checkOrientation();
+        });
+
+        try {
+            this.dismissed = sessionStorage.getItem('abc-player-portrait-ok') === '1';
+        } catch (e) {
+            this.dismissed = false;
+        }
 
         document.body.appendChild(this.overlay);
     }
@@ -60,7 +74,7 @@ class OrientationHandler {
     checkOrientation() {
         if (!this.overlay) return;
 
-        const shouldShow = this.isMobileDevice() && this.isPortraitMode();
+        const shouldShow = !this.dismissed && this.isMobileDevice() && this.isPortraitMode();
 
         if (shouldShow) {
             this.overlay.classList.remove('hidden');

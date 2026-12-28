@@ -123,7 +123,7 @@
     border-radius: var(--radius-md);
     box-shadow: var(--shadow-lg);
     padding: var(--space-1);
-    z-index: var(--z-orientation-overlay);
+    z-index: var(--z-menu);
     min-width: 160px;
 }
 
@@ -160,7 +160,7 @@
     border-radius: var(--radius-md);
     box-shadow: var(--shadow-lg);
     padding: var(--space-1);
-    z-index: var(--z-orientation-overlay);
+    z-index: var(--z-menu);
     min-width: 320px;
     max-width: 420px;
     user-select: none;
@@ -251,9 +251,7 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    z-index: var(--z-orientation-overlay);
-    backdrop-filter: blur(2px);
-    -webkit-backdrop-filter: blur(2px);
+    z-index: var(--z-modal-nested);
 }
 
 .settings-menu {
@@ -325,7 +323,7 @@
 
 .settings-menu-close:hover {
     color: var(--color-text);
-    background-color: rgba(0, 0, 0, 0.06);
+    background-color: var(--color-surface);
 }
 
 .settings-stats {

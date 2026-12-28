@@ -1,4 +1,4 @@
-const APP_BUILD = '2026-12-28-3';
+const APP_BUILD = '2026-12-28-4';
 console.log(`[App] build: ${APP_BUILD}`);
 
 // Initialize the application when DOM is ready
@@ -9,6 +9,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // Initialize main app
     window.app = new AbcPlayer();
+    window.app.init();
 
     // Keep the device screen awake while the app is in the foreground.
     window.wakeLockManager = new WakeLockManager();

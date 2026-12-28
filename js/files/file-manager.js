@@ -153,12 +153,13 @@ class FileManager {
     }
 
     /**
-     * Loads the next ABC file in the same folder as the currently loaded file
-     * that matches the current filter, wrapping back to the first matching file
-     * after the last.
+     * Loads the next (direction=1) or previous (direction=-1) ABC file in the
+     * same folder matching the current filter, wrapping around.
+     * @param {number} [direction=1] - 1 for next, -1 for previous
      * @returns {Promise<boolean>} Success status
      */
-    async loadNextFileInFolder() {
+    async loadNextFileInFolder(direction = 1) {
+        const step = direction < 0 ? -1 : 1;
         const activePath = this._pendingFilePath || this.currentFilePath;
         if (!activePath) {
             Utils.showFeedback('No folder file loaded');
@@ -178,11 +179,13 @@ class FileManager {
             return false;
         }
 
-        const matches = (file) => this.shouldShowFile(file.file) && this.matchesNoteFilter(file.file);
+        const filterCtx = this._buildFilterContext();
+        const matches = (file) => this.shouldShowFile(file.file, filterCtx) && this.matchesNoteFilter(file.file);
 
         let nextFile = null;
         for (let offset = 1; offset < folderFiles.length; offset++) {
-            const candidate = folderFiles[(currentIndex + offset) % folderFiles.length];
+            const idx = (currentIndex + offset * step + folderFiles.length) % folderFiles.length;
+            const candidate = folderFiles[idx];
             if (matches(candidate)) {
                 nextFile = candidate;
                 break;
@@ -219,17 +222,17 @@ class FileManager {
         filesButton.id = 'files-button';
         filesButton.className = 'files-button';
         filesButton.textContent = 'Files';
-        filesButton.title = 'Browse and select files';
+        filesButton.title = 'Browse and select files (F or Ctrl+K)';
         filesButton.addEventListener('click', () => this.openFilesDialog());
 
         // Create the "Random" button
         const randomButton = document.createElement('button');
         randomButton.id = 'random-abc-button';
         randomButton.textContent = '🎲';
-        randomButton.title = 'Load a random ABC file';
+        randomButton.title = 'Load a random ABC file (R)';
 
         // Add event listener to the random button
-        randomButton.addEventListener('click', () => {
+        randomButton.addEventListener('click', async () => {
             this.applyDefaultFilter();
             const filteredFiles = this.getFilteredFiles();
             if (filteredFiles && filteredFiles.length > 0) {
@@ -237,8 +240,10 @@ class FileManager {
                 const randomFile = filteredFiles[randomIndex];
 
                 if (randomFile && randomFile.file) {
-                    this.loadFile(randomFile.file);
-                    Utils.showFeedback(`Loaded random file: ${randomFile.name}`);
+                    const ok = await this.loadFile(randomFile.file);
+                    if (ok) {
+                        Utils.showFeedback(`Loaded random file: ${randomFile.name}`);
+                    }
                 }
             } else {
                 const filterName = this.currentFilter === 'all' ? 'files' : `${this.currentFilter} files`;
@@ -273,22 +278,39 @@ class FileManager {
      *   doesn't pop up the on-screen keyboard)
      */
     openFilesDialog({ focusSearch = false } = {}) {
+        // Prevent stacking duplicate overlays
+        const existingOverlay = document.querySelector('.files-dialog-overlay');
+        if (existingOverlay) {
+            if (focusSearch) {
+                existingOverlay.querySelector('.files-search-input')?.focus({ preventScroll: true });
+            }
+            return;
+        }
+
         this.applyDefaultFilter();
         // Create dialog overlay
         const dialogOverlay = document.createElement('div');
         dialogOverlay.className = 'files-dialog-overlay';
         
-        // Close dialog and detach its escape listener
+        // Close dialog and detach its escape listener cleanly
         const closeDialog = () => {
             if (dialogOverlay.parentNode) {
                 dialogOverlay.parentNode.removeChild(dialogOverlay);
             }
             document.removeEventListener('keydown', handleEscape);
+            if (this._closeActiveDialog === closeDialog) {
+                this._closeActiveDialog = null;
+            }
         };
+        this._closeActiveDialog = closeDialog;
+        dialogOverlay._closeDialog = closeDialog;
 
-        // Add escape key handler to close dialog
+        // Add escape key handler to close dialog (only when no nested modal/popup is above it)
         const handleEscape = (e) => {
             if (e.key === 'Escape') {
+                if (document.querySelector('.notes-dialog-overlay, .song-status-selector, .file-context-menu')) {
+                    return;
+                }
                 closeDialog();
             }
         };
@@ -317,24 +339,59 @@ class FileManager {
 
         header.appendChild(titleContainer);
 
-        // Create search input
+        // Create search input with debounced filtering + ArrowDown/Up/Enter quick-open
         const searchContainer = document.createElement('div');
         searchContainer.className = 'files-search-container';
 
         const searchInput = document.createElement('input');
         searchInput.type = 'text';
         searchInput.className = 'files-search-input';
-        searchInput.placeholder = 'Search files...';
+        searchInput.placeholder = 'Search tunes... (↑/↓ + Enter)';
+
+        let activeResultIndex = -1;
+        const getVisibleItems = () => Array.from(filesList.querySelectorAll('.file-item:not(.hidden)'))
+            .filter(el => el.offsetParent !== null);
+        const setKeyboardActive = (nextIdx) => {
+            const visible = getVisibleItems();
+            filesList.querySelectorAll('.file-item.kbd-active').forEach(el => el.classList.remove('kbd-active'));
+            if (!visible.length || nextIdx < 0) {
+                activeResultIndex = -1;
+                return;
+            }
+            activeResultIndex = ((nextIdx % visible.length) + visible.length) % visible.length;
+            const target = visible[activeResultIndex];
+            target.classList.add('kbd-active');
+            target.scrollIntoView({ block: 'nearest' });
+        };
+
+        const debouncedFilter = Utils.debounce((val) => {
+            this.filterFilesList(val, filesList);
+            activeResultIndex = -1;
+            filesList.querySelectorAll('.file-item.kbd-active').forEach(el => el.classList.remove('kbd-active'));
+        }, 100);
+
         searchInput.addEventListener('input', (e) => {
-            this.filterFilesList(e.target.value, filesList);
+            debouncedFilter(e.target.value);
         });
         searchInput.addEventListener('keydown', (e) => {
-            if (e.key !== 'Enter' || e.isComposing) return;
-            const visible = filesList.querySelectorAll('.file-item:not(.hidden)');
-            if (visible.length === 1 && visible[0].offsetParent !== null) {
+            if (e.isComposing) return;
+            if (e.key === 'ArrowDown') {
                 e.preventDefault();
-                this.loadFile(visible[0].dataset.file);
-                closeDialog();
+                setKeyboardActive(activeResultIndex + 1);
+            } else if (e.key === 'ArrowUp') {
+                e.preventDefault();
+                setKeyboardActive(activeResultIndex <= 0 ? getVisibleItems().length - 1 : activeResultIndex - 1);
+            } else if (e.key === 'Enter') {
+                // Flush pending filter immediately so Enter works on fast typing
+                this.filterFilesList(searchInput.value, filesList);
+                const visible = getVisibleItems();
+                const chosen = (activeResultIndex >= 0 && visible[activeResultIndex])
+                    || (visible.length > 0 && (searchInput.value.trim() !== '' || visible.length === 1) ? visible[0] : null);
+                if (chosen) {
+                    e.preventDefault();
+                    this.loadFile(chosen.dataset.file);
+                    closeDialog();
+                }
             }
         });
 
@@ -374,16 +431,21 @@ class FileManager {
             this.currentFilter = filter;
             this.filterChosen = true;
             this.populateFilesList(filesList, handleEscape);
-            this.filterFilesList(searchInput.value, filesList);
+            if (searchInput.value || this.selectedNotes.size > 0) {
+                this.filterFilesList(searchInput.value, filesList);
+            }
         });
 
-        // Create files list container
+        // Create files list container with delegated interactions (replaces ~4,850 listeners)
         const filesList = document.createElement('div');
         filesList.className = 'files-list';
+        this._bindFilesListDelegation(filesList);
 
         // Populate files list by category
         this.populateFilesList(filesList, handleEscape);
-        this.filterFilesList(searchInput.value, filesList);
+        if (this.selectedNotes.size > 0) {
+            this.filterFilesList('', filesList);
+        }
 
         // Assemble dialog
         dialog.appendChild(header);
@@ -403,6 +465,102 @@ class FileManager {
     }
 
     /**
+     * Binds single delegated click, contextmenu, and passive touch long-press
+     * handlers on the .files-list container instead of 5 listeners per <li>.
+     * @param {HTMLElement} filesList
+     * @private
+     */
+    _bindFilesListDelegation(filesList) {
+        let pressTimer = null;
+        let feedbackTimer = null;
+        let pressedItem = null;
+        let longPressTriggered = false;
+
+        const clearPress = () => {
+            if (pressTimer) { clearTimeout(pressTimer); pressTimer = null; }
+            if (feedbackTimer) { clearTimeout(feedbackTimer); feedbackTimer = null; }
+            if (pressedItem) {
+                pressedItem.classList.remove('long-pressing');
+                pressedItem = null;
+            }
+        };
+
+        filesList.addEventListener('click', (e) => {
+            const badge = e.target.closest('.song-status-badge');
+            if (badge) {
+                e.stopPropagation();
+                const fileItem = badge.closest('.file-item');
+                if (fileItem) {
+                    const rect = badge.getBoundingClientRect();
+                    this.metadataUI.showStatusSelector(fileItem.dataset.file, fileItem, rect.left, rect.bottom + 5);
+                }
+                return;
+            }
+            if (e.target.closest('.song-favorite-star, .song-notes-indicator')) return;
+
+            const fileItem = e.target.closest('.file-item');
+            if (!fileItem) return;
+
+            if (longPressTriggered) {
+                longPressTriggered = false;
+                return;
+            }
+
+            this.loadFile(fileItem.dataset.file);
+            if (this._closeActiveDialog) {
+                this._closeActiveDialog();
+            } else {
+                const dialog = document.querySelector('.files-dialog-overlay');
+                dialog?._closeDialog ? dialog._closeDialog() : dialog?.remove();
+            }
+        });
+
+        filesList.addEventListener('contextmenu', (e) => {
+            const fileItem = e.target.closest('.file-item');
+            if (!fileItem) return;
+            e.preventDefault();
+            this.metadataUI.showContextMenu(fileItem.dataset.file, fileItem, e.clientX, e.clientY);
+        });
+
+        filesList.addEventListener('touchstart', (e) => {
+            if (e.target.closest('.song-favorite-star, .song-status-badge, .song-notes-indicator')) return;
+            const fileItem = e.target.closest('.file-item');
+            if (!fileItem) return;
+
+            clearPress();
+            longPressTriggered = false;
+            pressedItem = fileItem;
+            const touch = e.touches[0];
+            const tx = touch ? touch.clientX : 0;
+            const ty = touch ? touch.clientY : 0;
+
+            feedbackTimer = setTimeout(() => {
+                if (pressedItem === fileItem) fileItem.classList.add('long-pressing');
+            }, 300);
+
+            pressTimer = setTimeout(() => {
+                longPressTriggered = true;
+                fileItem.classList.remove('long-pressing');
+                if (navigator.vibrate) navigator.vibrate(50);
+                this.metadataUI.showContextMenu(fileItem.dataset.file, fileItem, tx, ty);
+                pressedItem = null;
+                pressTimer = null;
+                feedbackTimer = null;
+            }, 500);
+        }, { passive: true });
+
+        filesList.addEventListener('touchend', () => {
+            clearPress();
+            if (longPressTriggered) {
+                setTimeout(() => { longPressTriggered = false; }, 100);
+            }
+        }, { passive: true });
+
+        filesList.addEventListener('touchmove', clearPress, { passive: true });
+        filesList.addEventListener('touchcancel', clearPress, { passive: true });
+    }
+
+    /**
      * Whether a tune passes the note filter. With nothing picked every tune
      * passes. 'contains' wants every picked note in the tune; 'only' wants the
      * tune to use nothing outside the picked notes. Pitches are written ones,
@@ -415,9 +573,15 @@ class FileManager {
         const pitches = this.noteIndex[filePath];
         if (!pitches) return false;
         if (this.noteMode === 'only') {
-            return pitches.every(p => this.selectedNotes.has(p));
+            for (let i = 0; i < pitches.length; i++) {
+                if (!this.selectedNotes.has(pitches[i])) return false;
+            }
+            return true;
         }
-        return [...this.selectedNotes].every(p => pitches.includes(p));
+        for (const needed of this.selectedNotes) {
+            if (!pitches.includes(needed)) return false;
+        }
+        return true;
     }
 
     /**
@@ -862,15 +1026,16 @@ class FileManager {
         fileItems.className = 'files-items collapsed';
 
         let visibleFileCount = 0;
+        const filterCtx = this._buildFilterContext();
 
         files.forEach(file => {
             // Check if file should be shown based on current filter
-            if (!this.shouldShowFile(file.file)) {
+            if (!this.shouldShowFile(file.file, filterCtx)) {
                 return;
             }
 
             visibleFileCount++;
-            fileItems.appendChild(this.createFileItem(file, handleEscape));
+            fileItems.appendChild(this.createFileItem(file));
         });
 
         categoryContainer.appendChild(fileItems);
@@ -884,17 +1049,15 @@ class FileManager {
     }
 
     /**
-     * Builds one tune row: name, star, status badge, notes indicator, tap to
-     * load, long-press or right-click for the context menu
+     * Builds one tune row: name, star, status badge, notes indicator.
+     * Interactions are handled via delegation on .files-list.
      * @param {{name: string, file: string, category: string}} file - Entry of the tune list
-     * @param {Function} handleEscape - Dialog's escape handler, to detach on load
      * @returns {HTMLLIElement}
      */
-    createFileItem(file, handleEscape) {
+    createFileItem(file) {
         const fileItem = document.createElement('li');
         fileItem.className = 'file-item';
 
-        // Create text node for the filename
         const textNode = document.createTextNode(file.name);
         fileItem.appendChild(textNode);
 
@@ -905,18 +1068,11 @@ class FileManager {
             fileItem.classList.add('current');
         }
 
-        // Add metadata indicators
         const starButton = this.metadataUI.createStarButton(file.file, fileItem);
         fileItem.appendChild(starButton);
 
         const statusBadge = this.metadataUI.createStatusBadge(file.file);
         if (statusBadge) {
-            // Add click handler to status badge to open status selector
-            statusBadge.addEventListener('click', (e) => {
-                e.stopPropagation();
-                const rect = statusBadge.getBoundingClientRect();
-                this.metadataUI.showStatusSelector(file.file, fileItem, rect.left, rect.bottom + 5);
-            });
             fileItem.appendChild(statusBadge);
         }
 
@@ -924,84 +1080,6 @@ class FileManager {
         if (notesIndicator) {
             fileItem.appendChild(notesIndicator);
         }
-
-        // Click to load file
-        fileItem.addEventListener('click', (e) => {
-            // Don't load if clicking on metadata buttons
-            if (e.target.classList.contains('song-favorite-star') ||
-                e.target.classList.contains('song-notes-indicator') ||
-                e.target.classList.contains('song-status-badge')) {
-                return;
-            }
-
-            // Don't load if long-press was triggered (context menu shown)
-            if (fileItem._longPressTriggered) {
-                fileItem._longPressTriggered = false;
-                return;
-            }
-
-            this.loadFile(file.file);
-            // Close dialog
-            const dialog = document.querySelector('.files-dialog-overlay');
-            if (dialog) {
-                document.body.removeChild(dialog);
-                document.removeEventListener('keydown', handleEscape);
-            }
-        });
-
-        // Right-click context menu (desktop)
-        fileItem.addEventListener('contextmenu', (e) => {
-            e.preventDefault();
-            this.metadataUI.showContextMenu(file.file, fileItem, e.pageX, e.pageY);
-        });
-
-        // Long-press context menu (mobile)
-        let pressTimer;
-
-        fileItem.addEventListener('touchstart', (e) => {
-            fileItem._longPressTriggered = false;
-
-            // Add visual feedback class after 300ms
-            const feedbackTimer = setTimeout(() => {
-                fileItem.classList.add('long-pressing');
-            }, 300);
-
-            pressTimer = setTimeout(() => {
-                fileItem._longPressTriggered = true;
-                fileItem.classList.remove('long-pressing');
-
-                // Trigger haptic feedback if available
-                if (navigator.vibrate) {
-                    navigator.vibrate(50);
-                }
-
-                const touch = e.touches[0];
-                this.metadataUI.showContextMenu(file.file, fileItem, touch.pageX, touch.pageY);
-            }, 500);
-
-            // Store feedback timer to clear it if needed
-            fileItem._feedbackTimer = feedbackTimer;
-        });
-
-        fileItem.addEventListener('touchend', () => {
-            clearTimeout(pressTimer);
-            clearTimeout(fileItem._feedbackTimer);
-            fileItem.classList.remove('long-pressing');
-
-            // Reset long-press flag after a short delay
-            // (to allow click handler to check it first)
-            setTimeout(() => {
-                if (fileItem._longPressTriggered) {
-                    fileItem._longPressTriggered = false;
-                }
-            }, 100);
-        });
-
-        fileItem.addEventListener('touchmove', () => {
-            clearTimeout(pressTimer);
-            clearTimeout(fileItem._feedbackTimer);
-            fileItem.classList.remove('long-pressing');
-        });
 
         return fileItem;
     }
@@ -1063,11 +1141,31 @@ class FileManager {
     }
 
     /**
+     * Precomputes O(1) lookup sets for 'new', 'recent', and 'collection' filters
+     * so iterating all 811 tunes stays O(N) instead of O(N^2 log N).
+     * @private
+     */
+    _buildFilterContext() {
+        if (this.currentFilter === 'new') {
+            return { newSet: new Set(this.getLatestAdditions().map(f => f.file)) };
+        }
+        if (this.currentFilter === 'recent') {
+            return { recentSet: new Set(this.userDataManager.getRecentSongs().map(i => i.filePath)) };
+        }
+        if (this.currentFilter === 'collection' && this.currentCollectionId) {
+            const col = this.userDataManager.getCollection(this.currentCollectionId);
+            return { colSet: new Set(col ? col.songPaths : []) };
+        }
+        return null;
+    }
+
+    /**
      * Check if a file should be shown based on current filter
      * @param {string} filePath - Path to the file
+     * @param {Object|null} [ctx=null] - Precomputed filter context from _buildFilterContext()
      * @returns {boolean} True if file should be shown
      */
-    shouldShowFile(filePath) {
+    shouldShowFile(filePath, ctx = null) {
         if (this.currentFilter === 'all') {
             return true;
         }
@@ -1085,13 +1183,17 @@ class FileManager {
                 return songData.status === this.currentFilter;
 
             case 'new':
-                return this.getLatestAdditions().some(file => file.file === filePath);
+                return ctx?.newSet
+                    ? ctx.newSet.has(filePath)
+                    : this.getLatestAdditions().some(file => file.file === filePath);
 
             case 'recent':
-                const recentSongs = this.userDataManager.getRecentSongs();
-                return recentSongs.some(item => item.filePath === filePath);
+                return ctx?.recentSet
+                    ? ctx.recentSet.has(filePath)
+                    : this.userDataManager.getRecentSongs().some(item => item.filePath === filePath);
 
             case 'collection':
+                if (ctx?.colSet) return ctx.colSet.has(filePath);
                 if (this.currentCollectionId) {
                     const collection = this.userDataManager.getCollection(this.currentCollectionId);
                     return collection && collection.songPaths.includes(filePath);
@@ -1108,7 +1210,8 @@ class FileManager {
      * @returns {Array} Filtered list of file paths
      */
     getFilteredFiles() {
-        return this.fileList.filter(file => this.shouldShowFile(file.file));
+        const ctx = this._buildFilterContext();
+        return this.fileList.filter(file => this.shouldShowFile(file.file, ctx));
     }
 
     filterFilesList(searchTerm, container) {
@@ -1211,121 +1314,5 @@ class FileManager {
             noResults.classList.add('hidden');
             noResults.classList.remove('visible');
         }
-    }
-
-    /**
-     * Updates the search results based on the search term
-     * @param {string} searchTerm - The search term to filter by
-     * @param {HTMLElement} resultsContainer - The container for search results
-     * @param {HTMLInputElement} searchInput - The search input field
-     */
-    updateSearchResults(searchTerm, resultsContainer, searchInput) {
-        // Clear previous results
-        resultsContainer.innerHTML = '';
-
-        // Show all files if search term is empty
-        if (searchTerm.trim() === '') {
-            this._showAllFiles(resultsContainer, searchInput);
-            resultsContainer.classList.remove('hidden');
-            resultsContainer.classList.add('visible');
-            return;
-        }
-
-        // Filter files by search term
-        const matchingFiles = this.fileList.filter(file =>
-            file.name.toLowerCase().includes(searchTerm) ||
-            file.category.toLowerCase().includes(searchTerm)
-        );
-
-        // If no results, show a message
-        if (matchingFiles.length === 0) {
-            const noResults = document.createElement('div');
-            noResults.className = 'search-no-results';
-            noResults.textContent = 'No matching files found';
-            resultsContainer.appendChild(noResults);
-        } else {
-            // Group results by category
-            const groupedResults = {};
-            matchingFiles.forEach(file => {
-                if (!groupedResults[file.category]) {
-                    groupedResults[file.category] = [];
-                }
-                groupedResults[file.category].push(file);
-            });
-
-            // Add results to the container
-            Object.keys(groupedResults).sort().forEach(category => {
-                // Create category header
-                const categoryHeader = document.createElement('div');
-                categoryHeader.className = 'search-category';
-                categoryHeader.textContent = category;
-                resultsContainer.appendChild(categoryHeader);
-
-                // Add files in this category
-                groupedResults[category].forEach(file => {
-                    const resultItem = this._createResultItem(file, searchTerm, resultsContainer, searchInput);
-                    resultsContainer.appendChild(resultItem);
-                });
-            });
-        }
-
-        // Show results
-        resultsContainer.classList.remove('hidden');
-        resultsContainer.classList.add('visible');
-    }
-
-    _showAllFiles(resultsContainer, searchInput) {
-        // Group all files by category
-        const groupedFiles = {};
-        this.fileList.forEach(file => {
-            if (!groupedFiles[file.category]) {
-                groupedFiles[file.category] = [];
-            }
-            groupedFiles[file.category].push(file);
-        });
-
-        // Add all files grouped by category
-        Object.keys(groupedFiles).sort().forEach(category => {
-            // Create category header
-            const categoryHeader = document.createElement('div');
-            categoryHeader.className = 'search-category';
-            categoryHeader.textContent = category;
-            resultsContainer.appendChild(categoryHeader);
-
-            // Add files in this category
-            groupedFiles[category].forEach(file => {
-                const resultItem = this._createResultItem(file, '', resultsContainer, searchInput);
-                resultsContainer.appendChild(resultItem);
-            });
-        });
-    }
-
-    _createResultItem(file, searchTerm, resultsContainer, searchInput) {
-        const resultItem = document.createElement('div');
-        resultItem.className = 'search-result-item';
-        resultItem.textContent = file.name;
-        resultItem.dataset.file = file.file;
-
-        // Highlight the matching part if a search term exists
-        if (searchTerm && file.name.toLowerCase().includes(searchTerm)) {
-            const highlightedText = file.name.replace(
-                new RegExp(`(${searchTerm})`, 'gi'),
-                '<span class="search-highlight">$1</span>'
-            );
-            resultItem.innerHTML = highlightedText;
-        }
-
-        // Add click handler
-        resultItem.addEventListener('click', () => {
-            this.loadFile(file.file);
-            resultsContainer.classList.add('hidden');
-            resultsContainer.classList.remove('visible');
-
-            // Clear search input after selection
-            searchInput.value = '';
-        });
-
-
-        return resultItem;
     }
 }

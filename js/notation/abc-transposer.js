@@ -16,19 +16,19 @@ class AbcTransposer {
     static FIFTHS = 'FCGDAEB';
     static MODES = { '': 0, maj: 0, ion: 0, mix: -1, dor: -2, m: -3, min: -3, aeo: -3, phr: -4, loc: -5, lyd: 1 };
     static ACCIDENTALS = { '^^': 2, '^': 1, '=': 0, '_': -1, '__': -2 };
-    static KEY_PATTERN = /^(\s*)([A-G][#b]?)?(\s*)(maj[a-z]*|min[a-z]*|ion[a-z]*|aeo[a-z]*|mix[a-z]*|dor[a-z]*|phr[a-z]*|lyd[a-z]*|loc[a-z]*|m(?![a-z]))?(\s*)(exp\b\s*)?((?:(?:\^\^|\^|__|_|=)[a-gA-G]\s*)*)(.*)$/i;
+    static KEY_PATTERN = /^(\s*)(?:([A-G][#b]?)(?![a-z=]))?(\s*)(maj[a-z]*|min[a-z]*|ion[a-z]*|aeo[a-z]*|mix[a-z]*|dor[a-z]*|phr[a-z]*|lyd[a-z]*|loc[a-z]*|m(?![a-z=]))?(\s*)(exp\b\s*)?((?:(?:\^\^|\^|__|_|=)[a-gA-G]\s*)*)(.*)$/;
     static NOTE_PATTERN = /(\^\^|\^|__|_|=)?([A-Ga-g])([,']*)/y;
 
     /**
      * Transposes a whole ABC text
-     * @param {string} abc - The ABC notation, with LF line endings
+     * @param {string} abc - The ABC notation
      * @param {number} semitones - The shift in semitones
      * @param {number} [attempt=0] - Which spelling to use, best first, up to ATTEMPTS - 1
      * @returns {string} The transposed ABC notation
      */
     static transpose(abc, semitones, attempt = 0) {
         const state = { semitones, attempt, fifths: 0, source: {}, target: {}, steps: 0, bar: new Map(), barTarget: new Map(), tied: new Map(), chord: new Map(), inChord: false, inGrace: false };
-        const lines = abc.split('\n');
+        const lines = abc.replace(/\r\n?/g, '\n').split('\n');
         this.startTune(lines, 0, state);
         return lines.map((line, index) => {
             if (index > 0 && /^X:/.test(line)) this.startTune(lines, index, state);
@@ -49,12 +49,15 @@ class AbcTransposer {
         const end = lines.findIndex((line, index) => index > start && /^X:/.test(line));
         const keys = [];
         for (const line of lines.slice(start, end < 0 ? undefined : end)) {
-            const isField = /^[A-Za-z+]:(?![|:])/.test(line);
-            const values = line.startsWith('K:') ? [line.slice(2)]
-                : isField || line.startsWith('%') ? []
-                : [...line.matchAll(/\[K:([^\]]*)\]/g)].map(match => match[1]);
+            const code = line.split('%')[0];
+            const isField = /^[A-Za-z+]:(?![|:])/.test(code);
+            const values = code.startsWith('K:') ? [code.slice(2)]
+                : isField || code.startsWith('%') ? []
+                : [...code.matchAll(/\[K:([^\]]*)\]/g)].map(match => match[1]);
             for (const value of values) {
-                const [, , tonic = 'C', , mode = '', , , extras] = value.match(this.KEY_PATTERN);
+                const match = value.match(this.KEY_PATTERN);
+                if (!match) continue;
+                const [, , tonic = 'C', , mode = '', , , extras] = match;
                 keys.push({ tonic, mode, extras });
             }
         }
@@ -135,7 +138,7 @@ class AbcTransposer {
             }
 
             if (c === '{' || c === '}') state.inGrace = c === '{';
-            if (c === '[' && /[^\d|]/.test(line[i + 1] || '|')) state.inChord = true;
+            if (c === '[' && /[^\d|:]/.test(line[i + 1] || '|')) state.inChord = true;
             if (c === ']' && state.inChord) {
                 state.inChord = false;
                 this.endChord(state, this.isTied(line, i + 1));
@@ -185,7 +188,7 @@ class AbcTransposer {
         const pitch = this.natural(index) + written + state.semitones;
         let target = index + state.steps;
         let wanted = pitch - this.natural(target);
-        if (Math.abs(wanted) > 1) {
+        while (Math.abs(wanted) > 1) {
             target += Math.sign(wanted);
             wanted = pitch - this.natural(target);
         }
@@ -194,7 +197,7 @@ class AbcTransposer {
         const current = state.barTarget.has(target) ? state.barTarget.get(target) : state.target[targetLetter] || 0;
         let sign = '';
         if (accidental !== undefined || wanted !== current) {
-            sign = Object.keys(this.ACCIDENTALS).find(key => this.ACCIDENTALS[key] === wanted);
+            sign = Object.keys(this.ACCIDENTALS).find(key => this.ACCIDENTALS[key] === wanted) || '';
             if (!carried) state.barTarget.set(target, wanted);
         }
 

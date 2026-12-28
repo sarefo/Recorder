@@ -57,9 +57,11 @@ class BackGuard {
      * @returns {boolean} Whether something was closed
      */
     closeTopLayer() {
-        const popup = document.querySelector('.file-context-menu, .song-status-selector');
-        if (popup) {
-            popup.remove();
+        const popups = document.querySelectorAll('.file-context-menu, .song-status-selector, .anchor-choice-popup');
+        if (popups.length) {
+            const top = popups[popups.length - 1];
+            if (typeof top._closePopup === 'function') top._closePopup();
+            else top.remove();
             return true;
         }
 
@@ -69,16 +71,19 @@ class BackGuard {
             return true;
         }
 
-        const settingsMenu = document.querySelector('.settings-menu-overlay');
-        if (settingsMenu) {
-            settingsMenu.remove();
+        const topOverlay = document.querySelectorAll('.shortcuts-dialog-overlay, .notes-dialog-overlay, .practice-dashboard-overlay, .settings-menu-overlay, .files-dialog-overlay');
+        if (topOverlay.length) {
+            const top = topOverlay[topOverlay.length - 1];
+            if (typeof top._closeDialog === 'function') {
+                top._closeDialog();
+                return true;
+            }
+            document.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape', bubbles: true }));
             return true;
         }
 
-        // These dialogs and modes clean up after themselves on Escape
         const mobileUI = this.player.mobileUI;
-        if (document.querySelector('.notes-dialog-overlay, .files-dialog-overlay')
-            || mobileUI?.overlayOpen || mobileUI?.transposing || mobileUI?.systemMenuOpen) {
+        if (mobileUI?.overlayOpen || mobileUI?.transposing || mobileUI?.systemMenuOpen) {
             document.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape', bubbles: true }));
             return true;
         }

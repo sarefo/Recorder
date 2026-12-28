@@ -625,13 +625,42 @@ class MidiPlayer {
     updateStatusDisplay(message) {
         const statusEl = document.getElementById('midi-status');
         if (statusEl) {
+            clearTimeout(this._statusTimeout);
+            this._statusTimeout = null;
             statusEl.textContent = message;
-            // Auto-hide after 3 seconds if it's not an error
-            if (!message.toLowerCase().includes('error')) {
-                setTimeout(() => {
+            // Auto-hide after 3 seconds if non-empty and not an error
+            if (message && !message.toLowerCase().includes('error')) {
+                this._statusTimeout = setTimeout(() => {
+                    this._statusTimeout = null;
                     statusEl.textContent = '';
                 }, 3000);
             }
+        }
+    }
+
+    /**
+     * Cancels any pending preparation delay or count-in wait, resolving its
+     * awaiting promise immediately so callers never hang.
+     * @private
+     */
+    _cancelPendingWaits() {
+        if (this.preparationTimeout) {
+            clearTimeout(this.preparationTimeout);
+            this.preparationTimeout = null;
+        }
+        if (this._prepResolve) {
+            const resolve = this._prepResolve;
+            this._prepResolve = null;
+            resolve();
+        }
+        if (this._countInTimeout) {
+            clearTimeout(this._countInTimeout);
+            this._countInTimeout = null;
+        }
+        if (this._countInResolve) {
+            const resolve = this._countInResolve;
+            this._countInResolve = null;
+            resolve();
         }
     }
 
@@ -680,11 +709,12 @@ class MidiPlayer {
      * @returns {Promise<boolean>} Whether the music was placed on the clock
      *   (false means the caller still has to start it the ordinary way)
      */
-    async playCountIn(bpm, numerator, startFromSec) {
+    async playCountIn(bpm, numerator, startFromSec, session) {
         // currentTime does not advance while suspended, so the clock has to be
         // running before anything can be scheduled against it
         if (this.audioContext.state === 'suspended') {
             await this.audioContext.resume();
+            if (session !== undefined && session !== this.playSession) return false;
         }
 
         // Nothing may be sounding when the new start goes on the clock
@@ -710,6 +740,7 @@ class MidiPlayer {
         // is already on the beat the music will land on
         this.scheduledStartSec = musicStartAt;
         await this.customMetronome.start(bpm, numerator);
+        if (session !== undefined && session !== this.playSession) return false;
 
         const scheduled = this.startSeamlessLoop(startFromSec, musicStartAt)
             || this.startSynthAt(musicStartAt, startFromSec);
@@ -719,8 +750,15 @@ class MidiPlayer {
             this.scheduledStartSec = null;
         }
 
-        const waitMs = (musicStartAt - this.audioContext.currentTime) * 1000;
-        await new Promise(resolve => setTimeout(resolve, Math.max(0, waitMs)));
+        const waitMs = Math.max(0, (musicStartAt - this.audioContext.currentTime) * 1000);
+        await new Promise(resolve => {
+            this._countInResolve = resolve;
+            this._countInTimeout = setTimeout(() => {
+                this._countInTimeout = null;
+                this._countInResolve = null;
+                resolve();
+            }, waitMs);
+        });
         return scheduled;
     }
 
@@ -898,15 +936,11 @@ class MidiPlayer {
                 this.isPreparingToPlay = true;
                 this.updatePlayButtonState();
 
-                startedOnSchedule = await this.playCountIn(adjustedTempo, numerator, startFromSec);
+                startedOnSchedule = await this.playCountIn(adjustedTempo, numerator, startFromSec, session);
 
-                // Abort if canceled or superseded during the count-in
+                // If superseded by another action (play/pause/stop/seek), bail immediately
+                // without touching shared state that now belongs to the newer session.
                 if (session !== this.playSession || initSessionAtStart !== this.initSession) {
-                    this.isPreparingToPlay = false;
-                    this.cancelScheduledStart();
-                    if (!this.playbackSettings.metronomeOn) {
-                        this.customMetronome.stop();
-                    }
                     return false;
                 }
                 this.isPreparingToPlay = false;
@@ -926,7 +960,6 @@ class MidiPlayer {
 
             // Abort if another action or synth re-init superseded this start while waiting
             if (session !== this.playSession || initSessionAtStart !== this.initSession) {
-                this.cancelScheduledStart();
                 return false;
             }
 
@@ -1013,11 +1046,7 @@ class MidiPlayer {
             if (this.isPreparingToPlay) {
                 // Abort the in-flight start attempt (see startPlayback)
                 this.playSession++;
-                // Cancel the preparation timeout
-                if (this.preparationTimeout) {
-                    clearTimeout(this.preparationTimeout);
-                    this.preparationTimeout = null;
-                }
+                this._cancelPendingWaits();
                 this.isPreparingToPlay = false;
                 // Silence a count-in that is already ticking, and the music
                 // waiting on the clock behind it
@@ -1067,18 +1096,28 @@ class MidiPlayer {
                 this.updatePlayButtonState();
                 this.updateStatusDisplay(isResume ? "Resuming..." : "Preparing to play...");
 
-                // Wait before starting playback
+                // Wait before starting playback (cancellable via _cancelPendingWaits)
                 await new Promise((resolve) => {
-                    this.preparationTimeout = setTimeout(resolve, prepDelayMs);
+                    this._prepResolve = resolve;
+                    this.preparationTimeout = setTimeout(() => {
+                        this.preparationTimeout = null;
+                        this._prepResolve = null;
+                        resolve();
+                    }, prepDelayMs);
                 });
-                this.preparationTimeout = null;
 
                 // Check if preparation was canceled or superseded during the delay
                 if (!this.isPreparingToPlay || toggleSession !== this.playSession) {
                     return false;
                 }
 
-                if (isConstantMetronomeMode) {
+                // Re-evaluate constant metronome mode in case user toggled settings during prep
+                const constantNow = this.customMetronome.isConstantMode() &&
+                    this.playbackSettings.metronomeOn &&
+                    !this.playbackSettings.chordsOn &&
+                    !this.playbackSettings.voicesOn;
+
+                if (constantNow) {
                     this.isPreparingToPlay = false;
                     // In constant mode, start metronome and note highlighter
                     const visualObj = window.app?.renderManager?.currentVisualObj;
@@ -1089,23 +1128,19 @@ class MidiPlayer {
                             ? visualObj.getBeatsPerMeasure()
                             : 4;
 
-                        // Initialize and start auto-scroll manager for note highlighting and completion detection
                         if (this.autoScrollManager) {
                             this.autoScrollManager.init(visualObj, adjustedTempo, false);
                             this.autoScrollManager.start();
                         }
 
                         await this.customMetronome.start(adjustedTempo, beatsPerMeasure);
-                        this.isPlaying = true;
-                        this.updatePlayButtonState();
-                        success = true;
                     } else {
-                        // Fallback to default tempo if no visual object
                         await this.customMetronome.start(120, 4);
-                        this.isPlaying = true;
-                        this.updatePlayButtonState();
-                        success = true;
                     }
+                    if (toggleSession !== this.playSession) return false;
+                    this.isPlaying = true;
+                    this.updatePlayButtonState();
+                    success = true;
                 } else {
                     // Normal playback mode - ensure proper initialization first
                     const visualObj = window.app?.renderManager?.currentVisualObj;
@@ -1166,20 +1201,19 @@ class MidiPlayer {
      */
     async stopPlayback(options = {}) {
         try {
-            // Invalidate any in-flight start attempt
-            this.playSession++;
+            // Invalidate any in-flight start attempt and synchronously reset state
+            // so callers that don't await stopPlayback() can't be clobbered 50ms later.
+            const session = ++this.playSession;
             if (!options.keepPendingResume) {
                 this._resumeAfterUpdate = false;
             }
 
-            // Cancel any pending preparation
-            if (this.isPreparingToPlay) {
-                if (this.preparationTimeout) {
-                    clearTimeout(this.preparationTimeout);
-                    this.preparationTimeout = null;
-                }
-                this.isPreparingToPlay = false;
-            }
+            this._cancelPendingWaits();
+            this.isPreparingToPlay = false;
+            this.isPlaying = false;
+            this.onEndedCallbackActive = false;
+            this.isFirstPlay = true;
+            this.updatePlayButtonState();
 
             // Make sure metronome is stopped first
             this.customMetronome.stop();
@@ -1194,22 +1228,12 @@ class MidiPlayer {
             }
 
             // Ensure we completely stop the MIDI player
-            if (this.midiPlayer) {
-                await this.midiPlayer.stop();
-
-                // Add a small timeout to ensure any lingering audio processes are cleared
+            const synth = this.midiPlayer;
+            if (synth) {
+                await synth.stop();
+                if (session !== this.playSession) return true;
                 await new Promise(resolve => setTimeout(resolve, 50));
             }
-
-            // Update state
-            this.isPlaying = false;
-            this.updatePlayButtonState();
-
-            // Reset callback flag to prevent it from getting stuck
-            this.onEndedCallbackActive = false;
-
-            // Reset isFirstPlay so next playback gets count-in
-            this.isFirstPlay = true;
 
             return true;
         } catch (error) {
@@ -1504,63 +1528,33 @@ class MidiPlayer {
         if (this.playbackSettings.loopEnabled === true) {
             this.isFirstPlay = false;
 
-            // Check if synth was initialized with count-in bar
-            // If so, we need to reinitialize once to remove it for gapless looping
-            if (this.synthHasCountIn) {
-                // First loop iteration: reinitialize synth WITHOUT count-in
-                // This has a small delay, but subsequent loops will be gapless
-                const visualObj = window.app?.renderManager?.currentVisualObj;
-                if (visualObj) {
-                    this.initWithNewPlayer(visualObj).then(() => {
-                        // Reset and start auto-scroll
-                        if (this.autoScrollManager) {
-                            this.autoScrollManager.reset();
-                            this.autoScrollManager.start();
-                        }
-                        // Start playback
-                        this.midiPlayer.start();
-                        this.isPlaying = true;
-                        this.updatePlayButtonState();
-                        this.onEndedCallbackActive = false;
-                    });
-                }
-            } else {
-                // Gapless looping: synth has no count-in, just stop and start
-                // Reset auto-scroll position for loop restart
-                if (this.autoScrollManager) {
-                    this.autoScrollManager.reset();
-                    const visualObj = window.app?.renderManager?.currentVisualObj;
-                    if (visualObj) {
-                        const baseTempo = visualObj.getBpm ? visualObj.getBpm() : 120;
-                        const adjustedTempo = (baseTempo * this.playbackSettings.tempo) / 100;
-                        this.autoScrollManager.init(visualObj, adjustedTempo, false);
-                    }
-                }
-
-                // Simply stop (resets to beginning) and start again - no re-priming needed
-                this.midiPlayer.stop();
-
-                // Loop back to the long-press anchor when one is set
-                const anchorMs = window.app?.renderManager?.getAnchorStartMs?.();
-                const anchorSec = (typeof anchorMs === 'number' && !isNaN(anchorMs) && anchorMs > 0)
-                    ? anchorMs / 1000 : 0;
-                if (anchorSec > 0) {
-                    this.midiPlayer.seek(anchorSec, "seconds");
-                }
-                this.midiPlayer.start();
-
-                // Restart auto-scroll timing at the same position
-                if (this.autoScrollManager) {
-                    this.autoScrollManager.start();
-                    if (this.autoScrollManager.timingCallbacks) {
-                        this.autoScrollManager.timingCallbacks.setProgress(anchorSec, "seconds");
-                    }
-                }
-
-                this.isPlaying = true;
-                this.updatePlayButtonState();
-                this.onEndedCallbackActive = false;
+            // Gapless fallback loop: reset auto-scroll position and restart synth
+            if (this.autoScrollManager) {
+                this.autoScrollManager.reset();
             }
+
+            this.midiPlayer.stop();
+
+            // Loop back to the long-press anchor when one is set
+            const anchorMs = window.app?.renderManager?.getAnchorStartMs?.();
+            const anchorSec = (typeof anchorMs === 'number' && !isNaN(anchorMs) && anchorMs > 0)
+                ? anchorMs / 1000 : 0;
+            if (anchorSec > 0) {
+                this.midiPlayer.seek(anchorSec, "seconds");
+            }
+            this.midiPlayer.start();
+
+            // Restart auto-scroll timing at the same position
+            if (this.autoScrollManager) {
+                this.autoScrollManager.start();
+                if (this.autoScrollManager.timingCallbacks) {
+                    this.autoScrollManager.timingCallbacks.setProgress(anchorSec, "seconds");
+                }
+            }
+
+            this.isPlaying = true;
+            this.updatePlayButtonState();
+            this.onEndedCallbackActive = false;
             // Note: Metronome continues running - don't stop/restart it for seamless rhythm
         } else {
             // The song finished, so the next play starts fresh with a count-in
@@ -1612,11 +1606,11 @@ class MidiPlayer {
             // Remember whether playback should resume once the latest update
             // completes — preserved across rapid overlapping toggles and cleared
             // if the user explicitly stops, pauses, or loads another song.
-            const shouldResume = this.isPlaying || this._resumeAfterUpdate;
+            const shouldResume = this.isPlaying || this.isPreparingToPlay || this._resumeAfterUpdate;
             this._resumeAfterUpdate = shouldResume;
 
-            // Stop playback if currently playing (without mutating loopEnabled!)
-            if (this.isPlaying) {
+            // Stop playback if currently playing or preparing
+            if (this.isPlaying || this.isPreparingToPlay) {
                 await this.stopPlayback({ keepPendingResume: true });
                 this.onEndedCallbackActive = false;
             }
@@ -1638,11 +1632,23 @@ class MidiPlayer {
 
             // Resume playback only if still requested and nothing superseded us
             if (this._resumeAfterUpdate) {
-                this._resumeAfterUpdate = false;
-                const started = await this.startPlayback();
-                if (started) {
+                const isConstantMetronomeMode = this.customMetronome.isConstantMode() &&
+                    this.playbackSettings.metronomeOn &&
+                    !this.playbackSettings.chordsOn &&
+                    !this.playbackSettings.voicesOn;
+                if (isConstantMetronomeMode) {
+                    this._resumeAfterUpdate = false;
+                    await this.customMetronome.start(this.lastTempo, this.lastTimeSignature);
+                    if (this.autoScrollManager) this.autoScrollManager.start();
                     this.isPlaying = true;
                     this.updatePlayButtonState();
+                } else {
+                    const started = await this.startPlayback();
+                    if (started) {
+                        this._resumeAfterUpdate = false;
+                        this.isPlaying = true;
+                        this.updatePlayButtonState();
+                    }
                 }
             }
 
@@ -1689,8 +1695,12 @@ class MidiPlayer {
      * @private
      */
     _engageLoopAtCurrentPosition() {
+        // Verify we can actually start a seamless loop before stopping live audio
+        const loopWindow = this.getLoopWindowSec();
+        if (!loopWindow || !this.midiPlayer?.getAudioBuffer?.()) return;
+
         const positionSec = (this.audioContext && typeof this.midiPlayer.startTimeSec === 'number')
-            ? this.audioContext.currentTime - this.midiPlayer.startTimeSec
+            ? Math.max(0, this.audioContext.currentTime - this.midiPlayer.startTimeSec)
             : 0;
 
         this.stopSeamlessLoop();
@@ -1706,7 +1716,9 @@ class MidiPlayer {
      * @private
      */
     async _disengageLoopKeepingPosition() {
-        const positionSec = this.looper ? this.looper.positionSec() : 0;
+        const rawPos = this.looper ? this.looper.positionSec() : 0;
+        const maxPos = Math.max(0, (this.midiPlayer?.duration || 0) - 0.05);
+        const positionSec = Math.max(0, Math.min(rawPos, maxPos));
 
         // onEnded from the stop() below can otherwise land after this
         // function returns but before the restarted source's bookkeeping is

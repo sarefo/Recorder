@@ -119,12 +119,12 @@ class AudioStretcher {
         const inLen = channels[0].length;
 
         // 44 ms grain window (even length) with 50% overlap (22 ms hop)
-        let winSize = Math.round(sampleRate * 0.044);
-        if (winSize % 2 !== 0) winSize++;
-        winSize = Math.max(256, Math.min(winSize, Math.floor(inLen / 2) * 2));
-        if (winSize < 16) {
+        if (inLen < 512) {
             return channels.map(ch => AudioStretcher._resampleCubic(ch, inLen / targetLength));
         }
+        let winSize = Math.round(sampleRate * 0.044);
+        if (winSize % 2 !== 0) winSize++;
+        winSize = Math.min(Math.max(256, winSize), Math.floor(inLen / 2) * 2);
 
         const hopOut = winSize >> 1;
         const searchRadius = Math.min(Math.round(sampleRate * 0.012), hopOut);

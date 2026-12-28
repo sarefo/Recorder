@@ -109,10 +109,17 @@ class SettingsManager {
     
     saveToStorage() {
         try {
-            // Only save settings that aren't overridden by URL
+            // Preserve stored preferences for keys currently overridden by URL params
+            let existing = {};
+            const saved = localStorage.getItem(this.storageKey);
+            if (saved) {
+                try { existing = JSON.parse(saved) || {}; } catch (e) { existing = {}; }
+            }
             const toSave = {};
             Object.keys(this.settings).forEach(key => {
-                if (!(key in this.urlParams)) {
+                if (key in this.urlParams) {
+                    if (key in existing) toSave[key] = existing[key];
+                } else {
                     toSave[key] = this.settings[key];
                 }
             });

@@ -76,13 +76,8 @@ class SongMetadataUI {
             if (this.fileManager.currentFilter === 'favorites') {
                 const filesList = document.querySelector('.files-list');
                 if (filesList) {
-                    // Save folder expansion states before refresh
                     const expandedFolders = this.saveExpandedFolders();
-
-                    const dummyHandler = () => {};
-                    this.fileManager.populateFilesList(filesList, dummyHandler);
-
-                    // Restore folder expansion states after refresh
+                    this.fileManager.populateFilesList(filesList);
                     this.restoreExpandedFolders(expandedFolders);
                 }
             }
@@ -170,23 +165,22 @@ class SongMetadataUI {
                 e.stopPropagation();
                 this.userDataManager.setSongStatus(filePath, status.value);
 
-                // Close selector
-                selector.remove();
+                // Close selector cleanly (detaching its document listeners)
+                if (typeof selector._closePopup === 'function') selector._closePopup();
+                else selector.remove();
 
-                // Refresh the file list to update filtering
+                // Update in place unless a status-specific filter could hide/reveal this row
                 const filesList = document.querySelector('.files-list');
                 const filesDialog = document.querySelector('.files-dialog-overlay');
                 if (filesList && filesDialog) {
-                    // Save folder expansion states before refresh
-                    const expandedFolders = this.saveExpandedFolders();
-
-                    // Find the escape handler from the dialog's event listeners
-                    // We'll just pass a dummy handler since we're not closing the dialog
-                    const dummyHandler = () => {};
-                    this.fileManager.populateFilesList(filesList, dummyHandler);
-
-                    // Restore folder expansion states after refresh
-                    this.restoreExpandedFolders(expandedFolders);
+                    const f = this.fileManager.currentFilter;
+                    if (['needs-practice', 'practicing', 'good', 'mastered'].includes(f)) {
+                        const expandedFolders = this.saveExpandedFolders();
+                        this.fileManager.populateFilesList(filesList);
+                        this.restoreExpandedFolders(expandedFolders);
+                    } else if (fileItem) {
+                        this.refreshFileItem(filePath, fileItem);
+                    }
                 }
             });
 
@@ -197,43 +191,55 @@ class SongMetadataUI {
     }
 
     /**
-     * Show status selector menu at a specific position
+     * Show status selector menu at a specific position, clamped to viewport
      * @param {string} filePath - Path to the song file
      * @param {HTMLElement} fileItem - The file item element
      * @param {number} x - X position
      * @param {number} y - Y position
      */
     showStatusSelector(filePath, fileItem, x, y) {
-        // Remove any existing selector
+        // Close any existing selector cleanly (removing its document listeners)
         const existing = document.querySelector('.song-status-selector');
         if (existing) {
-            existing.remove();
+            if (typeof existing._closePopup === 'function') existing._closePopup();
+            else existing.remove();
         }
 
         const selector = this.createStatusSelector(filePath, fileItem);
-        selector.style.left = `${x}px`;
-        selector.style.top = `${y}px`;
         document.body.appendChild(selector);
 
-        // Close on outside click
-        setTimeout(() => {
-            const closeHandler = (e) => {
-                if (!selector.contains(e.target)) {
-                    selector.remove();
-                    document.removeEventListener('click', closeHandler);
-                }
-            };
-            document.addEventListener('click', closeHandler);
-        }, 100);
+        // Clamp position inside viewport bounds
+        const rect = selector.getBoundingClientRect();
+        const finalX = Math.max(8, Math.min(x, window.innerWidth - rect.width - 8));
+        const finalY = y + rect.height > window.innerHeight - 8
+            ? Math.max(8, window.innerHeight - rect.height - 8)
+            : Math.max(8, y);
+        selector.style.left = `${finalX}px`;
+        selector.style.top = `${finalY}px`;
 
-        // Close on escape
+        let clickTimer = null;
+        const closeHandler = (e) => {
+            if (!selector.contains(e.target)) close();
+        };
         const escapeHandler = (e) => {
             if (e.key === 'Escape') {
-                selector.remove();
-                document.removeEventListener('keydown', escapeHandler);
+                e.preventDefault();
+                e.stopImmediatePropagation();
+                close();
             }
         };
-        document.addEventListener('keydown', escapeHandler);
+        const close = () => {
+            clearTimeout(clickTimer);
+            document.removeEventListener('click', closeHandler);
+            document.removeEventListener('keydown', escapeHandler, true);
+            if (selector.parentNode) selector.remove();
+        };
+        selector._closePopup = close;
+
+        clickTimer = setTimeout(() => {
+            if (selector.isConnected) document.addEventListener('click', closeHandler);
+        }, 50);
+        document.addEventListener('keydown', escapeHandler, true);
     }
 
     /**
@@ -247,6 +253,19 @@ class SongMetadataUI {
         // Create dialog overlay
         const overlay = document.createElement('div');
         overlay.className = 'notes-dialog-overlay';
+
+        const handleEscape = (e) => {
+            if (e.key === 'Escape') {
+                e.preventDefault();
+                e.stopImmediatePropagation();
+                close();
+            }
+        };
+        const close = () => {
+            document.removeEventListener('keydown', handleEscape, true);
+            if (overlay.parentNode) overlay.remove();
+        };
+        overlay._closeDialog = close;
 
         const dialog = document.createElement('div');
         dialog.className = 'notes-dialog';
@@ -262,9 +281,7 @@ class SongMetadataUI {
         const closeButton = document.createElement('button');
         closeButton.className = 'notes-dialog-close';
         closeButton.innerHTML = '×';
-        closeButton.addEventListener('click', () => {
-            document.body.removeChild(overlay);
-        });
+        closeButton.addEventListener('click', close);
         header.appendChild(closeButton);
 
         // Textarea
@@ -284,33 +301,27 @@ class SongMetadataUI {
             this.userDataManager.setSongNotes(filePath, textarea.value);
 
             // Update notes indicator in file list
-            const fileItem = document.querySelector(`.file-item[data-file="${filePath}"]`);
+            const fileItem = document.querySelector(`.file-item[data-file="${CSS.escape(filePath)}"]`);
             if (fileItem) {
                 const existingIndicator = fileItem.querySelector('.song-notes-indicator');
                 if (textarea.value.trim() !== '') {
                     if (!existingIndicator) {
                         const newIndicator = this.createNotesIndicator(filePath);
-                        if (newIndicator) {
-                            fileItem.appendChild(newIndicator);
-                        }
+                        if (newIndicator) fileItem.appendChild(newIndicator);
                     }
-                } else {
-                    if (existingIndicator) {
-                        existingIndicator.remove();
-                    }
+                } else if (existingIndicator) {
+                    existingIndicator.remove();
                 }
             }
 
-            document.body.removeChild(overlay);
+            close();
             Utils.showFeedback('Notes saved');
         });
 
         const cancelButton = document.createElement('button');
         cancelButton.className = 'notes-dialog-cancel';
         cancelButton.textContent = 'Cancel';
-        cancelButton.addEventListener('click', () => {
-            document.body.removeChild(overlay);
-        });
+        cancelButton.addEventListener('click', close);
 
         buttonContainer.appendChild(saveButton);
         buttonContainer.appendChild(cancelButton);
@@ -325,23 +336,13 @@ class SongMetadataUI {
         document.body.appendChild(overlay);
 
         // Focus textarea
-        setTimeout(() => textarea.focus(), 100);
+        setTimeout(() => textarea.focus(), 50);
 
-        // Close on overlay click
+        // Close on overlay click or Escape
         overlay.addEventListener('click', (e) => {
-            if (e.target === overlay) {
-                document.body.removeChild(overlay);
-            }
+            if (e.target === overlay) close();
         });
-
-        // Close on Escape key
-        const handleEscape = (e) => {
-            if (e.key === 'Escape') {
-                document.body.removeChild(overlay);
-                document.removeEventListener('keydown', handleEscape);
-            }
-        };
-        document.addEventListener('keydown', handleEscape);
+        document.addEventListener('keydown', handleEscape, true);
     }
 
     /**
@@ -477,24 +478,33 @@ class SongMetadataUI {
 
         menu.appendChild(this.createGitHubSection());
 
+        const onKey = (e) => {
+            if (e.key === 'Escape') {
+                e.preventDefault();
+                e.stopImmediatePropagation();
+                closeSettings();
+            }
+        };
+        const closeSettings = () => {
+            document.removeEventListener('keydown', onKey, true);
+            if (overlay.parentNode) overlay.remove();
+        };
+        overlay._closeDialog = closeSettings;
+
         // Close button
         const closeButton = document.createElement('button');
         closeButton.className = 'settings-menu-close';
         closeButton.innerHTML = '×';
-        closeButton.addEventListener('click', () => {
-            document.body.removeChild(overlay);
-        });
+        closeButton.addEventListener('click', closeSettings);
         menu.appendChild(closeButton);
 
         overlay.appendChild(menu);
         document.body.appendChild(overlay);
 
-        // Close on overlay click
         overlay.addEventListener('click', (e) => {
-            if (e.target === overlay) {
-                document.body.removeChild(overlay);
-            }
+            if (e.target === overlay) closeSettings();
         });
+        document.addEventListener('keydown', onKey, true);
     }
 
     /**
@@ -653,11 +663,31 @@ class SongMetadataUI {
         // Remove existing context menu if any
         const existing = document.querySelector('.file-context-menu');
         if (existing) {
-            existing.remove();
+            if (typeof existing._closePopup === 'function') existing._closePopup();
+            else existing.remove();
         }
 
         const menu = document.createElement('div');
         menu.className = 'file-context-menu';
+
+        let clickTimer = null;
+        const closeMenuHandler = (e) => {
+            if (!menu.contains(e.target)) closeMenu();
+        };
+        const escMenuHandler = (e) => {
+            if (e.key === 'Escape') {
+                e.preventDefault();
+                e.stopImmediatePropagation();
+                closeMenu();
+            }
+        };
+        const closeMenu = () => {
+            clearTimeout(clickTimer);
+            document.removeEventListener('click', closeMenuHandler);
+            document.removeEventListener('keydown', escMenuHandler, true);
+            if (menu.parentNode) menu.remove();
+        };
+        menu._closePopup = closeMenu;
 
         const songData = this.userDataManager.getSongData(filePath);
 
@@ -667,22 +697,18 @@ class SongMetadataUI {
         favoriteOption.innerHTML = songData.favorite ? '☆ Remove from Favorites' : '⭐ Add to Favorites';
         favoriteOption.addEventListener('click', () => {
             this.userDataManager.toggleFavorite(filePath);
-            menu.remove();
+            closeMenu();
             this.updateInlineTagButton(filePath);
 
-            // Only refresh if we're in favorites filter
             if (this.fileManager.currentFilter === 'favorites') {
                 const filesList = document.querySelector('.files-list');
                 if (filesList) {
-                    // Save folder expansion states before refresh
                     const expandedFolders = this.saveExpandedFolders();
-
-                    const dummyHandler = () => {};
-                    this.fileManager.populateFilesList(filesList, dummyHandler);
-
-                    // Restore folder expansion states after refresh
+                    this.fileManager.populateFilesList(filesList);
                     this.restoreExpandedFolders(expandedFolders);
                 }
+            } else if (fileItem) {
+                this.refreshFileItem(filePath, fileItem);
             }
         });
         menu.appendChild(favoriteOption);
@@ -718,21 +744,20 @@ class SongMetadataUI {
             option.addEventListener('click', (e) => {
                 e.stopPropagation();
                 this.userDataManager.setSongStatus(filePath, status.value);
-                menu.remove();
+                closeMenu();
                 this.updateInlineTagButton(filePath);
 
-                // Refresh the file list to update filtering
                 const filesList = document.querySelector('.files-list');
                 const filesDialog = document.querySelector('.files-dialog-overlay');
                 if (filesList && filesDialog) {
-                    // Save folder expansion states before refresh
-                    const expandedFolders = this.saveExpandedFolders();
-
-                    const dummyHandler = () => {};
-                    this.fileManager.populateFilesList(filesList, dummyHandler);
-
-                    // Restore folder expansion states after refresh
-                    this.restoreExpandedFolders(expandedFolders);
+                    const f = this.fileManager.currentFilter;
+                    if (['needs-practice', 'practicing', 'good', 'mastered'].includes(f)) {
+                        const expandedFolders = this.saveExpandedFolders();
+                        this.fileManager.populateFilesList(filesList);
+                        this.restoreExpandedFolders(expandedFolders);
+                    } else if (fileItem) {
+                        this.refreshFileItem(filePath, fileItem);
+                    }
                 }
             });
 
@@ -746,7 +771,7 @@ class SongMetadataUI {
         notesOption.className = 'context-menu-option';
         notesOption.innerHTML = '📝 Edit Notes';
         notesOption.addEventListener('click', () => {
-            menu.remove();
+            closeMenu();
             this.showNotesDialog(filePath);
         });
         menu.appendChild(notesOption);
@@ -761,17 +786,13 @@ class SongMetadataUI {
         let finalX = x;
         let finalY = y;
 
-        // Horizontal bounds check
         if (finalX + menuRect.width > viewportWidth) {
-            finalX = viewportWidth - menuRect.width - 8; // 8px margin
+            finalX = viewportWidth - menuRect.width - 8;
         }
         if (finalX < 8) {
             finalX = 8;
         }
-
-        // Vertical bounds check - center if would overflow
         if (finalY + menuRect.height > viewportHeight) {
-            // Center vertically in viewport
             finalY = (viewportHeight - menuRect.height) / 2;
         }
         if (finalY < 8) {
@@ -781,13 +802,10 @@ class SongMetadataUI {
         menu.style.left = `${finalX}px`;
         menu.style.top = `${finalY}px`;
 
-        // Close on outside click
-        setTimeout(() => {
-            document.addEventListener('click', function closeMenu() {
-                menu.remove();
-                document.removeEventListener('click', closeMenu);
-            });
-        }, 100);
+        clickTimer = setTimeout(() => {
+            if (menu.isConnected) document.addEventListener('click', closeMenuHandler);
+        }, 50);
+        document.addEventListener('keydown', escMenuHandler, true);
     }
 
     /**

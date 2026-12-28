@@ -379,19 +379,37 @@ class PracticeDashboard {
 
         const dismiss = () => {
             overlay.remove();
-            document.removeEventListener('keydown', onKey);
+            document.removeEventListener('keydown', onKey, true);
         };
-        const onKey = event => { if (event.key === 'Escape') dismiss(); };
+        const onKey = event => {
+            if (event.key === 'Escape') {
+                event.preventDefault();
+                event.stopImmediatePropagation();
+                dismiss();
+            }
+        };
+        overlay._closeDialog = dismiss;
         close.addEventListener('click', dismiss);
         overlay.addEventListener('click', event => { if (event.target === overlay) dismiss(); });
-        document.addEventListener('keydown', onKey);
+        document.addEventListener('keydown', onKey, true);
 
-        // Tapping a tune in a list opens it
-        panel.addEventListener('click', async event => {
-            const row = event.target.closest('[data-path]');
+        // Tapping or pressing Enter/Space on a tune in a list opens it
+        const activateRow = async (row) => {
             if (!row) return;
             dismiss();
             await this.fileManager.loadFile(row.dataset.path);
+        };
+        panel.addEventListener('click', (event) => {
+            activateRow(event.target.closest('[data-path]'));
+        });
+        panel.addEventListener('keydown', (event) => {
+            if (event.key === 'Enter' || event.key === ' ') {
+                const row = event.target.closest('[data-path]');
+                if (row) {
+                    event.preventDefault();
+                    activateRow(row);
+                }
+            }
         });
 
         document.body.appendChild(overlay);

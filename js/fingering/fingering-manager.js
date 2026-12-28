@@ -155,7 +155,6 @@ class FingeringManager {
      */
     createFingeringDiagram(fingeringData, noteName) {
         const diagram = this._createDiagramContainer();
-        this._addClickBehavior(diagram);
 
         const columnsContainer = this._createColumnsContainer();
         const leftColumn = this._createHandColumn(fingeringData.left, true);
@@ -211,85 +210,76 @@ class FingeringManager {
         markerZone.className = 'note-marker-zone';
         markerZone.setAttribute('data-state', 'neutral');
         markerZone.setAttribute('data-note-index', noteIndex);
-
-        // Add the same click behavior as fingering diagrams
-        this._addMarkerClickBehavior(markerZone);
-
         return markerZone;
     }
 
     /**
-     * Adds interaction behavior to a marker zone
-     * @param {HTMLElement} markerZone - The marker zone element
-     * @private
+     * Cancels any in-flight long-press timer (e.g., when re-rendering tears down the layer)
      */
-    _addMarkerClickBehavior(markerZone) {
-        this._addNoteInteraction(markerZone);
+    cancelActivePress() {
+        if (this._activePressTimer) {
+            clearTimeout(this._activePressTimer);
+            this._activePressTimer = null;
+        }
     }
 
     /**
-     * Adds the shared note interaction to an element carrying data-note-index
-     * (marker zones and fingering diagrams):
-     * - tap/click cycles the red/green marking state
-     * - long-press sets/unpins the playback anchor and plays from that note
-     * @param {HTMLElement} element - The interactive element
-     * @private
+     * Binds delegated tap & long-press handlers once on #fingering-layer
+     * (replaces ~2,000+ per-note listeners on dense tunes).
+     * @param {HTMLElement} layer - The #fingering-layer container
      */
-    _addNoteInteraction(element) {
-        const markerZone = element;
+    bindLayerInteractions(layer) {
         const LONG_PRESS_MS = 500;
         const MOVE_TOLERANCE_PX = 10;
-        let pressTimer = null;
         let longPressFired = false;
         let pressStartX = 0;
         let pressStartY = 0;
 
-        const cancelPress = () => {
-            if (pressTimer) {
-                clearTimeout(pressTimer);
-                pressTimer = null;
-            }
-        };
+        const cancelPress = () => this.cancelActivePress();
 
-        markerZone.addEventListener('pointerdown', (e) => {
+        layer.addEventListener('pointerdown', (e) => {
+            if (e.button !== 0) return; // Ignore right/middle click
+            const target = e.target.closest('[data-note-index]');
+            if (!target) return;
             longPressFired = false;
             pressStartX = e.clientX;
             pressStartY = e.clientY;
             cancelPress();
-            pressTimer = setTimeout(() => {
-                pressTimer = null;
+            this._activePressTimer = setTimeout(() => {
+                this._activePressTimer = null;
                 longPressFired = true;
-                const noteIndex = parseInt(markerZone.getAttribute('data-note-index'), 10);
-                window.app?.renderManager?.handleNoteLongPress(noteIndex);
+                const noteIndex = parseInt(target.getAttribute('data-note-index'), 10);
+                if (!Number.isNaN(noteIndex)) {
+                    window.app?.renderManager?.handleNoteLongPress(noteIndex);
+                }
             }, LONG_PRESS_MS);
         });
 
-        // A finger drag means scrolling, not a long-press
-        markerZone.addEventListener('pointermove', (e) => {
-            if (pressTimer &&
+        layer.addEventListener('pointermove', (e) => {
+            if (this._activePressTimer &&
                 (Math.abs(e.clientX - pressStartX) > MOVE_TOLERANCE_PX ||
                     Math.abs(e.clientY - pressStartY) > MOVE_TOLERANCE_PX)) {
                 cancelPress();
             }
         });
 
-        markerZone.addEventListener('pointerup', cancelPress);
-        markerZone.addEventListener('pointerleave', cancelPress);
-        markerZone.addEventListener('pointercancel', cancelPress);
+        layer.addEventListener('pointerup', cancelPress);
+        layer.addEventListener('pointercancel', cancelPress);
+        layer.addEventListener('pointerleave', cancelPress);
+        layer.addEventListener('contextmenu', (e) => {
+            if (e.target.closest('[data-note-index]')) e.preventDefault();
+        });
 
-        // Long-press on touch devices must not open the context menu
-        markerZone.addEventListener('contextmenu', (e) => e.preventDefault());
-
-        markerZone.addEventListener('click', (e) => {
+        layer.addEventListener('click', (e) => {
+            const target = e.target.closest('[data-note-index]');
+            if (!target) return;
             e.stopPropagation();
-            // A long-press already played from this note; swallow the
-            // click that follows the pointer release
             if (longPressFired) {
                 longPressFired = false;
                 return;
             }
-            const noteIndex = markerZone.getAttribute('data-note-index');
-            this._updateCoupledState(noteIndex, markerZone);
+            const noteIndex = target.getAttribute('data-note-index');
+            this._updateCoupledState(noteIndex, target);
         });
     }
 
@@ -349,7 +339,7 @@ class FingeringManager {
      * @param {string|number} noteIndex - The note index
      * @param {string} newState - 'red', 'green', or 'neutral'
      */
-    setNoteMarkState(noteIndex, newState) {
+    setNoteMarkState(noteIndex, newState, options = {}) {
         // Find both elements for this note
         const diagram = document.querySelector(`[data-note-index="${noteIndex}"].fingering-diagram-container`);
         const markerZone = document.querySelector(`[data-note-index="${noteIndex}"].note-marker-zone`);
@@ -379,7 +369,7 @@ class FingeringManager {
 
         // Notify callback if set (for dynamic diagram updates in 'marked' mode)
         if (this.onNoteMarkingChanged) {
-            this.onNoteMarkingChanged(String(noteIndex), newState, currentState);
+            this.onNoteMarkingChanged(String(noteIndex), newState, currentState, options);
         }
     }
 
@@ -421,189 +411,95 @@ class FingeringManager {
     }
 
     /**
+     * Converts any ABC note name (including =, ^, _, ^^, __, Cb, B#, E#, Fb
+     * across any octave) to its exact MIDI pitch number.
+     * @param {string} noteName
+     * @returns {number|null}
+     * @private
+     */
+    _noteToMidi(noteName) {
+        if (!noteName || noteName === 'rest') return null;
+        const m = String(noteName).trim().match(/^(\^\^|\^|__|_|==|=)?([A-Ga-g])([,']*)$/);
+        if (!m) return null;
+        const [, acc = '', letter, marks = ''] = m;
+        const semiMap = { C: 0, D: 2, E: 4, F: 5, G: 7, A: 9, B: 11 };
+        const accDelta = { '^^': 2, '^': 1, '=': 0, '==': 0, '': 0, '_': -1, '__': -2 }[acc] ?? 0;
+        const isLower = letter === letter.toLowerCase();
+        let octave = isLower ? 5 : 4;
+        for (const ch of marks) {
+            if (ch === "'") octave++;
+            else if (ch === ',') octave--;
+        }
+        return (octave + 1) * 12 + semiMap[letter.toUpperCase()] + accDelta;
+    }
+
+    /**
+     * Maps a MIDI pitch number to the canonical sharp-based ABC key used in
+     * fingeringData tables (e.g. 60 -> 'C', 61 -> '^C', 72 -> 'c', 84 -> "c'").
+     * @param {number} midi
+     * @returns {string}
+     * @private
+     */
+    _midiToCanonicalKey(midi) {
+        const names = ['C', '^C', 'D', '^D', 'E', 'F', '^F', 'G', '^G', 'A', '^A', 'B'];
+        const pc = ((midi % 12) + 12) % 12;
+        const octave = Math.floor(midi / 12) - 1;
+        const base = names[pc];
+        if (octave >= 5) {
+            return base.toLowerCase() + "'".repeat(octave - 5);
+        }
+        return base + ','.repeat(Math.max(0, 4 - octave));
+    }
+
+    /**
+     * Returns the active fingering dictionary for the current instrument.
+     * @private
+     */
+    _getActiveTable() {
+        if (this.currentFingeringSystem === 'diziD') return this.fingeringDataDiziD;
+        if (this.currentFingeringSystem === 'german') return this.fingeringDataGerman;
+        return this.fingeringData;
+    }
+
+    /**
      * Gets the fingering data for a specific note
      * @param {string} noteName - Name of the note
      * @returns {Object|null} - Fingering data for the note or null if not found
      */
     getFingeringForNote(noteName) {
-        // Skip processing for rests
-        if (noteName === 'rest') {
-            return null;
+        if (!noteName || noteName === 'rest') return null;
+
+        const table = this._getActiveTable();
+        const fallback = this.currentFingeringSystem === 'german' ? this.fingeringData : null;
+
+        // Try direct lookup (for standard keys) then canonical MIDI-pitch lookup
+        // (handles ^^, __, =, Cb, B#, E#, Fb across all octaves accurately)
+        const midi = this._noteToMidi(noteName);
+        if (midi !== null) {
+            const canonical = this._midiToCanonicalKey(midi);
+            if (table[canonical]) return table[canonical];
+            if (fallback && fallback[canonical]) return fallback[canonical];
         }
 
-        // Clean up duplicated accidentals (like ==G becoming =G)
-        if (noteName.startsWith('==')) {
-            noteName = '=' + noteName.substring(2);
-        }
-        if (noteName.startsWith('__')) {
-            noteName = '_' + noteName.substring(2);
-        }
-        if (noteName.startsWith('^^')) {
-            noteName = '^' + noteName.substring(2);
-        }
+        const clean = noteName.replace(/^=+/, '');
+        if (table[clean]) return table[clean];
+        if (fallback && fallback[clean]) return fallback[clean];
 
-        // PRESERVE ORIGINAL NOTE WITH NATURAL SIGN
-        const originalNoteName = noteName;
-
-        // Create a version without natural sign for fallback
-        let noteWithoutNatural = noteName;
-        if (noteName.startsWith('=')) {
-            noteWithoutNatural = noteName.substring(1);
-        }
-
-        // First try with the original note (including natural sign)
-        let fingeringData = this._getDirectFingeringMatch(originalNoteName);
-        if (fingeringData) {
-            return fingeringData;
-        }
-
-        // If that fails and we have a natural sign, try with the base note 
-        if (originalNoteName.startsWith('=')) {
-            fingeringData = this._getDirectFingeringMatch(noteWithoutNatural);
-            if (fingeringData) {
-                return fingeringData;
-            }
-        } else {
-            // Use normal lookup path for non-natural notes
-            fingeringData = this._getDirectFingeringMatch(noteName);
-            if (fingeringData) {
-                return fingeringData;
-            }
-        }
-
-        // Try enharmonic match as a last resort
-        const enharmonicMatch = this._getEnharmonicFingeringMatch(
-            noteWithoutNatural // Use version without natural for enharmonic lookup
-        );
-        if (enharmonicMatch) {
-            return enharmonicMatch;
-        }
-
-        console.warn('No fingering found for:', originalNoteName);
+        console.warn('No fingering found for:', noteName);
         return null;
     }
 
     /**
-     * Attempts to find a direct match for fingering data
-     * @param {string} noteName - Name of the note
-     * @returns {Object|null} - Fingering data or null if not found
-     * @private
+     * Resolves an ABC note name (including natural prefixes, double accidentals,
+     * and enharmonic spellings across octaves) to the canonical key in fingeringData
+     * @param {string} noteName - ABC note name
+     * @returns {string|null} Canonical note key (e.g. 'F', '^F', '^c') or null
      */
-    _getDirectFingeringMatch(noteName) {
-        if (this.currentFingeringSystem === 'german' && this.fingeringDataGerman[noteName]) {
-            return this.fingeringDataGerman[noteName];
-        }
-
-        if (this.currentFingeringSystem === 'diziD' && this.fingeringDataDiziD[noteName]) {
-            return this.fingeringDataDiziD[noteName];
-        }
-
-        if (this.fingeringData[noteName]) {
-            return this.fingeringData[noteName];
-        }
-
-        return null;
-    }
-
-    /**
-     * Attempts to find an enharmonic match for fingering data
-     * @param {string} noteName - Name of the note
-     * @returns {Object|null} - Fingering data or null if not found
-     * @private
-     */
-    _getEnharmonicFingeringMatch(noteName) {
-        const noteMatch = noteName.match(/([_^=]*)([A-Ga-g])([,']*)/);
-        if (!noteMatch) return null;
-
-        const [, accidental, noteLetter, octaveMarkers] = noteMatch;
-
-        // Map for common enharmonic equivalents
-        const enharmonicMap = this._getEnharmonicMap();
-
-        // Try looking up with an enharmonic equivalent
-        const enharmonicKey = accidental + noteLetter;
-
-        if (enharmonicMap[enharmonicKey]) {
-            const enharmonic = enharmonicMap[enharmonicKey] + octaveMarkers;
-
-            if (this.currentFingeringSystem === 'german' && this.fingeringDataGerman[enharmonic]) {
-                return this.fingeringDataGerman[enharmonic];
-            }
-
-            if (this.currentFingeringSystem === 'diziD' && this.fingeringDataDiziD[enharmonic]) {
-                return this.fingeringDataDiziD[enharmonic];
-            }
-
-            if (this.fingeringData[enharmonic]) {
-                return this.fingeringData[enharmonic];
-            }
-        }
-
-        return null;
-    }
-
-    /**
-     * Returns a mapping of enharmonic note equivalents
-     * @returns {Object} - Map of enharmonic equivalents
-     * @private
-     */
-    _getEnharmonicMap() {
-        return {
-            // Original mappings for C4-B4 octave (uppercase)
-            '_B': '^A', '^A': '_B',
-            '_E': '^D', '^D': '_E',
-            '_A': '^G', '^G': '_A',
-            '_D': '^C', '^C': '_D',
-            '_G': '^F', '^F': '_G',
-
-            // Add missing enharmonic pairs
-            '_C': 'B', 'B': '_C',
-            '_F': 'E', 'E': '_F',
-            '^B': 'C', 'C': '_D',
-            '^E': 'F', 'F': '_G',
-
-            // Additional mappings for C5-B5 octave (lowercase)
-            '_b': '^a', '^a': '_b',
-            '_e': '^d', '^d': '_e',
-            '_a': '^g', '^g': '_a',
-            '_d': '^c', '^c': '_d',
-            '_g': '^f', '^f': '_g',
-
-            // Add missing lowercase enharmonic pairs
-            '_c': 'b', 'b': '_c',
-            '_f': 'e', 'e': '_f',
-            '^b': 'c', 'c': '_d',
-            '^e': 'f', 'f': '_g',
-            '_b': '^a', '^a': '_b',
-            '_c\'': 'b', 'b': '_c\'',
-            '_d\'': '^c\'', '^c\'': '_d\''
-        };
-    }
-
-    /**
-     * Toggles between German and Dizi D fingering systems
-     * @returns {string} - The new fingering system
-     */
-    toggleFingeringSystem() {
-        if (this.currentFingeringSystem === 'german' || this.currentFingeringSystem === 'baroque') {
-            this.currentFingeringSystem = 'diziD';
-        } else {
-            this.currentFingeringSystem = 'german';
-        }
-        return this.currentFingeringSystem;
-    }
-
-    /**
-     * Toggles to baroque from german, or back to german from baroque
-     * @returns {string} - The new fingering system
-     */
-    toggleBaroqueSystem() {
-        if (this.currentFingeringSystem === 'german') {
-            this.currentFingeringSystem = 'baroque';
-        } else if (this.currentFingeringSystem === 'baroque') {
-            this.currentFingeringSystem = 'german';
-        }
-        return this.currentFingeringSystem;
+    canonicalNoteName(noteName) {
+        const midi = this._noteToMidi(noteName);
+        if (midi === null) return null;
+        const canonical = this._midiToCanonicalKey(midi);
+        return this.fingeringData[canonical] ? canonical : null;
     }
 
     /**
@@ -622,40 +518,6 @@ class FingeringManager {
      */
     hasVisibleDiagrams() {
         return this.fingeringDisplayMode !== 'off' || this.isDiffHintsActive();
-    }
-
-    /**
-     * Resolves an ABC note name (including natural prefixes and enharmonic
-     * spellings such as `_G` or `=F`) to the canonical key in fingeringData
-     * @param {string} noteName - ABC note name
-     * @returns {string|null} Canonical note key (e.g. 'F', '^F', '^c') or null
-     */
-    canonicalNoteName(noteName) {
-        if (!noteName || noteName === 'rest') return null;
-
-        let clean = noteName
-            .replace(/^==/, '=')
-            .replace(/^__/, '_')
-            .replace(/^\^\^/, '^');
-        if (clean.startsWith('=')) {
-            clean = clean.substring(1);
-        }
-        if (this.fingeringData[clean]) {
-            return clean;
-        }
-
-        const noteMatch = clean.match(/^([_^]*)([A-Ga-g])([,']*)$/);
-        if (!noteMatch) return null;
-
-        const [, accidental, noteLetter, octaveMarkers] = noteMatch;
-        const mapped = this._getEnharmonicMap()[accidental + noteLetter];
-        if (mapped) {
-            const candidate = mapped + octaveMarkers;
-            if (this.fingeringData[candidate]) {
-                return candidate;
-            }
-        }
-        return null;
     }
 
     /**
@@ -706,7 +568,7 @@ class FingeringManager {
         this._populateNoteDiagrams(referenceRow, referenceNotes);
 
         // Start with reference row minimized
-        document.querySelector('.abcjs-container').classList.add('minimized');
+        document.querySelector('.abcjs-container')?.classList.add('minimized');
     }
 
     /**

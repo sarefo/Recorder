@@ -18,13 +18,24 @@ class RenderManager {
         this.anchorNoteIndex = null;
         this.anchorEndNoteIndex = null;
         this.anchorTuneId = null;
+        this._renderSeq = 0;
+        this._postRenderFrame = null;
     }
 
     /**
      * Renders the ABC notation on the page
+     * @param {Object} [options={}]
+     * @param {Object} [options.restoreStates] - Optional captured mark states to restore after resize
      */
-    render() {
+    render(options = {}) {
         try {
+            const seq = ++this._renderSeq;
+            if (this._postRenderFrame) {
+                cancelAnimationFrame(this._postRenderFrame);
+                this._postRenderFrame = null;
+            }
+            this.dismissAnchorChoice();
+
             const abcContainer = document.getElementById('abc-notation');
             this.player.diagramRenderer.clearAllDiagrams(); // Clear everything to start fresh
 
@@ -33,7 +44,8 @@ class RenderManager {
 
             // A different tune invalidates the long-press playback anchor
             // (re-renders of the same tune — resize, transpose — keep it)
-            const tuneId = `${this.player.tuneManager?.currentTuneIndex ?? 0}:${this.currentVisualObj?.metaText?.title || ''}`;
+            const filePath = this.player.fileManager?.currentFilePath || '';
+            const tuneId = `${filePath}|${this.player.tuneManager?.currentTuneIndex ?? 0}:${this.currentVisualObj?.metaText?.title || ''}`;
             if (tuneId !== this.anchorTuneId) {
                 this.anchorNoteIndex = null;
                 this.anchorEndNoteIndex = null;
@@ -54,17 +66,30 @@ class RenderManager {
             // Initialize MIDI player
             this.player.midiPlayer.init(this.currentVisualObj);
 
-            // Always add marker zones AFTER we have the visual object
-            setTimeout(() => {
-                const notes = this.player.notationParser.extractCleanedNotes();
-                this.player.diagramRenderer.addMarkerZones(abcContainer, notes);
+            // Build overlays on the next animation frame once SVG layout has settled.
+            // Generation-guarded so rapid tune switches / transposes never stack overlays.
+            this._postRenderFrame = requestAnimationFrame(() => {
+                this._postRenderFrame = null;
+                if (seq !== this._renderSeq) return;
 
-                // Marks left on this tune earlier, before diagrams pick up their state
-                this.player.markTracker?.restore(notes);
+                const notes = this.player.notationParser.extractCleanedNotes();
+                const staffMap = this.player.diagramRenderer.measureStaffGeometry(abcContainer);
+                this.player.diagramRenderer.addMarkerZones(abcContainer, notes, staffMap);
+
+                // Restore either in-flight resize states or persisted marks before diagrams draw
+                if (options.restoreStates) {
+                    this.restoreAnnotationStates(options.restoreStates, { skipBubbles: true });
+                } else {
+                    this.player.markTracker?.restore(notes);
+                }
+
+                // Wire key-sig tap targets and apply key-sig auto-marks BEFORE diagrams/bubbles
+                // so diagrams and bubbles render once without per-note reflows
+                this.player.keySignatureHighlighter?.setup({ deferRefresh: true });
 
                 // Add fingering diagrams if regular display or diff hints are active
                 if (this.player.fingeringManager.hasVisibleDiagrams()) {
-                    this.player.diagramRenderer.addFingeringDiagrams(abcContainer, notes);
+                    this.player.diagramRenderer.addFingeringDiagrams(abcContainer, notes, staffMap);
                 }
 
                 // Soft bubbles behind noteheads for red/green marks and Baroque↔German diffs
@@ -73,13 +98,9 @@ class RenderManager {
                 // Marker zones were rebuilt; re-show the playback anchor
                 this.applyAnchorMarker();
 
-                // The SVG was rebuilt: re-wire the tappable key signature
-                // and re-apply its highlight if it was on
-                this.player.keySignatureHighlighter?.setup();
-
                 // Tapping the title opens the open tune's tag menu
                 this.player.fileManager?.metadataUI?.setupScoreTitle();
-            }, RenderManager.RENDER_DELAY);
+            });
 
             // Update URL for sharing
             if (this.player.shareManager) {
@@ -89,11 +110,10 @@ class RenderManager {
             // Update the tune counter display
             if (this.player.tuneNavigation) {
                 this.player.tuneNavigation.updateTuneCountDisplay();
-                this.player.tuneNavigation.updateTuneTitle();
             }
 
             // Scroll back to the beginning when a new piece is loaded
-            if (this.player.autoScrollManager) {
+            if (!options.restoreStates && this.player.autoScrollManager) {
                 this.player.autoScrollManager.scrollToTop();
             }
 
@@ -157,7 +177,9 @@ class RenderManager {
      */
     shouldStretchLastLine(abc, tuneIndex) {
         try {
-            const tune = ABCJS.parseOnly(abc)[tuneIndex];
+            // Parse only the active tune instead of the entire file (e.g. 670_songs.abc)
+            const singleTuneAbc = this.player.tuneManager?.getCurrentTuneAbc?.() || abc;
+            const tune = ABCJS.parseOnly(singleTuneAbc)[0];
             const lengths = (tune?.lines || [])
                 .filter(line => line.staff)
                 .map(line => (line.staff[0].voices[0] || [])
@@ -419,14 +441,19 @@ class RenderManager {
         popup.appendChild(endBtn);
         document.body.appendChild(popup);
 
-        // Position centered under the note, clamped to the viewport
+        // Position centered under the note, flipping above if near viewport bottom
         const popupRect = popup.getBoundingClientRect();
         const left = Math.min(
             Math.max(4, rect.left + rect.width / 2 - popupRect.width / 2),
             window.innerWidth - popupRect.width - 4
         );
+        const spaceBelow = window.innerHeight - rect.bottom - 4;
+        const top = spaceBelow >= popupRect.height
+            ? Math.max(4, rect.bottom + 4)
+            : Math.max(4, Math.min(rect.top - popupRect.height - 4, window.innerHeight - popupRect.height - 4));
         popup.style.left = `${left}px`;
-        popup.style.top = `${Math.max(4, rect.bottom + 4)}px`;
+        popup.style.top = `${top}px`;
+        popup._closePopup = () => this.dismissAnchorChoice();
 
         this._anchorChoicePopup = popup;
         // Dismiss on the next press anywhere outside the popup (pointerdown,
@@ -465,13 +492,18 @@ class RenderManager {
 
         // Take over playback: abort any in-flight start (preparation delay or
         // count-in) and silence whatever is sounding so sources never stack
+        midiPlayer._restartToken++;
+        midiPlayer._resumeAfterUpdate = false;
         midiPlayer.interruptPendingStart();
         midiPlayer.stopSeamlessLoop();
         const session = midiPlayer.playSession;
+        midiPlayer._suspendEndedCallback = true;
         try {
             midiPlayer.midiPlayer?.stop();
         } catch (e) {
             // stop() before the synth ever started is safe to ignore
+        } finally {
+            midiPlayer._suspendEndedCallback = false;
         }
 
         // Wait for any in-flight MIDI/Audio backing render so tapping a note
@@ -483,37 +515,49 @@ class RenderManager {
 
         // Start from this position
         setTimeout(async () => {
-            // Abort if another play/pause/load action took over in the meantime
-            if (session !== midiPlayer.playSession || !midiPlayer.synthInitialized) return;
-            midiPlayer.stopSeamlessLoop();
-            if (midiPlayer.midiPlayer.isRunning) {
-                midiPlayer.midiPlayer.stop();
+            try {
+                // Abort if another play/pause/load action took over in the meantime
+                if (session !== midiPlayer.playSession || !midiPlayer.synthInitialized) return;
+                midiPlayer.stopSeamlessLoop();
+                if (midiPlayer.midiPlayer.isRunning) {
+                    midiPlayer._suspendEndedCallback = true;
+                    try { midiPlayer.midiPlayer.stop(); } finally { midiPlayer._suspendEndedCallback = false; }
+                }
+
+                const startSec = startMs / 1000;
+                const isConstantMetronomeMode = midiPlayer.customMetronome.isConstantMode() &&
+                    midiPlayer.playbackSettings.metronomeOn &&
+                    !midiPlayer.playbackSettings.chordsOn &&
+                    !midiPlayer.playbackSettings.voicesOn;
+
+                if (!isConstantMetronomeMode && !midiPlayer.startSeamlessLoop(startSec)) {
+                    // seek() defaults to percent (0-1); pass seconds explicitly
+                    midiPlayer.midiPlayer.seek(startSec, "seconds");
+                    await midiPlayer.midiPlayer.start();
+                    if (session !== midiPlayer.playSession) return;
+                }
+
+                if (midiPlayer.playbackSettings.metronomeOn && !midiPlayer.customMetronome.isPlaying) {
+                    await midiPlayer.customMetronome.start(midiPlayer.lastTempo, midiPlayer.lastTimeSignature);
+                    if (session !== midiPlayer.playSession) return;
+                }
+
+                // Playback is now mid-piece; a later pause/resume must not
+                // insert a count-in bar
+                midiPlayer.isFirstPlay = false;
+
+                // Keep note highlighting (and mobile auto-scroll) in sync
+                const autoScroll = midiPlayer.autoScrollManager;
+                if (autoScroll && autoScroll.timingCallbacks) {
+                    autoScroll.start();
+                    autoScroll.timingCallbacks.setProgress(startSec, "seconds");
+                }
+
+                midiPlayer.isPlaying = true;
+                midiPlayer.updatePlayButtonState();
+            } catch (error) {
+                console.error("Error playing from position:", error);
             }
-
-            const startSec = startMs / 1000;
-            if (!midiPlayer.startSeamlessLoop(startSec)) {
-                // seek() defaults to percent (0-1); pass seconds explicitly
-                midiPlayer.midiPlayer.seek(startSec, "seconds");
-                midiPlayer.midiPlayer.start();
-            }
-
-            if (midiPlayer.playbackSettings.metronomeOn && !midiPlayer.customMetronome.isPlaying) {
-                await midiPlayer.customMetronome.start(midiPlayer.lastTempo, midiPlayer.lastTimeSignature);
-            }
-
-            // Playback is now mid-piece; a later pause/resume must not
-            // insert a count-in bar
-            midiPlayer.isFirstPlay = false;
-
-            // Keep note highlighting (and mobile auto-scroll) in sync
-            const autoScroll = midiPlayer.autoScrollManager;
-            if (autoScroll && autoScroll.timingCallbacks) {
-                autoScroll.start();
-                autoScroll.timingCallbacks.setProgress(startSec, "seconds");
-            }
-
-            midiPlayer.isPlaying = true;
-            midiPlayer.updatePlayButtonState();
         }, RenderManager.RENDER_DELAY);
     }
 
@@ -555,7 +599,7 @@ class RenderManager {
      * Restores annotation states after re-render
      * @param {Object} states - Previously captured states
      */
-    restoreAnnotationStates(states) {
+    restoreAnnotationStates(states, options = {}) {
         // Restore note highlighting and fingering diagram states
         if (states.noteStates.size > 0) {
             // Restore marker zone states
@@ -578,21 +622,23 @@ class RenderManager {
                     const savedState = states.noteStates.get(parseInt(noteIndex));
                     if (savedState) {
                         diagram.setAttribute('data-state', savedState);
-                        // Apply visual state to the diagram
                         this.applyFingeringVisualState(diagram, savedState);
                     }
                 }
             });
         }
 
-        // Re-sync notehead bubbles with restored red/green marks
-        const notes = this.player.notationParser.extractCleanedNotes();
-        this.player.diagramRenderer.updateNoteBubbles(notes);
+        if (!options.skipBubbles) {
+            const notes = this.player.notationParser.extractCleanedNotes();
+            this.player.diagramRenderer.updateNoteBubbles(notes);
+        }
 
         // Restore fingering visibility if it was enabled
         if (states.fingeringVisibility !== 'off' && this.player.fingeringManager.fingeringDisplayMode === 'off') {
             this.player.fingeringManager.fingeringDisplayMode = states.fingeringVisibility;
-            this.player.showFingeringDiagrams();
+            if (!options.skipBubbles) {
+                this.player.showFingeringDiagrams();
+            }
         }
     }
 
@@ -602,21 +648,16 @@ class RenderManager {
      * @param {string} state - The state to apply (red, green, or neutral)
      */
     applyFingeringVisualState(diagram, state) {
-        // Get the background color based on state
-        let backgroundColor;
         if (state === 'red') {
-            backgroundColor = this.player.fingeringConfig.redColor;
-            diagram.classList.add('clicked');
+            diagram.style.backgroundColor = this.player.fingeringConfig.redColor;
+            diagram.classList.remove('clicked');
         } else if (state === 'green') {
-            backgroundColor = this.player.fingeringConfig.greenColor;
+            diagram.style.backgroundColor = this.player.fingeringConfig.greenColor;
             diagram.classList.add('clicked');
         } else {
-            backgroundColor = this.player.fingeringConfig.backgroundColor;
+            diagram.style.backgroundColor = this.player.fingeringConfig.backgroundColor;
             diagram.classList.remove('clicked');
         }
-        
-        // Apply the background color
-        diagram.style.backgroundColor = backgroundColor;
     }
 
     /**

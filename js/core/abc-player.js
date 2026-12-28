@@ -55,14 +55,11 @@ class AbcPlayer {
 
         // Set up callback to handle playback completion when only metronome is playing
         this.autoScrollManager.setOnFinishedCallback(() => {
-            // Only handle this if we're in constant metronome mode (no MIDI playback)
-            // Check if metronome is playing and MIDI player is not playing
             if (this.midiPlayer.customMetronome.isPlaying &&
-                !this.midiPlayer.isPlaying &&
-                this.midiPlayer.customMetronome.isConstantMode()) {
-                // Stop the metronome
+                this.midiPlayer.customMetronome.isConstantMode() &&
+                !this.midiPlayer.playbackSettings.voicesOn &&
+                !this.midiPlayer.playbackSettings.chordsOn) {
                 this.midiPlayer.customMetronome.stop();
-                // Update UI state
                 this.midiPlayer.isPlaying = false;
                 this.midiPlayer.updatePlayButtonState();
                 this.midiPlayer.updateStatusDisplay("Playback finished");
@@ -72,10 +69,14 @@ class AbcPlayer {
         this.diagramRenderer = new DiagramRenderer(this.fingeringManager, this.fingeringConfig);
 
         // Set up callback for note marking changes (bubble sync + dynamic diagrams in 'marked' mode)
-        this.fingeringManager.onNoteMarkingChanged = (noteIndex, newState, oldState) => {
-            this.markTracker?.onChange(noteIndex, newState);
-            this.diagramRenderer.updateSingleNoteBubble(noteIndex, newState);
-            this.handleNoteMarkingChanged(noteIndex, newState, oldState);
+        this.fingeringManager.onNoteMarkingChanged = (noteIndex, newState, oldState, options = {}) => {
+            if (options.track !== false) {
+                this.markTracker?.onChange(noteIndex, newState);
+            }
+            if (!options.batch) {
+                this.diagramRenderer.updateSingleNoteBubble(noteIndex, newState);
+                this.handleNoteMarkingChanged(noteIndex, newState, oldState);
+            }
         };
 
         this.fileManager = new FileManager(this, this.userDataManager);
@@ -91,9 +92,6 @@ class AbcPlayer {
         this.mobileUI = new MobileUI(this);
         this.swipeHandler = new SwipeHandler(this);
 
-        // Initialize UI handlers
-        this.initializeEventListeners();
-
         this.shareManager = new ShareManager(this);
         this.backGuard = new BackGuard(this);
 
@@ -103,6 +101,7 @@ class AbcPlayer {
 
         // The compact bar is used on every screen (see MobileUI.updateMobileState)
         this.isMobile = true;
+        this._initialized = false;
     }
 
     /**
@@ -368,12 +367,13 @@ class AbcPlayer {
         document.querySelectorAll('.note-marker-zone').forEach(zone => zone.remove());
 
         const notes = this.notationParser.extractCleanedNotes();
-        this.diagramRenderer.addMarkerZones(abcContainer, notes);
-        this.renderManager.restoreAnnotationStates(savedStates);
+        const geom = this.diagramRenderer.measureStaffGeometry(abcContainer);
+        this.diagramRenderer.addMarkerZones(abcContainer, notes, geom);
+        this.renderManager.restoreAnnotationStates(savedStates, { skipBubbles: true });
 
         // Diagrams take their red/green state from the restored marker zones
         if (this.fingeringManager.hasVisibleDiagrams()) {
-            this.diagramRenderer.addFingeringDiagrams(abcContainer, notes);
+            this.diagramRenderer.addFingeringDiagrams(abcContainer, notes, geom);
         }
         this.diagramRenderer.updateNoteBubbles(notes);
         this.renderManager.applyAnchorMarker();
@@ -424,19 +424,23 @@ class AbcPlayer {
     }
 
     /**
-     * Initializes event listeners
+     * Initializes UI, listeners, and renders the initial tune.
+     * Called explicitly from main.js once the DOM is ready.
      */
-    initializeEventListeners() {
-        window.addEventListener('DOMContentLoaded', () => {
-            // Apply initial settings first, before creating UI controls
-            this.applyInitialSettings();
-            this.uiControls.createControlElements();
-            this.initializeApplication();
-            this.setupKeyboardShortcuts();
-            this.setupWindowResizeHandler();
-            this.mobileUI.setupMobileControls();
-            this.swipeHandler.init();
-        });
+    init() {
+        if (this._initialized) return;
+        this._initialized = true;
+
+        this.applyInitialSettings();
+        this.uiControls.createControlElements();
+        // Sync button states now that controls actually exist in the DOM
+        this.uiControls.updateFingeringButtons();
+        this.uiControls.updatePlaybackButtons();
+        this.mobileUI.setupMobileControls();
+        this.setupKeyboardShortcuts();
+        this.setupWindowResizeHandler();
+        this.swipeHandler.init();
+        this.initializeApplication();
     }
 
     /**
@@ -444,58 +448,143 @@ class AbcPlayer {
      */
     initializeApplication() {
         // Set initial state of reference row
-        document.getElementById('reference-row').classList.add('hidden');
+        const refRow = document.getElementById('reference-row');
+        if (refRow) refRow.classList.add('hidden');
 
-        // Initialize the application
-        this.render();
-        setTimeout(() => {
-            this.shareManager.loadFromUrlParams();
-        }, 100);
+        // Load URL tune synchronously before rendering the default tune to avoid
+        // a wasted double ABCJS render + double MIDI initialization on every reload
+        const loadedFromUrl = this.shareManager.loadFromUrlParams();
+        if (!loadedFromUrl) {
+            this.render();
+        }
         this.fingeringManager.populateReferenceRow();
-        
+
         // Check initial constant metronome mode
         this.uiControls.checkConstantMetronomeMode();
+    }
+
+    /**
+     * Adjusts playback tempo by deltaPct percent (or resets to 100% if null)
+     * @param {number|null} deltaPct - Percent delta (e.g. -10, +10), or null to reset to 100%
+     */
+    nudgeTempo(deltaPct) {
+        const slider = document.getElementById('tempo-slider');
+        if (!slider) return;
+        const cur = parseInt(slider.value, 10) || 100;
+        const min = parseInt(slider.min, 10) || 40;
+        const max = parseInt(slider.max, 10) || 200;
+        const next = deltaPct === null ? 100 : Math.max(min, Math.min(max, cur + deltaPct));
+        if (next === cur && deltaPct !== null) return;
+        slider.value = String(next);
+        slider.dispatchEvent(new Event('input', { bubbles: true }));
+        slider.dispatchEvent(new Event('change', { bubbles: true }));
+        Utils.showFeedback(`Tempo: ${next}%`, 1200);
+    }
+
+    /**
+     * Shows a compact keyboard-shortcuts cheat sheet modal (toggled with '?')
+     */
+    toggleShortcutsHelp() {
+        const existing = document.querySelector('.shortcuts-dialog-overlay');
+        if (existing) {
+            if (typeof existing._closeDialog === 'function') existing._closeDialog();
+            else existing.remove();
+            return;
+        }
+
+        const overlay = document.createElement('div');
+        overlay.className = 'shortcuts-dialog-overlay';
+        const rows = [
+            ['Space', 'Play / Pause'],
+            ['Backspace', 'Restart from start / anchor'],
+            ['F  or  Ctrl+K', 'Quick-open / search tunes (↑/↓ + Enter)'],
+            ['R', 'Random tune'],
+            ['N  /  P', 'Next / Previous file in folder'],
+            ['←  /  →', 'Previous / Next tune in multi-tune file'],
+            ['[  /  ]  /  0', 'Tempo −10% / +10% / 100%'],
+            ['L', 'Toggle loop'],
+            ['M', 'Toggle metronome'],
+            ['C  /  V', 'Toggle chords / melody voice'],
+            ['A', 'Cycle backing (ABC / MIDI / Audio)'],
+            ['G', 'Cycle fingering (Off / Full / Marked)'],
+            ['B  /  D', 'Baroque↔German flip / Diff hints'],
+            ['K', 'Toggle scale ribbon'],
+            ['H', 'Hide / show control bar'],
+            ['Ctrl+C  /  Ctrl+V', 'Copy / paste ABC notation'],
+            ['?', 'Toggle this shortcuts list']
+        ];
+
+        const dialog = document.createElement('div');
+        dialog.className = 'shortcuts-dialog';
+        dialog.innerHTML = `
+            <div class="shortcuts-dialog-header">
+                <h3>Keyboard Shortcuts</h3>
+                <button type="button" class="shortcuts-dialog-close" aria-label="Close">×</button>
+            </div>
+            <div class="shortcuts-dialog-body">
+                ${rows.map(([k, d]) => `<div class="shortcut-row"><kbd>${k}</kbd><span>${d}</span></div>`).join('')}
+            </div>
+        `;
+        overlay.appendChild(dialog);
+        document.body.appendChild(overlay);
+
+        const close = () => {
+            document.removeEventListener('keydown', onEsc, true);
+            if (overlay.parentNode) overlay.remove();
+        };
+        const onEsc = (e) => {
+            if (e.key === 'Escape' || e.key === '?') {
+                e.preventDefault();
+                e.stopImmediatePropagation();
+                close();
+            }
+        };
+        overlay._closeDialog = close;
+        dialog.querySelector('.shortcuts-dialog-close').addEventListener('click', close);
+        overlay.addEventListener('click', (e) => { if (e.target === overlay) close(); });
+        document.addEventListener('keydown', onEsc, true);
     }
 
     /**
      * Sets up keyboard shortcuts
      */
     setupKeyboardShortcuts() {
-        // True only for elements that actually swallow typing. Note that
-        // `el.contentEditable` returns the string "inherit" for ordinary
-        // elements — truthy, and !== 'false' — so testing it directly made
-        // every focused button look like a text field and killed the space
-        // and arrow shortcuts after any button click. isContentEditable is
-        // the boolean that answers the question we mean to ask.
         const isTextEntry = (target) => {
             if (!target || !target.tagName) return false;
             if (target.isContentEditable) return true;
             if (target.tagName === 'TEXTAREA') return true;
             if (target.tagName !== 'INPUT') return false;
-            // Range/checkbox/radio inputs don't accept typed characters
             const type = (target.type || 'text').toLowerCase();
             return !['range', 'checkbox', 'radio', 'button', 'submit', 'reset'].includes(type);
         };
 
-        // Arrow keys additionally belong to controls they natively operate
-        // (the tempo slider, dropdowns), so those keep them even though space
-        // is free to trigger playback there.
         const isArrowTarget = (target) => isTextEntry(target) ||
             target?.tagName === 'SELECT' ||
             (target?.tagName === 'INPUT' && (target.type || '').toLowerCase() === 'range');
 
-        // While a dialog is open its own buttons own the keyboard; hijacking
-        // space there would fire playback instead of activating the button.
         const isDialogOpen = () => !!document.querySelector(
             '.notes-dialog-overlay, .settings-menu-overlay, .files-dialog-overlay, ' +
-            '.tempo-overlay, #tuning-modal[style*="flex"]'
+            '.practice-dashboard-overlay, .shortcuts-dialog-overlay, ' +
+            '.tempo-overlay.active, #mobile-overlay.open, .file-context-menu, ' +
+            '.song-status-selector, #tuning-modal[style*="flex"]'
         );
 
         const handleKeyEvent = (event) => {
-            // This handler is bound to BOTH keydown and keyup (see below), so the
-            // keydown check is required — without it Ctrl+V fired twice per press
-            // (once on each event), running two overlapping paste + render cycles.
-            if (event.ctrlKey && !event.shiftKey && !event.altKey && event.type === 'keydown') {
+            const noMods = !event.ctrlKey && !event.shiftKey && !event.altKey && !event.metaKey;
+
+            // Ctrl/Cmd+K quick-opens the Files dialog (universal laptop launcher)
+            if ((event.ctrlKey || event.metaKey) && !event.shiftKey && !event.altKey &&
+                event.type === 'keydown' && event.key.toLowerCase() === 'k') {
+                if (!isDialogOpen()) {
+                    event.preventDefault();
+                    this.fileManager.openFilesDialog({ focusSearch: true });
+                }
+                return;
+            }
+
+            // Ctrl+C / Ctrl+V for ABC copy/paste — NEVER hijack inside text inputs or dialogs!
+            if (event.ctrlKey && !event.shiftKey && !event.altKey && !event.metaKey && event.type === 'keydown') {
+                if (isTextEntry(event.target) || isDialogOpen()) return;
                 if (event.key === 'c' && !window.getSelection().toString()) {
                     event.preventDefault();
                     this.copyToClipboard();
@@ -503,7 +592,10 @@ class AbcPlayer {
                     event.preventDefault();
                     this.pasteFromClipboard();
                 }
-            } else if (event.key === ' ' && !event.ctrlKey && !event.shiftKey && !event.altKey) {
+                return;
+            }
+
+            if (event.key === ' ' && noMods) {
                 if (!isTextEntry(event.target) && !isDialogOpen()) {
                     event.preventDefault();
                     event.stopPropagation();
@@ -512,11 +604,7 @@ class AbcPlayer {
                     }
                     return false;
                 }
-            } else if (event.key === 'Backspace' && !event.ctrlKey && !event.shiftKey && !event.altKey) {
-                // Restart from the top — or from the start anchor when one is
-                // set, since that is where "the beginning" is while practising
-                // a section. restart() goes through startPlayback(), which
-                // already resolves the anchor.
+            } else if (event.key === 'Backspace' && noMods) {
                 if (!isTextEntry(event.target) && !isDialogOpen()) {
                     event.preventDefault();
                     event.stopPropagation();
@@ -525,44 +613,115 @@ class AbcPlayer {
                     }
                     return false;
                 }
-            } else if ((event.key === 'r' || event.key === 'R') &&
-                       !event.ctrlKey && !event.shiftKey && !event.altKey && !event.metaKey) {
-                // R - load a random tune (same as the dice button)
+            } else if (event.key === '?' && !event.ctrlKey && !event.altKey && !event.metaKey) {
                 if (!isTextEntry(event.target) && !isDialogOpen()) {
                     event.preventDefault();
                     if (event.type === 'keydown' && !event.repeat) {
-                        document.getElementById('random-abc-button')?.click();
+                        this.toggleShortcutsHelp();
                     }
                     return false;
                 }
-            } else if ((event.key === 'f' || event.key === 'F') &&
-                       !event.ctrlKey && !event.shiftKey && !event.altKey && !event.metaKey) {
-                // F - open the files/folder view and focus the search input so
-                // the user can type right away. isDialogOpen() also stops a
-                // second dialog stacking on top of the first while it is open.
-                if (!isTextEntry(event.target) && !isDialogOpen()) {
+            } else if ((event.key === 'ArrowLeft' || event.key === 'ArrowRight') && noMods) {
+                if (!isArrowTarget(event.target) && !isDialogOpen()) {
+                    // Only intercept arrows on multi-tune files; single-tune files need no re-render
+                    if (this.tuneManager.getTuneCount() <= 1) return;
                     event.preventDefault();
-                    if (event.type === 'keydown' && !event.repeat) {
-                        this.fileManager.openFilesDialog({ focusSearch: true });
+                    if (event.type === 'keydown') {
+                        this.midiPlayer.stopPlayback();
+                        this.markTracker?.cancelTimers();
+                        if (event.key === 'ArrowLeft') {
+                            this.tuneManager.previousTune();
+                        } else {
+                            this.tuneManager.nextTune();
+                        }
+                        this.render();
+                        this.tuneNavigation.updateTuneCountDisplay();
                     }
                     return false;
                 }
-            } else if ((event.key === 'n' || event.key === 'N') &&
-                       !event.ctrlKey && !event.shiftKey && !event.altKey && !event.metaKey) {
-                // N - load the next file in the same folder
-                if (!isTextEntry(event.target) && !isDialogOpen()) {
+            } else if (noMods && !isTextEntry(event.target) && !isDialogOpen()) {
+                const k = event.key.toLowerCase();
+                const isDown = event.type === 'keydown' && !event.repeat;
+
+                if (k === 'r') {
                     event.preventDefault();
-                    if (event.type === 'keydown' && !event.repeat) {
-                        this.fileManager.loadNextFileInFolder();
+                    if (isDown) document.getElementById('random-abc-button')?.click();
+                    return false;
+                } else if (k === 'f') {
+                    event.preventDefault();
+                    if (isDown) this.fileManager.openFilesDialog({ focusSearch: true });
+                    return false;
+                } else if (k === 'n') {
+                    event.preventDefault();
+                    if (isDown) this.fileManager.loadNextFileInFolder(1);
+                    return false;
+                } else if (k === 'p') {
+                    event.preventDefault();
+                    if (isDown) this.fileManager.loadNextFileInFolder(-1);
+                    return false;
+                } else if (k === 'l') {
+                    event.preventDefault();
+                    if (isDown) {
+                        document.getElementById('loop-button')?.click();
+                        Utils.showFeedback(`Loop: ${this.midiPlayer.playbackSettings.loopEnabled ? 'ON' : 'OFF'}`, 1200);
                     }
                     return false;
-                }
-            } else if ((event.key === 'd' || event.key === 'D') &&
-                       !event.ctrlKey && !event.shiftKey && !event.altKey && !event.metaKey) {
-                // D - toggle Baroque↔German diff hints
-                if (!isTextEntry(event.target) && !isDialogOpen()) {
+                } else if (k === 'm') {
                     event.preventDefault();
-                    if (event.type === 'keydown' && !event.repeat) {
+                    if (isDown) {
+                        document.getElementById('metronome-toggle')?.click();
+                        Utils.showFeedback(`Metronome: ${this.midiPlayer.playbackSettings.metronomeOn ? 'ON' : 'OFF'}`, 1200);
+                    }
+                    return false;
+                } else if (k === 'c') {
+                    event.preventDefault();
+                    if (isDown) {
+                        document.getElementById('chords-toggle')?.click();
+                        Utils.showFeedback(`Chords: ${this.midiPlayer.playbackSettings.chordsOn ? 'ON' : 'OFF'}`, 1200);
+                    }
+                    return false;
+                } else if (k === 'v') {
+                    event.preventDefault();
+                    if (isDown) {
+                        document.getElementById('voices-toggle')?.click();
+                        Utils.showFeedback(`Voice: ${this.midiPlayer.playbackSettings.voicesOn ? 'ON' : 'OFF'}`, 1200);
+                    }
+                    return false;
+                } else if (k === 'a') {
+                    event.preventDefault();
+                    if (isDown) document.getElementById('backing-source-pill')?.click();
+                    return false;
+                } else if (k === 'g') {
+                    event.preventDefault();
+                    if (isDown) {
+                        document.getElementById('show-fingering')?.click();
+                        const mode = this.fingeringManager.fingeringDisplayMode;
+                        Utils.showFeedback(`Fingering: ${mode.charAt(0).toUpperCase() + mode.slice(1)}`, 1200);
+                    }
+                    return false;
+                } else if (k === 'k') {
+                    event.preventDefault();
+                    if (isDown) document.getElementById('scale-toggle')?.click();
+                    return false;
+                } else if (k === 'h') {
+                    event.preventDefault();
+                    if (isDown && this.mobileUI) this.mobileUI.setBarHidden(!this.mobileUI.barHidden);
+                    return false;
+                } else if (k === '[') {
+                    event.preventDefault();
+                    if (event.type === 'keydown') this.nudgeTempo(-10);
+                    return false;
+                } else if (k === ']') {
+                    event.preventDefault();
+                    if (event.type === 'keydown') this.nudgeTempo(10);
+                    return false;
+                } else if (k === '0') {
+                    event.preventDefault();
+                    if (isDown) this.nudgeTempo(null);
+                    return false;
+                } else if (k === 'd') {
+                    event.preventDefault();
+                    if (isDown) {
                         const enabled = this.toggleBaroqueDiffHints();
                         const inDizi = this.fingeringManager.currentFingeringSystem === 'diziD';
                         Utils.showFeedback(inDizi
@@ -570,38 +729,13 @@ class AbcPlayer {
                             : `Baroque/German diff hints: ${enabled ? 'ON' : 'OFF'}`, 1400);
                     }
                     return false;
-                }
-            } else if ((event.key === 'b' || event.key === 'B') &&
-                       !event.ctrlKey && !event.shiftKey && !event.altKey && !event.metaKey) {
-                // B - quick-flip between Baroque and German fingering
-                if (!isTextEntry(event.target) && !isDialogOpen()) {
+                } else if (k === 'b') {
                     event.preventDefault();
-                    if (event.type === 'keydown' && !event.repeat) {
+                    if (isDown) {
                         const sys = this.fingeringManager.currentFingeringSystem;
                         if (sys === 'baroque' || sys === 'german') {
                             const next = this.toggleBaroqueSystem();
                             Utils.showFeedback(`Fingering: ${next === 'baroque' ? 'Baroque' : 'German'}`, 1400);
-                        }
-                    }
-                    return false;
-                }
-            } else if ((event.key === 'ArrowLeft' || event.key === 'ArrowRight') &&
-                       !event.ctrlKey && !event.shiftKey && !event.altKey) {
-                if (!isArrowTarget(event.target) && !isDialogOpen()) {
-                    event.preventDefault();
-                    if (event.type === 'keydown') {
-                        if (event.key === 'ArrowLeft') {
-                            // Left arrow - previous tune
-                            this.midiPlayer.stopPlayback();
-                            this.tuneManager.previousTune();
-                            this.render();
-                            this.tuneNavigation.updateTuneCountDisplay();
-                        } else if (event.key === 'ArrowRight') {
-                            // Right arrow - next tune
-                            this.midiPlayer.stopPlayback();
-                            this.tuneManager.nextTune();
-                            this.render();
-                            this.tuneNavigation.updateTuneCountDisplay();
                         }
                     }
                     return false;
@@ -618,29 +752,21 @@ class AbcPlayer {
      */
     setupWindowResizeHandler() {
         let lastWidth = window.innerWidth;
-        
+
         window.addEventListener('resize', Utils.debounce(() => {
             const currentWidth = window.innerWidth;
-            
-            // Only re-render if this is a significant resize
+            // Ignore vertical-only resizes (e.g., mobile browser address bar show/hide)
+            if (currentWidth === lastWidth) return;
+
             if (this.renderManager.isSignificantResize(lastWidth, currentWidth)) {
-                // Capture current annotation states
                 const savedStates = this.renderManager.captureAnnotationStates();
-                
-                // Trigger full re-render with new dimensions
-                this.render();
-                
-                // Restore annotation states after render completes
-                setTimeout(() => {
-                    this.renderManager.restoreAnnotationStates(savedStates);
-                }, 150);
-                
+                this.renderManager.render({ restoreStates: savedStates });
                 lastWidth = currentWidth;
             } else {
-                // For minor resizes, just reposition what sits over the notes
+                lastWidth = currentWidth;
                 this.refreshNoteOverlays();
             }
-        }, 300)); // Increased debounce time for full re-render operations
+        }, 300));
     }
 
     /**
@@ -652,7 +778,6 @@ class AbcPlayer {
         if (savedMode) {
             this.fingeringManager.fingeringDisplayMode = savedMode;
         } else {
-            // Migrate from old boolean setting
             const oldVisible = this.settingsManager.get('fingeringVisible');
             this.fingeringManager.fingeringDisplayMode = oldVisible ? 'full' : 'off';
         }
@@ -663,8 +788,6 @@ class AbcPlayer {
         this.fingeringManager.diffHintsEnabled = this.settingsManager.get('baroqueDiffHints') === true;
 
         // Apply initial transposition if starting with dizi fingering
-        // This ensures the default ABC notation is transposed down 3 semitones
-        // when the app loads with dizi as the saved fingering system
         if (fingeringStyle === 'diziD') {
             this.applyAutoTransposition('baroque', 'diziD');
         }
@@ -676,9 +799,5 @@ class AbcPlayer {
 
         // Loop starts on every launch; the button only changes it for the session
         this.midiPlayer.playbackSettings.loopEnabled = true;
-
-        // Update UI to reflect initial settings
-        this.uiControls.updateFingeringButtons();
-        this.uiControls.updatePlaybackButtons();
     }
 }

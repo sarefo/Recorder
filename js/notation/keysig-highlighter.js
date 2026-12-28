@@ -34,12 +34,30 @@ class KeySignatureHighlighter {
      * re-applies the highlight state. Call after every render — the SVG
      * is rebuilt each time, so listeners never stack.
      */
-    setup() {
+    setup(options = {}) {
         const container = document.getElementById('abc-notation');
         if (!container) return;
 
-        container.querySelectorAll('.abcjs-key-signature').forEach(group => {
-            this.addTapTarget(group);
+        // Read all bounding boxes first, then write tap rects (avoids per-line SVG reflows)
+        const groups = Array.from(container.querySelectorAll('.abcjs-key-signature'))
+            .filter(g => !g.dataset.keysigBound);
+        const pad = KeySignatureHighlighter.TAP_PADDING;
+        const bboxes = groups.map(group => {
+            try { return group.getBBox(); } catch (e) { return null; }
+        });
+
+        groups.forEach((group, i) => {
+            group.dataset.keysigBound = '1';
+            const bbox = bboxes[i];
+            if (bbox) {
+                const rect = document.createElementNS('http://www.w3.org/2000/svg', 'rect');
+                rect.setAttribute('x', bbox.x - pad);
+                rect.setAttribute('y', bbox.y - pad);
+                rect.setAttribute('width', bbox.width + 2 * pad);
+                rect.setAttribute('height', bbox.height + 2 * pad);
+                rect.setAttribute('fill', 'transparent');
+                group.appendChild(rect);
+            }
             group.addEventListener('click', (e) => {
                 e.stopPropagation();
                 this.toggle();
@@ -51,29 +69,7 @@ class KeySignatureHighlighter {
         // Freshly loaded tune: marker zones now exist, so add the red marks
         if (this.pendingAutoMark) {
             this.pendingAutoMark = false;
-            if (this.enabled) this.markFirstOccurrences();
-        }
-    }
-
-    /**
-     * The engraved sharps/flats are thin; give the group an invisible
-     * padded rect so finger taps land reliably
-     * @param {SVGGElement} group - A rendered .abcjs-key-signature group
-     */
-    addTapTarget(group) {
-        try {
-            const bbox = group.getBBox();
-            const pad = KeySignatureHighlighter.TAP_PADDING;
-            const rect = document.createElementNS('http://www.w3.org/2000/svg', 'rect');
-            rect.setAttribute('x', bbox.x - pad);
-            rect.setAttribute('y', bbox.y - pad);
-            rect.setAttribute('width', bbox.width + 2 * pad);
-            rect.setAttribute('height', bbox.height + 2 * pad);
-            rect.setAttribute('fill', 'transparent');
-            group.appendChild(rect);
-        } catch (error) {
-            // getBBox throws on detached/hidden SVG; the glyphs themselves
-            // remain tappable in that case
+            if (this.enabled) this.markFirstOccurrences(options.deferRefresh);
         }
     }
 
@@ -84,7 +80,7 @@ class KeySignatureHighlighter {
         this.enabled = !this.enabled;
         this.apply();
         if (this.enabled) {
-            this.markFirstOccurrences();
+            this.markFirstOccurrences(false);
         } else {
             this.clearMarks();
         }
@@ -110,7 +106,7 @@ class KeySignatureHighlighter {
      * alters (F#4 and F#5 finger differently, so both count). Notes the
      * user already marked are left alone.
      */
-    markFirstOccurrences() {
+    markFirstOccurrences(deferRefresh = false) {
         const fingeringManager = this.player.fingeringManager;
         const selectables = this.player.renderManager?.currentVisualObj?.engraver?.selectables;
         if (!fingeringManager || !selectables) return;
@@ -118,7 +114,14 @@ class KeySignatureHighlighter {
         const indexByAbsElem = new Map();
         selectables.forEach((sel, index) => indexByAbsElem.set(sel.absEl, index));
 
+        // Build zone map once instead of querying DOM per altered pitch
+        const zonesByIndex = new Map();
+        document.querySelectorAll('.note-marker-zone').forEach(z => {
+            zonesByIndex.set(parseInt(z.getAttribute('data-note-index'), 10), z);
+        });
+
         const seenPitches = new Set();
+        let changed = false;
         this.forEachAffectedNote((element, affectedPitches) => {
             const newPitches = affectedPitches.filter(p => !seenPitches.has(p));
             if (!newPitches.length) return;
@@ -126,12 +129,19 @@ class KeySignatureHighlighter {
 
             const noteIndex = indexByAbsElem.get(element.abselem);
             if (noteIndex === undefined) return;
-            const zone = document.querySelector(`[data-note-index="${noteIndex}"].note-marker-zone`);
+            const zone = zonesByIndex.get(noteIndex);
             if (!zone || zone.getAttribute('data-state') !== 'neutral') return;
 
-            fingeringManager.setNoteMarkState(noteIndex, 'red');
+            // Automated key-sig marks must not pollute MarkTracker user trouble data
+            // or trigger per-note layout reflows
+            fingeringManager.setNoteMarkState(noteIndex, 'red', { track: false, batch: true });
             this.markedIndices.add(noteIndex);
+            changed = true;
         });
+
+        if (changed && !deferRefresh) {
+            this.player.refreshFingeringDisplay?.();
+        }
     }
 
     /**
@@ -140,13 +150,18 @@ class KeySignatureHighlighter {
      */
     clearMarks() {
         const fingeringManager = this.player.fingeringManager;
+        let changed = false;
         this.markedIndices.forEach(noteIndex => {
             const zone = document.querySelector(`[data-note-index="${noteIndex}"].note-marker-zone`);
             if (zone?.getAttribute('data-state') === 'red') {
-                fingeringManager?.setNoteMarkState(noteIndex, 'neutral');
+                fingeringManager?.setNoteMarkState(noteIndex, 'neutral', { track: false, batch: true });
+                changed = true;
             }
         });
         this.markedIndices.clear();
+        if (changed) {
+            this.player.refreshFingeringDisplay?.();
+        }
     }
 
     /**
@@ -161,16 +176,13 @@ class KeySignatureHighlighter {
 
         visualObj.lines.forEach(line => {
             (line.staff || []).forEach(staff => {
-                let keyMap = this.buildKeyMap(staff.key);
                 staff.voices.forEach(voice => {
-                    const measureAccidentals = {};
+                    let keyMap = this.buildKeyMap(staff.key);
+                    const measureAccidentals = new Map();
                     voice.forEach(element => {
                         if (element.el_type === 'bar') {
-                            Object.keys(measureAccidentals)
-                                .forEach(k => delete measureAccidentals[k]);
+                            measureAccidentals.clear();
                         } else if (element.el_type === 'key') {
-                            // Mid-tune key change: notes after it follow the
-                            // new signature
                             keyMap = this.buildKeyMap(element);
                         } else if (element.el_type === 'note' && !element.rest) {
                             const affectedPitches = this.affectedPitches(
@@ -205,21 +217,19 @@ class KeySignatureHighlighter {
     /**
      * Finds the pitches of a note that sound altered by the key signature alone —
      * i.e. nothing is printed on it, no earlier accidental in the measure
-     * governs its letter, but the signature does
+     * governs that specific octave/pitch, but the signature does
      * @param {Object} element - abcjs note element
      * @param {Object} keyMap - Letters altered by the signature
-     * @param {Object} measureAccidentals - Letters with an explicit
-     *   accidental earlier in the current measure (mutated here)
-     * @returns {number[]} abcjs pitch numbers of the altered pitches (empty
-     *   if the note is not affected)
+     * @param {Map<number, string>} measureAccidentals - Octave-specific pitch -> accidental
+     * @returns {number[]} abcjs pitch numbers of the altered pitches
      */
     affectedPitches(element, keyMap, measureAccidentals) {
         const affected = [];
         (element.pitches || []).forEach(pitch => {
             const letter = pitch.name.replace(/^[=^_]+/, '').charAt(0).toUpperCase();
             if (pitch.accidental) {
-                measureAccidentals[letter] = pitch.accidental;
-            } else if (!measureAccidentals[letter] && keyMap[letter]) {
+                measureAccidentals.set(pitch.pitch, pitch.accidental);
+            } else if (!measureAccidentals.has(pitch.pitch) && keyMap[letter]) {
                 affected.push(pitch.pitch);
             }
         });

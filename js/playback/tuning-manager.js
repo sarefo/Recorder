@@ -4,10 +4,14 @@
 class TuningManager {
     constructor() {
         this.audioContext = null;
+        this._ownsContext = false;
         this.mediaStream = null;
+        this.mediaSource = null;
         this.analyser = null;
         this.isListening = false;
-        this.pitchDetector = null;
+        this._sessionToken = 0;
+        this._timeDomainBuffer = null;
+        this._corrBuffer = null;
         this.tuningOffset = 0; // Cents offset from A880
         this.targetFrequency = 880; // A5 = 880 Hz (recorder's A)
         this.onTuningUpdate = null; // Callback for tuning changes
@@ -41,10 +45,15 @@ class TuningManager {
     async init(sharedAudioContext = null) {
         try {
             // Use shared audio context if provided, otherwise create new one
-            if (sharedAudioContext) {
+            if (sharedAudioContext && sharedAudioContext !== this.audioContext) {
+                if (this._ownsContext && this.audioContext && this.audioContext.state !== 'closed') {
+                    this.audioContext.close().catch(() => {});
+                }
                 this.audioContext = sharedAudioContext;
+                this._ownsContext = false;
             } else if (!this.audioContext) {
                 this.audioContext = new (window.AudioContext || window.webkitAudioContext)();
+                this._ownsContext = true;
             }
 
             // Resume audio context if suspended
@@ -65,17 +74,19 @@ class TuningManager {
      * Request microphone access and start tuning process
      */
     async startTuning() {
+        const token = ++this._sessionToken;
         try {
             if (this.isListening) {
                 return true;
             }
 
             await this.init();
+            if (token !== this._sessionToken) return false;
 
             // Request raw microphone input: the default voice-call processing
             // (echo cancellation, noise suppression, AGC) distorts sustained
             // tones and breaks pitch detection
-            this.mediaStream = await navigator.mediaDevices.getUserMedia({
+            const stream = await navigator.mediaDevices.getUserMedia({
                 audio: {
                     echoCancellation: false,
                     noiseSuppression: false,
@@ -83,14 +94,22 @@ class TuningManager {
                 }
             });
 
+            // If stopTuning() or another startTuning() ran while awaiting mic permission, release immediately
+            if (token !== this._sessionToken) {
+                stream.getTracks().forEach(track => track.stop());
+                return false;
+            }
+
+            this.mediaStream = stream;
+
             // Create audio analysis nodes
-            const source = this.audioContext.createMediaStreamSource(this.mediaStream);
+            this.mediaSource = this.audioContext.createMediaStreamSource(this.mediaStream);
             this.analyser = this.audioContext.createAnalyser();
             this.analyser.fftSize = this.bufferSize;
             this.analyser.smoothingTimeConstant = 0.3; // Less smoothing for better responsiveness
 
             // Connect audio nodes
-            source.connect(this.analyser);
+            this.mediaSource.connect(this.analyser);
 
             this.recentPitches = [];
             this.isListening = true;
@@ -114,6 +133,7 @@ class TuningManager {
      * Stop tuning process and release microphone
      */
     stopTuning() {
+        this._sessionToken++;
         try {
             this.isListening = false;
 
@@ -121,6 +141,12 @@ class TuningManager {
             if (this.analysisInterval) {
                 clearInterval(this.analysisInterval);
                 this.analysisInterval = null;
+            }
+
+            // Disconnect audio source node
+            if (this.mediaSource) {
+                try { this.mediaSource.disconnect(); } catch (e) { /* ignore */ }
+                this.mediaSource = null;
             }
 
             // Stop media stream
@@ -149,24 +175,29 @@ class TuningManager {
             return;
         }
 
+        if (!this._timeDomainBuffer || this._timeDomainBuffer.length !== this.analyser.fftSize) {
+            this._timeDomainBuffer = new Float32Array(this.analyser.fftSize);
+        }
+
         this.analysisInterval = setInterval(() => {
             if (!this.isListening || !this.analyser) {
                 return;
             }
 
-            // Get audio data from analyser
-            const buffer = new Float32Array(this.analyser.fftSize);
+            const buffer = this._timeDomainBuffer;
             this.analyser.getFloatTimeDomainData(buffer);
 
-            // Check if we're getting audio input
-            const rms = Math.sqrt(buffer.reduce((sum, val) => sum + val * val, 0) / buffer.length);
+            // Compute signal energy once in a tight loop (no closure allocations)
+            let energy = 0;
+            for (let i = 0; i < buffer.length; i++) {
+                const v = buffer[i];
+                energy += v * v;
+            }
+            const rms = Math.sqrt(energy / buffer.length);
 
-            // Only process if we have significant audio input
-            if (rms > 0.001) {
-                // Detect pitch using autocorrelation
-                const frequency = this.detectPitchAutocorrelation(buffer);
-
-                if (frequency && frequency > 0 && frequency > 200 && frequency < 1500) {
+            if (rms >= 0.01) {
+                const frequency = this.detectPitchAutocorrelation(buffer, energy);
+                if (frequency && frequency > 200 && frequency < 1500) {
                     this.processPitchDetection(frequency);
                 }
             }
@@ -180,25 +211,30 @@ class TuningManager {
      * T and again at 2T, 3T, ... with near-equal strength, so a global-max
      * rule randomly flips down an octave (e.g. 880 Hz read as 440 Hz).
      * @param {Float32Array} buffer - Audio buffer
+     * @param {number} [precomputedEnergy] - Optional precomputed sum-of-squares
      * @returns {number|null} Detected frequency in Hz
      */
-    detectPitchAutocorrelation(buffer) {
+    detectPitchAutocorrelation(buffer, precomputedEnergy) {
         const SIZE = buffer.length;
-        const rms = Math.sqrt(buffer.reduce((sum, val) => sum + val * val, 0) / buffer.length);
-
-        // Need sufficient signal strength
-        if (rms < 0.01) return null;
+        let energy = precomputedEnergy;
+        if (energy === undefined) {
+            energy = 0;
+            for (let i = 0; i < SIZE; i++) {
+                const v = buffer[i];
+                energy += v * v;
+            }
+        }
+        if (energy === 0 || Math.sqrt(energy / SIZE) < 0.01) return null;
 
         // Only search lags corresponding to the plausible frequency range
         const minLag = Math.max(2, Math.floor(this.sampleRate / this.maxFrequency));
         const maxLag = Math.min(SIZE - 2, Math.ceil(this.sampleRate / this.minFrequency));
         if (minLag >= maxLag) return null;
 
-        // Normalized autocorrelation over the search range
-        const energy = buffer.reduce((sum, val) => sum + val * val, 0);
-        if (energy === 0) return null;
-
-        const c = new Float32Array(maxLag + 2);
+        if (!this._corrBuffer || this._corrBuffer.length < maxLag + 2) {
+            this._corrBuffer = new Float32Array(maxLag + 2);
+        }
+        const c = this._corrBuffer;
         for (let lag = minLag - 1; lag <= maxLag + 1; lag++) {
             let sum = 0;
             for (let j = 0; j < SIZE - lag; j++) {

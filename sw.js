@@ -3,7 +3,7 @@
  * Handles offline caching of app shell and ABC music files
  */
 
-const CACHE_VERSION = 'abc-player-v3-2026-12-28-3';
+const CACHE_VERSION = 'abc-player-v3-2026-12-28-4';
 const APP_SHELL_CACHE = `${CACHE_VERSION}-app-shell`;
 // Not keyed by CACHE_VERSION: a deploy used to wipe every cached tune, so
 // after each one all tunes were downloaded again and a tune the user opened
@@ -16,9 +16,34 @@ const BACKING_CACHE = 'abc-player-backing-files';
 
 // App shell files to cache on install
 const APP_SHELL_FILES = [
+    '/Recorder/',
     '/Recorder/index.html',
+    '/Recorder/manifest.json',
+    '/Recorder/images/favicon.ico',
+    '/Recorder/css/tokens.css',
+    '/Recorder/css/base.css',
+    '/Recorder/css/layout.css',
+    '/Recorder/css/components/button.css',
+    '/Recorder/css/components/slider.css',
+    '/Recorder/css/components/dialog.css',
+    '/Recorder/css/components/tabs.css',
+    '/Recorder/css/controls/controls-base.css',
+    '/Recorder/css/controls/mobile-controls.css',
+    '/Recorder/css/controls/file-selector.css',
+    '/Recorder/css/controls/files-dialog.css',
+    '/Recorder/css/controls/tune-navigation.css',
+    '/Recorder/css/tuning-modal.css',
+    '/Recorder/css/notation.css',
+    '/Recorder/css/fingering.css',
+    '/Recorder/css/responsive.css',
+    '/Recorder/css/orientation.css',
+    '/Recorder/css/ui/song-metadata.css',
+    '/Recorder/css/ui/practice-dashboard.css',
+    '/Recorder/css/dialogs/notes-dialog.css',
     '/Recorder/js/core/utils.js',
+    '/Recorder/js/core/wake-lock.js',
     '/Recorder/js/core/settings-manager.js',
+    '/Recorder/js/core/user-data-manager.js',
     '/Recorder/js/core/offline-manager.js',
     '/Recorder/js/core/abc-player.js',
     '/Recorder/js/core/main.js',
@@ -48,6 +73,7 @@ const APP_SHELL_FILES = [
     '/Recorder/js/files/tune-manager.js',
     '/Recorder/js/files/tune-navigation.js',
     '/Recorder/js/ui/theme-manager.js',
+    '/Recorder/js/ui/tuning-modal.js',
     '/Recorder/js/ui/song-metadata-ui.js',
     '/Recorder/js/ui/practice-dashboard.js',
     '/Recorder/js/ui/ui-controls.js',
@@ -73,18 +99,22 @@ self.addEventListener('install', (event) => {
             .then(async (cache) => {
                 console.log('[Service Worker] Caching app shell');
 
-                // Cache files individually so one failure doesn't break everything
+                // Cache files in parallel batches so one failure doesn't break everything
                 let cached = 0;
-                for (const file of APP_SHELL_FILES) {
-                    try {
-                        // cache: 'reload' skips the browser's HTTP cache, which
-                        // (GitHub Pages: max-age=600) would otherwise hand the
-                        // new version the previous build's files
-                        await cache.add(new Request(file, { cache: 'reload' }));
-                        cached++;
-                    } catch (error) {
-                        console.warn(`[Service Worker] Failed to cache ${file}:`, error.message);
-                    }
+                const batchSize = 8;
+                for (let i = 0; i < APP_SHELL_FILES.length; i += batchSize) {
+                    const batch = APP_SHELL_FILES.slice(i, i + batchSize);
+                    await Promise.all(batch.map(async (file) => {
+                        try {
+                            // cache: 'reload' skips the browser's HTTP cache, which
+                            // (GitHub Pages: max-age=600) would otherwise hand the
+                            // new version the previous build's files
+                            await cache.add(new Request(file, { cache: 'reload' }));
+                            cached++;
+                        } catch (error) {
+                            console.warn(`[Service Worker] Failed to cache ${file}:`, error.message);
+                        }
+                    }));
                 }
 
                 console.log(`[Service Worker] Cached ${cached}/${APP_SHELL_FILES.length} app shell files`);
@@ -135,6 +165,8 @@ self.addEventListener('activate', (event) => {
  */
 self.addEventListener('fetch', (event) => {
     const { request } = event;
+    if (request.method !== 'GET') return;
+
     const url = new URL(request.url);
 
     // Handle ABC file requests (see abcFileStrategy)
@@ -171,9 +203,6 @@ self.addEventListener('fetch', (event) => {
         event.respondWith(cacheFirstStrategy(request, SOUNDFONT_CACHE));
         return;
     }
-
-    // For all other requests, use network only
-    event.respondWith(fetch(request));
 });
 
 /**
@@ -298,6 +327,14 @@ const NETWORK_TIMEOUT_MS = 1000;
 async function networkFirstStrategy(request, cacheName) {
     const cache = await caches.open(cacheName);
 
+    // Navigation requests carry ?abc=...&file=... from ShareManager; normalize
+    // the cache key to /Recorder/index.html so offline reloads match and the
+    // cache doesn't accumulate one duplicate HTML entry per tune.
+    const url = new URL(request.url);
+    const isAppNavigation = request.mode === 'navigate' &&
+        (url.pathname === '/Recorder/' || url.pathname === '/Recorder/index.html');
+    const cacheKey = isAppNavigation ? new Request('/Recorder/index.html') : request;
+
     // Fetch and store; resolves to null instead of throwing so it can race.
     // no-cache revalidates with the server (a cheap 304 when unchanged)
     // instead of trusting the browser's HTTP cache: GitHub Pages sends
@@ -312,14 +349,14 @@ async function networkFirstStrategy(request, cacheName) {
     const networkPromise = fetch(fresh)
         .then((networkResponse) => {
             if (networkResponse && networkResponse.status === 200) {
-                cache.put(request, networkResponse.clone());
+                cache.put(cacheKey, networkResponse.clone());
             }
             return networkResponse;
         })
         .catch(() => null);
 
     // Scoped lookup -- see cacheFirstStrategy
-    const cachedResponse = await cache.match(request);
+    const cachedResponse = await cache.match(cacheKey);
 
     // A request that explicitly asks for a fresh copy (the version check
     // fetches main.js with no-store) must not lose the race to the cache:
@@ -379,6 +416,7 @@ async function cacheAbcFiles(files) {
     try {
         const cache = await caches.open(ABC_FILES_CACHE);
         let cached = 0;
+        let downloaded = 0;
 
         // Cache files in small batches to avoid overwhelming the browser
         const batchSize = 10;
@@ -400,6 +438,7 @@ async function cacheAbcFiles(files) {
                     if (response && response.status === 200) {
                         await putAbcFile(cache, url, response, file.hash);
                         cached++;
+                        downloaded++;
 
                         // Send progress update to clients
                         const clients = await self.clients.matchAll();
@@ -428,7 +467,7 @@ async function cacheAbcFiles(files) {
             }
         }
 
-        console.log(`[Service Worker] Cached ${cached}/${files.length} ABC files`);
+        console.log(`[Service Worker] Cached ${cached}/${files.length} ABC files (${downloaded} updated)`);
 
         // Notify clients that caching is complete
         const clients = await self.clients.matchAll();
@@ -436,7 +475,8 @@ async function cacheAbcFiles(files) {
             client.postMessage({
                 type: 'CACHE_COMPLETE',
                 cached: cached,
-                total: files.length
+                total: files.length,
+                downloaded: downloaded
             });
         });
     } catch (error) {

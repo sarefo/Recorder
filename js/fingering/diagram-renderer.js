@@ -16,10 +16,28 @@ class DiagramRenderer {
         const layer = document.createElement('div');
         layer.id = 'fingering-layer';
         layer.className = 'absolute-positioning';
+        this.fingeringManager.bindLayerInteractions(layer);
         return layer;
     }
 
-    addFingeringDiagrams(abcContainer, notesData) {
+    /**
+     * Single read-only geometry pass over the rendered SVG (staves, notes,
+     * rests, and leading clef/keysig blocks) so marker zones and fingering
+     * diagrams share one measurement without interleaved layout thrashing.
+     * @param {HTMLElement} abcContainer
+     * @returns {{containerRect: DOMRect, staffMap: Map}|null}
+     */
+    measureStaffGeometry(abcContainer) {
+        if (!abcContainer) return null;
+        const noteElements = this.findNoteElements(true);
+        if (!noteElements.length) return null;
+
+        const containerRect = abcContainer.getBoundingClientRect();
+        const staffMap = this.mapNotesToStaffLines(noteElements, containerRect);
+        return { containerRect, staffMap };
+    }
+
+    addFingeringDiagrams(abcContainer, notesData, premeasured = null) {
         // Clear any existing diagrams
         this.clearFingeringDiagrams();
 
@@ -33,21 +51,14 @@ class DiagramRenderer {
             abcContainer.appendChild(layer);
         }
 
-        // Find note elements
-        const noteElements = this.findNoteElements();
-        if (!noteElements.length) return;
+        const geom = premeasured || this.measureStaffGeometry(abcContainer);
+        if (!geom) return;
 
         // Create a mapping from data-index to note data
         const noteDataMap = this.buildNoteDataMapping(notesData);
 
-        // Map notes to staff lines
-        const staffMap = this.mapNotesToStaffLines(noteElements);
-
-        // Get container dimensions
-        const containerRect = abcContainer.getBoundingClientRect();
-
         // Add diagrams for each staff line
-        this.renderDiagramsByStaff(staffMap, noteDataMap, containerRect, layer);
+        this.renderDiagramsByStaff(geom.staffMap, noteDataMap, geom.containerRect, layer);
     }
 
     /**
@@ -104,60 +115,48 @@ class DiagramRenderer {
         return noteDataMap;
     }
 
-    mapNotesToStaffLines(noteElements) {
-        // Group notes by staff line (abcjs-l0, abcjs-l1, etc.)
+    mapNotesToStaffLines(noteElements, containerRect = null) {
+        // Group notes by staff line (abcjs-l0, abcjs-l1, etc.) — pure READ pass
         const staffMap = new Map();
 
         noteElements.forEach(noteEl => {
-            // Find the staff line number from classes
             const lineClass = Array.from(noteEl.classList)
-                .find(cls => cls.match(/abcjs-l\d+/));
-
+                .find(cls => /^abcjs-l\d+$/.test(cls));
             if (!lineClass) return;
 
-            const lineNumber = parseInt(lineClass.replace('abcjs-l', ''), 10);
-
-            if (!staffMap.has(lineNumber)) {
-                staffMap.set(lineNumber, {
-                    lineNumber: lineNumber,
-                    notes: [],
-                    bottom: null
-                });
+            const lineNumber = parseInt(lineClass.slice(7), 10);
+            let staff = staffMap.get(lineNumber);
+            if (!staff) {
+                staff = { lineNumber, notes: [], staffTop: null, extraRight: 0 };
+                staffMap.set(lineNumber, staff);
             }
 
             const rect = noteEl.getBoundingClientRect();
-            staffMap.get(lineNumber).notes.push({
+            staff.notes.push({
                 element: noteEl,
+                isRest: this.isRestElement(noteEl),
                 dataIndex: parseInt(noteEl.getAttribute('data-index') || '-1', 10),
                 left: rect.left,
                 top: rect.top,
-                width: rect.width,
-                measure: this.getMeasureNumber(noteEl)
+                width: rect.width
             });
         });
 
-        // Set the bottom position for each staff line
+        // Read staff top + leading clef/keysig right edge in the same read phase
         staffMap.forEach(staff => {
-            // Find the staff element related to this line
+            if (!staff.notes.length) return;
+            staff.notes.sort((a, b) => a.left - b.left);
             const staffEl = document.querySelector(`#abc-notation .abcjs-staff.abcjs-l${staff.lineNumber}`);
             if (staffEl) {
-                const staffRect = staffEl.getBoundingClientRect();
-                staff.bottom = staffRect.bottom;
+                staff.staffTop = staffEl.getBoundingClientRect().top;
+            }
+            if (containerRect) {
+                const leftmostNote = staff.notes[0].left;
+                staff.extraRight = this.getStaffExtraRight(staff.lineNumber, containerRect, leftmostNote);
             }
         });
 
         return staffMap;
-    }
-
-    getMeasureNumber(element) {
-        const measureClass = Array.from(element.classList)
-            .find(cls => cls.match(/abcjs-m\d+/));
-
-        if (measureClass) {
-            return parseInt(measureClass.replace('abcjs-m', ''), 10);
-        }
-
-        return -1;
     }
 
     renderDiagramsByStaff(staffMap, noteDataMap, containerRect, layer) {
@@ -168,31 +167,26 @@ class DiagramRenderer {
             : 'German fingering (differs from Baroque)';
         const seenDiffPitches = new Set();
 
+        // Snapshot marker states once (O(N) instead of O(N^2) querySelector)
+        const markerStateByIndex = new Map();
+        layer.querySelectorAll('.note-marker-zone').forEach(z => {
+            markerStateByIndex.set(parseInt(z.getAttribute('data-note-index'), 10), z.getAttribute('data-state') || 'neutral');
+        });
+
         // Walk staff lines top-to-bottom so "first occurrence" of each
         // differing pitch always lands on its earliest appearance in the tune
         const sortedStaves = Array.from(staffMap.values())
             .sort((a, b) => a.lineNumber - b.lineNumber);
 
+        const frag = document.createDocumentFragment();
+
         sortedStaves.forEach(staff => {
-            if (!staff.notes.length) return;
+            if (!staff.notes.length || staff.staffTop === null) return;
 
-            // Sort notes by horizontal position within each staff
-            staff.notes.sort((a, b) => a.left - b.left);
+            const diagramsTopPosition = staff.staffTop - containerRect.top - this.config.verticalOffset;
 
-            // Find the top position of the staff (scoped to the score: the
-            // scale ribbon's staff carries the same abcjs-l0 class and comes
-            // first in the document)
-            const staffEl = document.querySelector(`#abc-notation .abcjs-staff.abcjs-l${staff.lineNumber}`);
-            if (!staffEl) return;
-
-            const staffRect = staffEl.getBoundingClientRect();
-
-            // Position for diagrams is above the staff
-            const diagramsTopPosition = staffRect.top - containerRect.top - this.config.verticalOffset;
-
-            // Add diagrams for each note in this staff
             staff.notes.forEach(note => {
-                // Get the corresponding note data using data-index
+                if (note.isRest) return;
                 const noteData = noteDataMap.get(note.dataIndex);
 
                 if (noteData && noteData.name !== 'rest' && !noteData.suppressDiagram) {
@@ -206,8 +200,7 @@ class DiagramRenderer {
                         }
                     }
 
-                    const markerZone = document.querySelector(`[data-note-index="${note.dataIndex}"].note-marker-zone`);
-                    const markerState = markerZone ? markerZone.getAttribute('data-state') : 'neutral';
+                    const markerState = markerStateByIndex.get(note.dataIndex) || 'neutral';
 
                     if (mode === 'off') {
                         if (!isFirstDiff) return;
@@ -215,13 +208,10 @@ class DiagramRenderer {
                         if (markerState !== 'red' && !isFirstDiff) return;
                     }
 
-                    // Create and position the diagram
                     const fingeringData = this.fingeringManager.getFingeringForNote(noteData.name);
                     if (!fingeringData) return;
 
                     const diagram = this.fingeringManager.createFingeringDiagram(fingeringData, noteData.name);
-
-                    // Add note index for coupling with marker zones
                     diagram.setAttribute('data-note-index', note.dataIndex);
 
                     if (isDiff) {
@@ -232,33 +222,30 @@ class DiagramRenderer {
                         }
                     }
 
-                    // Carry over a red/green mark the note already has
                     if (markerState === 'red' || markerState === 'green') {
                         diagram.setAttribute('data-state', markerState);
                         diagram.style.backgroundColor = markerState === 'red' ? this.config.redColor : this.config.greenColor;
                         if (markerState === 'green') diagram.classList.add('clicked');
                     }
 
-                    // Position the diagram
                     diagram.style.position = 'absolute';
                     diagram.style.left = `${note.left - containerRect.left + (note.width / 2)}px`;
                     diagram.style.top = `${diagramsTopPosition}px`;
                     diagram.style.transform = `translate(-50%, -100%) scale(${this.config.scale})`;
                     diagram.style.transformOrigin = 'center bottom';
 
-                    layer.appendChild(diagram);
+                    frag.appendChild(diagram);
                 }
             });
-
         });
+
+        layer.appendChild(frag);
     }
 
     /**
      * Draws (or clears) soft highlight bubbles behind noteheads for red/green
-     * practice marks and Baroque↔German differing notes. Placed in a dedicated
-     * <g class="note-bubbles"> at the bottom of each staff wrapper so staff
-     * lines and noteheads (including key-sig blue, scale-fit green, and
-     * playing orange) stay completely untouched on top.
+     * practice marks and Baroque↔German differing notes. Batches all getBBox()
+     * reads before any SVG DOM writes to avoid per-notehead reflows.
      * @param {Array} notesData - Extracted notes array from NotationParser
      */
     updateNoteBubbles(notesData) {
@@ -271,6 +258,14 @@ class DiagramRenderer {
         const noteDataMap = this.buildNoteDataMapping(notesData);
         const diffActive = this.fingeringManager.isDiffHintsActive();
 
+        // Snapshot marker states once (O(N))
+        const markerStateByIndex = new Map();
+        document.querySelectorAll('.note-marker-zone').forEach(z => {
+            markerStateByIndex.set(parseInt(z.getAttribute('data-note-index'), 10), z.getAttribute('data-state') || 'neutral');
+        });
+
+        // Phase 1: Pure READ pass — collect all bboxes before mutating SVG DOM
+        const pending = [];
         noteElements.forEach(noteEl => {
             const dataIndex = parseInt(noteEl.getAttribute('data-index') || '-1', 10);
             if (dataIndex < 0) return;
@@ -284,9 +279,66 @@ class DiagramRenderer {
                 this.diffNoteIndices.add(dataIndex);
             }
 
-            const zone = document.querySelector(`[data-note-index="${dataIndex}"].note-marker-zone`);
-            const markState = zone ? zone.getAttribute('data-state') : 'neutral';
-            this._drawBubbleForNote(noteEl, dataIndex, markState, diffActive && isDiff);
+            const markState = markerStateByIndex.get(dataIndex) || 'neutral';
+            const hasRed = markState === 'red';
+            const hasGreen = markState === 'green';
+            const showDiff = diffActive && isDiff;
+            if (!hasRed && !hasGreen && !showDiff) return;
+
+            const host = noteEl.closest('.abcjs-staff-wrapper') || noteEl.closest('svg');
+            if (!host) return;
+
+            const heads = noteEl.querySelectorAll('.abcjs-notehead');
+            const targets = heads.length ? heads : [noteEl];
+            const boxes = [];
+            targets.forEach(head => {
+                try {
+                    const bbox = head.getBBox();
+                    if (bbox.width && bbox.height) boxes.push(bbox);
+                } catch (e) { /* detached/hidden SVG */ }
+            });
+            if (boxes.length) {
+                pending.push({ host, dataIndex, hasRed, hasGreen, showDiff, boxes });
+            }
+        });
+
+        if (!pending.length) return;
+
+        // Phase 2: Pure WRITE pass — batch-insert bubble <rect>s per staff host
+        const svgNs = 'http://www.w3.org/2000/svg';
+        const padX = 4;
+        const padY = 3.5;
+        const groupByHost = new Map();
+
+        pending.forEach(({ host, dataIndex, hasRed, hasGreen, showDiff, boxes }) => {
+            let group = groupByHost.get(host);
+            if (!group) {
+                group = document.createElementNS(svgNs, 'g');
+                group.setAttribute('class', 'note-bubbles');
+                groupByHost.set(host, group);
+            }
+            const classes = ['note-bubble'];
+            if (hasRed) classes.push('note-bubble-red');
+            if (hasGreen) classes.push('note-bubble-green');
+            if (showDiff) classes.push('note-bubble-diff');
+            const classAttr = classes.join(' ');
+
+            boxes.forEach(bbox => {
+                const rect = document.createElementNS(svgNs, 'rect');
+                rect.setAttribute('class', classAttr);
+                rect.setAttribute('data-note-index', String(dataIndex));
+                rect.setAttribute('x', (bbox.x - padX).toFixed(2));
+                rect.setAttribute('y', (bbox.y - padY).toFixed(2));
+                rect.setAttribute('width', (bbox.width + 2 * padX).toFixed(2));
+                rect.setAttribute('height', (bbox.height + 2 * padY).toFixed(2));
+                rect.setAttribute('rx', '6');
+                rect.setAttribute('ry', '6');
+                group.appendChild(rect);
+            });
+        });
+
+        groupByHost.forEach((group, host) => {
+            host.insertBefore(group, host.firstChild);
         });
     }
 
@@ -376,48 +428,40 @@ class DiagramRenderer {
             .forEach(el => el.remove());
     }
 
-    renderNoteMarkerZones(staff, staffRect, containerRect, layer) {
-        if (!staff.notes.length) return;
+    renderNoteMarkerZones(staff, containerRect, target) {
+        if (!staff.notes.length || staff.staffTop === null) return;
 
         // Calculate the horizontal span for marker zones
-        const leftmostNote = Math.min(...staff.notes.map(n => n.left));
-        const rightmostNote = Math.max(...staff.notes.map(n => n.left + n.width));
+        const leftmostNote = staff.notes[0].left;
+        let rightmostNote = staff.notes[0].left + staff.notes[0].width;
+        for (let i = 1; i < staff.notes.length; i++) {
+            const r = staff.notes[i].left + staff.notes[i].width;
+            if (r > rightmostNote) rightmostNote = r;
+        }
         const totalWidth = rightmostNote - leftmostNote;
         const zoneWidth = totalWidth / staff.notes.length;
 
         // Position marker zones to extend from above staff to below staff
-        const markerTopPosition = staffRect.top - containerRect.top - 20;
-
-        // The first note's zone reaches half a zone to the left of the note,
-        // which on a dense line lands on top of the clef and key signature and
-        // swallows taps meant for them (the key signature toggles its own
-        // highlight). Keep every zone clear of that leading block.
-        const leftLimit = this.getStaffExtraRight(staff.lineNumber, containerRect, leftmostNote);
+        const markerTopPosition = staff.staffTop - containerRect.top - 20;
+        const leftLimit = staff.extraRight || 0;
+        const zIndex = this.fingeringManager.hasVisibleDiagrams() ? '5' : '15';
 
         // Create marker zones for each note
-        staff.notes.forEach((note, index) => {
+        staff.notes.forEach(note => {
             const markerZone = this.fingeringManager.createNoteMarkerZone(note.dataIndex);
 
             const noteLeft = note.left - containerRect.left;
             const rawLeft = noteLeft + (note.width / 2) - (zoneWidth / 2);
-            // Never clamp past the note itself — the note stays tappable
             const zoneLeft = Math.min(Math.max(rawLeft, leftLimit), noteLeft);
 
-            // Position the marker zone to align with the note center (same as fingering diagrams)
             markerZone.style.position = 'absolute';
             markerZone.style.left = `${zoneLeft}px`;
             markerZone.style.top = `${markerTopPosition}px`;
             markerZone.style.width = `${rawLeft + zoneWidth - zoneLeft}px`;
             markerZone.style.height = `${this.config.noteMarkingHeight}px`;
-            
-            // Set initial z-index based on whether any fingering diagrams are shown
-            if (this.fingeringManager.hasVisibleDiagrams()) {
-                markerZone.style.zIndex = '5'; // Lower when fingering diagrams are visible
-            } else {
-                markerZone.style.zIndex = '15'; // Higher when fingering diagrams are hidden
-            }
+            markerZone.style.zIndex = zIndex;
 
-            layer.appendChild(markerZone);
+            target.appendChild(markerZone);
         });
     }
 
@@ -442,7 +486,7 @@ class DiagramRenderer {
         return right ? right + DiagramRenderer.STAFF_EXTRA_GAP : 0;
     }
 
-    addMarkerZones(abcContainer, notesData) {
+    addMarkerZones(abcContainer, notesData, premeasured = null) {
         // Get or create the layer for marker zones
         let layer = document.getElementById('fingering-layer');
         if (!layer) {
@@ -451,36 +495,20 @@ class DiagramRenderer {
                 abcContainer.style.position = 'relative';
             }
             abcContainer.appendChild(layer);
+        } else {
+            // Never stack duplicate marker zones
+            layer.querySelectorAll('.note-marker-zone').forEach(z => z.remove());
         }
 
-        // Find note elements (rests included: they get no fingering diagram,
-        // but must be long-pressable to serve as loop anchors)
-        const noteElements = this.findNoteElements(true);
-        if (!noteElements.length) return;
+        const geom = premeasured || this.measureStaffGeometry(abcContainer);
+        if (!geom) return;
 
-        // Create a mapping from data-index to note data
-        const noteDataMap = this.buildNoteDataMapping(notesData);
-
-        // Map notes to staff lines
-        const staffMap = this.mapNotesToStaffLines(noteElements);
-
-        // Get container dimensions
-        const containerRect = abcContainer.getBoundingClientRect();
-
-        // Add marker zones for each staff line
-        staffMap.forEach(staff => {
-            if (!staff.notes.length) return;
-
-            // Sort notes by horizontal position within each staff
-            staff.notes.sort((a, b) => a.left - b.left);
-
-            // Find the top position of the staff
-            const staffEl = document.querySelector(`#abc-notation .abcjs-staff.abcjs-l${staff.lineNumber}`);
-            if (!staffEl) return;
-
-            const staffRect = staffEl.getBoundingClientRect();
-            this.renderNoteMarkerZones(staff, staffRect, containerRect, layer);
+        // Pure WRITE pass via DocumentFragment (zero interleaved reflows)
+        const frag = document.createDocumentFragment();
+        geom.staffMap.forEach(staff => {
+            this.renderNoteMarkerZones(staff, geom.containerRect, frag);
         });
+        layer.appendChild(frag);
     }
 
     clearFingeringDiagrams() {
@@ -493,6 +521,7 @@ class DiagramRenderer {
     }
 
     clearAllDiagrams() {
+        this.fingeringManager.cancelActivePress?.();
         const existing = document.getElementById('fingering-layer');
         if (existing) existing.remove();
     }

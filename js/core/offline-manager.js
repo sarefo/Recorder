@@ -85,15 +85,19 @@ class OfflineManager {
 
             console.log(`Starting background caching of ${this.totalFiles} ABC files`);
 
-            // Send message to service worker to start caching
-            if (navigator.serviceWorker.controller) {
-                navigator.serviceWorker.controller.postMessage({
-                    type: 'CACHE_ABC_FILES',
-                    files: files
-                });
-            } else {
-                console.warn('No active service worker controller yet');
-            }
+            // Wait for an active worker before requesting background caching
+            // (on first install, controller is null until skipWaiting + clients.claim)
+            const sendToActive = async () => {
+                const reg = await navigator.serviceWorker.ready;
+                const target = navigator.serviceWorker.controller || reg.active;
+                if (target) {
+                    target.postMessage({
+                        type: 'CACHE_ABC_FILES',
+                        files: files
+                    });
+                }
+            };
+            await sendToActive();
         } catch (error) {
             console.error('Error starting background caching:', error);
         }
@@ -104,7 +108,7 @@ class OfflineManager {
      * @param {MessageEvent} event
      */
     handleServiceWorkerMessage(event) {
-        const { type, cached, total } = event.data;
+        const { type, cached, total, downloaded } = event.data;
 
         switch (type) {
             case 'CACHE_PROGRESS':
@@ -117,9 +121,11 @@ class OfflineManager {
                 this.isCacheComplete = true;
                 this.cacheProgress = cached;
                 this.totalFiles = total;
-                //console.log(`Cache complete: ${cached}/${total} files cached`);
                 this.updateStatusDisplay();
-                this.showCacheCompleteNotification(cached, total);
+                // Avoid spamming a toast on every reload when 0 files were downloaded
+                if (downloaded === undefined || downloaded > 0) {
+                    this.showCacheCompleteNotification(cached, total);
+                }
                 break;
 
             default:

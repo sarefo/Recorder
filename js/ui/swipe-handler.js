@@ -1,39 +1,32 @@
 /**
- * Handles swipe gestures on mobile devices
+ * Handles horizontal swipe gestures for multi-tune files on touch devices,
+ * without ever blocking native vertical touch scrolling.
  */
 class SwipeHandler {
     constructor(player) {
         this.player = player;
         this.touchStartX = 0;
         this.touchStartY = 0;
-        this.touchEndX = 0;
-        this.touchEndY = 0;
         this.touchStartTime = 0;
-        this.minSwipeDistance = 30; // Reduced threshold for easier triggering
-        this.maxSwipeDuration = 200; // Increased duration for more reliable detection
-        this.scrollDelay = 300; // Time before allowing continuous scroll
+        this.minSwipeDistance = 60;
+        this.maxSwipeDuration = 300;
         this.isInitialized = false;
         this.isSwiping = false;
-        this.allowScrolling = false;
-        this.scrollTimer = null;
     }
 
     /**
-     * Initialize swipe detection
+     * Initialize passive horizontal swipe detection
      */
     init() {
-        // Only initialize once and only on mobile
-        if (this.isInitialized || !this.player.isMobile) {
-            return;
-        }
+        if (this.isInitialized) return;
 
         const abcContainer = document.getElementById('abc-notation');
         if (!abcContainer) return;
 
-        // Add touch event listeners with non-passive mode for preventDefault
-        abcContainer.addEventListener('touchstart', this.handleTouchStart.bind(this), { passive: false });
-        abcContainer.addEventListener('touchmove', this.handleTouchMove.bind(this), { passive: false });
-        abcContainer.addEventListener('touchend', this.handleTouchEnd.bind(this), { passive: false });
+        // Always passive so native touch scrolling is never delayed or cancelled
+        abcContainer.addEventListener('touchstart', this.handleTouchStart.bind(this), { passive: true });
+        abcContainer.addEventListener('touchend', this.handleTouchEnd.bind(this), { passive: true });
+        abcContainer.addEventListener('touchcancel', () => { this.isSwiping = false; }, { passive: true });
 
         this.isInitialized = true;
     }
@@ -43,152 +36,51 @@ class SwipeHandler {
      * @param {TouchEvent} event - The touch event
      */
     handleTouchStart(event) {
-        // Don't initiate swipe detection if the user is interacting with a control
-        if (event.target.closest('.control-container') ||
-            event.target.closest('button') ||
-            event.target.closest('input')) {
+        if (event.touches.length !== 1 ||
+            this.player.tuneManager.getTuneCount() <= 1 ||
+            this.player.mobileUI?.overlayOpen ||
+            event.target.closest('.control-container, button, input, .anchor-choice-popup')) {
             this.isSwiping = false;
             return;
         }
 
-        this.touchStartX = event.changedTouches[0].screenX;
-        this.touchStartY = event.changedTouches[0].screenY;
-        this.touchStartTime = new Date().getTime();
+        const touch = event.changedTouches[0];
+        this.touchStartX = touch.clientX;
+        this.touchStartY = touch.clientY;
+        this.touchStartTime = Date.now();
         this.isSwiping = true;
-        this.allowScrolling = false;
-
-        // Set timer to allow scrolling after delay
-        this.scrollTimer = setTimeout(() => {
-            this.allowScrolling = true;
-        }, this.scrollDelay);
     }
 
     /**
-     * Tracks touch movement to distinguish between swipes and scrolls
-     * @param {TouchEvent} event - The touch event
-     */
-    handleTouchMove(event) {
-        if (!this.isSwiping) return;
-
-        // Calculate current distance moved
-        const currentX = event.changedTouches[0].screenX;
-        const currentY = event.changedTouches[0].screenY;
-        const horizontalDist = currentX - this.touchStartX;
-        const verticalDist = currentY - this.touchStartY;
-
-        // Prevent default scrolling unless scrolling is explicitly allowed
-        if (!this.allowScrolling && Math.abs(verticalDist) > 5) {
-            event.preventDefault();
-        }
-
-        // Only cancel swipe detection for very long movements or excessive time
-        const currentTime = new Date().getTime();
-        const elapsedTime = currentTime - this.touchStartTime;
-
-        if (elapsedTime > this.maxSwipeDuration ||
-            Math.abs(horizontalDist) > this.minSwipeDistance * 5 ||
-            Math.abs(verticalDist) > this.minSwipeDistance * 5) {
-
-            // This is likely a very long drag, not a swipe
-            this.isSwiping = false;
-            this.clearScrollTimer();
-        }
-    }
-
-    /**
-     * Handles the touch end event and determines if it was a swipe
+     * Handles the touch end event and switches tunes on deliberate horizontal swipes
      * @param {TouchEvent} event - The touch event
      */
     handleTouchEnd(event) {
         if (!this.isSwiping) return;
+        this.isSwiping = false;
 
-        this.touchEndX = event.changedTouches[0].screenX;
-        this.touchEndY = event.changedTouches[0].screenY;
-        const touchEndTime = new Date().getTime();
+        if (this.player.tuneManager.getTuneCount() <= 1) return;
 
-        // Calculate swipe duration
-        const swipeDuration = touchEndTime - this.touchStartTime;
+        const touch = event.changedTouches[0];
+        const swipeDuration = Date.now() - this.touchStartTime;
+        if (swipeDuration > this.maxSwipeDuration) return;
 
-        // Only process quick gestures
-        if (swipeDuration <= this.maxSwipeDuration) {
-            // Calculate distances
-            const horizontalDist = this.touchEndX - this.touchStartX;
-            const verticalDist = this.touchEndY - this.touchStartY;
+        const dx = touch.clientX - this.touchStartX;
+        const dy = touch.clientY - this.touchStartY;
 
-            // Determine if swipe is more horizontal or vertical
-            const isHorizontal = Math.abs(horizontalDist) > Math.abs(verticalDist);
-
-            if (isHorizontal && Math.abs(horizontalDist) >= this.minSwipeDistance) {
-                // Horizontal swipes for tune navigation
-                if (horizontalDist > 0) {
-                    // Right swipe - previous tune
-                    this.player.tuneManager.previousTune();
-                    this.player.render();
-                    this.showFeedback('Previous tune');
-                } else {
-                    // Left swipe - next tune
-                    this.player.tuneManager.nextTune();
-                    this.player.render();
-                    this.showFeedback('Next tune');
-                }
-            } else if (!isHorizontal && Math.abs(verticalDist) >= this.minSwipeDistance) {
-                // Vertical swipes for page scrolling
-                if (verticalDist > 0) {
-                    // Down swipe - scroll up (show previous page)
-                    this.scrollPage('up');
-                } else {
-                    // Up swipe - scroll down (show next page)
-                    this.scrollPage('down');
-                }
+        if (Math.abs(dx) >= this.minSwipeDistance && Math.abs(dx) > 2 * Math.abs(dy)) {
+            this.player.midiPlayer.stopPlayback();
+            this.player.markTracker?.cancelTimers();
+            if (dx > 0) {
+                this.player.tuneManager.previousTune();
+                this.player.render();
+                this.showFeedback('Previous tune');
+            } else {
+                this.player.tuneManager.nextTune();
+                this.player.render();
+                this.showFeedback('Next tune');
             }
         }
-
-        this.isSwiping = false;
-        this.clearScrollTimer();
-    }
-
-    /**
-     * Clears the scroll timer
-     */
-    clearScrollTimer() {
-        if (this.scrollTimer) {
-            clearTimeout(this.scrollTimer);
-            this.scrollTimer = null;
-        }
-    }
-
-    /**
-     * Scrolls the sheet music page with overlap
-     * @param {string} direction - 'up' or 'down'
-     */
-    scrollPage(direction) {
-        const abcContainer = document.getElementById('abc-notation');
-        if (!abcContainer) return;
-
-        // Get viewport and content dimensions
-        const viewportHeight = window.innerHeight;
-        const scrollableHeight = document.documentElement.scrollHeight - viewportHeight;
-        const currentScroll = window.pageYOffset || document.documentElement.scrollTop;
-
-        // Calculate page size (94% of viewport)
-        const pageSize = viewportHeight * 0.94;
-
-        let targetScroll;
-        if (direction === 'down') {
-            // Scrolling down - show next page
-            targetScroll = Math.min(currentScroll + pageSize, scrollableHeight);
-            this.showFeedback('Next page');
-        } else {
-            // Scrolling up - show previous page  
-            targetScroll = Math.max(currentScroll - pageSize, 0);
-            this.showFeedback('Previous page');
-        }
-
-        // Smooth scroll to target position
-        window.scrollTo({
-            top: targetScroll,
-            behavior: 'smooth'
-        });
     }
 
     /**

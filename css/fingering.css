@@ -102,7 +102,7 @@ section .fingering-diagram {
 
 .chart-container[data-accidental="sharp"] {
     border-width: 3px;
-    border-color: #000;
+    border-color: var(--color-border-strong);
 }
 
 .chart-container .note-label {
@@ -121,7 +121,7 @@ section .fingering-diagram {
 }
 
 .reference-fingering-container[data-accidental="sharp"] {
-    background-color: lightgray;
+    background-color: var(--color-surface-sunken);
 }
 
 .reference-fingering-container .note-label {

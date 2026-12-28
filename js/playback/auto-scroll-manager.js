@@ -14,7 +14,9 @@ class AutoScrollManager {
         this.finishTimer = null; // Timer to detect playback completion
         this.noteTimings = []; // ABCJS timing entries for the current tune
         this.preScrolledForRepeat = false; // View already moved to the repeat's first line
-
+        this._cachedSvg = null;
+        this._cachedLastNoteMs = undefined;
+        this._cachedLastNoteLimit = undefined;
     }
 
     /**
@@ -89,6 +91,9 @@ class AutoScrollManager {
             // Kept so the tune's last note and the loop's first note can be looked
             // up while playing; these are the same objects eventCallback receives
             this.noteTimings = this.timingCallbacks.noteTimings || [];
+            this._cachedSvg = document.querySelector('#abc-notation svg');
+            this._cachedLastNoteMs = undefined;
+            this._cachedLastNoteLimit = undefined;
         } catch (error) {
             console.error('AutoScrollManager: Error initializing timing callbacks:', error);
         }
@@ -169,22 +174,21 @@ class AutoScrollManager {
             }
         }
 
-        // Always clear previous highlight from all elements
-        if (this.currentElements && this.currentElements.length > 0) {
-            this.currentElements.forEach(el => {
-                if (el && el.classList) {
-                    el.classList.remove('playing');
-                }
-            });
+        // Measure scroll BEFORE mutating .playing classes to avoid read-after-write layout thrashing
+        let pendingScroll = null;
+        if (this.enabled && ev.elements && ev.elements.length > 0) {
+            if (this.isRepeatLeadIn(ev)) {
+                pendingScroll = 'loopStart';
+            } else {
+                pendingScroll = this._computeScrollDelta(ev.top);
+            }
         }
+
+        // Clear previous highlight from all elements
+        this._clearHighlights();
 
         // Get the DOM elements for current note (ev.elements is an array of arrays)
         if (ev.elements && ev.elements.length > 0) {
-            // Store all elements for this note (flatten the array structure)
-            this.currentElements = [];
-
-            // Always add 'playing' class to all elements representing this note
-            // ev.elements is an array of arrays (for chords, multiple notes, etc.)
             ev.elements.forEach(noteArray => {
                 if (Array.isArray(noteArray)) {
                     noteArray.forEach(el => {
@@ -196,15 +200,49 @@ class AutoScrollManager {
                 }
             });
 
-            // Only scroll when auto-scroll is enabled (mobile)
-            if (this.enabled) {
-                if (this.isRepeatLeadIn(ev)) {
-                    this.scrollToLoopStart();
-                } else {
-                    this.scrollToPosition(ev.top, ev.height);
-                }
+            if (pendingScroll === 'loopStart') {
+                this.scrollToLoopStart();
+            } else if (typeof pendingScroll === 'number') {
+                window.scrollBy({ top: pendingScroll, behavior: this.scrollBehavior });
             }
         }
+    }
+
+    /**
+     * Clears .playing class from all tracked note elements
+     * @private
+     */
+    _clearHighlights() {
+        if (this.currentElements && this.currentElements.length > 0) {
+            for (let i = 0; i < this.currentElements.length; i++) {
+                const el = this.currentElements[i];
+                if (el && el.classList) el.classList.remove('playing');
+            }
+            this.currentElements = [];
+        }
+    }
+
+    /**
+     * Computes scroll delta needed (or null if within threshold) without mutating DOM
+     * @private
+     */
+    _computeScrollDelta(top) {
+        if (top === undefined) return null;
+        let svg = this._cachedSvg;
+        if (!svg || !svg.isConnected) {
+            svg = document.querySelector('#abc-notation svg');
+            this._cachedSvg = svg;
+        }
+        if (!svg) return null;
+
+        const svgRect = svg.getBoundingClientRect();
+        const viewportHeight = window.innerHeight;
+        const absoluteTop = svgRect.top + top;
+        const isMobile = this.player?.isMobile || window.innerWidth < 1024;
+        const targetPosition = viewportHeight * (isMobile ? 0.3 : this.viewportOffset);
+        const scrollNeeded = absoluteTop - targetPosition;
+        const threshold = isMobile ? 30 : this.scrollThreshold;
+        return Math.abs(scrollNeeded) > threshold ? scrollNeeded : null;
     }
 
     /**
@@ -213,32 +251,8 @@ class AutoScrollManager {
      * @param {number} height - Height of the note
      */
     scrollToPosition(top, height) {
-        if (top === undefined) return;
-
-        // Get the SVG element to calculate absolute position
-        const svg = document.querySelector('#abc-notation svg');
-        if (!svg) return;
-
-        const svgRect = svg.getBoundingClientRect();
-        const viewportHeight = window.innerHeight;
-
-        // Calculate absolute position of the note in viewport
-        const absoluteTop = svgRect.top + top;
-
-        // Check if we're on mobile
-        const isMobile = this.player?.isMobile || window.innerWidth < 1024;
-
-        // On mobile, position note higher (30%) to leave room for controls
-        // On desktop, center it more (40%)
-        const targetPosition = viewportHeight * (isMobile ? 0.3 : this.viewportOffset);
-
-        const scrollNeeded = absoluteTop - targetPosition;
-
-        // Smaller threshold on mobile for tighter tracking
-        const threshold = isMobile ? 30 : this.scrollThreshold;
-
-        // Only scroll if note is significantly out of position (prevents jitter)
-        if (Math.abs(scrollNeeded) > threshold) {
+        const scrollNeeded = this._computeScrollDelta(top);
+        if (scrollNeeded !== null) {
             window.scrollBy({
                 top: scrollNeeded,
                 behavior: this.scrollBehavior
@@ -271,15 +285,22 @@ class AutoScrollManager {
     getLastNoteMs() {
         const endMs = this.player?.renderManager?.getAnchorEndMs?.();
         const limit = (typeof endMs === 'number' && !isNaN(endMs)) ? endMs : Infinity;
+        if (this._cachedLastNoteLimit === limit) {
+            return this._cachedLastNoteMs;
+        }
 
         const timings = this.noteTimings || [];
+        let found = undefined;
         for (let i = timings.length - 1; i >= 0; i--) {
             const timing = timings[i];
             if (timing?.milliseconds <= limit && this.isSoundingEvent(timing)) {
-                return timing.milliseconds;
+                found = timing.milliseconds;
+                break;
             }
         }
-        return undefined;
+        this._cachedLastNoteLimit = limit;
+        this._cachedLastNoteMs = found;
+        return found;
     }
 
     /**
@@ -337,6 +358,10 @@ class AutoScrollManager {
      */
     start() {
         this.preScrolledForRepeat = false;
+        if (this.finishTimer) {
+            clearTimeout(this.finishTimer);
+            this.finishTimer = null;
+        }
         if (this.timingCallbacks) {
             try {
                 this.timingCallbacks.start();
@@ -345,6 +370,7 @@ class AutoScrollManager {
                 if (this.totalDurationMs && this.onFinishedCallback) {
                     // Add a small buffer (100ms) to ensure the last note event has fired
                     this.finishTimer = setTimeout(() => {
+                        this.finishTimer = null;
                         if (this.onFinishedCallback) {
                             this.onFinishedCallback();
                         }
@@ -393,15 +419,7 @@ class AutoScrollManager {
             }
         }
 
-        // Clear highlight from current note elements
-        if (this.currentElements && this.currentElements.length > 0) {
-            this.currentElements.forEach(el => {
-                if (el && el.classList) {
-                    el.classList.remove('playing');
-                }
-            });
-            this.currentElements = [];
-        }
+        this._clearHighlights();
 
         // Reset scroll position
         this.preScrolledForRepeat = false;
@@ -419,14 +437,7 @@ class AutoScrollManager {
         }
 
         // Clear highlight
-        if (this.currentElements && this.currentElements.length > 0) {
-            this.currentElements.forEach(el => {
-                if (el && el.classList) {
-                    el.classList.remove('playing');
-                }
-            });
-            this.currentElements = [];
-        }
+        this._clearHighlights();
 
         // Reset timing callbacks
         if (this.timingCallbacks) {
@@ -457,14 +468,7 @@ class AutoScrollManager {
         this.preScrolledForRepeat = false;
 
         // Clear highlight so the note we jump away from doesn't stay lit
-        if (this.currentElements && this.currentElements.length > 0) {
-            this.currentElements.forEach(el => {
-                if (el && el.classList) {
-                    el.classList.remove('playing');
-                }
-            });
-            this.currentElements = [];
-        }
+        this._clearHighlights();
 
         try {
             // The timing callbacks stop themselves at the end of the tune;

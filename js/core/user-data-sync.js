@@ -26,6 +26,7 @@ class UserDataSync {
         this.pushTimer = null;
         this.running = null;
         this.rerun = false;
+        this.dirtyGen = 0;
 
         this.userData.onChange = () => this.markDirty();
 
@@ -50,6 +51,7 @@ class UserDataSync {
      * Notes a local change and schedules a push
      */
     markDirty() {
+        this.dirtyGen++;
         try {
             localStorage.setItem(UserDataSync.DIRTY_KEY, '1');
         } catch (e) {
@@ -124,19 +126,23 @@ class UserDataSync {
 
         // Settings stay per device; leaving them out keeps two devices from
         // overwriting each other's file over a setting
+        const genAtSnapshot = this.dirtyGen;
         const text = JSON.stringify({ ...this.userData.data, settings: {} }, null, 2) + '\n';
         if (remote && remote.text === text) {
-            this.clearDirty();
+            if (this.dirtyGen === genAtSnapshot) this.clearDirty();
             return;
         }
-        // Another device may write in between; then the next round merges its version too
-        const wasDirty = this.isDirty();
-        this.clearDirty();
+        // Only clear the dirty flag AFTER the remote write succeeds and no newer
+        // local change arrived while the request was in flight
         try {
             await this.github.writeFile(UserDataSync.PATH, UserDataSync.BRANCH, text,
                 remote ? remote.sha : null, 'Sync user data');
+            if (this.dirtyGen === genAtSnapshot) {
+                this.clearDirty();
+            } else {
+                this.rerun = true;
+            }
         } catch (error) {
-            if (wasDirty) this.markDirty();
             if (error.status === 409) {
                 this.rerun = true;
                 return;

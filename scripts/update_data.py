@@ -25,7 +25,7 @@ def extract_title(abc_file_path):
         with open(abc_file_path, 'r', encoding='utf-8') as file:
             content = file.read()
             # Look for T: field which contains the title
-            title_match = re.search(r'T:(.*?)$', content, re.MULTILINE)
+            title_match = re.search(r'^T:(.*?)$', content, re.MULTILINE)
             if title_match:
                 return title_match.group(1).strip()
     except Exception as e:
@@ -119,7 +119,7 @@ def generate_abc_file_list():
                 
                 # Get category from folder name (forward slashes for nested folders on Windows)
                 category = os.path.dirname(rel_path).replace('\\', '/')
-                if category == '.':
+                if not category or category == '.':
                     category = 'General'  # Default category for files in root
                 
                 rel_url = rel_path.replace('\\', '/')
@@ -169,7 +169,7 @@ def generate_abc_file_list():
         js_file.write("// Auto-generated file list - do not edit manually\n")
         js_file.write("class AbcFileList {\n")
         js_file.write("    static getFiles() {\n")
-        js_file.write(f"        return {json.dumps(file_list, indent=8)};\n")
+        js_file.write(f"        return {json.dumps(file_list, ensure_ascii=False, separators=(',', ':'))};\n")
         js_file.write("    }\n")
         js_file.write("}\n")
     
@@ -263,11 +263,8 @@ def generate_docs_file_list():
 def generate_note_index():
     """Index the pitches each tune uses (needs Node; the files dialog filters on it)."""
     script_dir = os.path.dirname(os.path.abspath(__file__))
-    try:
-        subprocess.run(["node", os.path.join(script_dir, "build_note_index.mjs")],
-                       check=True, cwd=os.path.dirname(script_dir))
-    except (OSError, subprocess.CalledProcessError) as e:
-        print(f"Note index not regenerated: {e}")
+    subprocess.run(["node", os.path.join(script_dir, "build_note_index.mjs")],
+                   check=True, cwd=os.path.dirname(script_dir))
 
 if __name__ == "__main__":
     generate_abc_file_list()
