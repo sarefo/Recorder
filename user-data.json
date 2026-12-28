@@ -394,8 +394,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-12-20T03:40:52.378Z",
-      "playCount": 28,
+      "lastPlayed": "2026-12-28T04:22:50.846Z",
+      "playCount": 29,
       "createdAt": "2026-07-31T10:42:24.803Z"
     },
     "classical/bach/adams_fall.abc": {
@@ -7008,6 +7008,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "chinese/zou xikou.abc",
+      "timestamp": "2026-12-28T04:22:50.846Z"
+    },
+    {
       "filePath": "philippine/bahay kubo.abc",
       "timestamp": "2026-12-28T04:22:05.253Z"
     },
@@ -7082,10 +7086,6 @@
     {
       "filePath": "breton/les filles des forges de paimpont.abc",
       "timestamp": "2026-12-27T17:07:55.708Z"
-    },
-    {
-      "filePath": "greek/kritikos syrtos.abc",
-      "timestamp": "2026-12-27T17:07:48.766Z"
     }
   ],
   "activity": {
@@ -7915,6 +7915,7 @@
       "breton/toutouic.abc": 1,
       "cajun/madame sosthene.abc": 1,
       "chinese/baobao yao shuijiao.abc": 2,
+      "chinese/zou xikou.abc": 1,
       "classical/bach/chorales/meine seele erhebet den herrn.abc": 1,
       "film/anything goes.abc": 2,
       "film/james bond theme.abc": 1,
