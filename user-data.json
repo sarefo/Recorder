@@ -1241,8 +1241,8 @@
       "status": "practicing",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-12-26T05:40:43.115Z",
-      "playCount": 4,
+      "lastPlayed": "2026-12-28T08:05:18.567Z",
+      "playCount": 5,
       "createdAt": "2026-10-26T13:35:38.000Z",
       "updatedAt": "2026-11-05T10:27:15.945Z"
     },
@@ -1713,8 +1713,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-12-28T04:00:01.770Z",
-      "playCount": 17,
+      "lastPlayed": "2026-12-28T08:05:16.093Z",
+      "playCount": 18,
       "createdAt": "2026-08-31T18:32:58.388Z",
       "updatedAt": "2026-10-17T05:30:22.284Z"
     },
@@ -3118,8 +3118,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-12-26T08:50:29.157Z",
-      "playCount": 4,
+      "lastPlayed": "2026-12-28T08:05:20.812Z",
+      "playCount": 5,
       "createdAt": "2026-10-26T13:35:38.000Z",
       "updatedAt": "2026-12-20T03:40:26.557Z"
     },
@@ -3167,6 +3167,18 @@
   "collections": {},
   "deletedCollections": {},
   "recentlyPlayed": [
+    {
+      "filePath": "yiddish/bei mir bist du schon.abc",
+      "timestamp": "2026-12-28T08:05:20.812Z"
+    },
+    {
+      "filePath": "french/la vie en rose.abc",
+      "timestamp": "2026-12-28T08:05:18.567Z"
+    },
+    {
+      "filePath": "japanese/hashire kotaro.abc",
+      "timestamp": "2026-12-28T08:05:16.093Z"
+    },
     {
       "filePath": "tv/biene maja.abc",
       "timestamp": "2026-12-28T08:03:22.722Z"
@@ -3234,18 +3246,6 @@
     {
       "filePath": "russian/korobeiniki.abc",
       "timestamp": "2026-12-28T04:18:08.677Z"
-    },
-    {
-      "filePath": "scottish/bottom_bowl.abc",
-      "timestamp": "2026-12-28T04:16:44.129Z"
-    },
-    {
-      "filePath": "irish/johnny i hardly knew ya.abc",
-      "timestamp": "2026-12-28T04:13:44.249Z"
-    },
-    {
-      "filePath": "pop/forever young.abc",
-      "timestamp": "2026-12-28T04:11:21.855Z"
     }
   ],
   "activity": {
@@ -4108,7 +4108,8 @@
       "tv/biene maja.abc": 1,
       "tv/detective_conan.abc": 10,
       "tv/pippi longstocking.abc": 1,
-      "tv/the simpsons.abc": 3
+      "tv/the simpsons.abc": 3,
+      "yiddish/bei mir bist du schon.abc": 1
     }
   },
   "statusLog": [
