@@ -2306,8 +2306,8 @@
       "status": "needs-practice",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-11-02T13:58:00.848Z",
-      "playCount": 1,
+      "lastPlayed": "2026-12-28T08:02:26.689Z",
+      "playCount": 2,
       "createdAt": "2026-11-02T13:49:53.793Z",
       "updatedAt": "2026-11-02T13:58:13.792Z"
     },
@@ -3168,6 +3168,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "pop/eric clapton/tears in heaven.abc",
+      "timestamp": "2026-12-28T08:02:26.689Z"
+    },
+    {
       "filePath": "pop/game/monkey island.abc",
       "timestamp": "2026-12-28T07:28:09.164Z"
     },
@@ -3242,10 +3246,6 @@
     {
       "filePath": "film/anything goes.abc",
       "timestamp": "2026-12-28T04:09:26.574Z"
-    },
-    {
-      "filePath": "occitan/adiu paure carnaval.abc",
-      "timestamp": "2026-12-28T04:07:59.780Z"
     }
   ],
   "activity": {
@@ -4099,6 +4099,7 @@
       "philippine/bahay kubo.abc": 7,
       "philippine/dandansoy.abc": 1,
       "philippine/ili-ili tulog anay.abc": 3,
+      "pop/eric clapton/tears in heaven.abc": 1,
       "pop/forever young.abc": 2,
       "pop/game/monkey island.abc": 1,
       "russian/korobeiniki.abc": 3,
