@@ -1,14 +1,6 @@
 {
   "version": "1.0",
   "songs": {
-    "afghan/kafir song.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-10-24T11:46:54.432Z"
-    },
     "albanian/jarnana.abc": {
       "status": "good",
       "favorite": true,
@@ -17,14 +9,6 @@
       "playCount": 7,
       "createdAt": "2026-10-24T11:46:54.430Z",
       "updatedAt": "2026-10-24T12:19:25.043Z"
-    },
-    "algerian/plouf tizen tizen.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-10-24T11:46:54.431Z"
     },
     "american/when johnny comes marching home.abc": {
       "status": "good",
@@ -87,14 +71,6 @@
       "createdAt": "2026-01-18T20:46:38.366Z",
       "updatedAt": "2026-10-16T08:02:22.809Z"
     },
-    "bangladeshi/amar shonar bangla.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.712Z"
-    },
     "bartok/romanian folk dances/1 joc cu bata.abc": {
       "status": "practicing",
       "favorite": false,
@@ -110,22 +86,6 @@
       "lastPlayed": "2026-07-27T04:57:39.403Z",
       "playCount": 4,
       "createdAt": "2026-01-18T20:46:38.366Z"
-    },
-    "bolivian/la mariposa.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-10-24T11:46:54.432Z"
-    },
-    "bosnian/kad ja podoh na bembasu.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.710Z"
     },
     "brazilian/atirei o pau no gato.abc": {
       "status": null,
@@ -228,22 +188,6 @@
       "createdAt": "2026-09-27T06:51:55.209Z",
       "updatedAt": "2026-10-26T06:19:13.545Z"
     },
-    "canadian/saint annes reel.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-10-24T11:46:54.432Z"
-    },
-    "catalan/el cant dels ocells.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-06T17:04:02.204Z"
-    },
     "chinese/670_songs.abc": {
       "status": null,
       "favorite": false,
@@ -277,22 +221,6 @@
       "playCount": 1,
       "createdAt": "2026-08-03T13:22:39.548Z"
     },
-    "chinese/chongman yangguang.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-08-03T13:22:39.548Z"
-    },
-    "chinese/gan shengling.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-08-03T13:22:39.548Z"
-    },
     "chinese/geming.abc": {
       "status": null,
       "favorite": false,
@@ -318,14 +246,6 @@
       "createdAt": "2026-07-31T10:42:24.803Z",
       "updatedAt": "2026-10-22T06:46:46.330Z"
     },
-    "chinese/meili de caoyuan.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-08-03T13:22:39.548Z"
-    },
     "chinese/molihua.abc": {
       "status": "good",
       "favorite": true,
@@ -333,14 +253,6 @@
       "lastPlayed": "2026-12-28T04:24:24.753Z",
       "playCount": 39,
       "createdAt": "2026-07-31T10:42:24.803Z"
-    },
-    "chinese/na jiushi wo.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-08-03T13:22:39.548Z"
     },
     "chinese/nianqing de pengyou.abc": {
       "status": null,
@@ -350,22 +262,6 @@
       "playCount": 1,
       "createdAt": "2026-08-03T13:22:39.548Z"
     },
-    "chinese/nigu sifan.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-07-31T10:42:24.803Z"
-    },
-    "chinese/wusuli chuange.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-08-03T13:22:39.548Z"
-    },
     "chinese/xiwang de tianye.abc": {
       "status": null,
       "favorite": false,
@@ -373,22 +269,6 @@
       "lastPlayed": "2026-10-14T04:56:18.643Z",
       "playCount": 2,
       "createdAt": "2026-08-03T13:22:39.548Z"
-    },
-    "chinese/yue er ming.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-08-03T13:22:39.548Z"
-    },
-    "chinese/yueguang ge.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-07-31T10:42:24.803Z"
     },
     "chinese/zou xikou.abc": {
       "status": "good",
@@ -475,22 +355,6 @@
       "playCount": 1,
       "createdAt": "2026-11-04T15:39:53.916Z"
     },
-    "classical/bach/brandenburg/brandenburg 5 allegro.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-04T15:39:53.916Z"
-    },
-    "classical/bach/brandenburg/brandenburg 6 allegro.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-04T15:39:53.916Z"
-    },
     "classical/bach/chorales/allein gott in der hoeh sei ehr.abc": {
       "status": null,
       "favorite": false,
@@ -529,14 +393,6 @@
       "notes": "",
       "lastPlayed": "2026-10-28T03:29:18.170Z",
       "playCount": 1,
-      "createdAt": "2026-09-07T16:39:38.477Z"
-    },
-    "classical/bach/chorales/freu dich sehr o meine seele.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
       "createdAt": "2026-09-07T16:39:38.477Z"
     },
     "classical/bach/chorales/gelobet seist du jesu christ.abc": {
@@ -588,30 +444,6 @@
       "playCount": 2,
       "createdAt": "2026-09-07T16:39:38.477Z"
     },
-    "classical/bach/chorales/nun danket alle gott.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-09-07T16:39:38.477Z"
-    },
-    "classical/bach/chorales/nun komm der heiden heiland.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-09-07T16:39:38.477Z"
-    },
-    "classical/bach/chorales/nun ruhen alle waelder.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-09-07T16:39:38.477Z"
-    },
     "classical/bach/chorales/o haupt voll blut und wunden.abc": {
       "status": null,
       "favorite": false,
@@ -620,60 +452,12 @@
       "playCount": 1,
       "createdAt": "2026-09-07T16:39:38.477Z"
     },
-    "classical/bach/chorales/o lamm gottes unschuldig.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-09-07T16:39:38.477Z"
-    },
-    "classical/bach/chorales/schmuecke dich o liebe seele.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-09-07T16:39:38.477Z"
-    },
-    "classical/bach/chorales/valet will ich dir geben.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-09-07T16:39:38.477Z"
-    },
-    "classical/bach/chorales/vater unser im himmelreich.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-09-07T16:39:38.477Z"
-    },
-    "classical/bach/chorales/vom himmel hoch da komm ich her.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-09-07T16:39:38.477Z"
-    },
     "classical/bach/chorales/wachet auf.abc": {
       "status": null,
       "favorite": false,
       "notes": "",
       "lastPlayed": "2026-10-14T04:56:37.607Z",
       "playCount": 3,
-      "createdAt": "2026-09-07T16:39:38.477Z"
-    },
-    "classical/bach/chorales/was gott tut das ist wohlgetan.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
       "createdAt": "2026-09-07T16:39:38.477Z"
     },
     "classical/bach/chorales/wer nur den lieben gott laesst walten.abc": {
@@ -693,14 +477,6 @@
       "playCount": 1,
       "createdAt": "2026-09-07T16:39:38.477Z"
     },
-    "classical/bach/chorales/wie schoen leuchtet der morgenstern.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-09-07T16:39:38.477Z"
-    },
     "classical/bach/inventions/invention 01.abc": {
       "status": "practicing",
       "favorite": false,
@@ -708,14 +484,6 @@
       "lastPlayed": "2026-07-27T04:57:37.272Z",
       "playCount": 3,
       "createdAt": "2026-01-18T20:46:38.366Z"
-    },
-    "classical/bach/minuet_in_g_major.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-10-02T09:47:13.575Z"
     },
     "classical/bach/minuet_in_g_minor.abc": {
       "status": null,
@@ -734,52 +502,12 @@
       "createdAt": "2026-01-18T20:46:38.366Z",
       "updatedAt": "2026-10-22T05:43:21.243Z"
     },
-    "classical/brahms/hungarian dance 1.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-10-04T07:32:12.380Z"
-    },
-    "classical/brahms/hungarian dance 4.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-10-04T07:32:12.381Z"
-    },
     "classical/brahms/hungarian dance 5.abc": {
       "status": null,
       "favorite": false,
       "notes": "",
       "lastPlayed": "2026-10-04T07:40:31.629Z",
       "playCount": 1,
-      "createdAt": "2026-10-04T06:43:58.354Z"
-    },
-    "classical/brahms/symphony 1 finale.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-10-04T06:43:58.354Z"
-    },
-    "classical/brahms/waltz 15.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-10-04T06:43:58.354Z"
-    },
-    "classical/brahms/wiegenlied.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
       "createdAt": "2026-10-04T06:43:58.354Z"
     },
     "classical/chopin/etude op 10 no 3.abc": {
@@ -825,62 +553,6 @@
       "createdAt": "2026-12-27T06:01:01.160Z",
       "updatedAt": "2026-12-27T06:42:39.066Z"
     },
-    "classical/chopin/mazurka op 6 no 4.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-27T06:01:01.160Z"
-    },
-    "classical/chopin/mazurka op 67 no 2.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-27T06:01:01.160Z"
-    },
-    "classical/chopin/mazurka op 67 no 3.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-27T06:01:01.160Z"
-    },
-    "classical/chopin/mazurka op 68 no 2.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-27T06:01:01.160Z"
-    },
-    "classical/chopin/mazurka op 68 no 3.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-27T06:01:01.160Z"
-    },
-    "classical/chopin/mazurka op 68 no 4.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-27T06:01:01.160Z"
-    },
-    "classical/chopin/mazurka op 7 no 2.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-27T06:01:01.160Z"
-    },
     "classical/chopin/nocturne op 15 no 1.abc": {
       "status": "needs-practice",
       "favorite": true,
@@ -890,28 +562,12 @@
       "createdAt": "2026-10-04T07:32:12.381Z",
       "updatedAt": "2026-12-27T06:43:39.505Z"
     },
-    "classical/chopin/nocturne op 15 no 3.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-10-04T07:32:12.381Z"
-    },
     "classical/chopin/nocturne op 37 no 1.abc": {
       "status": null,
       "favorite": false,
       "notes": "",
       "lastPlayed": "2026-10-10T09:16:03.372Z",
       "playCount": 1,
-      "createdAt": "2026-10-04T07:32:12.381Z"
-    },
-    "classical/chopin/nocturne op 55 no 1.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
       "createdAt": "2026-10-04T07:32:12.381Z"
     },
     "classical/chopin/nocturne op 9 no 2.abc": {
@@ -930,54 +586,6 @@
       "playCount": 1,
       "createdAt": "2026-12-27T06:01:01.160Z"
     },
-    "classical/chopin/prelude op 28 no 13.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-27T06:01:01.160Z"
-    },
-    "classical/chopin/prelude op 28 no 15.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-27T06:01:01.160Z"
-    },
-    "classical/chopin/prelude op 28 no 20.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-27T06:01:01.160Z"
-    },
-    "classical/chopin/prelude op 28 no 4.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-27T06:01:01.160Z"
-    },
-    "classical/chopin/prelude op 28 no 7.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-27T06:01:01.160Z"
-    },
-    "classical/chopin/prelude op 28 no 9.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-27T06:01:01.160Z"
-    },
     "classical/chopin/valse in a minor.abc": {
       "status": null,
       "favorite": false,
@@ -985,30 +593,6 @@
       "lastPlayed": "2026-10-07T10:31:46.077Z",
       "playCount": 2,
       "createdAt": "2026-10-04T06:43:58.354Z"
-    },
-    "classical/chopin/valse op 34 no 2.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-27T06:01:01.160Z"
-    },
-    "classical/chopin/valse op 64 no 2.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-27T06:01:01.161Z"
-    },
-    "classical/chopin/valse op 69 no 1.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-27T06:01:01.161Z"
     },
     "classical/chopin/valse op 69 no 2.abc": {
       "status": null,
@@ -1018,22 +602,6 @@
       "playCount": 2,
       "createdAt": "2026-10-04T06:43:58.354Z"
     },
-    "classical/chopin/zyczenie op 74 no 1.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-27T06:01:01.161Z"
-    },
-    "classical/dowland/pavane lachrimae.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-01-18T20:46:38.366Z"
-    },
     "classical/fucik/entry of the gladiators.abc": {
       "status": "needs-practice",
       "favorite": true,
@@ -1042,14 +610,6 @@
       "playCount": 2,
       "createdAt": "2026-12-23T09:52:47.882Z",
       "updatedAt": "2026-12-25T04:05:31.367Z"
-    },
-    "classical/offenbach/galop infernal.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-01T02:45:53.727Z"
     },
     "classical/schubert/forelle.abc": {
       "status": "practicing",
@@ -1084,14 +644,6 @@
       "playCount": 1,
       "createdAt": "2026-12-26T12:09:31.486Z",
       "updatedAt": "2026-12-27T06:36:33.267Z"
-    },
-    "classical/scriabin/etude 8.11.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-27T06:54:40.096Z"
     },
     "classical/scriabin/impromptu 2.03.abc": {
       "status": "needs-practice",
@@ -1197,84 +749,12 @@
       "createdAt": "2026-12-27T05:21:57.545Z",
       "updatedAt": "2026-12-27T06:00:19.403Z"
     },
-    "classical/scriabin/prelude 11.21.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-27T06:54:40.096Z"
-    },
     "classical/scriabin/prelude 11.22.abc": {
       "status": null,
       "favorite": false,
       "notes": "",
       "lastPlayed": "2026-12-27T06:02:39.104Z",
       "playCount": 1,
-      "createdAt": "2026-12-27T05:21:57.545Z"
-    },
-    "classical/scriabin/prelude 13.03.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-27T05:21:57.545Z"
-    },
-    "classical/scriabin/prelude 15.05.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-27T05:21:57.545Z"
-    },
-    "classical/scriabin/prelude 16.03.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-27T05:21:57.545Z"
-    },
-    "classical/scriabin/prelude 16.04.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-27T05:21:57.545Z"
-    },
-    "classical/scriabin/prelude 17.04.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-27T05:21:57.545Z"
-    },
-    "classical/scriabin/prelude 17.06.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-27T05:21:57.545Z"
-    },
-    "classical/scriabin/prelude 22.01.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-27T05:21:57.545Z"
-    },
-    "classical/scriabin/prelude 27.02.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
       "createdAt": "2026-12-27T05:21:57.545Z"
     },
     "classical/scriabin/prelude 9.01.abc": {
@@ -1310,22 +790,6 @@
       "playCount": 1,
       "createdAt": "2026-08-01T08:54:31.908Z"
     },
-    "cornish/helston furry dance.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-06T17:04:02.204Z"
-    },
-    "cuban/guantanamera.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-10-24T11:46:54.432Z"
-    },
     "czech/na tom bosileckym mostku.abc": {
       "status": null,
       "favorite": false,
@@ -1342,22 +806,6 @@
       "playCount": 2,
       "createdAt": "2026-10-07T07:51:37.546Z"
     },
-    "dutch/sarasponda.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-08-01T08:54:31.907Z"
-    },
-    "dvorak/new world/going home.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-01-18T20:46:38.366Z"
-    },
     "egyptian/a ya zein.abc": {
       "status": null,
       "favorite": false,
@@ -1365,22 +813,6 @@
       "lastPlayed": "2026-10-16T07:17:00.208Z",
       "playCount": 2,
       "createdAt": "2026-08-01T08:54:31.908Z"
-    },
-    "english/early one morning.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-10-24T11:46:54.430Z"
-    },
-    "fijian/isa lei.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.712Z"
     },
     "film/20th century fox fanfare.abc": {
       "status": "practicing",
@@ -1391,30 +823,6 @@
       "createdAt": "2026-12-25T19:19:23.806Z",
       "updatedAt": "2026-12-26T02:51:16.419Z"
     },
-    "film/a summer place.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-25T19:19:23.806Z"
-    },
-    "film/a whole new world.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.713Z"
-    },
-    "film/across the stars.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-26T03:24:46.506Z"
-    },
     "film/anything goes.abc": {
       "status": "good",
       "favorite": true,
@@ -1423,14 +831,6 @@
       "playCount": 12,
       "createdAt": "2026-11-01T02:08:18.261Z",
       "updatedAt": "2026-11-01T02:19:13.542Z"
-    },
-    "film/as time goes by.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-25T17:56:50.869Z"
     },
     "film/axel f.abc": {
       "status": "practicing",
@@ -1441,22 +841,6 @@
       "createdAt": "2026-12-25T17:56:50.869Z",
       "updatedAt": "2026-12-26T02:50:15.532Z"
     },
-    "film/cantina band.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.713Z"
-    },
-    "film/chariots of fire.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-06T17:04:02.205Z"
-    },
     "film/cinema paradiso.abc": {
       "status": null,
       "favorite": false,
@@ -1464,54 +848,6 @@
       "lastPlayed": "2026-12-25T19:28:58.029Z",
       "playCount": 1,
       "createdAt": "2026-12-25T17:56:50.869Z"
-    },
-    "film/circle of life.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.713Z"
-    },
-    "film/close encounters.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-26T03:24:46.506Z"
-    },
-    "film/colonel bogey.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.713Z"
-    },
-    "film/concerning hobbits.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-06T17:04:02.205Z"
-    },
-    "film/duel of the fates.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-26T03:24:46.506Z"
-    },
-    "film/edelweiss.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.713Z"
     },
     "film/et flying theme.abc": {
       "status": "practicing",
@@ -1521,14 +857,6 @@
       "playCount": 2,
       "createdAt": "2026-12-26T03:24:46.506Z",
       "updatedAt": "2026-12-26T03:34:34.762Z"
-    },
-    "film/for the love of a princess.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-25T17:56:50.869Z"
     },
     "film/gabriels oboe.abc": {
       "status": null,
@@ -1545,14 +873,6 @@
       "lastPlayed": "2026-11-10T12:08:43.820Z",
       "playCount": 1,
       "createdAt": "2026-11-07T03:10:49.713Z"
-    },
-    "film/hedwigs theme.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-06T17:04:02.205Z"
     },
     "film/herbie's theme.abc": {
       "status": "good",
@@ -1580,22 +900,6 @@
       "createdAt": "2026-12-25T19:19:23.806Z",
       "updatedAt": "2026-12-26T02:53:32.811Z"
     },
-    "film/herrmann/twisted nerve.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-25T19:19:23.806Z"
-    },
-    "film/hes a pirate.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.713Z"
-    },
     "film/high noon.abc": {
       "status": null,
       "favorite": false,
@@ -1619,14 +923,6 @@
       "lastPlayed": "2026-10-27T08:34:02.273Z",
       "playCount": 23,
       "createdAt": "2026-01-18T20:46:38.366Z"
-    },
-    "film/hisaishi/merry go round of life.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-25T17:56:50.869Z"
     },
     "film/hisaishi/mononoke.abc": {
       "status": "mastered",
@@ -1654,44 +950,12 @@
       "playCount": 22,
       "createdAt": "2026-01-18T20:46:38.366Z"
     },
-    "film/hisaishi/tonari no totoro.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.713Z"
-    },
     "film/hook.abc": {
       "status": null,
       "favorite": false,
       "notes": "",
       "lastPlayed": "2026-12-26T03:26:53.239Z",
       "playCount": 1,
-      "createdAt": "2026-12-26T03:24:46.506Z"
-    },
-    "film/horner/for the love of a princess.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-26T04:23:59.343Z"
-    },
-    "film/horner/my heart will go on.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-26T04:23:59.343Z"
-    },
-    "film/hymn to the fallen.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
       "createdAt": "2026-12-26T03:24:46.506Z"
     },
     "film/imperial march.abc": {
@@ -1702,14 +966,6 @@
       "playCount": 10,
       "createdAt": "2026-11-07T03:10:49.713Z",
       "updatedAt": "2026-11-13T05:17:15.543Z"
-    },
-    "film/itsumo nando demo.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.713Z"
     },
     "film/james bond theme.abc": {
       "status": "needs-practice",
@@ -1728,30 +984,6 @@
       "playCount": 1,
       "createdAt": "2026-12-26T03:24:46.506Z"
     },
-    "film/jurassic park.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.713Z"
-    },
-    "film/laras theme.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-25T17:56:50.869Z"
-    },
-    "film/laura.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-25T19:19:23.806Z"
-    },
     "film/lets call the whole thing off.abc": {
       "status": "needs-practice",
       "favorite": false,
@@ -1769,30 +1001,6 @@
       "playCount": 1,
       "createdAt": "2026-11-12T13:45:11.364Z"
     },
-    "film/little shop of horrors/call back.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-12T15:56:43.004Z"
-    },
-    "film/little shop of horrors/da-doo.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-12T15:56:43.004Z"
-    },
-    "film/little shop of horrors/dentist chair intro.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-12T15:56:43.004Z"
-    },
     "film/little shop of horrors/dentist.abc": {
       "status": "needs-practice",
       "favorite": false,
@@ -1801,62 +1009,6 @@
       "playCount": 3,
       "createdAt": "2026-11-12T15:56:43.004Z",
       "updatedAt": "2026-11-13T04:59:57.667Z"
-    },
-    "film/little shop of horrors/feed me.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-12T15:56:43.004Z"
-    },
-    "film/little shop of horrors/gas.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-12T15:56:43.004Z"
-    },
-    "film/little shop of horrors/grow for me.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-12T14:59:28.290Z"
-    },
-    "film/little shop of horrors/meek shall inherit.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-12T15:56:43.004Z"
-    },
-    "film/little shop of horrors/mushnik and son.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-12T15:56:43.004Z"
-    },
-    "film/little shop of horrors/prologue.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-12T14:59:28.290Z"
-    },
-    "film/little shop of horrors/skid row.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-12T15:56:43.004Z"
     },
     "film/little shop of horrors/somewhere thats green.abc": {
       "status": "practicing",
@@ -1867,102 +1019,6 @@
       "createdAt": "2026-11-12T14:59:28.290Z",
       "updatedAt": "2026-11-13T04:58:20.315Z"
     },
-    "film/little shop of horrors/sominex.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-12T15:56:43.004Z"
-    },
-    "film/little shop of horrors/suddenly seymour.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-12T15:56:43.004Z"
-    },
-    "film/little shop of horrors/suppertime.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-12T14:59:28.290Z"
-    },
-    "film/little shop of horrors/ya never know.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-12T15:56:43.004Z"
-    },
-    "film/love story.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.713Z"
-    },
-    "film/married life.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-25T17:56:50.869Z"
-    },
-    "film/merry christmas mr lawrence.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-25T17:56:50.869Z"
-    },
-    "film/morricone/cinema paradiso.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-26T04:23:59.343Z"
-    },
-    "film/morricone/gabriels oboe.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-26T04:23:59.343Z"
-    },
-    "film/morricone/here's to you.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-26T04:23:59.343Z"
-    },
-    "film/morricone/once upon a time in the west.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-26T04:23:59.343Z"
-    },
-    "film/morricone/the good the bad and the ugly.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-26T04:23:59.343Z"
-    },
     "film/my favorite things.abc": {
       "status": "practicing",
       "favorite": true,
@@ -1972,46 +1028,6 @@
       "createdAt": "2026-12-25T17:56:50.869Z",
       "updatedAt": "2026-12-26T03:31:39.883Z"
     },
-    "film/my heart will go on.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.713Z"
-    },
-    "film/nobody does it better.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.713Z"
-    },
-    "film/oh pretty woman.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.713Z"
-    },
-    "film/once upon a time in the west.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.713Z"
-    },
-    "film/over the rainbow.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.713Z"
-    },
     "film/pink panther.abc": {
       "status": "needs-practice",
       "favorite": true,
@@ -2020,14 +1036,6 @@
       "playCount": 4,
       "createdAt": "2026-11-06T17:04:02.205Z",
       "updatedAt": "2026-11-13T07:27:28.935Z"
-    },
-    "film/poledouris/anvil of crom.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.713Z"
     },
     "film/poledouris/flesh and blood.abc": {
       "status": null,
@@ -2045,38 +1053,6 @@
       "playCount": 2,
       "createdAt": "2026-11-07T03:10:49.713Z"
     },
-    "film/poledouris/the hunt for red october.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-25T19:19:23.806Z"
-    },
-    "film/poledouris/the orgy.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-25T19:19:23.806Z"
-    },
-    "film/poledouris/theology civilization.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-25T19:19:23.806Z"
-    },
-    "film/princess leias theme.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-26T03:24:46.506Z"
-    },
     "film/raiders march.abc": {
       "status": null,
       "favorite": false,
@@ -2084,22 +1060,6 @@
       "lastPlayed": "2026-12-25T19:30:01.789Z",
       "playCount": 1,
       "createdAt": "2026-12-25T17:56:50.869Z"
-    },
-    "film/rodgers/edelweiss.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-26T04:23:59.343Z"
-    },
-    "film/rodgers/my favorite things.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-26T04:23:59.343Z"
     },
     "film/schindlers list.abc": {
       "status": null,
@@ -2117,60 +1077,12 @@
       "playCount": 1,
       "createdAt": "2026-11-01T03:17:30.923Z"
     },
-    "film/somewhere in my memory.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-26T03:24:46.506Z"
-    },
     "film/star wars main theme.abc": {
       "status": null,
       "favorite": false,
       "notes": "",
       "lastPlayed": "2026-12-25T19:30:47.279Z",
       "playCount": 1,
-      "createdAt": "2026-12-25T17:56:50.869Z"
-    },
-    "film/steiner/a summer place.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-26T04:23:59.343Z"
-    },
-    "film/steiner/taras theme.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-26T04:23:59.343Z"
-    },
-    "film/superman march.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-26T03:24:46.506Z"
-    },
-    "film/taras theme.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-25T19:19:23.806Z"
-    },
-    "film/the entertainer.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
       "createdAt": "2026-12-25T17:56:50.869Z"
     },
     "film/the force theme.abc": {
@@ -2181,14 +1093,6 @@
       "playCount": 1,
       "createdAt": "2026-12-26T03:24:46.506Z"
     },
-    "film/the godfather.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.713Z"
-    },
     "film/the good the bad and the ugly.abc": {
       "status": "practicing",
       "favorite": true,
@@ -2197,38 +1101,6 @@
       "playCount": 1,
       "createdAt": "2026-11-07T03:10:49.713Z",
       "updatedAt": "2026-12-26T02:48:22.596Z"
-    },
-    "film/the lonely shepherd.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-25T17:56:50.869Z"
-    },
-    "film/the magnificent seven.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-25T17:56:50.869Z"
-    },
-    "film/the olympic spirit.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-26T03:24:46.506Z"
-    },
-    "film/the shadow of your smile.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-25T19:19:23.806Z"
     },
     "film/the third man.abc": {
       "status": null,
@@ -2255,278 +1127,6 @@
       "createdAt": "2026-12-25T19:19:23.806Z",
       "updatedAt": "2026-12-26T02:51:36.619Z"
     },
-    "film/when you wish upon a star.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-25T19:19:23.806Z"
-    },
-    "film/williams/across the stars.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-26T04:23:59.343Z"
-    },
-    "film/williams/cantina band.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-26T04:23:59.343Z"
-    },
-    "film/williams/close encounters.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-26T04:23:59.343Z"
-    },
-    "film/williams/duel of the fates.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-26T04:23:59.343Z"
-    },
-    "film/williams/et flying theme.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-26T04:23:59.343Z"
-    },
-    "film/williams/hedwigs theme.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-26T04:23:59.343Z"
-    },
-    "film/williams/hook.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-26T04:23:59.343Z"
-    },
-    "film/williams/hymn to the fallen.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-26T04:23:59.343Z"
-    },
-    "film/williams/imperial march.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-26T04:23:59.343Z"
-    },
-    "film/williams/jaws theme.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-26T04:23:59.343Z"
-    },
-    "film/williams/jurassic park.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-26T04:23:59.343Z"
-    },
-    "film/williams/princess leias theme.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-26T04:23:59.343Z"
-    },
-    "film/williams/raiders march.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-26T04:23:59.343Z"
-    },
-    "film/williams/schindlers list.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-26T04:23:59.343Z"
-    },
-    "film/williams/somewhere in my memory.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-26T04:23:59.343Z"
-    },
-    "film/williams/star wars main theme.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-26T04:23:59.343Z"
-    },
-    "film/williams/superman march.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-26T04:23:59.343Z"
-    },
-    "film/williams/the force theme.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-26T04:23:59.343Z"
-    },
-    "film/williams/the olympic spirit.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-26T04:23:59.343Z"
-    },
-    "film/williams/yodas theme.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-26T04:23:59.343Z"
-    },
-    "film/yodas theme.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-26T03:24:46.506Z"
-    },
-    "film/yumejis theme.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-25T17:56:50.869Z"
-    },
-    "film/zimmer/chevaliers de sangreal.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-26T04:23:59.343Z"
-    },
-    "film/zimmer/cornfield chase.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-26T04:23:59.343Z"
-    },
-    "film/zimmer/crimson tide.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-26T04:23:59.343Z"
-    },
-    "film/zimmer/davy jones.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-26T04:23:59.343Z"
-    },
-    "film/zimmer/discombobulate.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-26T04:23:59.343Z"
-    },
-    "film/zimmer/driving miss daisy.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-26T04:23:59.343Z"
-    },
-    "film/zimmer/hes a pirate.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-26T04:23:59.343Z"
-    },
-    "film/zimmer/jack sparrow.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-26T04:23:59.343Z"
-    },
-    "film/zimmer/man of steel.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-26T04:23:59.343Z"
-    },
-    "film/zimmer/now we are free.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-26T04:23:59.343Z"
-    },
-    "film/zimmer/oogway ascends.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-26T04:23:59.343Z"
-    },
     "film/zimmer/rain man.abc": {
       "status": "needs-practice",
       "favorite": true,
@@ -2536,36 +1136,12 @@
       "createdAt": "2026-12-26T04:23:59.343Z",
       "updatedAt": "2026-12-26T04:25:11.784Z"
     },
-    "film/zimmer/spirit reunion.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-26T04:23:59.343Z"
-    },
-    "film/zimmer/tennessee.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-26T04:23:59.343Z"
-    },
     "film/zimmer/the dark knight.abc": {
       "status": null,
       "favorite": false,
       "notes": "",
       "lastPlayed": "2026-12-26T04:25:25.238Z",
       "playCount": 1,
-      "createdAt": "2026-12-26T04:23:59.343Z"
-    },
-    "film/zimmer/the rock.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
       "createdAt": "2026-12-26T04:23:59.343Z"
     },
     "film/zimmer/this land.abc": {
@@ -2575,22 +1151,6 @@
       "lastPlayed": "2026-12-26T04:26:22.887Z",
       "playCount": 1,
       "createdAt": "2026-12-26T04:23:59.343Z"
-    },
-    "film/zimmer/time.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-26T04:23:59.343Z"
-    },
-    "film/zorba.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.713Z"
     },
     "finnish/ievan_polkka.abc": {
       "status": null,
@@ -2607,38 +1167,6 @@
       "lastPlayed": "2026-10-08T07:19:46.735Z",
       "playCount": 1,
       "createdAt": "2026-10-07T08:05:12.811Z"
-    },
-    "finnish/mansikka.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-10-07T08:05:12.811Z"
-    },
-    "finnish/ol kaunis kesailta.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-10-03T06:02:47.588Z"
-    },
-    "finnish/tuu tuu tupakkarulla.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-10-03T06:02:47.589Z"
-    },
-    "french/Reel du repertoire des freres pigeon.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-01-18T20:46:38.366Z"
     },
     "french/ai vist lo lop.abc": {
       "status": "good",
@@ -2700,14 +1228,6 @@
       "createdAt": "2026-10-26T13:35:38.000Z",
       "updatedAt": "2026-11-05T10:33:18.632Z"
     },
-    "french/la goualante du pauvre jean.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-10-27T06:33:51.241Z"
-    },
     "french/la mer.abc": {
       "status": "practicing",
       "favorite": true,
@@ -2725,14 +1245,6 @@
       "playCount": 4,
       "createdAt": "2026-10-26T13:35:38.000Z",
       "updatedAt": "2026-11-05T10:27:15.945Z"
-    },
-    "french/le temps des cerises.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.710Z"
     },
     "french/mistral gagnant.abc": {
       "status": "practicing",
@@ -2769,14 +1281,6 @@
       "playCount": 13,
       "createdAt": "2026-09-22T12:46:37.240Z",
       "updatedAt": "2026-11-03T02:03:53.623Z"
-    },
-    "galician/muineira de chantada.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-06T17:04:02.205Z"
     },
     "georgian/gandagana.abc": {
       "status": null,
@@ -2927,14 +1431,6 @@
       "playCount": 1,
       "createdAt": "2026-10-24T11:46:54.430Z"
     },
-    "ghanaian/tue tue.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-08-01T08:03:26.600Z"
-    },
     "greek/kritikos syrtos.abc": {
       "status": "practicing",
       "favorite": true,
@@ -2943,46 +1439,6 @@
       "playCount": 4,
       "createdAt": "2026-10-24T11:46:54.430Z",
       "updatedAt": "2026-11-02T06:08:35.579Z"
-    },
-    "greek/misirlou.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-06T17:04:02.205Z"
-    },
-    "greek/seikilos epitaph.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-06T17:04:02.205Z"
-    },
-    "hawaiian/aloha oe.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-08-01T08:54:31.908Z"
-    },
-    "hungarian/bujj bujj zold ag.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-08-01T08:54:31.907Z"
-    },
-    "hungarian/csak egy szep lany van a vilagon.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-10-03T06:02:47.590Z"
     },
     "hungarian/tavaszi szel vizet araszt.abc": {
       "status": "good",
@@ -3009,46 +1465,6 @@
       "playCount": 3,
       "createdAt": "2026-08-01T08:03:26.600Z"
     },
-    "inuit/the returning hunter.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-10-24T11:46:54.432Z"
-    },
-    "iranian/mamasani.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-10-24T11:46:54.432Z"
-    },
-    "irish/carolans concerto.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-06T17:04:02.205Z"
-    },
-    "irish/drowsy maggie.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-06T17:04:02.205Z"
-    },
-    "irish/fanny power.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-06T17:04:02.205Z"
-    },
     "irish/johnny i hardly knew ya.abc": {
       "status": "good",
       "favorite": true,
@@ -3057,102 +1473,6 @@
       "playCount": 22,
       "createdAt": "2026-07-30T09:51:53.099Z",
       "updatedAt": "2026-11-02T09:45:05.398Z"
-    },
-    "irish/londonderry air.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "irish/morrisons jig.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-06T17:04:02.205Z"
-    },
-    "irish/oro se do bheatha bhaile.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "irish/planxty irwin.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-06T17:04:02.205Z"
-    },
-    "irish/she moved through the fair.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-06T17:04:02.205Z"
-    },
-    "irish/si bheag si mhor.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-06T17:04:02.205Z"
-    },
-    "irish/tabhair dom do lamh.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-06T17:04:02.205Z"
-    },
-    "irish/the banshee.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-06T17:04:02.205Z"
-    },
-    "irish/the butterfly.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-06T17:04:02.205Z"
-    },
-    "irish/the coolin.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-06T17:04:02.205Z"
-    },
-    "irish/the foggy dew.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-06T17:04:02.205Z"
-    },
-    "irish/the south wind.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-06T17:04:02.205Z"
     },
     "irish/the wild rover.abc": {
       "status": null,
@@ -3222,14 +1542,6 @@
       "playCount": 1,
       "createdAt": "2026-10-18T11:52:56.718Z"
     },
-    "israeli/ma navu.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-10-18T11:52:56.718Z"
-    },
     "israeli/mayim mayim.abc": {
       "status": null,
       "favorite": false,
@@ -3263,14 +1575,6 @@
       "createdAt": "2026-10-18T11:52:56.718Z",
       "updatedAt": "2026-11-13T07:41:30.859Z"
     },
-    "israeli/zum gali gali.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-10-18T11:52:56.718Z"
-    },
     "italian/bandiera_rossa.abc": {
       "status": "good",
       "favorite": true,
@@ -3297,14 +1601,6 @@
       "playCount": 45,
       "createdAt": "2026-01-18T20:46:38.366Z",
       "updatedAt": "2026-11-01T10:41:02.824Z"
-    },
-    "italian/vitti na crozza.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-06T17:04:02.205Z"
     },
     "jamaican/banana boat song.abc": {
       "status": "good",
@@ -3564,14 +1860,6 @@
       "createdAt": "2026-10-13T03:57:34.035Z",
       "updatedAt": "2026-11-02T12:21:24.056Z"
     },
-    "jazz/bye bye blackbird.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-10-13T03:57:34.035Z"
-    },
     "jazz/comin home baby.abc": {
       "status": "practicing",
       "favorite": true,
@@ -3580,14 +1868,6 @@
       "playCount": 1,
       "createdAt": "2026-12-13T13:21:36.784Z",
       "updatedAt": "2026-12-14T02:01:15.431Z"
-    },
-    "jazz/corea/childrens song 01.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-27T06:54:40.097Z"
     },
     "jazz/corea/childrens song 06.abc": {
       "status": "needs-practice",
@@ -3598,14 +1878,6 @@
       "createdAt": "2026-12-27T06:54:40.097Z",
       "updatedAt": "2026-12-27T06:55:51.072Z"
     },
-    "jazz/corea/childrens song 14.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-27T06:54:40.097Z"
-    },
     "jazz/days of wine and roses.abc": {
       "status": null,
       "favorite": false,
@@ -3613,14 +1885,6 @@
       "lastPlayed": "2026-10-14T04:54:18.270Z",
       "playCount": 1,
       "createdAt": "2026-10-13T03:57:34.035Z"
-    },
-    "jazz/embraceable you.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-10-13T03:57:34.036Z"
     },
     "jazz/girl from ipanema.abc": {
       "status": "practicing",
@@ -3630,22 +1894,6 @@
       "playCount": 12,
       "createdAt": "2026-10-13T03:57:34.036Z",
       "updatedAt": "2026-11-01T03:42:21.250Z"
-    },
-    "jazz/in a mellow tone.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-03T12:52:58.238Z"
-    },
-    "jazz/lullaby of birdland.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-03T12:52:58.238Z"
     },
     "jazz/moon river.abc": {
       "status": "good",
@@ -3682,14 +1930,6 @@
       "playCount": 1,
       "createdAt": "2026-10-13T03:57:34.036Z",
       "updatedAt": "2026-11-03T13:08:51.996Z"
-    },
-    "jazz/someone to watch over me.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-03T12:52:58.238Z"
     },
     "jazz/summertime.abc": {
       "status": "good",
@@ -3760,68 +2000,12 @@
       "playCount": 1,
       "createdAt": "2026-11-07T03:10:49.711Z"
     },
-    "klezmer/a glezele lchaym.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/a glezele yash.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/a hoolyeh tanz.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/a laibediga honga.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/a nacht in gan eydn.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/abe schwartzs famous sher.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
     "klezmer/abi gezint.abc": {
       "status": null,
       "favorite": false,
       "notes": "",
       "lastPlayed": "2026-11-07T03:11:26.710Z",
       "playCount": 1,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/alle bruder.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
       "createdAt": "2026-11-07T03:10:49.711Z"
     },
     "klezmer/alter sher.abc": {
@@ -3833,510 +2017,6 @@
       "createdAt": "2026-11-06T17:04:02.205Z",
       "updatedAt": "2026-11-07T03:11:06.063Z"
     },
-    "klezmer/anushka.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/araber tants.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/arum dem fayer.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/asher bara 1.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/asher bara 2.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/asher bara 3.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/ayli lyuli.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/baym rebins sude.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/baym rebn in palestine.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/belfs carnival.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/belzer nigun.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-06T17:04:02.205Z"
-    },
-    "klezmer/bessaraber khusidl.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/billys freilach.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/billys khosidl.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/bobover wedding march.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/boibriker freilach.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/boiereasca.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/braneles chasene.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/broyges tants.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-06T17:04:02.205Z"
-    },
-    "klezmer/buhusher chosidl.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/bulgar charles cormans.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/bulgar henry weinsteins.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/bulgar in d.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/bulgar joe kutchers 1.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/bulgar joe kutchers 2.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/bulgar mazl tov.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/carpathian tune.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/chasene valtz.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/chusidl.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/dem milners trern.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/dem rebns nign.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/dem trisker rebns khusid.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/der alte tziganer.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/der gasn nigun.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/der heyser bulgar.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/der hoyfzinger.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/der muvzinikal.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/der shtiller bulgar.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/di goldene khasene.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/di grine kusine.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/di rayze nukh amerike.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/die mame is gegangen in markt areyn.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/drey dreydlekh.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/drohobitsher khusid.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/epstein bulgar.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/essen esst zich.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/fanfara suceava.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/firn di mekhutonim aheym.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/flatbush waltz.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/frailach.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/freilach the silver wedding 1.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/freilach the silver wedding 2.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/freilag.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/freilakhs hulye kaptsn.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/freilakhs shlimazl haysin.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/freilechs von der chuppe.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/freylachs in d minor 1.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/freylachs in d minor 2.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/freylachs leybele basyak.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/freylachs.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/freylekhs.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/fun der khupe.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/fun tashlikh.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
     "klezmer/garofitsa freylach.abc": {
       "status": null,
       "favorite": false,
@@ -4345,788 +2025,12 @@
       "playCount": 1,
       "createdAt": "2026-11-07T03:10:49.711Z"
     },
-    "klezmer/germans freilachs.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/glick.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/goldenshteyn hora.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/gut morgn.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/gypsy bulgar.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/hasidic waltz.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/haynt iz purim brider.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/hob ich mir an altn dajm.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/hop mayne homntashn.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/hopkele.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/hora agadati.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/hora fetelor.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/hora la patru.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/in odess.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/iras sher.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/itamar freilach.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/itsik hot khasene gehat.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/itzikel.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/jewish freilakhs.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/kamjensl freilach.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/kandels hora.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/karapyet.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/kasatske dg.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/keshenever bulgar.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/keshever shtikele.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/khasidim tanz.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/khosid dance.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/khosid wedding dance.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/khosidl.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/khupa tanz 2.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/kishiniever bulgar a bulgar from kishiniev.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/kolomeike 1.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/kolomeike 2.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/lebedich un freilech.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/leben zol palestina.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/leybedik russian bulgar.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/long live the nigun.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/mayn rue platz.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/mazel.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/mein shtetl yass.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/melodica bulgar.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/mhera.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/mitzvo tants mit der kale.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/moldavian tants.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/monastritch.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/naftule shpil es nokh amol.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/nakhes fun kinder.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/niftys freylekhs.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/nigun sameach.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/noch a bissel.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/odessa bulgar.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-06T17:04:02.205Z"
-    },
-    "klezmer/oi shloimele.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/oi tate.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/oj dortn.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/ojfn veg stejt a bojm.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/ot azoy.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-06T17:04:02.205Z"
-    },
-    "klezmer/patch tanz.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/regndl.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/rumanian bulgar freylach.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/rumanian bulgar.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/rumshinsky bulgur.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/russian freilach.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/russian sher.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/sadegurer khosid.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/schwartzs sirba.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/shabes in vilna.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/shapiros korohod.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/sher 3 philadelphia.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/sher from khevrisa.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/sher.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/sherele.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
     "klezmer/shiroh hora.abc": {
       "status": null,
       "favorite": false,
       "notes": "",
       "lastPlayed": "2026-12-06T06:28:57.156Z",
       "playCount": 1,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/shmelkes nigun.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/shnirele perele.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-06T17:04:02.205Z"
-    },
-    "klezmer/sholem zol zajn.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/shpil zhe mir a lidele.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-06T17:04:02.205Z"
-    },
-    "klezmer/shver un shviger.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/sidneys ershte bulgar.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/simkhestoyre.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/sirba from carpati.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/soreles bat mitsve.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/stanislaver bulgar.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/tants tants yidelekh.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-06T17:04:02.205Z"
-    },
-    "klezmer/tiraspoler bulgar.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/tish nigun.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/tsave.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/unzer toyrele.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/varshaver freylekhs.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/vayn a glezele.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/vi shlekht un vi biter.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/vu bist du geveyn far prohibishn.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/wedding hora.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/yidl mitn fidl.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-06T17:04:02.205Z"
-    },
-    "klezmer/yoshke fort avek.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/yosis.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/yosl yosl.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/zhok moldavian dance.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.711Z"
-    },
-    "klezmer/zog maran.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
       "createdAt": "2026-11-07T03:10:49.711Z"
     },
     "korean/arirang.abc": {
@@ -5154,46 +2058,6 @@
       "playCount": 10,
       "createdAt": "2026-09-26T08:25:28.534Z"
     },
-    "latino/tango/adios muchachos.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-10-12T04:13:56.486Z"
-    },
-    "latino/tango/chamberguito.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-10-12T04:13:56.491Z"
-    },
-    "latino/tango/el choclo.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-10-12T04:13:56.491Z"
-    },
-    "latino/tango/la cumparsita.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-10-12T04:13:56.491Z"
-    },
-    "latino/tango/malena.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-10-12T04:13:56.491Z"
-    },
     "latino/tango/por una cabeza.abc": {
       "status": "practicing",
       "favorite": true,
@@ -5202,54 +2066,6 @@
       "playCount": 26,
       "createdAt": "2026-09-26T08:25:28.534Z"
     },
-    "lithuanian/a a vaikuci.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-10-24T11:46:54.431Z"
-    },
-    "macedonian/oj jano jano.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-10-24T11:46:54.431Z"
-    },
-    "maltese/ongi ongi ongella.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-10-24T11:46:54.431Z"
-    },
-    "manx/mylecharaine.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-06T17:04:02.205Z"
-    },
-    "manx/ny kirree fo niaghtey.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-06T17:04:02.205Z"
-    },
-    "maori/pokarekare ana.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-06T17:04:02.205Z"
-    },
     "maori/te hokinga mai.abc": {
       "status": "needs-practice",
       "favorite": false,
@@ -5257,22 +2073,6 @@
       "lastPlayed": "2026-10-14T04:52:07.198Z",
       "playCount": 2,
       "createdAt": "2026-01-18T20:46:38.366Z"
-    },
-    "medieval/agincourt carol.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-26T10:33:53.232Z"
-    },
-    "medieval/cantiga 422 madre de deus.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-26T10:33:53.232Z"
     },
     "medieval/douce dame jolie.abc": {
       "status": null,
@@ -5323,14 +2123,6 @@
       "playCount": 7,
       "createdAt": "2026-08-20T11:18:25.877Z"
     },
-    "mongolian/dagula.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-10-24T11:46:54.432Z"
-    },
     "moroccan/a ram sam sam.abc": {
       "status": null,
       "favorite": false,
@@ -5339,14 +2131,6 @@
       "playCount": 2,
       "createdAt": "2026-08-01T08:03:26.600Z"
     },
-    "namibian/meguru.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-10-24T11:46:54.432Z"
-    },
     "norwegian/bortkomne.abc": {
       "status": "good",
       "favorite": true,
@@ -5354,22 +2138,6 @@
       "lastPlayed": "2026-11-26T10:56:59.569Z",
       "playCount": 8,
       "createdAt": "2026-01-18T20:46:38.366Z"
-    },
-    "norwegian/bruremarsj fra valsøyfjord.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-10-07T08:05:12.812Z"
-    },
-    "norwegian/ja vi elsker dette landet.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-10-07T08:05:12.812Z"
     },
     "occitan/adiu paure carnaval.abc": {
       "status": "good",
@@ -5412,14 +2180,6 @@
       "lastPlayed": "2026-10-05T10:39:42.988Z",
       "playCount": 1,
       "createdAt": "2026-09-22T12:46:37.241Z"
-    },
-    "pakistani/hey jamalo.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.712Z"
     },
     "peruvian/el condor pasa.abc": {
       "status": "practicing",
@@ -5525,14 +2285,6 @@
       "createdAt": "2026-10-14T17:54:41.333Z",
       "updatedAt": "2026-11-14T02:31:44.969Z"
     },
-    "pop/earth angel.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-10-26T11:24:25.705Z"
-    },
     "pop/enjoy the silence.abc": {
       "status": "needs-practice",
       "favorite": true,
@@ -5567,22 +2319,6 @@
       "playCount": 1,
       "createdAt": "2026-10-15T10:27:48.810Z"
     },
-    "pop/eurythmics/love is a stranger.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-10-15T10:27:48.810Z"
-    },
-    "pop/eurythmics/sisters are doin it for themselves.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-10-15T10:27:48.810Z"
-    },
     "pop/eurythmics/sweet dreams.abc": {
       "status": "needs-practice",
       "favorite": true,
@@ -5591,22 +2327,6 @@
       "playCount": 2,
       "createdAt": "2026-10-15T10:27:48.810Z",
       "updatedAt": "2026-11-02T14:03:47.055Z"
-    },
-    "pop/eurythmics/there must be an angel.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-10-15T10:27:48.810Z"
-    },
-    "pop/eurythmics/would i lie to you.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-10-15T10:27:48.810Z"
     },
     "pop/final_countdown.abc": {
       "status": "good",
@@ -5669,14 +2389,6 @@
       "playCount": 1,
       "createdAt": "2026-11-02T12:53:18.132Z",
       "updatedAt": "2026-11-02T13:05:09.349Z"
-    },
-    "pop/jamiroquai/space cowboy.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-02T12:53:18.132Z"
     },
     "pop/jamiroquai/virtual insanity.abc": {
       "status": "needs-practice",
@@ -5748,14 +2460,6 @@
       "createdAt": "2026-11-02T13:49:53.793Z",
       "updatedAt": "2026-11-04T02:00:18.264Z"
     },
-    "pop/tequila.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-01-18T20:46:38.367Z"
-    },
     "pop/the bangles/eternal flame.abc": {
       "status": "good",
       "favorite": true,
@@ -5781,28 +2485,12 @@
       "playCount": 1,
       "createdAt": "2026-10-15T10:27:48.810Z"
     },
-    "pop/the police/every little thing she does is magic.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-10-15T10:27:48.810Z"
-    },
     "pop/the police/message in a bottle.abc": {
       "status": null,
       "favorite": false,
       "notes": "",
       "lastPlayed": "2026-10-16T07:17:32.839Z",
       "playCount": 1,
-      "createdAt": "2026-10-15T10:27:48.810Z"
-    },
-    "pop/the police/roxanne.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
       "createdAt": "2026-10-15T10:27:48.810Z"
     },
     "pop/the police/walking on the moon.abc": {
@@ -5854,14 +2542,6 @@
       "playCount": 3,
       "createdAt": "2026-01-18T20:46:38.367Z"
     },
-    "puerto rican/duerme mi tesoro.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-10-24T11:46:54.432Z"
-    },
     "renaissance/ballet des baccanales.abc": {
       "status": null,
       "favorite": false,
@@ -5886,22 +2566,6 @@
       "playCount": 1,
       "createdAt": "2026-12-26T10:33:53.232Z"
     },
-    "renaissance/la volta.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-26T10:33:53.232Z"
-    },
-    "renaissance/les quatre branles.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-12-26T10:33:53.232Z"
-    },
     "renaissance/pavane belle qui tiens ma vie.abc": {
       "status": null,
       "favorite": false,
@@ -5909,14 +2573,6 @@
       "lastPlayed": "2026-12-26T10:38:20.927Z",
       "playCount": 1,
       "createdAt": "2026-12-26T10:33:53.232Z"
-    },
-    "romanian/tarancuta.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-10-24T11:46:54.431Z"
     },
     "russian/kalinka.abc": {
       "status": "good",
@@ -5950,22 +2606,6 @@
       "playCount": 1,
       "createdAt": "2026-07-01T03:19:53.475Z"
     },
-    "scottish/ae fond kiss.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-06T17:04:02.205Z"
-    },
-    "scottish/an fhideag airgid.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-06T17:04:02.205Z"
-    },
     "scottish/atholl_braes_1.abc": {
       "status": "good",
       "favorite": true,
@@ -5974,14 +2614,6 @@
       "playCount": 34,
       "createdAt": "2026-01-18T20:46:38.367Z",
       "updatedAt": "2026-11-12T06:41:58.237Z"
-    },
-    "scottish/aye waukin o.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-06T17:04:02.205Z"
     },
     "scottish/balquidder_lasses.abc": {
       "status": "good",
@@ -6051,22 +2683,6 @@
       "createdAt": "2026-01-18T20:46:38.367Z",
       "updatedAt": "2026-10-25T10:01:51.085Z"
     },
-    "scottish/franks_reel.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-01-18T20:46:38.367Z"
-    },
-    "scottish/hector the hero.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-06T17:04:02.205Z"
-    },
     "scottish/highland_fling.abc": {
       "status": null,
       "favorite": false,
@@ -6100,14 +2716,6 @@
       "playCount": 1,
       "createdAt": "2026-01-18T20:46:38.367Z"
     },
-    "scottish/loch lomond.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-06T17:04:02.205Z"
-    },
     "scottish/sweet_molly.abc": {
       "status": "practicing",
       "favorite": true,
@@ -6116,14 +2724,6 @@
       "playCount": 5,
       "createdAt": "2026-11-02T06:52:05.628Z",
       "updatedAt": "2026-11-02T07:00:33.911Z"
-    },
-    "scottish/the skye boat song.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-06T17:04:02.205Z"
     },
     "serbian/ljulja ljulja ljuska.abc": {
       "status": null,
@@ -6141,14 +2741,6 @@
       "playCount": 1,
       "createdAt": "2026-07-01T03:19:53.475Z"
     },
-    "slovenian/marko skace.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-10-24T11:46:54.431Z"
-    },
     "south african/shosholoza.abc": {
       "status": null,
       "favorite": false,
@@ -6165,14 +2757,6 @@
       "playCount": 3,
       "createdAt": "2026-01-18T20:46:38.367Z"
     },
-    "swedish/ack värmeland du sköna.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-10-07T08:05:12.813Z"
-    },
     "swedish/akta dig för flickor.abc": {
       "status": "practicing",
       "favorite": false,
@@ -6180,54 +2764,6 @@
       "lastPlayed": "2026-10-06T08:32:31.183Z",
       "playCount": 4,
       "createdAt": "2026-01-18T20:46:38.367Z"
-    },
-    "swedish/du gamla du fria.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-10-07T08:05:12.813Z"
-    },
-    "swedish/helan går.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-10-07T08:05:12.813Z"
-    },
-    "swedish/i sommarens soliga dagar.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-10-07T08:05:12.813Z"
-    },
-    "swiss/holdiridia.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-10-24T11:46:54.431Z"
-    },
-    "tanzanian/amezaliwa.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-10-24T11:46:54.432Z"
-    },
-    "thai/bua kao.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-08-03T13:22:39.548Z"
     },
     "trinidadian/jump in the line.abc": {
       "status": "practicing",
@@ -6246,30 +2782,6 @@
       "playCount": 16,
       "createdAt": "2026-08-31T03:23:32.151Z",
       "updatedAt": "2026-10-08T07:29:58.605Z"
-    },
-    "turkish/dandini dandini dastana.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-10-03T06:02:47.591Z"
-    },
-    "turkish/tin tin tinimini hanim.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-10-03T06:02:47.592Z"
-    },
-    "turkish/uskudara gider iken.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-08-01T08:03:26.600Z"
     },
     "tv/a-team.abc": {
       "status": "practicing",
@@ -6325,30 +2837,6 @@
       "createdAt": "2026-11-07T03:10:49.713Z",
       "updatedAt": "2026-11-12T12:52:59.207Z"
     },
-    "tv/casper.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.713Z"
-    },
-    "tv/cheers.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.713Z"
-    },
-    "tv/coronation street.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.713Z"
-    },
     "tv/cruel angels thesis.abc": {
       "status": "needs-practice",
       "favorite": true,
@@ -6358,22 +2846,6 @@
       "createdAt": "2026-11-07T03:10:49.713Z",
       "updatedAt": "2026-11-12T12:49:17.392Z"
     },
-    "tv/dallas.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.713Z"
-    },
-    "tv/daniel boone.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.713Z"
-    },
     "tv/detective_conan.abc": {
       "status": "good",
       "favorite": true,
@@ -6381,22 +2853,6 @@
       "lastPlayed": "2026-12-28T04:39:12.754Z",
       "playCount": 55,
       "createdAt": "2026-01-18T20:46:38.367Z"
-    },
-    "tv/diffrent strokes.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.713Z"
-    },
-    "tv/doctor who.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.713Z"
     },
     "tv/doraemon.abc": {
       "status": "needs-practice",
@@ -6406,22 +2862,6 @@
       "playCount": 1,
       "createdAt": "2026-11-07T03:10:49.713Z",
       "updatedAt": "2026-11-12T12:53:26.959Z"
-    },
-    "tv/eastenders.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.713Z"
-    },
-    "tv/fame.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.713Z"
     },
     "tv/fawlty towers.abc": {
       "status": "needs-practice",
@@ -6448,14 +2888,6 @@
       "playCount": 1,
       "createdAt": "2026-01-18T20:46:38.367Z"
     },
-    "tv/friends.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.713Z"
-    },
     "tv/futurama.abc": {
       "status": "practicing",
       "favorite": false,
@@ -6473,22 +2905,6 @@
       "playCount": 1,
       "createdAt": "2026-11-07T03:10:49.713Z",
       "updatedAt": "2026-11-12T12:54:17.264Z"
-    },
-    "tv/get smart.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.713Z"
-    },
-    "tv/gilligans island.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.713Z"
     },
     "tv/gummi bears.abc": {
       "status": "practicing",
@@ -6517,22 +2933,6 @@
       "createdAt": "2026-11-07T03:10:49.713Z",
       "updatedAt": "2026-11-12T12:55:12.735Z"
     },
-    "tv/hogans heroes.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.713Z"
-    },
-    "tv/huckleberry hound.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.713Z"
-    },
     "tv/i dream of jeannie.abc": {
       "status": "practicing",
       "favorite": true,
@@ -6551,52 +2951,12 @@
       "createdAt": "2026-11-07T03:10:49.713Z",
       "updatedAt": "2026-11-15T04:51:22.558Z"
     },
-    "tv/last of the summer wine.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.713Z"
-    },
-    "tv/laverne and shirley.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.713Z"
-    },
-    "tv/magnum pi.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.713Z"
-    },
-    "tv/mash.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.713Z"
-    },
     "tv/mission impossible.abc": {
       "status": null,
       "favorite": false,
       "notes": "",
       "lastPlayed": "2026-11-10T12:07:28.341Z",
       "playCount": 1,
-      "createdAt": "2026-11-07T03:10:49.713Z"
-    },
-    "tv/mr bean.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
       "createdAt": "2026-11-07T03:10:49.713Z"
     },
     "tv/pinky and the brain.abc": {
@@ -6634,30 +2994,6 @@
       "createdAt": "2026-11-07T03:10:49.713Z",
       "updatedAt": "2026-11-26T10:56:58.162Z"
     },
-    "tv/scooby doo.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.713Z"
-    },
-    "tv/sesame street.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.713Z"
-    },
-    "tv/sherlock.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.713Z"
-    },
     "tv/spider-man.abc": {
       "status": null,
       "favorite": false,
@@ -6684,46 +3020,6 @@
       "createdAt": "2026-11-07T03:10:49.713Z",
       "updatedAt": "2026-11-12T12:51:56.951Z"
     },
-    "tv/the addams family.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.713Z"
-    },
-    "tv/the andy griffith show.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.713Z"
-    },
-    "tv/the brady bunch.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.713Z"
-    },
-    "tv/the flintstones.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.713Z"
-    },
-    "tv/the munsters.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.713Z"
-    },
     "tv/the muppet show.abc": {
       "status": "needs-practice",
       "favorite": true,
@@ -6732,14 +3028,6 @@
       "playCount": 1,
       "createdAt": "2026-11-07T03:10:49.713Z",
       "updatedAt": "2026-11-12T12:59:04.230Z"
-    },
-    "tv/the odd couple.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.713Z"
     },
     "tv/the office.abc": {
       "status": null,
@@ -6767,14 +3055,6 @@
       "createdAt": "2026-11-07T03:10:49.713Z",
       "updatedAt": "2026-11-12T13:00:46.565Z"
     },
-    "tv/the vicar of dibley.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.713Z"
-    },
     "tv/the waltons.abc": {
       "status": "practicing",
       "favorite": true,
@@ -6784,46 +3064,6 @@
       "createdAt": "2026-11-07T03:10:49.713Z",
       "updatedAt": "2026-11-15T04:41:31.376Z"
     },
-    "tv/the wombles.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.713Z"
-    },
-    "tv/the x-files.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.713Z"
-    },
-    "tv/wallace and gromit.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.713Z"
-    },
-    "tv/woody woodpecker.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.713Z"
-    },
-    "tv/yakety sax.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.713Z"
-    },
     "tv/yu-gi-oh.abc": {
       "status": "needs-practice",
       "favorite": false,
@@ -6832,14 +3072,6 @@
       "playCount": 3,
       "createdAt": "2026-11-07T03:10:49.713Z",
       "updatedAt": "2026-11-20T07:37:29.467Z"
-    },
-    "ugandan/mwana wa nnyabo.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-08-01T08:54:31.908Z"
     },
     "ukrainian/nich yaka misyachna.abc": {
       "status": "good",
@@ -6874,60 +3106,12 @@
       "playCount": 1,
       "createdAt": "2026-01-18T20:46:38.367Z"
     },
-    "uruguayan/chiu chiu chiu.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-10-24T11:46:54.432Z"
-    },
-    "venezuelan/alma llanera.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-07T03:10:49.712Z"
-    },
-    "vietnamese/beo dat may troi.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-08-01T08:03:26.600Z"
-    },
-    "welsh/ar hyd y nos.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-06T17:04:02.205Z"
-    },
     "welsh/llwyn onn.abc": {
       "status": null,
       "favorite": false,
       "notes": "",
       "lastPlayed": "2026-12-06T06:28:52.278Z",
       "playCount": 1,
-      "createdAt": "2026-11-06T17:04:02.205Z"
-    },
-    "welsh/suo gan.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-06T17:04:02.205Z"
-    },
-    "welsh/tros y garreg.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
       "createdAt": "2026-11-06T17:04:02.205Z"
     },
     "yiddish/bei mir bist du schon.abc": {
@@ -6971,22 +3155,6 @@
       "playCount": 1,
       "createdAt": "2026-01-18T20:46:38.367Z"
     },
-    "yiddish/papirossen.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-06T17:04:02.205Z"
-    },
-    "yiddish/sheyn vi di levone.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-11-06T17:04:02.205Z"
-    },
     "zambian/kankuluwe.abc": {
       "status": null,
       "favorite": false,
@@ -6994,14 +3162,6 @@
       "lastPlayed": "2026-10-02T10:19:10.361Z",
       "playCount": 1,
       "createdAt": "2026-08-01T08:03:26.600Z"
-    },
-    "zimbabwean/walk with him.abc": {
-      "status": null,
-      "favorite": false,
-      "notes": "",
-      "lastPlayed": null,
-      "playCount": 0,
-      "createdAt": "2026-10-24T11:46:54.432Z"
     }
   },
   "collections": {},
