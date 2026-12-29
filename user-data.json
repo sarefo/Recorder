@@ -2074,8 +2074,8 @@
       "status": "practicing",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-11-25T05:41:19.337Z",
-      "playCount": 26,
+      "lastPlayed": "2026-12-29T05:25:21.202Z",
+      "playCount": 27,
       "createdAt": "2026-09-26T08:25:28.534Z"
     },
     "maori/te hokinga mai.abc": {
@@ -3189,6 +3189,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "latino/tango/por una cabeza.abc",
+      "timestamp": "2026-12-29T05:25:21.202Z"
+    },
+    {
       "filePath": "irish/londonderry air.abc",
       "timestamp": "2026-12-29T05:25:01.550Z"
     },
@@ -3263,10 +3267,6 @@
     {
       "filePath": "japanese/hashire kotaro.abc",
       "timestamp": "2026-12-28T08:05:16.093Z"
-    },
-    {
-      "filePath": "tv/biene maja.abc",
-      "timestamp": "2026-12-28T08:03:22.722Z"
     }
   ],
   "activity": {
@@ -4145,6 +4145,7 @@
       "greek/kritikos syrtos.abc": 3,
       "irish/londonderry air.abc": 1,
       "jazz/autumn leaves.abc": 1,
+      "latino/tango/por una cabeza.abc": 1,
       "pop/abba/gimme gimme gimme.abc": 1,
       "pop/jamiroquai/deeper underground.abc": 1,
       "pop/the bangles/eternal flame.abc": 1
