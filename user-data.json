@@ -2477,8 +2477,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-12-28T08:09:43.549Z",
-      "playCount": 11,
+      "lastPlayed": "2026-12-29T05:20:17.344Z",
+      "playCount": 12,
       "createdAt": "2026-11-02T13:15:10.953Z",
       "updatedAt": "2026-11-02T13:26:44.368Z"
     },
@@ -3181,6 +3181,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "pop/the bangles/eternal flame.abc",
+      "timestamp": "2026-12-29T05:20:17.344Z"
+    },
+    {
       "filePath": "greek/kritikos syrtos.abc",
       "timestamp": "2026-12-29T05:09:53.250Z"
     },
@@ -3207,10 +3211,6 @@
     {
       "filePath": "pop/abba/gimme gimme gimme.abc",
       "timestamp": "2026-12-29T04:55:03.303Z"
-    },
-    {
-      "filePath": "pop/the bangles/eternal flame.abc",
-      "timestamp": "2026-12-28T08:09:43.549Z"
     },
     {
       "filePath": "japanese/hama chidori.abc",
@@ -4132,8 +4132,9 @@
       "classical/bach/chorales/ein feste burg ist unser gott.abc": 4,
       "classical/bach/chorales/es ist das heil uns kommen her.abc": 6,
       "classical/bach/chorales/es ist genug.abc": 2,
-      "greek/kritikos syrtos.abc": 2,
-      "pop/abba/gimme gimme gimme.abc": 1
+      "greek/kritikos syrtos.abc": 3,
+      "pop/abba/gimme gimme gimme.abc": 1,
+      "pop/the bangles/eternal flame.abc": 1
     }
   },
   "statusLog": [
