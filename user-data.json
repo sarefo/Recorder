@@ -138,6 +138,14 @@
       "playCount": 2,
       "createdAt": "2026-09-22T12:46:37.240Z"
     },
+    "bulgarian/pustono ludo i mlado.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": "2026-12-29T06:02:04.033Z",
+      "playCount": 1,
+      "createdAt": "2026-12-29T06:02:04.033Z"
+    },
     "bulgarian/rusi kosi imam.abc": {
       "status": "needs-practice",
       "favorite": true,
@@ -3249,6 +3257,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "bulgarian/pustono ludo i mlado.abc",
+      "timestamp": "2026-12-29T06:02:04.033Z"
+    },
+    {
       "filePath": "bulgarian/sadi moma bela loza.abc",
       "timestamp": "2026-12-29T06:01:35.010Z"
     },
@@ -3323,10 +3335,6 @@
     {
       "filePath": "classical/bach/chorales/ein feste burg ist unser gott.abc",
       "timestamp": "2026-12-29T05:03:30.030Z"
-    },
-    {
-      "filePath": "classical/bach/chorales/es ist das heil uns kommen her.abc",
-      "timestamp": "2026-12-29T04:58:40.351Z"
     }
   ],
   "activity": {
@@ -4196,6 +4204,7 @@
       "yiddish/bei mir bist du schon.abc": 1
     },
     "2026-12-29": {
+      "bulgarian/pustono ludo i mlado.abc": 1,
       "bulgarian/sadi moma bela loza.abc": 1,
       "classical/bach/brandenburg/brandenburg 2 allegro.abc": 1,
       "classical/bach/chorales/christ lag in todesbanden.abc": 1,
