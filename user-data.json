@@ -1642,8 +1642,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-11-27T06:31:42.129Z",
-      "playCount": 45,
+      "lastPlayed": "2026-12-29T06:02:38.154Z",
+      "playCount": 46,
       "createdAt": "2026-01-18T20:46:38.366Z",
       "updatedAt": "2026-11-01T10:41:02.824Z"
     },
@@ -3257,6 +3257,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "italian/tarantella napoletana.abc",
+      "timestamp": "2026-12-29T06:02:38.154Z"
+    },
+    {
       "filePath": "bulgarian/pustono ludo i mlado.abc",
       "timestamp": "2026-12-29T06:02:04.033Z"
     },
@@ -3331,10 +3335,6 @@
     {
       "filePath": "classical/bach/chorales/es ist genug.abc",
       "timestamp": "2026-12-29T05:07:39.786Z"
-    },
-    {
-      "filePath": "classical/bach/chorales/ein feste burg ist unser gott.abc",
-      "timestamp": "2026-12-29T05:03:30.030Z"
     }
   ],
   "activity": {
@@ -4216,6 +4216,7 @@
       "greek/o your eyes are dark and beautiful.abc": 2,
       "greek/seikilos epitaph.abc": 3,
       "irish/londonderry air.abc": 1,
+      "italian/tarantella napoletana.abc": 1,
       "jazz/autumn leaves.abc": 1,
       "latino/tango/por una cabeza.abc": 3,
       "macedonian/oj jano jano.abc": 1,
