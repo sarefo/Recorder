@@ -2630,12 +2630,13 @@
       "createdAt": "2026-12-26T10:33:53.232Z"
     },
     "romanian/tarancuta.abc": {
-      "status": null,
-      "favorite": false,
+      "status": "needs-practice",
+      "favorite": true,
       "notes": "",
       "lastPlayed": "2026-12-29T06:00:13.668Z",
       "playCount": 1,
-      "createdAt": "2026-12-29T06:00:13.668Z"
+      "createdAt": "2026-12-29T06:00:13.668Z",
+      "updatedAt": "2026-12-29T06:00:39.374Z"
     },
     "russian/kalinka.abc": {
       "status": "good",
@@ -3145,6 +3146,15 @@
       "createdAt": "2026-08-01T08:03:26.600Z",
       "updatedAt": "2026-11-03T13:20:44.905Z"
     },
+    "ukrainian/reve ta stohne dnipr shyrokyi.abc": {
+      "status": "needs-practice",
+      "favorite": true,
+      "notes": "",
+      "lastPlayed": "2026-12-29T06:00:53.123Z",
+      "playCount": 1,
+      "createdAt": "2026-12-29T06:00:53.123Z",
+      "updatedAt": "2026-12-29T06:01:01.812Z"
+    },
     "unsorted/people united.abc": {
       "status": "practicing",
       "favorite": true,
@@ -3231,6 +3241,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "ukrainian/reve ta stohne dnipr shyrokyi.abc",
+      "timestamp": "2026-12-29T06:00:53.123Z"
+    },
+    {
       "filePath": "romanian/tarancuta.abc",
       "timestamp": "2026-12-29T06:00:13.668Z"
     },
@@ -3305,10 +3319,6 @@
     {
       "filePath": "pop/abba/gimme gimme gimme.abc",
       "timestamp": "2026-12-29T04:55:03.303Z"
-    },
-    {
-      "filePath": "japanese/hama chidori.abc",
-      "timestamp": "2026-12-28T08:08:44.005Z"
     }
   ],
   "activity": {
@@ -4195,7 +4205,8 @@
       "pop/abba/gimme gimme gimme.abc": 1,
       "pop/jamiroquai/deeper underground.abc": 1,
       "pop/the bangles/eternal flame.abc": 1,
-      "romanian/tarancuta.abc": 1
+      "romanian/tarancuta.abc": 1,
+      "ukrainian/reve ta stohne dnipr shyrokyi.abc": 1
     }
   },
   "statusLog": [
@@ -5323,6 +5334,16 @@
       "path": "manx/ny kirree fo niaghtey.abc",
       "status": "needs-practice",
       "at": "2026-12-29T06:00:06.125Z"
+    },
+    {
+      "path": "romanian/tarancuta.abc",
+      "status": "needs-practice",
+      "at": "2026-12-29T06:00:39.374Z"
+    },
+    {
+      "path": "ukrainian/reve ta stohne dnipr shyrokyi.abc",
+      "status": "needs-practice",
+      "at": "2026-12-29T06:01:01.812Z"
     }
   ],
   "marks": {
