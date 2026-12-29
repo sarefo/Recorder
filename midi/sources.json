@@ -3270,6 +3270,16 @@
     "source": "Generated waltz-romantic piano arrangement from ABC chords & melody",
     "style": "waltz-romantic"
   },
+  "pop/abba/gimme gimme gimme": {
+    "origin": "arranged",
+    "source": "Generated pop-groove piano arrangement from ABC chords & melody",
+    "style": "pop-groove"
+  },
+  "pop/abba/take a chance on me": {
+    "origin": "arranged",
+    "source": "Generated pop-groove piano arrangement from ABC chords & melody",
+    "style": "pop-groove"
+  },
   "pop/bert kaempfert/a swingin safari": {
     "origin": "arranged",
     "source": "Generated pop-groove piano arrangement from ABC chords & melody",

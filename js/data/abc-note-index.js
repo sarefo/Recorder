@@ -634,6 +634,8 @@ class AbcNoteIndex {
         "philippine/pamulinawen.abc": [67,69,70,71,72,74,76,77,79],
         "philippine/sitsiritsit alibangbang.abc": [67,69,71,72,74,76],
         "polish/dwa serduszka.abc": [1,62,64,65,67,69,70,72,74],
+        "pop/abba/gimme gimme gimme.abc": [60,63,65,67,68,70,72,75,77,79,80],
+        "pop/abba/take a chance on me.abc": [60,62,65,67,69,70,72,74,76,77],
         "pop/bert kaempfert/a swingin safari.abc": [60,62,63,64,65,67,68,69,70,71,72,73,75],
         "pop/bert kaempfert/tootie flutie.abc": [60,62,64,65,67,68,69,70,72,74],
         "pop/derniere danse.abc": [0,48,62,65,67,69,70,72,74,75,77,79],

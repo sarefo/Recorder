@@ -1,0 +1,17 @@
+X:1
+T:Take a Chance on Me
+C:Benny Andersson and Björn Ulvaeus (ABBA)
+O:Sweden, 1977
+N:From MIDI (hamienet 16424, 912). Transposed +6 (B to F) for C4-F5.
+M:4/4
+Q:1/4=108
+L:1/8
+%%MIDI gchord fcfcfcfc
+K:F
+F/G/ |"F"A c2 f3 ze/e/ |"F"d c2 A3 zF/G/ |"F"A c2 c3 zF/G/ |"F"A c2 "C"c3 zG/A/ |
+"C"B c2 e2 e eG/A/ |"C"B c2 c3 zG/A/ |"C"B c2 e2 e eG/A/ |"C"B A2 "F"A3 zG/A/ |
+"F"B c2 "Gm"c- c4- |"Gm"c2 z2 "C"z3 G/A/ |"C"B c2 "Gm"c- c4 |"C"z8 |
+"Gm"DG/G3/2 A2 G2 z |"Gm"DG/G3/2 A2 G2 z/G/ |"F"CF/F F/ G2 F3- |"F"F4 z4 |
+"Gm"DG/G G/ A2 G2 z |"Gm"DG/G3/2 A2 G2 z/G/ |"F"CF/F F/ G2 F3 |"F"z3 F/F/ Ac fz |
+"Dm"zd dd/d/ de/f3/2 z |"Bb"zd/d/ dd/d/ de/f3/2 d |"Dm"d3 d- "Bb"d2 "C"z2 |"Dm"zd dd/d/ de/f3/2 z |
+"Bb"zd dd/d/ de/f3/2 G/A/ |"Gm"B c2 c- c4- |"C"c2 z2 z3 G/A/ |"Gm"B c2 c- c4 |"C"z4 z3 |]

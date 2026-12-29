@@ -1,0 +1,18 @@
+X:1
+T:Gimme! Gimme! Gimme! (A Man After Midnight)
+C:Benny Andersson and Björn Ulvaeus (ABBA)
+O:Sweden, 1979
+N:From MIDI (hamienet 52660, 91252). Transposed +3 (Dm to Fm) for C4-Ab5.
+M:4/4
+Q:1/4=120
+L:1/8
+%%MIDI gchord fcfcfcfc
+K:Fm
+(3F/A/c/ f(3f/c/A/ |: "Fm"F4 z (3F/A/c/ f(3f/c/A/ | "Fm"F/G/A/B/ "Ab"c3 (3A/c/e/ a(3a/g/e/ |
+"Cm"c4 z (3G/c/e/ g(3f/c/A/ |1 "Fm"F4 z (3F/A/c/ f(3f/c/A/ :|2 "Fm"F8 |
+|: "Fm"f2 "Eb"e2 "Cm"c2 "Fm"BA | "Bb"B2 BA/B/- Bc FA | "Bb"B2 BA/B/- B2 FA |
+"Bb"BB Bc/B/- BA FE | "Fm"F6 z2 :|
+"Db"zG GG (3G2A2B2- | "Db"B4 z4 | "Bbm"zG GG (3G2A2B2- |
+"Bbm"B8- | "Fm/C"B8- | "C"B4 z4 |
+|: "Fm"FA FA "Db"FA cB- | "Eb"BA FA- "Fm"AF- FB- |
+"Db"BB AF "Fm"AF FF |1 "Eb"EC AF- "Fm"F2 z2 :|2 "Eb"EC AF- "Fm"F |]
