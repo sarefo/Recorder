@@ -1444,6 +1444,23 @@
       "createdAt": "2026-10-24T11:46:54.430Z",
       "updatedAt": "2026-11-02T06:08:35.579Z"
     },
+    "greek/o your eyes are dark and beautiful.abc": {
+      "status": "needs-practice",
+      "favorite": true,
+      "notes": "",
+      "lastPlayed": "2026-12-29T05:57:40.382Z",
+      "playCount": 1,
+      "createdAt": "2026-12-29T05:57:40.382Z",
+      "updatedAt": "2026-12-29T05:58:04.429Z"
+    },
+    "greek/seikilos epitaph.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": "2026-12-29T05:58:11.014Z",
+      "playCount": 1,
+      "createdAt": "2026-12-29T05:58:11.014Z"
+    },
     "hungarian/tavaszi szel vizet araszt.abc": {
       "status": "good",
       "favorite": true,
@@ -3189,6 +3206,14 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "greek/seikilos epitaph.abc",
+      "timestamp": "2026-12-29T05:58:11.014Z"
+    },
+    {
+      "filePath": "greek/o your eyes are dark and beautiful.abc",
+      "timestamp": "2026-12-29T05:57:40.382Z"
+    },
+    {
       "filePath": "latino/tango/por una cabeza.abc",
       "timestamp": "2026-12-29T05:25:21.202Z"
     },
@@ -3259,14 +3284,6 @@
     {
       "filePath": "yiddish/bei mir bist du schon.abc",
       "timestamp": "2026-12-28T08:05:20.812Z"
-    },
-    {
-      "filePath": "french/la vie en rose.abc",
-      "timestamp": "2026-12-28T08:05:18.567Z"
-    },
-    {
-      "filePath": "japanese/hashire kotaro.abc",
-      "timestamp": "2026-12-28T08:05:16.093Z"
     }
   ],
   "activity": {
@@ -4143,6 +4160,8 @@
       "classical/bach/chorales/es ist genug.abc": 2,
       "film/hisaishi/mononoke.abc": 1,
       "greek/kritikos syrtos.abc": 3,
+      "greek/o your eyes are dark and beautiful.abc": 2,
+      "greek/seikilos epitaph.abc": 3,
       "irish/londonderry air.abc": 1,
       "jazz/autumn leaves.abc": 1,
       "latino/tango/por una cabeza.abc": 3,
@@ -5266,6 +5285,11 @@
       "path": "classical/bach/chorales/christ lag in todesbanden.abc",
       "status": "needs-practice",
       "at": "2026-12-29T05:09:43.064Z"
+    },
+    {
+      "path": "greek/o your eyes are dark and beautiful.abc",
+      "status": "needs-practice",
+      "at": "2026-12-29T05:58:04.429Z"
     }
   ],
   "marks": {
