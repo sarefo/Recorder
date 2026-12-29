@@ -1,0 +1,15 @@
+X:1
+T:Tonkaya ryabina (The Slender Rowan Tree)
+O:Russia
+N:Lyrical traditional Russian folk waltz (Тонкая рябина), from flutetunes.com (id=827; melody MIDI diffed note by note). Chords derived in A minor.
+M:3/4
+Q:1/4=108
+L:1/8
+%%MIDI gchord fcc
+K:Am
+"Am"A4 c2 |"Am"e4 f2 |"Dm"e2 d4- |"Dm"d4 z2 |
+"G7"G2 B2 d2 |"G7"f4 e2 |"C"d2 c4- |"C"c4 z2 |
+"Am"A2 c2 e2 |"Am"a4 ga |"Dm"g2 f4- |"Dm"f4 z2 |
+"G7"g4 f2 |"E7"e4 d2 |"Am"e2 A4- |"Am"A4 z2 |
+"Am"A2 c2 e2 |"Am"a4 g2 |"Dm"g2 f4- |"Dm"f4 z2 |
+"G7"g4 a2 |"E7"e4 d2 |"Am"e2 a4- |"Am"a4 z2 |]

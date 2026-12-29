@@ -158,27 +158,37 @@ class GitHubSync {
 
         const commitMessage = `${semitones !== 0 ? 'Transpose' : 'Set'} ${title} ${parts.join(', ')}`;
 
-        // Keep paired midi/<path>.mid in sync with key & tempo changes in one atomic commit
-        const midiPath = this.player.backingSourceManager?.getEntry(filePath)?.midi || null;
-        let transformedMidi = null;
-        if (midiPath && typeof MidiAccompanimentSynth?.transformMidi === 'function') {
-            try {
-                const midiFile = await this.request(`${this.repoFileUrl(`midi/${midiPath}`)}?ref=${GitHubSync.BRANCH}`);
-                const rawMidi = GitHubSync.decodeBase64Bytes(midiFile.content);
-                transformedMidi = MidiAccompanimentSynth.transformMidi(rawMidi, { semitones, tempoPercent });
-            } catch (e) {
-                if (e.status !== 404) {
-                    console.warn(`[GitHubSync] Could not fetch/transform midi/${midiPath}:`, e);
+        // Keep paired midi/<path>.mid (and any named variants like .band.mid)
+        // in sync with key & tempo changes in one atomic commit
+        const midiPaths = this.player.backingSourceManager?.getAllMidiPaths?.(filePath) || [];
+        const transformedMidis = [];
+        if (midiPaths.length > 0 && typeof MidiAccompanimentSynth?.transformMidi === 'function') {
+            for (const midiPath of midiPaths) {
+                try {
+                    const midiFile = await this.request(`${this.repoFileUrl(`midi/${midiPath}`)}?ref=${GitHubSync.BRANCH}`);
+                    const rawMidi = GitHubSync.decodeBase64Bytes(midiFile.content);
+                    const transformed = MidiAccompanimentSynth.transformMidi(rawMidi, { semitones, tempoPercent });
+                    transformedMidis.push({ midiPath, bytes: transformed });
+                } catch (e) {
+                    if (e.status !== 404) {
+                        console.warn(`[GitHubSync] Could not fetch/transform midi/${midiPath}:`, e);
+                    }
                 }
             }
         }
 
-        if (transformedMidi) {
-            await this.commitFiles([
+        if (transformedMidis.length > 0) {
+            const filesToCommit = [
                 { path: `abc/${filePath}`, contentBase64: GitHubSync.encodeBase64Utf8(text) },
-                { path: `midi/${midiPath}`, contentBase64: GitHubSync.encodeBase64Bytes(transformedMidi) }
-            ], commitMessage);
-            this.rememberMidiSave(midiPath, transformedMidi);
+                ...transformedMidis.map(({ midiPath, bytes }) => ({
+                    path: `midi/${midiPath}`,
+                    contentBase64: GitHubSync.encodeBase64Bytes(bytes)
+                }))
+            ];
+            await this.commitFiles(filesToCommit, commitMessage);
+            for (const { midiPath, bytes } of transformedMidis) {
+                this.rememberMidiSave(midiPath, bytes);
+            }
             this.player.backingSourceManager?.invalidateFile(filePath);
         } else {
             await this.request(url, {

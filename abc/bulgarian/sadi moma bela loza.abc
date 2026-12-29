@@ -1,0 +1,13 @@
+X:1
+T:Sadi moma bela loza
+O:Bulgaria
+N:Traditional Bulgarian folk song in 7/8 (3+2+2), from flutetunes.com (id=1237; melody MIDI diffed note by note). Chords derived in A minor / G major modal harmony.
+M:7/8
+Q:1/8=252
+L:1/8
+%%MIDI gchord fzc2c2
+K:Am
+|: "C"c2d e3 d | "G"g2c d3 c | "Am"c/B/ z/A/ B "G"G4 | "G"G3 A3 B |
+"Am"c3 "G"B3 d | "Am"A3 A4 | "Am"A7 :|
+|: "G"d2c B2 A2 | "G"B2c BA G2 | "G"G3 A3 B | "Am"c3 "G"B2 d2 |
+"Am"A3 A4 |1 "G"d2c B4 :|2 "Am"A7 |]

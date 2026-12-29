@@ -1,0 +1,12 @@
+X:1
+T:O Your Eyes Are Dark and Beautiful
+O:Greece
+N:Traditional Greek folk song, from the mu-tech.org WorldTrad setting (O_your_eyes_are_darkbeautifl; melody MIDI diffed note by note; chords from its accompaniment). One pass of the A-B-B form in E minor (D4-B4).
+M:4/4
+Q:1/4=90
+L:1/8
+%%MIDI gchord bzzczzcz
+K:Em
+"Em"B2 BA "B7"AG AB |"C"G3 F GF E2 |"G"BB BA "B7"AG AB |"C"G3 F "Em"GF "A"E2 |
+"D"F2 zF F2 A2 |"Em"A G2 F "A"A2 E2 |"Bm"D2 E2 "D"F2 A2 |"G"A G2 F "A"A2 E2 |
+"D"F2 zF "D7"F2 A2 |"Em"A G2 F "Am"A2 E2 |"Bm"D2 E2 "G"F2 A2 |"Em"A G2 F "A"A2 "Em"E2 |]

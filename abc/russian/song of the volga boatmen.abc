@@ -1,0 +1,13 @@
+X:1
+T:Song of the Volga Boatmen (Ey, ukhnem!)
+O:Russia
+N:Traditional Russian folk work song (Эй, ухнем!), from the mu-tech.org WorldTrad setting (The_volga_boatmen; melody MIDI diffed note by note; chords from its accompaniment). Source's 1-beat lead-in removed; opening and closing refrains written concisely with repeats.
+M:4/4
+Q:1/4=96
+L:1/8
+%%MIDI gchord bzzczzcz
+K:Am
+|:"C"GE "Am"A2 "Em"E2 z2 |"C"GE "Am"A2 "Em"E2 z2 |"C"G2 "Am"c2 "Em"Bc/B/ "Am"A2 |"C"GE "Am"A2 "Em"E2 z2 :|
+"G"G3 G GF ED |"C"C2 "G"G2 "C"E2 z2 |"G"G3 G GF ED |"C"C2 "G"G2 "C"E2 z2 |
+"Am"A2 AA "Em"E2 E2 |"Am"c2 BA "Em"G2 E2 |"Am"A2 c2 "Em"Bc/B/ "Am"A2 |"C"GE "Am"A2 "Em"E2 z2 |
+"C"GE "Am"A2 "Em"E2 z2 |"C"GE "Am"A2 "Em"E2 z2 |"C"G2 "Am"c2 "Em"Bc/B/ "Am"A2 |"C"GE "Am"A2 "Em"E2 z2 |]

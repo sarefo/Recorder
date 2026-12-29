@@ -19,6 +19,7 @@ class MobileUI {
         this.overlayOpen = false;
         this.transposing = false;
         this.systemMenuOpen = false;
+        this.backingMenuOpen = false;
         this.abcBeforeTranspose = null;
         // Net shift from the tune file as loaded, kept across transpose sessions
         this.transposeSteps = 0;
@@ -63,18 +64,29 @@ class MobileUI {
                 this.endTransposeMode(false);
             } else if (e.key === 'Escape' && this.systemMenuOpen) {
                 this.setSystemMenuOpen(false);
+            } else if (e.key === 'Escape' && this.backingMenuOpen) {
+                this.setBackingMenuOpen(false);
             } else if (e.key === 'Enter' && this.transposing) {
                 this.endTransposeMode(true);
             }
         });
 
-        // Tapping anywhere outside the system popover closes it
+        // Tapping anywhere outside an open bar popover closes it
         document.addEventListener('pointerdown', (e) => {
-            if (!this.systemMenuOpen) return;
-            const panel = document.getElementById('mobile-system-panel');
-            const toggle = document.getElementById('system-toggle');
-            if (panel?.contains(e.target) || toggle?.contains(e.target)) return;
-            this.setSystemMenuOpen(false);
+            if (this.systemMenuOpen) {
+                const panel = document.getElementById('mobile-system-panel');
+                const toggle = document.getElementById('system-toggle');
+                if (!panel?.contains(e.target) && !toggle?.contains(e.target)) {
+                    this.setSystemMenuOpen(false);
+                }
+            }
+            if (this.backingMenuOpen) {
+                const panel = document.getElementById('mobile-backing-panel');
+                const pill = document.getElementById('backing-source-pill');
+                if (!panel?.contains(e.target) && !pill?.contains(e.target)) {
+                    this.setBackingMenuOpen(false);
+                }
+            }
         });
 
         // Rotating or resizing moves anchored bar buttons; keep open panels beside them
@@ -87,16 +99,21 @@ class MobileUI {
             if (systemPanel && systemPanel.classList.contains('open')) {
                 this.positionAnchoredPanel(systemPanel, document.getElementById('system-toggle'));
             }
+            const backingPanel = document.getElementById('mobile-backing-panel');
+            if (backingPanel && backingPanel.classList.contains('open')) {
+                this.positionAnchoredPanel(backingPanel, document.getElementById('backing-source-pill'));
+            }
         });
     }
 
     /**
-     * Closes the overlay or system popover (called when playback starts)
+     * Closes the overlay or bar popovers (called when playback starts)
      */
     collapseControls() {
-        if (this.player.isMobile && (this.overlayOpen || this.systemMenuOpen)) {
+        if (this.player.isMobile && (this.overlayOpen || this.systemMenuOpen || this.backingMenuOpen)) {
             this.overlayOpen = false;
             this.systemMenuOpen = false;
+            this.backingMenuOpen = false;
             this.applyMobileState();
         }
     }
@@ -129,6 +146,7 @@ class MobileUI {
         if (open) {
             this.endTransposeMode(true);
             this.systemMenuOpen = false;
+            this.backingMenuOpen = false;
         }
         this.overlayOpen = open;
         this.applyMobileState();
@@ -142,6 +160,7 @@ class MobileUI {
         if (open) {
             this.endTransposeMode(true);
             this.overlayOpen = false;
+            this.backingMenuOpen = false;
         }
         this.systemMenuOpen = open;
         this.applyMobileState();
@@ -155,6 +174,27 @@ class MobileUI {
     }
 
     /**
+     * Opens or closes the anchored accompaniment-version popover
+     * @param {boolean} open - Whether the popover should be open
+     */
+    setBackingMenuOpen(open) {
+        if (open) {
+            this.endTransposeMode(true);
+            this.overlayOpen = false;
+            this.systemMenuOpen = false;
+        }
+        this.backingMenuOpen = open;
+        this.applyMobileState();
+    }
+
+    /**
+     * Toggles the anchored accompaniment-version popover
+     */
+    toggleBackingMenu() {
+        this.setBackingMenuOpen(!this.backingMenuOpen);
+    }
+
+    /**
      * Shows or hides the whole bar (focus mode). Hiding also asks the browser
      * for real fullscreen when the app isn't already running fullscreen.
      * @param {boolean} hidden - Whether the bar should be hidden
@@ -164,6 +204,7 @@ class MobileUI {
         this.barHidden = hidden;
         this.overlayOpen = false;
         this.systemMenuOpen = false;
+        this.backingMenuOpen = false;
         this.player.settingsManager.set('mobileBarHidden', hidden);
 
         if (hidden) {
@@ -195,6 +236,7 @@ class MobileUI {
         this.transposing = true;
         this.overlayOpen = false;
         this.systemMenuOpen = false;
+        this.backingMenuOpen = false;
         this.applyMobileState();
     }
 
@@ -410,6 +452,15 @@ class MobileUI {
             }
         }
         this.updateSystemPanelState();
+
+        const backingPanel = document.getElementById('mobile-backing-panel');
+        if (backingPanel) {
+            const backingOpen = this.backingMenuOpen && !this.barHidden;
+            backingPanel.classList.toggle('open', backingOpen);
+            if (backingOpen) {
+                this.positionAnchoredPanel(backingPanel, document.getElementById('backing-source-pill'));
+            }
+        }
 
         const moreButton = document.getElementById('mobile-more-toggle');
         if (moreButton) {
@@ -721,6 +772,17 @@ class MobileUI {
             this.player.toggleBaroqueDiffHints();
         });
         systemPanel.appendChild(diffBtn);
+
+        // --- Backing version popover: ABC / Piano / Band / Orchestra / Audio ---
+        let backingPanel = byId('mobile-backing-panel');
+        if (!backingPanel) {
+            backingPanel = document.createElement('div');
+            backingPanel.id = 'mobile-backing-panel';
+            backingPanel.className = 'mobile-extras-row';
+            backingPanel.setAttribute('role', 'menu');
+            backingPanel.setAttribute('aria-label', 'Accompaniment version');
+            document.body.appendChild(backingPanel);
+        }
 
         // --- Restore button, only visible while the bar is hidden ---
         if (!byId('mobile-show-bar')) {

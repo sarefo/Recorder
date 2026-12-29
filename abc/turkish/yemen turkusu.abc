@@ -1,0 +1,15 @@
+X:1
+T:Yemen Türküsü (Havada Bulut Yok)
+O:Turkey
+N:Traditional Turkish folk lament (Yemen Song / Havada Bulut Yok), from the mu-tech.org WorldTrad setting (Yemen_Song; melody MIDI diffed note by note; chords from its accompaniment). Source's 1-beat lead-in removed so bar 1 begins cleanly on the melody.
+M:4/4
+Q:1/4=95
+L:1/8
+%%MIDI gchord bzzczzcz
+K:Am
+"C"c d2 e2 e3- |"C"e2 e3 e "G"dd- |"G"d d2 g2 "C"d2 e |"C"ce "F"d2 c "C"d2 e- |
+"C"e e3 e2 e2- |"C"ee "G"d d2 d d2 |"G"g2 g2 "C"d2 ec |"G"e d2 c d2 "C"e2 |
+"C"e3 e2 e3 |"C"e"G"d d2 d d2 g- |"G"g g2 d2 "C"e ce |"G"d2 ee dd "C"ce- |
+"C"ed d2 dd "G"cc |"C"B d2 c c2 cc |"C"BB "G"A c2 B B2 |"G"cB A "F"A2 B2 A- |
+"F"A A2 A3 A2- |"F"A2 A2 "Am"ee dd |"Am"c e2 d "G"d2 dd |"G"cc B d2 c "C"c2 |
+"C"cc BB A c2 B |"F"B2 cB A A2 B- |"F"BA A2 A3 A- |"Am"A2 A3 z3 |]

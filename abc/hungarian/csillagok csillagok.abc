@@ -1,0 +1,11 @@
+X:1
+T:Small Star (Csillagok, csillagok)
+O:Hungary
+N:Traditional Hungarian folk song, from the mu-tech.org WorldTrad setting (Small_Star; melody MIDI diffed note by note; chords from its accompaniment). Source is in A major; moved down a whole tone to G major (C4-C5) for recorder, with the final bar paying back the 1/8 pickup.
+M:4/4
+Q:1/4=112
+L:1/8
+%%MIDI gchord bzzczzcz
+K:G
+D |"G"^CD E2 "C"D2 G2 |"G"D2 "C"F2 E2 zE |"Am"_E=E F2 E2 D2 |"Am"C2 "C"E2 "G"D2 zD |
+"G"^CD E2 "C"D2 G2 |"G"D2 "C"c2 c2 "G"B2 |"G"B2 AA ^GA B2 |"G"G2 "C"c2 c2 "G"B2 |"G"B2 "Am"AA "D7"EF G"G"F |"G"G2 z4 z |]

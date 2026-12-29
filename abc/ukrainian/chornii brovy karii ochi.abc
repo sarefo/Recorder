@@ -1,0 +1,13 @@
+X:1
+T:Chornii Brovy, Karii Ochi (Black Brows, Brown Eyes)
+O:Ukraine
+N:Beloved Ukrainian lyrical folk waltz (Чорнії брови, карії очі), from the mu-tech.org WorldTrad setting (Black_Brows_Brown_Eyes; melody MIDI diffed note by note; chords from its accompaniment).
+M:3/4
+Q:1/4=80
+L:1/8
+%%MIDI gchord fcc
+K:Em
+"Em"E2 G2 B2 |"Em"e4 e2 |"B7"^d2 ^c2 ^d2 |"Em"e4 B2 |
+"Em"g2 f2 e2 |"Am"d4 c2 |"D"c2 B2 ^A2 |"Em"B4 z2 |
+|:"Em"B2 ^A2 B2 |"B7"f4 ^d2 |"B7"c2 B2 F2 |"Am"A4 G2 |
+"Am"G2 F2 E2 |"Em"c4 B2 |"B7"B2 F2 G2 |"Em"E4 z2 :|

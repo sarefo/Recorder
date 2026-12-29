@@ -319,7 +319,8 @@ class MidiPlayer {
         const statusTimer = setTimeout(() => {
             if (session === this.initSession) {
                 statusShown = true;
-                this.updateStatusDisplay(mode === 'audio' ? 'Loading audio backing…' : 'Loading MIDI piano…');
+                const label = this.backingSourceManager?.getModeLabel(mode, filePath) || BackingSourceManager.getModeLabel(mode);
+                this.updateStatusDisplay(mode === 'audio' ? 'Loading audio backing…' : `Loading ${label}…`);
             }
         }, 150);
 
@@ -363,7 +364,9 @@ class MidiPlayer {
 
         if (result.error) {
             console.warn(`[MidiPlayer] Failed to load ${result.mode} backing, falling back:`, result.error);
-            this.updateStatusDisplay(`${BackingSourceManager.getModeLabel(result.mode)} backing unavailable`);
+            const filePath = window.app?.fileManager?.currentFilePath || null;
+            const label = this.backingSourceManager?.getModeLabel(result.mode, filePath) || BackingSourceManager.getModeLabel(result.mode);
+            this.updateStatusDisplay(`${label} backing unavailable`);
             return;
         }
         if (!result.buffer) return;

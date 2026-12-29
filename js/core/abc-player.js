@@ -694,7 +694,7 @@ class AbcPlayer {
                     return false;
                 } else if (k === 'a') {
                     event.preventDefault();
-                    if (isDown) document.getElementById('backing-source-pill')?.click();
+                    if (isDown) this.uiControls?.cycleBackingSource?.();
                     return false;
                 } else if (k === 'g') {
                     event.preventDefault();

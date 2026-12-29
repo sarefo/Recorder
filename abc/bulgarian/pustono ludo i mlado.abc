@@ -1,0 +1,13 @@
+X:1
+T:Pustono ludo i mlado
+O:Bulgaria
+N:Traditional Bulgarian folk song, from the mu-tech.org WorldTrad setting (Pustono_ludo_i_mlado; melody MIDI diffed note by note; chords from its accompaniment). Source's 1-beat lead-in removed.
+M:4/4
+Q:1/4=110
+L:1/8
+%%MIDI gchord fzczfzcz
+K:Am
+"C"cB cd ec de |"C"ee ze dd cd |"C"ec de ee ze |"C"cB cd ec de |
+"C"ee ze "G"dd cc |"G"BG "Am"AA A A2 A |
+|:"G"g2 ee "C"de dc |"Am"c A2 c "C"c4 |"G"g2 ee "C"de dc |"G"cA A2 "Am"A4 :|
+|:"G"GA AG "C"c2 c2 |"G"GA AG "C"c2 c2 |"Am"c2 dc e2 dc |"G"cA A2 "Am"A4 :|

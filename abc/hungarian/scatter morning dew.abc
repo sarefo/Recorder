@@ -1,0 +1,11 @@
+X:1
+T:Scatter Morning Dew
+O:Hungary
+N:Traditional Hungarian folk dance song, from the mu-tech.org WorldTrad setting (scatter_morning_dew; melody MIDI diffed note by note; chords from its accompaniment). Source's 1-beat lead-in removed; B section repeats cleanly.
+M:4/4
+Q:1/4=118
+L:1/8
+%%MIDI gchord fzczfzcz
+K:G
+"G"Bd ^cd Bd ^cd |"Am"e2 c2 A4 |"Am"Ac Bc Ac Bc |"G"d2 B2 G4 |
+|:"G"BG D2 BG D2 |"Bm"B3/2B/ cB "Am"A2 z2 |"D"AF D2 AF D2 |"D"A3/2A/ BA "G"G2 z2 :|

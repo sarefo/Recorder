@@ -1,0 +1,12 @@
+X:1
+T:Gerakina (Yerakina)
+O:Greece
+N:Traditional Greek Kalamatianos dance song (Γερακίνα), from the mu-tech.org WorldTrad setting (melody MIDI diffed note by note; chords from its accompaniment). Source encodes the 7/8 dance in 4/4 at double note values in E major; here written in authentic 7/8 (3+2+2) and transposed up a minor third to G major (G4-E5) for recorder.
+M:7/8
+Q:1/8=240
+L:1/8
+%%MIDI gchord fzc2c2
+K:G
+"G"B2c d2 "C"ed | "G"B4 z3 | "G"B2c d2 ed | "G"B2A BAG2 |
+"G"G3 AB AG | "Am"A4 z3 | "G"d2c B2 "Am"A2 | "G"G2A "Am"Bcd c |
+|: "G"B2B "Am"A2 AG | "G"B3 B"C"cd c | "G"B2B "Am"A2 A2 |1 "G"G3 B"C"cd c :|2 "G"G3 z4 |]

@@ -1,0 +1,12 @@
+X:1
+T:Kukułeczka (Little Cuckoo)
+O:Poland
+N:Traditional Polish folk song (Kukułeczka kuka), from the mu-tech.org WorldTrad setting (Kukuleczka; melody MIDI diffed note by note; chords from its accompaniment). Source's 1-beat lead-in removed.
+M:3/4
+Q:1/4=132
+L:1/8
+%%MIDI gchord fcc
+K:F
+|:"C7"CE G2 G2 |"F"c2 A4 |"C7"BA G2 c2 |"F"AA F4 :|
+"F"fz A4 |"F"fz A4 |"C7"ed c4 |"C7"ed c4 |
+"F"AA A3 F |"F"FE FA GF |"C7"EF GC DE |"F"F2 F2 z2 |]

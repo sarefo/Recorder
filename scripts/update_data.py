@@ -135,7 +135,11 @@ def generate_abc_file_list():
                 }
 
                 # Optional full MIDI accompaniment sidecar: midi/<stem>.mid
-                midi_full = os.path.join(midi_dir, *stem.split('/')) + '.mid'
+                # plus optional named variants: midi/<stem>.<variant>.mid
+                stem_parts = stem.split('/')
+                midi_base_dir = os.path.join(midi_dir, *stem_parts[:-1]) if len(stem_parts) > 1 else midi_dir
+                base_name = stem_parts[-1]
+                midi_full = os.path.join(midi_base_dir, base_name + '.mid')
                 if os.path.isfile(midi_full):
                     entry["midi"] = stem + '.mid'
                     entry["midiHash"] = content_hash(midi_full)
@@ -146,6 +150,40 @@ def generate_abc_file_list():
                         if src_info.get("source"):
                             entry["midiSource"] = src_info["source"]
                     midi_count += 1
+
+                # Scan for multi-version variants: <base_name>.<variant>.mid
+                if os.path.isdir(midi_base_dir):
+                    variant_prefix = base_name + '.'
+                    variants = []
+                    for fname in sorted(os.listdir(midi_base_dir)):
+                        if not fname.endswith('.mid') or not fname.startswith(variant_prefix):
+                            continue
+                        var_id = fname[len(variant_prefix):-4]
+                        # Only match clean single-segment variant IDs (e.g. band, orchestra, folk)
+                        if not var_id or '.' in var_id or not re.match(r'^[a-z0-9_-]+$', var_id):
+                            continue
+                        var_full = os.path.join(midi_base_dir, fname)
+                        if not os.path.isfile(var_full):
+                            continue
+                        var_rel = (stem[:len(stem) - len(base_name)] + fname).replace('\\', '/')
+                        var_src_key = stem + '.' + var_id
+                        var_src = midi_sources.get(var_src_key)
+                        label = (var_src.get("label") if isinstance(var_src, dict) and var_src.get("label")
+                                 else var_id.replace('_', ' ').replace('-', ' ').title())
+                        v_entry = {
+                            "id": var_id,
+                            "label": label,
+                            "file": var_rel,
+                            "hash": content_hash(var_full)
+                        }
+                        if isinstance(var_src, dict):
+                            if var_src.get("origin"):
+                                v_entry["origin"] = var_src["origin"]
+                            if var_src.get("source"):
+                                v_entry["source"] = var_src["source"]
+                        variants.append(v_entry)
+                    if variants:
+                        entry["midiVariants"] = variants
 
                 # Optional baked audio backing sidecar: audio/<stem>.(opus|mp3|m4a|ogg|wav)
                 for ext in audio_exts:

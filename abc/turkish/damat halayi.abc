@@ -1,0 +1,12 @@
+X:1
+T:Damat Halayı
+O:Turkey
+N:Traditional Turkish wedding folk dance (Groom's Halay), from flutetunes.com (id=4724; melody MIDI diffed note by note). Written at twice the source note values (sixteenths as eighths, 2/4 as 4/4 at Q:1/4=168) for clean reading on recorder; chords derived in G major.
+M:4/4
+Q:1/4=168
+L:1/8
+%%MIDI gchord fzczfzcz
+K:G
+|:"G"DG GG G2 Bc |"D"d2 cB A4 |"G"Bc BA "C"B2 c2 |"D"Bc BA "G"G2 z2 :|
+"G"dc d2 "D"A4 |"G"Bc BA "D"GA Bc |"G"dc d2 "D"A4 |"D"Bc BA "G"G2 z2 |
+"D"FG FG FG FG |"D"A2 z6 |"D"FG FG FG FG |"G"A2 z6 |]

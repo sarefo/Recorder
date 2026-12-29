@@ -65,17 +65,122 @@ class BackingSourceManager {
 
     /**
      * Lists available backing modes for the given tune path.
-     * Always includes 'abc'. Adds 'midi' and/or 'audio' when present.
+     * Always includes 'abc'. Adds 'midi' (default piano), any 'midi:<variant>'
+     * versions from `entry.midiVariants`, and/or 'audio' when present.
      *
      * @param {string|null} filePath
-     * @returns {string[]} Subset of ['abc', 'midi', 'audio']
+     * @returns {string[]} e.g. ['abc', 'midi', 'midi:band']
      */
     getAvailableModes(filePath) {
         const modes = ['abc'];
         const entry = this.getEntry(filePath);
         if (entry?.midi) modes.push('midi');
+        if (Array.isArray(entry?.midiVariants)) {
+            for (const v of entry.midiVariants) {
+                if (v?.id && v?.file) {
+                    modes.push(`midi:${v.id}`);
+                }
+            }
+        }
         if (entry?.audio) modes.push('audio');
         return modes;
+    }
+
+    /**
+     * Returns whether the given tune has multiple MIDI versions (e.g. Piano + Band).
+     * @param {string|null} filePath
+     * @returns {boolean}
+     */
+    hasMultipleMidiVersions(filePath) {
+        const entry = this.getEntry(filePath);
+        return Boolean(entry?.midi && Array.isArray(entry?.midiVariants) && entry.midiVariants.length > 0);
+    }
+
+    /**
+     * Returns metadata describing a backing mode for the given tune.
+     * @param {string|null} filePath
+     * @param {string} mode - 'abc' | 'midi' | 'midi:<variant>' | 'audio'
+     * @returns {{ id: string, label: string, kind: 'abc'|'midi'|'audio', detail: string, midiPath: string|null, midiHash: string|null }}
+     */
+    getModeDescriptor(filePath, mode) {
+        const entry = this.getEntry(filePath);
+        if (mode === 'audio') {
+            return {
+                id: 'audio',
+                label: 'Audio',
+                kind: 'audio',
+                detail: 'Baked realistic audio backing (supports tempo & key stretching)',
+                midiPath: null,
+                midiHash: null
+            };
+        }
+        if (mode && mode.startsWith('midi:')) {
+            const varId = mode.slice(5);
+            const variant = Array.isArray(entry?.midiVariants)
+                ? entry.midiVariants.find(v => v?.id === varId)
+                : null;
+            const fallbackLabel = varId.replace(/[_-]+/g, ' ').replace(/\b\w/g, c => c.toUpperCase());
+            return {
+                id: mode,
+                label: variant?.label || fallbackLabel,
+                kind: 'midi',
+                detail: variant?.source || `${variant?.label || fallbackLabel} MIDI accompaniment`,
+                midiPath: variant?.file || null,
+                midiHash: variant?.hash || null
+            };
+        }
+        if (mode === 'midi') {
+            const hasVariants = this.hasMultipleMidiVersions(filePath);
+            return {
+                id: 'midi',
+                label: hasVariants ? 'Piano' : 'MIDI',
+                kind: 'midi',
+                detail: entry?.midiSource
+                    ? `Piano accompaniment — ${entry.midiSource}`
+                    : 'Full expressive MIDI piano accompaniment',
+                midiPath: entry?.midi || null,
+                midiHash: entry?.midiHash || null
+            };
+        }
+        return {
+            id: 'abc',
+            label: 'ABC',
+            kind: 'abc',
+            detail: 'Built-in ABC chord accompaniment',
+            midiPath: null,
+            midiHash: null
+        };
+    }
+
+    /**
+     * Returns the display label for a backing mode on a specific tune.
+     * @param {string} mode
+     * @param {string|null} [filePath=null]
+     * @returns {string}
+     */
+    getModeLabel(mode, filePath = null) {
+        if (filePath) {
+            return this.getModeDescriptor(filePath, mode).label;
+        }
+        return BackingSourceManager.getModeLabel(mode);
+    }
+
+    /**
+     * Returns all MIDI repo-relative paths associated with a tune (base + variants).
+     * @param {string|null} filePath
+     * @returns {string[]}
+     */
+    getAllMidiPaths(filePath) {
+        const entry = this.getEntry(filePath);
+        if (!entry) return [];
+        const paths = [];
+        if (entry.midi) paths.push(entry.midi);
+        if (Array.isArray(entry.midiVariants)) {
+            for (const v of entry.midiVariants) {
+                if (v?.file) paths.push(v.file);
+            }
+        }
+        return paths;
     }
 
     /**
@@ -90,10 +195,10 @@ class BackingSourceManager {
     /**
      * Gets the active backing mode for a tune:
      * 1. Saved per-tune user preference (if still available on this tune)
-     * 2. Smart default: richest available ('audio' -> 'midi' -> 'abc')
+     * 2. Smart default: richest available ('audio' -> first 'midi:<variant>' -> 'midi' -> 'abc')
      *
      * @param {string|null} filePath
-     * @returns {'abc'|'midi'|'audio'}
+     * @returns {string}
      */
     getModeForFile(filePath) {
         const available = this.getAvailableModes(filePath);
@@ -107,6 +212,8 @@ class BackingSourceManager {
 
         // Default to richest available source
         if (available.includes('audio')) return 'audio';
+        const firstVariant = available.find(m => m.startsWith('midi:'));
+        if (firstVariant) return firstVariant;
         if (available.includes('midi')) return 'midi';
         return 'abc';
     }
@@ -115,8 +222,8 @@ class BackingSourceManager {
      * Sets and persists the user's chosen backing mode for a specific tune.
      *
      * @param {string|null} filePath
-     * @param {'abc'|'midi'|'audio'} mode
-     * @returns {'abc'|'midi'|'audio'} The effective mode applied
+     * @param {string} mode
+     * @returns {string} The effective mode applied
      */
     setModeForFile(filePath, mode) {
         const available = this.getAvailableModes(filePath);
@@ -136,7 +243,7 @@ class BackingSourceManager {
     /**
      * Cycles to the next available backing mode for the given tune.
      * @param {string|null} filePath
-     * @returns {'abc'|'midi'|'audio'}
+     * @returns {string}
      */
     cycleModeForFile(filePath) {
         const available = this.getAvailableModes(filePath);
@@ -147,16 +254,17 @@ class BackingSourceManager {
     }
 
     /**
-     * Human-readable short label for UI badges/buttons.
-     * @param {'abc'|'midi'|'audio'} mode
+     * Human-readable short label for UI badges/buttons when no file context is passed.
+     * @param {string} mode
      * @returns {string}
      */
     static getModeLabel(mode) {
-        switch (mode) {
-            case 'midi': return 'MIDI';
-            case 'audio': return 'Audio';
-            default: return 'ABC';
+        if (mode === 'audio') return 'Audio';
+        if (mode === 'midi') return 'MIDI';
+        if (mode && mode.startsWith('midi:')) {
+            return mode.slice(5).replace(/[_-]+/g, ' ').replace(/\b\w/g, c => c.toUpperCase());
         }
+        return 'ABC';
     }
 
     /**
@@ -204,9 +312,10 @@ class BackingSourceManager {
 
         const renderPromise = (async () => {
             let buffer = null;
-            if (mode === 'midi' && entry.midi) {
-                const url = entry.midiHash ? `midi/${entry.midi}?v=${entry.midiHash}` : `midi/${entry.midi}`;
-                const bytes = await this._fetchMidiBytes(url, entry.midi);
+            const desc = this.getModeDescriptor(filePath, mode);
+            if (desc.kind === 'midi' && desc.midiPath) {
+                const url = desc.midiHash ? `midi/${desc.midiPath}?v=${desc.midiHash}` : `midi/${desc.midiPath}`;
+                const bytes = await this._fetchMidiBytes(url, desc.midiPath);
                 if (shouldAbort()) return null;
                 buffer = await MidiAccompanimentSynth.render(audioContext, bytes, {
                     tempoPercent,
@@ -215,7 +324,7 @@ class BackingSourceManager {
                     gain: 0.90,
                     shouldAbort
                 });
-            } else if (mode === 'audio' && entry.audio) {
+            } else if (desc.kind === 'audio' && entry.audio) {
                 const url = entry.audioHash ? `audio/${entry.audio}?v=${entry.audioHash}` : `audio/${entry.audio}`;
                 const rawBuffer = await this._fetchAudioBuffer(audioContext, url);
                 if (shouldAbort()) return null;
@@ -332,15 +441,15 @@ class BackingSourceManager {
         for (const key of [...this._renderedCache.keys()]) {
             if (key.startsWith(prefix)) this._renderedCache.delete(key);
         }
-        const entry = this.getEntry(filePath);
-        if (entry?.midi) {
-            const needle = `midi/${entry.midi}`;
+        for (const midiPath of this.getAllMidiPaths(filePath)) {
+            const needle = `midi/${midiPath}`;
             for (const key of [...this._midiBytesCache.keys()]) {
                 if (key === needle || key.startsWith(`${needle}?`)) {
                     this._midiBytesCache.delete(key);
                 }
             }
         }
+        const entry = this.getEntry(filePath);
         if (entry?.audio) {
             const needle = `audio/${entry.audio}`;
             for (const key of [...this._audioBufferCache.keys()]) {
