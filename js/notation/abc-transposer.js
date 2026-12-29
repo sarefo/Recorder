@@ -16,7 +16,7 @@ class AbcTransposer {
     static FIFTHS = 'FCGDAEB';
     static MODES = { '': 0, maj: 0, ion: 0, mix: -1, dor: -2, m: -3, min: -3, aeo: -3, phr: -4, loc: -5, lyd: 1 };
     static ACCIDENTALS = { '^^': 2, '^': 1, '=': 0, '_': -1, '__': -2 };
-    static KEY_PATTERN = /^(\s*)(?:([A-G][#b]?)(?![a-z=]))?(\s*)(maj[a-z]*|min[a-z]*|ion[a-z]*|aeo[a-z]*|mix[a-z]*|dor[a-z]*|phr[a-z]*|lyd[a-z]*|loc[a-z]*|m(?![a-z=]))?(\s*)(exp\b\s*)?((?:(?:\^\^|\^|__|_|=)[a-gA-G]\s*)*)(.*)$/;
+    static KEY_PATTERN = /^(\s*)(?:([A-G][#b]?)(?:(\s*)((?:[Mm][Aa][Jj]|[Mm][Ii][Nn]|[Ii][Oo][Nn]|[Aa][Ee][Oo]|[Mm][Ii][Xx]|[Dd][Oo][Rr]|[Pp][Hh][Rr]|[Ll][Yy][Dd]|[Ll][Oo][Cc])[A-Za-z]*|[Mm](?![A-Za-z]))|(?![A-Za-z])))?(\s*)([Ee][Xx][Pp]\b\s*)?((?:(?:\^\^|\^|__|_|=)[a-gA-G]\s*)*)(.*)$/;
     static NOTE_PATTERN = /(\^\^|\^|__|_|=)?([A-Ga-g])([,']*)/y;
 
     /**
@@ -57,8 +57,9 @@ class AbcTransposer {
             for (const value of values) {
                 const match = value.match(this.KEY_PATTERN);
                 if (!match) continue;
-                const [, , tonic = 'C', , mode = '', , , extras] = match;
-                keys.push({ tonic, mode, extras });
+                const [, , tonic, , mode = '', , , extras] = match;
+                if (!tonic && !extras) continue;
+                keys.push({ tonic: tonic || 'C', mode, extras });
             }
         }
         if (!keys.length) keys.push({ tonic: 'C', mode: '', extras: '' });
@@ -229,7 +230,7 @@ class AbcTransposer {
      * @private
      */
     static transposeKeyField(value, state) {
-        const [, lead, tonic, gap, mode = '', modeGap, exp, extras, tail] = value.match(this.KEY_PATTERN);
+        const [, lead, tonic, gap = '', mode = '', modeGap = '', exp, extras, tail] = value.match(this.KEY_PATTERN);
         if (!tonic && !extras) return value;
 
         // abcjs reads "exp" as an addition to the key, so that is what is transposed
@@ -257,8 +258,9 @@ class AbcTransposer {
         state.steps = steps;
 
         const list = written.join(/\s/.test(extras.trim()) ? ' ' : '');
-        const tailGap = tail && list ? ' ' : '';
-        return `${lead}${name}${gap}${mode}${list ? modeGap : ''}${list}${tailGap}${tail}`;
+        const listPrefix = list ? modeGap : '';
+        const tailGap = tail ? (list ? ' ' : (modeGap || (/\s$/.test(extras) ? ' ' : ''))) : '';
+        return `${lead}${name}${gap}${mode}${listPrefix}${list}${tailGap}${tail}`;
     }
 
     /**
