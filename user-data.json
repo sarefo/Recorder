@@ -325,8 +325,8 @@
       "status": null,
       "favorite": false,
       "notes": "",
-      "lastPlayed": "2026-11-04T15:41:02.533Z",
-      "playCount": 1,
+      "lastPlayed": "2026-12-29T05:24:25.505Z",
+      "playCount": 2,
       "createdAt": "2026-11-04T15:39:53.916Z"
     },
     "classical/bach/brandenburg/brandenburg 3 allegro.abc": {
@@ -3181,6 +3181,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "classical/bach/brandenburg/brandenburg 2 allegro.abc",
+      "timestamp": "2026-12-29T05:24:25.505Z"
+    },
+    {
       "filePath": "film/hisaishi/mononoke.abc",
       "timestamp": "2026-12-29T05:22:40.272Z"
     },
@@ -3255,10 +3259,6 @@
     {
       "filePath": "pop/game/monkey island.abc",
       "timestamp": "2026-12-28T07:28:09.164Z"
-    },
-    {
-      "filePath": "jazz/moon river.abc",
-      "timestamp": "2026-12-28T07:25:29.602Z"
     }
   ],
   "activity": {
@@ -4128,6 +4128,7 @@
       "yiddish/bei mir bist du schon.abc": 1
     },
     "2026-12-29": {
+      "classical/bach/brandenburg/brandenburg 2 allegro.abc": 1,
       "classical/bach/chorales/christ lag in todesbanden.abc": 1,
       "classical/bach/chorales/ein feste burg ist unser gott.abc": 4,
       "classical/bach/chorales/es ist das heil uns kommen her.abc": 6,
