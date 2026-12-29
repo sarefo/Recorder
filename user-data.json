@@ -1461,6 +1461,15 @@
       "createdAt": "2026-10-24T11:46:54.430Z",
       "updatedAt": "2026-11-02T06:08:35.579Z"
     },
+    "greek/misirlou.abc": {
+      "status": "needs-practice",
+      "favorite": true,
+      "notes": "",
+      "lastPlayed": "2026-12-29T06:22:40.082Z",
+      "playCount": 1,
+      "createdAt": "2026-12-29T06:22:40.082Z",
+      "updatedAt": "2026-12-29T06:22:50.687Z"
+    },
     "greek/o your eyes are dark and beautiful.abc": {
       "status": "needs-practice",
       "favorite": true,
@@ -1477,6 +1486,22 @@
       "lastPlayed": "2026-12-29T05:58:11.014Z",
       "playCount": 1,
       "createdAt": "2026-12-29T05:58:11.014Z"
+    },
+    "greek/sirtaki.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": "2026-12-29T06:23:01.050Z",
+      "playCount": 1,
+      "createdAt": "2026-12-29T06:23:01.050Z"
+    },
+    "greek/yerakina.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": "2026-12-29T06:22:26.540Z",
+      "playCount": 1,
+      "createdAt": "2026-12-29T06:22:26.540Z"
     },
     "hungarian/tavaszi szel vizet araszt.abc": {
       "status": "good",
@@ -3258,6 +3283,18 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "greek/sirtaki.abc",
+      "timestamp": "2026-12-29T06:23:01.050Z"
+    },
+    {
+      "filePath": "greek/misirlou.abc",
+      "timestamp": "2026-12-29T06:22:40.082Z"
+    },
+    {
+      "filePath": "greek/yerakina.abc",
+      "timestamp": "2026-12-29T06:22:26.540Z"
+    },
+    {
       "filePath": "bulgarian/sadi moma bela loza.abc",
       "timestamp": "2026-12-29T06:21:41.064Z"
     },
@@ -3324,18 +3361,6 @@
     {
       "filePath": "greek/kritikos syrtos.abc",
       "timestamp": "2026-12-29T05:09:53.250Z"
-    },
-    {
-      "filePath": "japanese/edo komoriuta.abc",
-      "timestamp": "2026-12-29T05:09:51.531Z"
-    },
-    {
-      "filePath": "classical/bach/chorales/christ lag in todesbanden.abc",
-      "timestamp": "2026-12-29T05:08:54.804Z"
-    },
-    {
-      "filePath": "classical/bach/chorales/es ist genug.abc",
-      "timestamp": "2026-12-29T05:07:39.786Z"
     }
   ],
   "activity": {
@@ -4214,8 +4239,11 @@
       "classical/bach/chorales/es ist genug.abc": 2,
       "film/hisaishi/mononoke.abc": 1,
       "greek/kritikos syrtos.abc": 3,
+      "greek/misirlou.abc": 1,
       "greek/o your eyes are dark and beautiful.abc": 2,
       "greek/seikilos epitaph.abc": 3,
+      "greek/sirtaki.abc": 1,
+      "greek/yerakina.abc": 1,
       "irish/londonderry air.abc": 1,
       "italian/tarantella napoletana.abc": 1,
       "jazz/autumn leaves.abc": 1,
@@ -5369,6 +5397,11 @@
       "path": "bulgarian/sadi moma bela loza.abc",
       "status": "needs-practice",
       "at": "2026-12-29T06:22:12.327Z"
+    },
+    {
+      "path": "greek/misirlou.abc",
+      "status": "needs-practice",
+      "at": "2026-12-29T06:22:50.687Z"
     }
   ],
   "marks": {
