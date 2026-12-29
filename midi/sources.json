@@ -266,11 +266,13 @@
     "url": "https://bitmidi.com/bach-brandenburg-menuetto-mid"
   },
   "classical/bach/brandenburg/brandenburg 2 allegro": {
-    "matchPct": 100,
-    "mode": "global",
     "origin": "midi",
-    "source": "BitMidi (brandenburg-concerto-nr-2-bwv-1047-mid, 100% align)",
-    "url": "https://bitmidi.com/brandenburg-concerto-nr-2-bwv-1047-mid"
+    "style": "baroque-orchestra-score",
+    "instruments": "Harpsichord, Viola, String Ensemble 1, Cello, Contrabass",
+    "source": "BitMidi Baroque orchestra score (Harpsichord, Viola, String Ensemble 1, Cello, Contrabass, 100% align)",
+    "url": "https://bitmidi.com/brandenburg-concerto-nr-2-bwv-1047-mid",
+    "matchPct": 100,
+    "mode": "global"
   },
   "classical/bach/brandenburg/brandenburg 2 allegro assai": {
     "matchPct": 100,
@@ -914,11 +916,10 @@
     "style": "cinematic-lyrical"
   },
   "film/circle of life": {
-    "matchPct": 82,
-    "mode": "global",
-    "origin": "midi",
-    "source": "BitMidi (john-circle-of-life-k-mid, 82% align)",
-    "url": "https://bitmidi.com/john-circle-of-life-k-mid"
+    "origin": "arranged",
+    "style": "cinematic-orchestra",
+    "instruments": "String Ensemble 1, Orchestral Harp, Cello, Acoustic Grand Piano",
+    "source": "Generated cinematic-orchestra ensemble (String Ensemble 1, Orchestral Harp, Cello, Acoustic Grand Piano) from ABC chords & melody"
   },
   "film/colonel bogey": {
     "matchPct": 98,
@@ -977,11 +978,10 @@
     "url": "https://bitmidi.com/joe-hisaishi-merry-go-round-of-life-howls-moving-castle-mid"
   },
   "film/hisaishi/mononoke": {
-    "matchPct": 91,
-    "mode": "global",
-    "origin": "midi",
-    "source": "BitMidi (princess-mononoke-mononoke-hime-mid, 90% align)",
-    "url": "https://bitmidi.com/princess-mononoke-mononoke-hime-mid"
+    "origin": "arranged",
+    "style": "cinematic-orchestra",
+    "instruments": "String Ensemble 1, Orchestral Harp, Cello, Acoustic Grand Piano",
+    "source": "Generated cinematic-orchestra ensemble (String Ensemble 1, Orchestral Harp, Cello, Acoustic Grand Piano) from ABC chords & melody"
   },
   "film/hisaishi/sonatine": {
     "origin": "arranged",
@@ -1797,8 +1797,9 @@
   },
   "irish/londonderry air": {
     "origin": "arranged",
-    "source": "Generated celtic-folk piano arrangement from ABC chords & melody",
-    "style": "celtic-folk"
+    "style": "celtic-acoustic",
+    "instruments": "Orchestral Harp, Acoustic Guitar Nylon, Cello",
+    "source": "Generated celtic-acoustic ensemble (Orchestral Harp, Acoustic Guitar Nylon, Cello) from ABC chords & melody"
   },
   "irish/morrisons jig": {
     "origin": "arranged",
@@ -2072,8 +2073,9 @@
   },
   "jazz/autumn leaves": {
     "origin": "arranged",
-    "source": "Generated jazz-swing piano arrangement from ABC chords & melody",
-    "style": "jazz-swing"
+    "style": "jazz-combo",
+    "instruments": "Acoustic Bass, Acoustic Grand Piano, Vibraphone",
+    "source": "Generated jazz-combo ensemble (Acoustic Bass, Acoustic Grand Piano, Vibraphone) from ABC chords & melody"
   },
   "jazz/blue bossa": {
     "origin": "arranged",
@@ -3097,8 +3099,9 @@
   },
   "latino/tango/por una cabeza": {
     "origin": "arranged",
-    "source": "Generated tango-habanera piano arrangement from ABC chords & melody",
-    "style": "tango-habanera"
+    "style": "tango-quartet",
+    "instruments": "Tango Accordion, Acoustic Bass, Acoustic Grand Piano, String Ensemble 1",
+    "source": "Generated tango-quartet ensemble (Tango Accordion, Acoustic Bass, Acoustic Grand Piano, String Ensemble 1) from ABC chords & melody"
   },
   "lithuanian/a a vaikuci": {
     "origin": "arranged",
@@ -3385,11 +3388,10 @@
     "style": "pop-groove"
   },
   "pop/jamiroquai/deeper underground": {
-    "matchPct": 100,
-    "mode": "global",
-    "origin": "midi",
-    "source": "BitMidi (jamiroquai-deeper-underground-mid, 100% align)",
-    "url": "https://bitmidi.com/jamiroquai-deeper-underground-mid"
+    "origin": "arranged",
+    "style": "funk-groove-band",
+    "instruments": "Electric Bass Finger, Electric Piano 1, Clavinet, String Ensemble 1",
+    "source": "Generated funk-groove-band ensemble (Electric Bass Finger, Electric Piano 1, Clavinet, String Ensemble 1) from ABC chords & melody"
   },
   "pop/jamiroquai/love foolosophy": {
     "matchPct": 94,
@@ -3453,11 +3455,10 @@
     "style": "pop-groove"
   },
   "pop/the bangles/eternal flame": {
-    "matchPct": 91,
-    "mode": "global",
-    "origin": "midi",
-    "source": "BitMidi (bangles-eternal-flame-mid, 90% align)",
-    "url": "https://bitmidi.com/bangles-eternal-flame-mid"
+    "origin": "arranged",
+    "style": "pop-ballad-band",
+    "instruments": "Electric Piano 1, String Ensemble 1, Pad 2 Warm, Fretless Bass",
+    "source": "Generated pop-ballad-band ensemble (Electric Piano 1, String Ensemble 1, Pad 2 Warm, Fretless Bass) from ABC chords & melody"
   },
   "pop/the police/don't stand so close to me": {
     "matchPct": 94,

@@ -1,25 +1,298 @@
 /**
- * Expressive Standard MIDI File (SMF) parser and Web Audio OfflineAudioContext
- * concert-grand piano synthesizer for full piano accompaniment playback.
+ * Expressive Standard MIDI File (SMF) parser and pure-JS stereo multi-instrument
+ * General MIDI accompaniment synthesizer.
  *
  * Features:
  * - Zero external JS dependencies (parses SMF Format 0 & 1 directly)
- * - True sustain pedal (CC64) and soft pedal / una corda (CC67) handling
- * - Musical velocity curve + velocity-coupled lowpass brightness (warm pp, bright ff)
- * - Subtle piano-keyboard stereo imaging and warm algorithmic concert-hall reverb
- * - Uses paulrosen.github.io MusyngKite grand piano samples (already cached by sw.js)
+ * - Full General MIDI melodic instrument support (Programs 0..127) via
+ *   paulrosen.github.io MusyngKite soundfonts (permanently cached by sw.js)
  *   with automatic fallback to FluidR3_GM
+ * - Instrument-family acoustic profiles (piano, electric piano, harpsichord,
+ *   plucked guitar/harp, upright/electric/fretless bass, orchestral strings,
+ *   warm pads/choir, organ/accordion, mallets, winds, brass)
+ * - Equal-power crossfade sustain looping for sustained instruments (strings,
+ *   pads, organs, winds, brass) so long held chords never drop out
+ * - True sustain pedal (CC64), soft pedal / una corda (CC67), pan (CC10),
+ *   volume (CC7), and expression (CC11) handling
+ * - Musical velocity curves + velocity-coupled warmth lowpass + ensemble stereo
+ *   staging + warm cross-coupled damped hall reverb
  * - Exact tempo scaling and transposition without the recorder's +12 octave shift
  */
 class MidiAccompanimentSynth {
     static NOTE_NAMES = ['C', 'Db', 'D', 'Eb', 'E', 'F', 'Gb', 'G', 'Ab', 'A', 'Bb', 'B'];
+    static PRIMARY_SOUNDFONT_BASE = 'https://paulrosen.github.io/midi-js-soundfonts/MusyngKite/';
+    static FALLBACK_SOUNDFONT_BASE = 'https://paulrosen.github.io/midi-js-soundfonts/FluidR3_GM/';
     static PRIMARY_SOUNDFONT = 'https://paulrosen.github.io/midi-js-soundfonts/MusyngKite/acoustic_grand_piano-mp3/';
     static FALLBACK_SOUNDFONT = 'https://paulrosen.github.io/midi-js-soundfonts/FluidR3_GM/acoustic_grand_piano-mp3/';
 
-    /** Shared decoded sample cache across tunes: noteName -> AudioBuffer */
+    /** Exact General MIDI 0..127 soundfont folder names on paulrosen.github.io */
+    static GM_INSTRUMENTS = [
+        'acoustic_grand_piano', 'bright_acoustic_piano', 'electric_grand_piano', 'honkytonk_piano',
+        'electric_piano_1', 'electric_piano_2', 'harpsichord', 'clavinet',
+        'celesta', 'glockenspiel', 'music_box', 'vibraphone',
+        'marimba', 'xylophone', 'tubular_bells', 'dulcimer',
+        'drawbar_organ', 'percussive_organ', 'rock_organ', 'church_organ',
+        'reed_organ', 'accordion', 'harmonica', 'tango_accordion',
+        'acoustic_guitar_nylon', 'acoustic_guitar_steel', 'electric_guitar_jazz', 'electric_guitar_clean',
+        'electric_guitar_muted', 'overdriven_guitar', 'distortion_guitar', 'guitar_harmonics',
+        'acoustic_bass', 'electric_bass_finger', 'electric_bass_pick', 'fretless_bass',
+        'slap_bass_1', 'slap_bass_2', 'synth_bass_1', 'synth_bass_2',
+        'violin', 'viola', 'cello', 'contrabass',
+        'tremolo_strings', 'pizzicato_strings', 'orchestral_harp', 'timpani',
+        'string_ensemble_1', 'string_ensemble_2', 'synth_strings_1', 'synth_strings_2',
+        'choir_aahs', 'voice_oohs', 'synth_choir', 'orchestra_hit',
+        'trumpet', 'trombone', 'tuba', 'muted_trumpet',
+        'french_horn', 'brass_section', 'synth_brass_1', 'synth_brass_2',
+        'soprano_sax', 'alto_sax', 'tenor_sax', 'baritone_sax',
+        'oboe', 'english_horn', 'bassoon', 'clarinet',
+        'piccolo', 'flute', 'recorder', 'pan_flute',
+        'blown_bottle', 'shakuhachi', 'whistle', 'ocarina',
+        'lead_1_square', 'lead_2_sawtooth', 'lead_3_calliope', 'lead_4_chiff',
+        'lead_5_charang', 'lead_6_voice', 'lead_7_fifths', 'lead_8_bass__lead',
+        'pad_1_new_age', 'pad_2_warm', 'pad_3_polysynth', 'pad_4_choir',
+        'pad_5_bowed', 'pad_6_metallic', 'pad_7_halo', 'pad_8_sweep',
+        'fx_1_rain', 'fx_2_soundtrack', 'fx_3_crystal', 'fx_4_atmosphere',
+        'fx_5_brightness', 'fx_6_goblins', 'fx_7_echoes', 'fx_8_scifi',
+        'sitar', 'banjo', 'shamisen', 'koto',
+        'kalimba', 'bagpipe', 'fiddle', 'shanai',
+        'tinkle_bell', 'agogo', 'steel_drums', 'woodblock',
+        'taiko_drum', 'melodic_tom', 'synth_drum', 'reverse_cymbal',
+        'guitar_fret_noise', 'breath_noise', 'seashore', 'bird_tweet',
+        'telephone_ring', 'helicopter', 'applause', 'gunshot'
+    ];
+
+    /** Curated upgrades for harsh GM synth patches -> warm acoustic equivalents */
+    static PROGRAM_REMAP = {
+        50: 48, // synth_strings_1 -> string_ensemble_1
+        51: 49, // synth_strings_2 -> string_ensemble_2
+        54: 52, // synth_choir -> choir_aahs
+        62: 61, // synth_brass_1 -> brass_section
+        63: 61  // synth_brass_2 -> brass_section
+    };
+
+    /** Shared LRU-bounded decoded sample cache across tunes: `${instrument}:${noteName}` -> AudioBuffer */
     static _sampleCache = new Map();
+    static _maxSampleCache = 360;
     /** In-flight sample fetches to deduplicate concurrent loads */
     static _samplePromises = new Map();
+
+    /**
+     * Resolves a GM program number (0..127) to a MusyngKite/FluidR3_GM
+     * soundfont folder name, or null for non-musical SFX programs (119..127).
+     * @param {number} program - GM program 0..127
+     * @returns {string|null}
+     */
+    static programToInstrument(program) {
+        const raw = Math.max(0, Math.min(127, Math.round(program || 0)));
+        if (raw >= 119) return null; // skip sound effects (helicopter, gunshot, applause, etc.)
+        const mapped = MidiAccompanimentSynth.PROGRAM_REMAP[raw] ?? raw;
+        return MidiAccompanimentSynth.GM_INSTRUMENTS[mapped] || 'acoustic_grand_piano';
+    }
+
+    /**
+     * Returns acoustic synthesis parameters for a GM program's instrument family
+     * (envelope, sustain looping, mix gain, brightness lowpass, stereo staging).
+     * @param {number} program - GM program 0..127
+     * @returns {Object}
+     * @private
+     */
+    static _getInstrumentProfile(program) {
+        const p = MidiAccompanimentSynth.PROGRAM_REMAP[program] ?? Math.max(0, Math.min(127, Math.round(program || 0)));
+
+        // Acoustic / electric grand pianos (0..3) — preserves exact solo piano sound
+        if (p <= 3) {
+            return {
+                family: 'piano',
+                isDefaultPiano: p === 0,
+                gain: 1.0,
+                velExp: 1.5,
+                attackSec: 0.004,
+                minHoldSec: 0.04,
+                sustainLoop: false,
+                panMode: 'keyboard'
+            };
+        }
+        // Electric pianos (4..5: Rhodes / DX)
+        if (p === 4 || p === 5) {
+            return {
+                family: 'epiano',
+                gain: 0.86,
+                velExp: 1.35,
+                attackSec: 0.006,
+                minHoldSec: 0.05,
+                releaseSec: 0.20,
+                sustainLoop: false,
+                cutoffMin: 2400,
+                cutoffMax: 9500,
+                panMode: 'epiano'
+            };
+        }
+        // Harpsichord & Clavinet (6..7)
+        if (p === 6 || p === 7) {
+            return {
+                family: 'harpsichord',
+                gain: p === 6 ? 0.72 : 0.78,
+                velExp: 0.75,
+                attackSec: 0.002,
+                minHoldSec: 0.04,
+                releaseSec: 0.09,
+                sustainLoop: false,
+                cutoffMin: 4500,
+                cutoffMax: 11000,
+                panMode: 'right_mid'
+            };
+        }
+        // Chromatic percussion / mallets (8..15)
+        if (p >= 8 && p <= 15) {
+            return {
+                family: 'mallet',
+                gain: 0.78,
+                velExp: 1.3,
+                attackSec: 0.003,
+                minHoldSec: 0.05,
+                releaseSec: 0.30,
+                sustainLoop: false,
+                cutoffMin: 4000,
+                cutoffMax: 14000,
+                panMode: 'right_mid'
+            };
+        }
+        // Organs & Accordions (16..23)
+        if (p >= 16 && p <= 23) {
+            return {
+                family: 'organ',
+                gain: 0.68,
+                velExp: 0.7,
+                attackSec: 0.018,
+                minHoldSec: 0.06,
+                releaseSec: 0.11,
+                sustainLoop: true,
+                cutoffMin: 2800,
+                cutoffMax: 7200,
+                panMode: 'left_mid'
+            };
+        }
+        // Guitars (24..31) & Harp (46) & Plucked strings (45 pizzicato, 104..108)
+        if ((p >= 24 && p <= 31) || p === 45 || p === 46 || (p >= 104 && p <= 108)) {
+            const isHarp = p === 46;
+            return {
+                family: 'plucked',
+                gain: isHarp ? 0.88 : 0.90,
+                velExp: 1.35,
+                attackSec: 0.004,
+                minHoldSec: 0.05,
+                releaseSec: isHarp ? 0.34 : 0.24,
+                sustainLoop: false,
+                cutoffMin: 3000,
+                cutoffMax: 11000,
+                panMode: isHarp ? 'left_mid' : 'right_mid'
+            };
+        }
+        // Basses (32..39) & Contrabass (43)
+        if ((p >= 32 && p <= 39) || p === 43) {
+            return {
+                family: 'bass',
+                gain: 1.10,
+                velExp: 1.25,
+                attackSec: 0.008,
+                minHoldSec: 0.06,
+                releaseSec: 0.13,
+                sustainLoop: p === 43,
+                cutoffMin: 1800,
+                cutoffMax: 4800,
+                panMode: 'center'
+            };
+        }
+        // Bowed solo strings & ensembles (40..44, 48..51, 110 fiddle)
+        if ((p >= 40 && p <= 44) || (p >= 48 && p <= 51) || p === 110) {
+            const isSolo = p >= 40 && p <= 42;
+            return {
+                family: 'strings',
+                gain: isSolo ? 0.76 : 0.62,
+                velExp: 1.1,
+                attackSec: isSolo ? 0.048 : 0.072,
+                minHoldSec: 0.08,
+                releaseSec: isSolo ? 0.22 : 0.30,
+                sustainLoop: true,
+                cutoffMin: 2400,
+                cutoffMax: 6200,
+                panMode: 'orchestra'
+            };
+        }
+        // Choir & Synth Pads (52..54, 88..95)
+        if ((p >= 52 && p <= 54) || (p >= 88 && p <= 95)) {
+            return {
+                family: 'pad',
+                gain: 0.54,
+                velExp: 1.05,
+                attackSec: 0.095,
+                minHoldSec: 0.10,
+                releaseSec: 0.38,
+                sustainLoop: true,
+                cutoffMin: 2000,
+                cutoffMax: 4600,
+                panMode: 'wide'
+            };
+        }
+        // Brass (56..63)
+        if (p >= 56 && p <= 63) {
+            return {
+                family: 'brass',
+                gain: 0.66,
+                velExp: 1.2,
+                attackSec: 0.028,
+                minHoldSec: 0.06,
+                releaseSec: 0.15,
+                sustainLoop: true,
+                cutoffMin: 2400,
+                cutoffMax: 6000,
+                panMode: 'orchestra'
+            };
+        }
+        // Winds / Reeds / Pipes (64..79, 109, 111)
+        if ((p >= 64 && p <= 79) || p === 109 || p === 111) {
+            return {
+                family: 'wind',
+                gain: 0.68,
+                velExp: 1.15,
+                attackSec: 0.032,
+                minHoldSec: 0.06,
+                releaseSec: 0.15,
+                sustainLoop: true,
+                cutoffMin: 2600,
+                cutoffMax: 6400,
+                panMode: 'orchestra'
+            };
+        }
+        // Timpani & melodic percussion (47, 112..118)
+        if (p === 47 || (p >= 112 && p <= 118)) {
+            return {
+                family: 'perc',
+                gain: 0.85,
+                velExp: 1.35,
+                attackSec: 0.004,
+                minHoldSec: 0.06,
+                releaseSec: 0.32,
+                sustainLoop: false,
+                cutoffMin: 2200,
+                cutoffMax: 7500,
+                panMode: 'center'
+            };
+        }
+        // Fallback (leads / fx 80..87, 96..103)
+        return {
+            family: 'synth',
+            gain: 0.62,
+            velExp: 1.15,
+            attackSec: 0.015,
+            minHoldSec: 0.05,
+            releaseSec: 0.20,
+            sustainLoop: true,
+            cutoffMin: 2400,
+            cutoffMax: 6500,
+            panMode: 'left_mid'
+        };
+    }
 
     /**
      * Converts a MIDI note number (21..108) to the soundfont filename stem (e.g. 61 -> 'Db4').
@@ -36,10 +309,11 @@ class MidiAccompanimentSynth {
     /**
      * Parses a Standard MIDI File (Format 0 or 1) ArrayBuffer into a list of
      * resolved expressive note events with exact start/end times in seconds
-     * (including sustain-pedal CC64 extensions and CC7/CC11/CC67 dynamics).
+     * (including GM Program Change, sustain-pedal CC64, soft pedal CC67,
+     * pan CC10, and CC7/CC11 dynamics).
      *
      * @param {ArrayBuffer} arrayBuffer - Raw .mid file bytes
-     * @returns {{ notes: Array<Object>, durationSec: number, ticksPerQuarter: number }}
+     * @returns {{ notes: Array<Object>, durationSec: number, ticksPerQuarter: number, instruments: string[] }}
      */
     static parseMidi(arrayBuffer) {
         const view = new DataView(arrayBuffer);
@@ -127,7 +401,11 @@ class MidiAccompanimentSynth {
                 } else {
                     const evType = status & 0xf0;
                     const ch = status & 0x0f;
-                    if (evType === 0xc0 || evType === 0xd0) {
+                    if (evType === 0xc0) {
+                        if (offset + 1 > chunkEnd) break;
+                        const prog = view.getUint8(offset++);
+                        rawEvents.push({ tick, order: order++, type: 'prog', ch, prog });
+                    } else if (evType === 0xd0) {
                         offset = Math.min(chunkEnd, offset + 1);
                     } else {
                         if (offset + 2 > chunkEnd) break;
@@ -173,8 +451,8 @@ class MidiAccompanimentSynth {
         };
 
         // Sort all musical events chronologically; at identical ticks process:
-        // CC (pedal lifts/sets) -> note-offs -> note-ons, so re-pedaling & re-strikes are crisp
-        const typePriority = { off: 0, cc: 1, on: 2 };
+        // program changes -> note-offs -> CCs (pedal/volume/pan) -> note-ons
+        const typePriority = { prog: 0, off: 1, cc: 2, on: 3 };
         rawEvents.sort((a, b) =>
             (a.tick - b.tick) ||
             (typePriority[a.type] - typePriority[b.type]) ||
@@ -188,6 +466,9 @@ class MidiAccompanimentSynth {
         const softDown = new Map();      // ch -> boolean (CC67 >= 64)
         const chVolume = new Map();      // ch -> 0..1 (CC7)
         const chExpr = new Map();        // ch -> 0..1 (CC11)
+        const chPan = new Map();         // ch -> -1..+1 (CC10)
+        const chProgram = new Map();     // ch -> 0..127 (Program Change)
+        const instrumentsUsed = new Set();
 
         const releaseSustained = (ch, sec) => {
             const set = sustainedByCh.get(ch);
@@ -206,7 +487,9 @@ class MidiAccompanimentSynth {
             const sec = tickToSec(ev.tick);
             if (sec > maxSec) maxSec = sec;
 
-            if (ev.type === 'cc') {
+            if (ev.type === 'prog') {
+                chProgram.set(ev.ch, ev.prog & 0x7f);
+            } else if (ev.type === 'cc') {
                 if (ev.cc === 64) {
                     const down = ev.val >= 64;
                     const wasDown = pedalDown.get(ev.ch) === true;
@@ -220,9 +503,16 @@ class MidiAccompanimentSynth {
                     chVolume.set(ev.ch, ev.val / 127);
                 } else if (ev.cc === 11) {
                     chExpr.set(ev.ch, ev.val / 127);
+                } else if (ev.cc === 10) {
+                    chPan.set(ev.ch, (ev.val - 64) / 63);
                 }
             } else if (ev.type === 'on') {
-                if (ev.ch === 9) continue; // skip percussion channel for piano synth
+                if (ev.ch === 9) continue; // skip percussion channel
+                const program = chProgram.has(ev.ch) ? chProgram.get(ev.ch) : 0;
+                const instName = MidiAccompanimentSynth.programToInstrument(program);
+                if (!instName) continue;
+                instrumentsUsed.add(instName);
+
                 const key = `${ev.ch}:${ev.pitch}`;
 
                 // Gently damp any previous sounding/sustained instance of the same pitch
@@ -244,12 +534,15 @@ class MidiAccompanimentSynth {
                 const expr = chExpr.has(ev.ch) ? chExpr.get(ev.ch) : 1.0;
                 const note = {
                     ch: ev.ch,
+                    program,
+                    instrument: instName,
                     pitch: ev.pitch,
                     vel: ev.vel,
                     startSec: sec,
                     endSec: null,
                     unaCorda: softDown.get(ev.ch) === true,
-                    gainScale: vol * expr
+                    gainScale: vol * expr,
+                    pan: chPan.has(ev.ch) ? chPan.get(ev.ch) : null
                 };
                 notes.push(note);
                 activeByKey.set(key, note);
@@ -276,7 +569,12 @@ class MidiAccompanimentSynth {
             }
         }
 
-        return { notes, durationSec: maxSec, ticksPerQuarter };
+        return {
+            notes,
+            durationSec: maxSec,
+            ticksPerQuarter,
+            instruments: [...instrumentsUsed]
+        };
     }
 
     /**
@@ -447,20 +745,42 @@ class MidiAccompanimentSynth {
     }
 
     /**
-     * Fetches and decodes grand piano MP3 samples for all requested MIDI pitches,
-     * caching them in memory (and in the Service Worker's SOUNDFONT_CACHE).
+     * Fetches and decodes grand piano MP3 samples for all requested MIDI pitches.
+     * Kept for backwards compatibility; delegates to `loadInstrumentSamples`.
      *
      * @param {BaseAudioContext} audioContext - AudioContext for decoding MP3s
      * @param {Iterable<number>} pitches - MIDI pitches required
-     * @returns {Promise<Map<string, AudioBuffer>>} Map of noteName -> AudioBuffer
+     * @returns {Promise<Map<string, AudioBuffer>>} Map of `${instrument}:${noteName}` -> AudioBuffer
      */
     static async loadSamples(audioContext, pitches) {
-        const neededNames = new Set();
+        const keys = new Set();
         for (const p of pitches) {
-            neededNames.add(MidiAccompanimentSynth.midiToNoteName(p));
+            keys.add(`acoustic_grand_piano:${MidiAccompanimentSynth.midiToNoteName(p)}`);
+        }
+        return MidiAccompanimentSynth.loadInstrumentSamples(audioContext, keys);
+    }
+
+    /**
+     * Fetches and decodes soundfont MP3 samples for any set of `${instrument}:${noteName}`
+     * keys, caching them in an LRU memory cache (and permanently in sw.js SOUNDFONT_CACHE).
+     *
+     * @param {BaseAudioContext} audioContext - AudioContext for decoding MP3s
+     * @param {Iterable<string>} sampleKeys - Unique `${instrument}:${noteName}` keys
+     * @returns {Promise<Map<string, AudioBuffer>>} Shared sample cache
+     */
+    static async loadInstrumentSamples(audioContext, sampleKeys) {
+        const missing = [];
+        for (const key of sampleKeys) {
+            if (MidiAccompanimentSynth._sampleCache.has(key)) {
+                // Touch LRU
+                const hit = MidiAccompanimentSynth._sampleCache.get(key);
+                MidiAccompanimentSynth._sampleCache.delete(key);
+                MidiAccompanimentSynth._sampleCache.set(key, hit);
+            } else {
+                missing.push(key);
+            }
         }
 
-        const missing = [...neededNames].filter(name => !MidiAccompanimentSynth._sampleCache.has(name));
         if (missing.length > 0) {
             // Worker pool of up to 12 concurrent fetches/decodes (avoids
             // head-of-line batch stalls while staying gentle on mobile)
@@ -468,8 +788,11 @@ class MidiAccompanimentSynth {
             let cursor = 0;
             const worker = async () => {
                 while (cursor < missing.length) {
-                    const name = missing[cursor++];
-                    await MidiAccompanimentSynth._loadOneSample(audioContext, name);
+                    const key = missing[cursor++];
+                    const sep = key.indexOf(':');
+                    const instrument = sep > 0 ? key.slice(0, sep) : 'acoustic_grand_piano';
+                    const noteName = sep > 0 ? key.slice(sep + 1) : key;
+                    await MidiAccompanimentSynth._loadOneSample(audioContext, instrument, noteName);
                 }
             };
             await Promise.all(Array.from({ length: concurrency }, worker));
@@ -479,25 +802,43 @@ class MidiAccompanimentSynth {
     }
 
     /**
-     * Loads and decodes a single piano sample, trying MusyngKite first and
-     * falling back to FluidR3_GM.
+     * Inserts a decoded sample into the LRU-bounded cache.
+     * @param {string} cacheKey
+     * @param {AudioBuffer} buffer
+     * @private
+     */
+    static _putSampleCache(cacheKey, buffer) {
+        const cache = MidiAccompanimentSynth._sampleCache;
+        if (cache.has(cacheKey)) cache.delete(cacheKey);
+        cache.set(cacheKey, buffer);
+        while (cache.size > MidiAccompanimentSynth._maxSampleCache) {
+            const oldestKey = cache.keys().next().value;
+            cache.delete(oldestKey);
+        }
+    }
+
+    /**
+     * Loads and decodes a single instrument note sample, trying MusyngKite first
+     * and falling back to FluidR3_GM.
      * @param {BaseAudioContext} audioContext
-     * @param {string} noteName
+     * @param {string} instrument - GM soundfont folder stem (e.g. 'string_ensemble_1')
+     * @param {string} noteName - Note stem (e.g. 'C4')
      * @returns {Promise<AudioBuffer|null>}
      * @private
      */
-    static async _loadOneSample(audioContext, noteName) {
-        if (MidiAccompanimentSynth._sampleCache.has(noteName)) {
-            return MidiAccompanimentSynth._sampleCache.get(noteName);
+    static async _loadOneSample(audioContext, instrument, noteName) {
+        const cacheKey = `${instrument}:${noteName}`;
+        if (MidiAccompanimentSynth._sampleCache.has(cacheKey)) {
+            return MidiAccompanimentSynth._sampleCache.get(cacheKey);
         }
-        if (MidiAccompanimentSynth._samplePromises.has(noteName)) {
-            return MidiAccompanimentSynth._samplePromises.get(noteName);
+        if (MidiAccompanimentSynth._samplePromises.has(cacheKey)) {
+            return MidiAccompanimentSynth._samplePromises.get(cacheKey);
         }
 
         const promise = (async () => {
             const urls = [
-                `${MidiAccompanimentSynth.PRIMARY_SOUNDFONT}${noteName}.mp3`,
-                `${MidiAccompanimentSynth.FALLBACK_SOUNDFONT}${noteName}.mp3`
+                `${MidiAccompanimentSynth.PRIMARY_SOUNDFONT_BASE}${instrument}-mp3/${noteName}.mp3`,
+                `${MidiAccompanimentSynth.FALLBACK_SOUNDFONT_BASE}${instrument}-mp3/${noteName}.mp3`
             ];
             for (const url of urls) {
                 try {
@@ -505,33 +846,69 @@ class MidiAccompanimentSynth {
                     if (!resp.ok) continue;
                     const buf = await resp.arrayBuffer();
                     const decoded = await audioContext.decodeAudioData(buf);
-                    MidiAccompanimentSynth._sampleCache.set(noteName, decoded);
+                    MidiAccompanimentSynth._putSampleCache(cacheKey, decoded);
                     return decoded;
                 } catch (e) {
                     // Try fallback soundfont
                 }
             }
-            console.warn(`[MidiAccompanimentSynth] Could not load sample for ${noteName}`);
+            console.warn(`[MidiAccompanimentSynth] Could not load sample for ${cacheKey}`);
             return null;
         })();
 
-        MidiAccompanimentSynth._samplePromises.set(noteName, promise);
+        MidiAccompanimentSynth._samplePromises.set(cacheKey, promise);
         try {
             return await promise;
         } finally {
-            MidiAccompanimentSynth._samplePromises.delete(noteName);
+            MidiAccompanimentSynth._samplePromises.delete(cacheKey);
+        }
+    }
+
+    /**
+     * Computes stereo pan (-1..+1) for a note using explicit CC10 pan if present,
+     * otherwise tasteful ensemble staging by instrument family and pitch.
+     * @param {Object} note
+     * @param {Object} profile
+     * @param {number} pitch
+     * @param {boolean} isEnsemble
+     * @returns {number}
+     * @private
+     */
+    static _computeNotePan(note, profile, pitch, isEnsemble) {
+        if (note.pan !== null && note.pan !== undefined) {
+            return Math.max(-0.55, Math.min(0.55, note.pan * 0.55));
+        }
+        switch (profile.panMode) {
+            case 'center':
+                return 0.0;
+            case 'keyboard': {
+                const kb = Math.max(-0.24, Math.min(0.24, ((pitch - 28) / 68 - 0.5) * 0.48));
+                return isEnsemble ? kb * 0.7 - 0.08 : kb;
+            }
+            case 'epiano':
+                return Math.max(-0.28, Math.min(0.10, -0.12 + ((pitch - 48) / 48 - 0.5) * 0.16));
+            case 'left_mid':
+                return -0.18;
+            case 'right_mid':
+                return 0.20;
+            case 'orchestra':
+                return Math.max(-0.36, Math.min(0.36, ((pitch - 42) / 40 - 0.5) * 0.56));
+            case 'wide':
+                return Math.max(-0.34, Math.min(0.34, ((pitch - 48) / 36 - 0.5) * 0.52));
+            default:
+                return 0.0;
         }
     }
 
     /**
      * Renders a Standard MIDI File ArrayBuffer into a lush stereo AudioBuffer
-     * locked to the requested tempo percentage, transposition, and target length.
+     * (solo piano or multi-instrument GM ensemble) locked to the requested tempo
+     * percentage, transposition, and target length.
      *
-     * Uses direct Float32Array stereo synthesis + cross-coupled damped hall reverb
-     * instead of OfflineAudioContext: ~40x faster on desktop & mobile (each note
-     * only touches its active [start..stop] samples rather than staying in the
-     * Web Audio graph for the entire song), yields periodically so UI stays smooth,
-     * and supports cooperative cancellation via `shouldAbort`.
+     * Uses direct Float32Array stereo synthesis + equal-power crossfade sustain
+     * looping for sustained instruments + cross-coupled damped hall reverb
+     * instead of OfflineAudioContext: ~40x faster on desktop & mobile, yields
+     * periodically so UI stays smooth, and supports cooperative cancellation.
      *
      * @param {AudioContext} audioContext - Live AudioContext (used for sample decoding & sampleRate)
      * @param {ArrayBuffer} arrayBuffer - Raw .mid bytes
@@ -557,15 +934,17 @@ class MidiAccompanimentSynth {
         const parsed = MidiAccompanimentSynth.parseMidi(arrayBuffer);
         const timeScale = 100 / (Math.max(25, Math.min(300, tempoPercent || 100)));
         const shift = Math.round(transposeSemitones || 0);
+        const isEnsemble = parsed.instruments.length > 1;
 
-        // Compute shifted pitches and gather unique samples to load
-        const shiftedPitches = new Set();
+        // Compute shifted pitches and gather unique `${instrument}:${noteName}` samples
+        const sampleKeys = new Set();
         for (const n of parsed.notes) {
             const p = Math.max(21, Math.min(108, n.pitch + shift));
-            shiftedPitches.add(p);
+            const inst = n.instrument || 'acoustic_grand_piano';
+            sampleKeys.add(`${inst}:${MidiAccompanimentSynth.midiToNoteName(p)}`);
         }
 
-        const samples = await MidiAccompanimentSynth.loadSamples(audioContext, shiftedPitches);
+        const samples = await MidiAccompanimentSynth.loadInstrumentSamples(audioContext, sampleKeys);
         if (shouldAbort?.()) return null;
 
         const sr = audioContext.sampleRate || 44100;
@@ -580,21 +959,42 @@ class MidiAccompanimentSynth {
         const outR = out.getChannelData(1);
 
         const detuneRatio = Math.abs(fineTuningCents) > 0.1 ? Math.pow(2, fineTuningCents / 1200) : 1.0;
-        const atkSamples = Math.max(1, Math.round(0.004 * sr));
-        const minHoldSamples = Math.max(1, Math.round(0.04 * sr));
         const sampleTailFade = Math.max(1, Math.round(0.01 * sr));
         const twoPiOverSr = (2 * Math.PI) / sr;
+        const halfPi = Math.PI * 0.5;
 
-        // Pre-fetch channel data per cached pitch so inner loops avoid repeated calls
+        // Pre-fetch channel data and loop points per loaded sample key
         const sampleChannels = new Map();
-        for (const p of shiftedPitches) {
-            const name = MidiAccompanimentSynth.midiToNoteName(p);
-            const buf = samples.get(name);
+        for (const key of sampleKeys) {
+            const buf = samples.get(key);
             if (!buf) continue;
             const ch0 = buf.getChannelData(0);
             const ch1 = buf.numberOfChannels > 1 ? buf.getChannelData(1) : ch0;
-            sampleChannels.set(name, { ch0, ch1, len: ch0.length, rate: buf.sampleRate || sr });
+            const sLen = ch0.length;
+            const sRate = buf.sampleRate || sr;
+            // Steady-state sustain loop window (30%..72%) with equal-power crossfade
+            const loopStart = Math.round(sLen * 0.30);
+            const loopEnd = Math.round(sLen * 0.72);
+            const loopSpan = Math.max(0, loopEnd - loopStart);
+            const xfadeLen = Math.min(Math.round(sRate * 0.28), Math.floor(loopSpan * 0.35));
+            const loopPeriod = Math.max(1, loopSpan - xfadeLen);
+            const canLoop = sLen > sRate * 0.65 && xfadeLen >= 64 && loopPeriod > xfadeLen;
+            sampleChannels.set(key, {
+                ch0, ch1, len: sLen, rate: sRate,
+                loopStart, loopEnd, xfadeLen, loopPeriod, canLoop
+            });
         }
+
+        // Cache instrument profiles by program number
+        const profileCache = new Map();
+        const getProfile = (prog) => {
+            let prof = profileCache.get(prog);
+            if (!prof) {
+                prof = MidiAccompanimentSynth._getInstrumentProfile(prog);
+                profileCache.set(prog, prof);
+            }
+            return prof;
+        };
 
         let scheduledNotes = 0;
         let sliceStart = performance.now();
@@ -612,26 +1012,33 @@ class MidiAccompanimentSynth {
 
             const n = notes[idx];
             const pitch = Math.max(21, Math.min(108, n.pitch + shift));
-            const sObj = sampleChannels.get(MidiAccompanimentSynth.midiToNoteName(pitch));
+            const inst = n.instrument || 'acoustic_grand_piano';
+            const sObj = sampleChannels.get(`${inst}:${MidiAccompanimentSynth.midiToNoteName(pitch)}`);
             if (!sObj) continue;
 
             const startIdx = Math.max(0, Math.round(n.startSec * timeScale * sr));
             if (startIdx >= renderFrames - 1) continue;
 
+            const profile = getProfile(n.program || 0);
             const normVel = Math.max(0.05, Math.min(1.0, n.vel / 127));
-            const velGain = Math.pow(normVel, 1.5) * (n.gainScale ?? 1.0) * (n.unaCorda ? 0.78 : 1.0);
-            const noteAmp = velGain * 1.45 * gain;
+            const velGain = Math.pow(normVel, profile.velExp) * (n.gainScale ?? 1.0) * (n.unaCorda ? 0.78 : 1.0);
+            const noteAmp = velGain * 1.45 * profile.gain * gain;
             if (noteAmp <= 0.0002) continue;
 
-            // Smooth constant-power stereo pan across the piano keyboard (-0.24 .. +0.24)
-            const pan = Math.max(-0.24, Math.min(0.24, ((pitch - 28) / 68 - 0.5) * 0.48));
+            // Constant-power stereo staging
+            const pan = MidiAccompanimentSynth._computeNotePan(n, profile, pitch, isEnsemble);
             const angle = (pan + 1) * (Math.PI * 0.25);
             const gL = noteAmp * Math.cos(angle);
             const gR = noteAmp * Math.sin(angle);
 
-            // Velocity-coupled warmth lowpass (warm velvety pp -> brilliant ff)
+            // Velocity-coupled warmth lowpass
             const effVel = n.unaCorda ? normVel * 0.65 : normVel;
-            const fc = effVel < 0.36 ? 2600 : (effVel < 0.56 ? 5000 : (effVel < 0.76 ? 9000 : 18000));
+            let fc;
+            if (profile.family === 'piano') {
+                fc = effVel < 0.36 ? 2600 : (effVel < 0.56 ? 5000 : (effVel < 0.76 ? 9000 : 18000));
+            } else {
+                fc = profile.cutoffMin + (profile.cutoffMax - profile.cutoffMin) * effVel;
+            }
             const useFilter = fc < 16000;
             const alpha = useFilter ? (1 - Math.exp(-twoPiOverSr * fc)) : 1.0;
             const oneMinusA = 1 - alpha;
@@ -640,21 +1047,104 @@ class MidiAccompanimentSynth {
             const maxSampleOut = Math.floor((sObj.len - 1) / step);
             if (maxSampleOut <= 1) continue;
 
+            const atkSamples = Math.max(1, Math.round(profile.attackSec * sr));
+            const minHoldSamples = Math.max(1, Math.round(profile.minHoldSec * sr));
             const rawEndIdx = Math.round(n.endSec * timeScale * sr);
             const endIdx = Math.min(renderFrames, Math.max(startIdx + minHoldSamples, rawEndIdx));
-            const relSec = Math.min(0.22, 0.11 + (1 - Math.min(1, (pitch - 21) / 87)) * 0.10);
+            const relSec = profile.family === 'piano'
+                ? Math.min(0.22, 0.11 + (1 - Math.min(1, (pitch - 21) / 87)) * 0.10)
+                : profile.releaseSec;
             const relSamples = Math.max(1, Math.round(relSec * sr));
-            const stopIdx = Math.min(renderFrames, startIdx + maxSampleOut, endIdx + relSamples);
+
+            const useLoop = profile.sustainLoop && sObj.canLoop && (endIdx + relSamples - startIdx) > Math.floor((sObj.loopEnd - sObj.xfadeLen) / step);
+            const stopIdx = useLoop
+                ? Math.min(renderFrames, endIdx + relSamples)
+                : Math.min(renderFrames, startIdx + maxSampleOut, endIdx + relSamples);
             if (stopIdx <= startIdx) continue;
 
             const atkEnd = Math.min(stopIdx, startIdx + atkSamples);
             const relStart = Math.min(stopIdx, endIdx);
-            const sampleEndFadeStart = Math.max(startIdx, startIdx + maxSampleOut - sampleTailFade);
+            const sampleEndFadeStart = useLoop
+                ? stopIdx
+                : Math.max(startIdx, startIdx + maxSampleOut - sampleTailFade);
             const sL = sObj.ch0;
             const sR = sObj.ch1;
 
-            if (Math.abs(step - 1.0) < 1e-6) {
-                // Fast path: 1:1 sample rate, no fine-tuning detune
+            if (useLoop) {
+                // Sustained instrument path with equal-power crossfade looping
+                const loopStart = sObj.loopStart;
+                const xfadeStart = sObj.loopEnd - sObj.xfadeLen;
+                const xfadeLen = sObj.xfadeLen;
+                const period = sObj.loopPeriod;
+                const invXfade = halfPi / xfadeLen;
+                let lpL = 0;
+                let lpR = 0;
+                let pos = 0;
+                const isUnitStep = Math.abs(step - 1.0) < 1e-6;
+
+                for (let i = startIdx, j = 0; i < stopIdx; i++, j++, pos += step) {
+                    let xL, xR;
+                    if (pos < xfadeStart) {
+                        if (isUnitStep) {
+                            xL = sL[j];
+                            xR = sR[j];
+                        } else {
+                            const k = pos | 0;
+                            const frac = pos - k;
+                            const k1 = k + 1 < sObj.len ? k + 1 : k;
+                            xL = sL[k] + (sL[k1] - sL[k]) * frac;
+                            xR = sR[k] + (sR[k1] - sR[k]) * frac;
+                        }
+                    } else {
+                        const u = (pos - xfadeStart) % period;
+                        if (u < xfadeLen) {
+                            const pA = xfadeStart + u;
+                            const pB = loopStart + u;
+                            const kA = pA | 0;
+                            const kB = pB | 0;
+                            const fA = pA - kA;
+                            const fB = pB - kB;
+                            const kA1 = kA + 1 < sObj.len ? kA + 1 : kA;
+                            const kB1 = kB + 1 < sObj.len ? kB + 1 : kB;
+                            const aL = sL[kA] + (sL[kA1] - sL[kA]) * fA;
+                            const aR = sR[kA] + (sR[kA1] - sR[kA]) * fA;
+                            const bL = sL[kB] + (sL[kB1] - sL[kB]) * fB;
+                            const bR = sR[kB] + (sR[kB1] - sR[kB]) * fB;
+                            const theta = u * invXfade;
+                            const wA = Math.cos(theta);
+                            const wB = Math.sin(theta);
+                            xL = aL * wA + bL * wB;
+                            xR = aR * wA + bR * wB;
+                        } else {
+                            const pB = loopStart + u;
+                            const kB = pB | 0;
+                            const fB = pB - kB;
+                            const kB1 = kB + 1 < sObj.len ? kB + 1 : kB;
+                            xL = sL[kB] + (sL[kB1] - sL[kB]) * fB;
+                            xR = sR[kB] + (sR[kB1] - sR[kB]) * fB;
+                        }
+                    }
+
+                    if (useFilter) {
+                        lpL = lpL * oneMinusA + xL * alpha;
+                        lpR = lpR * oneMinusA + xR * alpha;
+                        xL = lpL;
+                        xR = lpR;
+                    }
+                    let e = 1.0;
+                    if (i < atkEnd) {
+                        // Gentle smooth attack ramp for bowed/pad instruments
+                        const at = (j + 1) / atkSamples;
+                        e = at * (2 - at);
+                    } else if (i >= relStart) {
+                        const t = 1 - (i - relStart) / relSamples;
+                        e = t > 0 ? t * t : 0;
+                    }
+                    outL[i] += xL * gL * e;
+                    outR[i] += xR * gR * e;
+                }
+            } else if (Math.abs(step - 1.0) < 1e-6) {
+                // Fast path: 1:1 sample rate, no fine-tuning detune, non-looped
                 if (!useFilter) {
                     let i = startIdx;
                     let j = 0;
@@ -734,10 +1224,10 @@ class MidiAccompanimentSynth {
             scheduledNotes++;
         }
 
-        // If piano samples failed to load (e.g. offline without soundfont cache),
+        // If samples failed to load (e.g. offline without soundfont cache),
         // throw so BackingSourceManager falls back to abcjs instead of caching silence!
         if (notes.length > 0 && scheduledNotes === 0) {
-            throw new Error('Piano samples unavailable (offline or load failed)');
+            throw new Error('MIDI soundfont samples unavailable (offline or load failed)');
         }
         if (shouldAbort?.()) return null;
 
