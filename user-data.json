@@ -2253,12 +2253,13 @@
       "createdAt": "2026-01-18T20:46:38.367Z"
     },
     "pop/abba/gimme gimme gimme.abc": {
-      "status": null,
-      "favorite": false,
+      "status": "needs-practice",
+      "favorite": true,
       "notes": "",
       "lastPlayed": "2026-12-29T04:55:03.303Z",
       "playCount": 1,
-      "createdAt": "2026-12-29T04:55:03.303Z"
+      "createdAt": "2026-12-29T04:55:03.303Z",
+      "updatedAt": "2026-12-29T04:56:30.074Z"
     },
     "pop/bei mir bist du schon.abc": {
       "status": null,
@@ -5211,6 +5212,11 @@
       "path": "philippine/dandansoy.abc",
       "status": "good",
       "at": "2026-12-28T04:31:34.917Z"
+    },
+    {
+      "path": "pop/abba/gimme gimme gimme.abc",
+      "status": "needs-practice",
+      "at": "2026-12-29T04:56:30.074Z"
     }
   ],
   "marks": {
