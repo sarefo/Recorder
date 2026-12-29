@@ -932,8 +932,8 @@
       "status": "mastered",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-12-17T15:07:15.636Z",
-      "playCount": 30,
+      "lastPlayed": "2026-12-29T05:22:40.272Z",
+      "playCount": 31,
       "createdAt": "2026-01-18T20:46:38.366Z",
       "updatedAt": "2026-10-25T04:58:17.617Z"
     },
@@ -3181,6 +3181,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "film/hisaishi/mononoke.abc",
+      "timestamp": "2026-12-29T05:22:40.272Z"
+    },
+    {
       "filePath": "pop/jamiroquai/deeper underground.abc",
       "timestamp": "2026-12-29T05:22:10.505Z"
     },
@@ -3255,10 +3259,6 @@
     {
       "filePath": "jazz/moon river.abc",
       "timestamp": "2026-12-28T07:25:29.602Z"
-    },
-    {
-      "filePath": "scottish/birkhall.abc",
-      "timestamp": "2026-12-28T07:05:58.761Z"
     }
   ],
   "activity": {
