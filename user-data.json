@@ -2103,6 +2103,15 @@
       "playCount": 1,
       "createdAt": "2026-12-29T05:59:04.035Z"
     },
+    "manx/ny kirree fo niaghtey.abc": {
+      "status": "needs-practice",
+      "favorite": true,
+      "notes": "",
+      "lastPlayed": "2026-12-29T05:59:55.058Z",
+      "playCount": 1,
+      "createdAt": "2026-12-29T05:59:55.058Z",
+      "updatedAt": "2026-12-29T06:00:06.125Z"
+    },
     "maori/te hokinga mai.abc": {
       "status": "needs-practice",
       "favorite": false,
@@ -2619,6 +2628,14 @@
       "lastPlayed": "2026-12-26T10:38:20.927Z",
       "playCount": 1,
       "createdAt": "2026-12-26T10:33:53.232Z"
+    },
+    "romanian/tarancuta.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": "2026-12-29T06:00:13.668Z",
+      "playCount": 1,
+      "createdAt": "2026-12-29T06:00:13.668Z"
     },
     "russian/kalinka.abc": {
       "status": "good",
@@ -3214,6 +3231,14 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "romanian/tarancuta.abc",
+      "timestamp": "2026-12-29T06:00:13.668Z"
+    },
+    {
+      "filePath": "manx/ny kirree fo niaghtey.abc",
+      "timestamp": "2026-12-29T05:59:55.058Z"
+    },
+    {
       "filePath": "macedonian/oj jano jano.abc",
       "timestamp": "2026-12-29T05:59:04.035Z"
     },
@@ -3284,14 +3309,6 @@
     {
       "filePath": "japanese/hama chidori.abc",
       "timestamp": "2026-12-28T08:08:44.005Z"
-    },
-    {
-      "filePath": "pop/jamiroquai/canned heat.abc",
-      "timestamp": "2026-12-28T08:07:37.617Z"
-    },
-    {
-      "filePath": "scottish/balquidder_lasses.abc",
-      "timestamp": "2026-12-28T08:07:35.787Z"
     }
   ],
   "activity": {
@@ -4174,9 +4191,11 @@
       "jazz/autumn leaves.abc": 1,
       "latino/tango/por una cabeza.abc": 3,
       "macedonian/oj jano jano.abc": 1,
+      "manx/ny kirree fo niaghtey.abc": 1,
       "pop/abba/gimme gimme gimme.abc": 1,
       "pop/jamiroquai/deeper underground.abc": 1,
-      "pop/the bangles/eternal flame.abc": 1
+      "pop/the bangles/eternal flame.abc": 1,
+      "romanian/tarancuta.abc": 1
     }
   },
   "statusLog": [
@@ -5299,6 +5318,11 @@
       "path": "greek/o your eyes are dark and beautiful.abc",
       "status": "needs-practice",
       "at": "2026-12-29T05:58:04.429Z"
+    },
+    {
+      "path": "manx/ny kirree fo niaghtey.abc",
+      "status": "needs-practice",
+      "at": "2026-12-29T06:00:06.125Z"
     }
   ],
   "marks": {
