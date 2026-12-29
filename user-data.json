@@ -1832,8 +1832,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-12-26T09:48:51.715Z",
-      "playCount": 30,
+      "lastPlayed": "2026-12-29T05:24:44.172Z",
+      "playCount": 31,
       "createdAt": "2026-10-13T03:57:34.032Z",
       "updatedAt": "2026-10-30T05:00:26.736Z"
     },
@@ -3181,6 +3181,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "jazz/autumn leaves.abc",
+      "timestamp": "2026-12-29T05:24:44.172Z"
+    },
+    {
       "filePath": "classical/bach/brandenburg/brandenburg 2 allegro.abc",
       "timestamp": "2026-12-29T05:24:25.505Z"
     },
@@ -3255,10 +3259,6 @@
     {
       "filePath": "pop/eric clapton/tears in heaven.abc",
       "timestamp": "2026-12-28T08:02:26.689Z"
-    },
-    {
-      "filePath": "pop/game/monkey island.abc",
-      "timestamp": "2026-12-28T07:28:09.164Z"
     }
   ],
   "activity": {
@@ -4135,6 +4135,7 @@
       "classical/bach/chorales/es ist genug.abc": 2,
       "film/hisaishi/mononoke.abc": 1,
       "greek/kritikos syrtos.abc": 3,
+      "jazz/autumn leaves.abc": 1,
       "pop/abba/gimme gimme gimme.abc": 1,
       "pop/jamiroquai/deeper underground.abc": 1,
       "pop/the bangles/eternal flame.abc": 1
