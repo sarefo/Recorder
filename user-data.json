@@ -375,8 +375,8 @@
       "status": null,
       "favorite": false,
       "notes": "",
-      "lastPlayed": "2026-10-07T08:20:51.973Z",
-      "playCount": 2,
+      "lastPlayed": "2026-12-29T05:03:30.030Z",
+      "playCount": 3,
       "createdAt": "2026-09-07T16:39:38.477Z"
     },
     "classical/bach/chorales/es ist das heil uns kommen her.abc": {
@@ -3178,6 +3178,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "classical/bach/chorales/ein feste burg ist unser gott.abc",
+      "timestamp": "2026-12-29T05:03:30.030Z"
+    },
+    {
       "filePath": "classical/bach/chorales/es ist das heil uns kommen her.abc",
       "timestamp": "2026-12-29T04:58:40.351Z"
     },
@@ -3252,10 +3256,6 @@
     {
       "filePath": "tv/the simpsons.abc",
       "timestamp": "2026-12-28T04:37:47.653Z"
-    },
-    {
-      "filePath": "philippine/dandansoy.abc",
-      "timestamp": "2026-12-28T04:35:36.802Z"
     }
   ],
   "activity": {
@@ -4125,6 +4125,7 @@
       "yiddish/bei mir bist du schon.abc": 1
     },
     "2026-12-29": {
+      "classical/bach/chorales/ein feste burg ist unser gott.abc": 1,
       "classical/bach/chorales/es ist das heil uns kommen her.abc": 6,
       "pop/abba/gimme gimme gimme.abc": 1
     }
