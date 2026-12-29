@@ -2095,6 +2095,14 @@
       "playCount": 27,
       "createdAt": "2026-09-26T08:25:28.534Z"
     },
+    "macedonian/oj jano jano.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": "2026-12-29T05:59:04.035Z",
+      "playCount": 1,
+      "createdAt": "2026-12-29T05:59:04.035Z"
+    },
     "maori/te hokinga mai.abc": {
       "status": "needs-practice",
       "favorite": false,
@@ -3206,6 +3214,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "macedonian/oj jano jano.abc",
+      "timestamp": "2026-12-29T05:59:04.035Z"
+    },
+    {
       "filePath": "greek/seikilos epitaph.abc",
       "timestamp": "2026-12-29T05:58:11.014Z"
     },
@@ -3280,10 +3292,6 @@
     {
       "filePath": "scottish/balquidder_lasses.abc",
       "timestamp": "2026-12-28T08:07:35.787Z"
-    },
-    {
-      "filePath": "yiddish/bei mir bist du schon.abc",
-      "timestamp": "2026-12-28T08:05:20.812Z"
     }
   ],
   "activity": {
