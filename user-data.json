@@ -156,12 +156,13 @@
       "updatedAt": "2026-10-24T12:23:29.635Z"
     },
     "bulgarian/sadi moma bela loza.abc": {
-      "status": null,
-      "favorite": false,
+      "status": "needs-practice",
+      "favorite": true,
       "notes": "",
       "lastPlayed": "2026-12-29T06:21:41.064Z",
       "playCount": 2,
-      "createdAt": "2026-12-29T06:01:35.010Z"
+      "createdAt": "2026-12-29T06:01:35.010Z",
+      "updatedAt": "2026-12-29T06:22:12.327Z"
     },
     "cajun/bosco stomp.abc": {
       "status": "practicing",
@@ -5363,6 +5364,11 @@
       "path": "ukrainian/reve ta stohne dnipr shyrokyi.abc",
       "status": "needs-practice",
       "at": "2026-12-29T06:01:01.812Z"
+    },
+    {
+      "path": "bulgarian/sadi moma bela loza.abc",
+      "status": "needs-practice",
+      "at": "2026-12-29T06:22:12.327Z"
     }
   ],
   "marks": {
