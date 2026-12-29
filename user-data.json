@@ -364,12 +364,13 @@
       "createdAt": "2026-09-07T16:39:38.477Z"
     },
     "classical/bach/chorales/christ lag in todesbanden.abc": {
-      "status": null,
-      "favorite": false,
+      "status": "needs-practice",
+      "favorite": true,
       "notes": "",
       "lastPlayed": "2026-12-29T05:08:54.804Z",
       "playCount": 2,
-      "createdAt": "2026-09-07T16:39:38.477Z"
+      "createdAt": "2026-09-07T16:39:38.477Z",
+      "updatedAt": "2026-12-29T05:09:44.249Z"
     },
     "classical/bach/chorales/ein feste burg ist unser gott.abc": {
       "status": "practicing",
@@ -1438,8 +1439,8 @@
       "status": "practicing",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-12-27T17:07:48.766Z",
-      "playCount": 4,
+      "lastPlayed": "2026-12-29T05:09:53.250Z",
+      "playCount": 5,
       "createdAt": "2026-10-24T11:46:54.430Z",
       "updatedAt": "2026-11-02T06:08:35.579Z"
     },
@@ -1645,8 +1646,8 @@
       "status": "needs-practice",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-12-12T03:54:00.922Z",
-      "playCount": 3,
+      "lastPlayed": "2026-12-29T05:09:51.531Z",
+      "playCount": 4,
       "createdAt": "2026-10-24T11:46:54.432Z",
       "updatedAt": "2026-10-25T05:09:50.119Z"
     },
@@ -3180,6 +3181,14 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "greek/kritikos syrtos.abc",
+      "timestamp": "2026-12-29T05:09:53.250Z"
+    },
+    {
+      "filePath": "japanese/edo komoriuta.abc",
+      "timestamp": "2026-12-29T05:09:51.531Z"
+    },
+    {
       "filePath": "classical/bach/chorales/christ lag in todesbanden.abc",
       "timestamp": "2026-12-29T05:08:54.804Z"
     },
@@ -3250,14 +3259,6 @@
     {
       "filePath": "japanese/sakura.abc",
       "timestamp": "2026-12-28T07:05:55.746Z"
-    },
-    {
-      "filePath": "tv/detective_conan.abc",
-      "timestamp": "2026-12-28T07:03:06.974Z"
-    },
-    {
-      "filePath": "philippine/ili-ili tulog anay.abc",
-      "timestamp": "2026-12-28T06:59:43.568Z"
     }
   ],
   "activity": {
@@ -4131,6 +4132,7 @@
       "classical/bach/chorales/ein feste burg ist unser gott.abc": 4,
       "classical/bach/chorales/es ist das heil uns kommen her.abc": 6,
       "classical/bach/chorales/es ist genug.abc": 2,
+      "greek/kritikos syrtos.abc": 1,
       "pop/abba/gimme gimme gimme.abc": 1
     }
   },
@@ -5244,6 +5246,11 @@
       "path": "classical/bach/chorales/es ist genug.abc",
       "status": "needs-practice",
       "at": "2026-12-29T05:08:50.832Z"
+    },
+    {
+      "path": "classical/bach/chorales/christ lag in todesbanden.abc",
+      "status": "needs-practice",
+      "at": "2026-12-29T05:09:43.064Z"
     }
   ],
   "marks": {
