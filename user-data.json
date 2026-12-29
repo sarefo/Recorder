@@ -147,6 +147,14 @@
       "createdAt": "2026-10-24T11:46:54.430Z",
       "updatedAt": "2026-10-24T12:23:29.635Z"
     },
+    "bulgarian/sadi moma bela loza.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": "2026-12-29T06:01:35.010Z",
+      "playCount": 1,
+      "createdAt": "2026-12-29T06:01:35.010Z"
+    },
     "cajun/bosco stomp.abc": {
       "status": "practicing",
       "favorite": true,
@@ -3241,6 +3249,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "bulgarian/sadi moma bela loza.abc",
+      "timestamp": "2026-12-29T06:01:35.010Z"
+    },
+    {
       "filePath": "ukrainian/reve ta stohne dnipr shyrokyi.abc",
       "timestamp": "2026-12-29T06:00:53.123Z"
     },
@@ -3315,10 +3327,6 @@
     {
       "filePath": "classical/bach/chorales/es ist das heil uns kommen her.abc",
       "timestamp": "2026-12-29T04:58:40.351Z"
-    },
-    {
-      "filePath": "pop/abba/gimme gimme gimme.abc",
-      "timestamp": "2026-12-29T04:55:03.303Z"
     }
   ],
   "activity": {
@@ -4188,6 +4196,7 @@
       "yiddish/bei mir bist du schon.abc": 1
     },
     "2026-12-29": {
+      "bulgarian/sadi moma bela loza.abc": 1,
       "classical/bach/brandenburg/brandenburg 2 allegro.abc": 1,
       "classical/bach/chorales/christ lag in todesbanden.abc": 1,
       "classical/bach/chorales/ein feste burg ist unser gott.abc": 4,
