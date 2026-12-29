@@ -1491,8 +1491,8 @@
       "status": null,
       "favorite": false,
       "notes": "",
-      "lastPlayed": "2026-12-29T06:23:01.050Z",
-      "playCount": 1,
+      "lastPlayed": "2026-12-29T06:30:58.693Z",
+      "playCount": 2,
       "createdAt": "2026-12-29T06:23:01.050Z"
     },
     "greek/yerakina.abc": {
@@ -3300,16 +3300,16 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "greek/sirtaki.abc",
+      "timestamp": "2026-12-29T06:30:58.693Z"
+    },
+    {
       "filePath": "turkish/damat halayi.abc",
       "timestamp": "2026-12-29T06:25:43.788Z"
     },
     {
       "filePath": "turkish/tin tin tinimini hanim.abc",
       "timestamp": "2026-12-29T06:25:28.279Z"
-    },
-    {
-      "filePath": "greek/sirtaki.abc",
-      "timestamp": "2026-12-29T06:23:01.050Z"
     },
     {
       "filePath": "greek/misirlou.abc",
@@ -4259,7 +4259,7 @@
       "greek/misirlou.abc": 1,
       "greek/o your eyes are dark and beautiful.abc": 2,
       "greek/seikilos epitaph.abc": 3,
-      "greek/sirtaki.abc": 3,
+      "greek/sirtaki.abc": 4,
       "greek/yerakina.abc": 1,
       "irish/londonderry air.abc": 1,
       "italian/tarantella napoletana.abc": 1,
