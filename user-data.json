@@ -159,8 +159,8 @@
       "status": null,
       "favorite": false,
       "notes": "",
-      "lastPlayed": "2026-12-29T06:01:35.010Z",
-      "playCount": 1,
+      "lastPlayed": "2026-12-29T06:21:41.064Z",
+      "playCount": 2,
       "createdAt": "2026-12-29T06:01:35.010Z"
     },
     "cajun/bosco stomp.abc": {
@@ -3257,6 +3257,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "bulgarian/sadi moma bela loza.abc",
+      "timestamp": "2026-12-29T06:21:41.064Z"
+    },
+    {
       "filePath": "latino/tango/por una cabeza.abc",
       "timestamp": "2026-12-29T06:20:50.563Z"
     },
@@ -3267,10 +3271,6 @@
     {
       "filePath": "bulgarian/pustono ludo i mlado.abc",
       "timestamp": "2026-12-29T06:02:04.033Z"
-    },
-    {
-      "filePath": "bulgarian/sadi moma bela loza.abc",
-      "timestamp": "2026-12-29T06:01:35.010Z"
     },
     {
       "filePath": "ukrainian/reve ta stohne dnipr shyrokyi.abc",
@@ -4205,7 +4205,7 @@
     },
     "2026-12-29": {
       "bulgarian/pustono ludo i mlado.abc": 1,
-      "bulgarian/sadi moma bela loza.abc": 1,
+      "bulgarian/sadi moma bela loza.abc": 3,
       "classical/bach/brandenburg/brandenburg 2 allegro.abc": 1,
       "classical/bach/chorales/christ lag in todesbanden.abc": 1,
       "classical/bach/chorales/ein feste burg ist unser gott.abc": 4,
