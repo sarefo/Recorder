@@ -8,8 +8,8 @@ Q:1/4=72
 L:1/8
 %%MIDI gchord fGHI
 K:Gm
-D |: "Gm" GABc |"Gm" d2 d2 |"Cm" edeg |"Gm" d4 |
-"Cm" c2 cc |"Cm" B2 B2 |"D7" AGAB |1"Gm" G3 D :|2"Gm" G4 |
-|: "Gm" G2 g2 |"Cm" g2 g2 |"Cm" fgfe |"D7" d4 :|
-|: "Cm" c2 c c |"Bb" B2 B2 |"Cm" cdef |"Gm" d2 cB |
-"Cm" c2 c2 |"Bb" B2 B2 |"D7" AGAB |1"Gm" G4 :|2"Gm" G3 |]
+D |: "Gm"GABc |"Gm"d2 d2 |"Cm"edeg |"Gm"d4 |
+"Cm"c2 cc |"Cm"B2 B2 |"D7"AGAB |1"Gm"G3 D :|2"Gm"G4 |
+|: "Gm"G2 g2 |"Cm"g2 g2 |"Cm"fgfe |"D7"d4 :|
+|: "Cm"c2 cc |"Bb"B2 B2 |"Cm"cdef |"Gm"d2 cB |
+"Cm"c2 c2 |"Bb"B2 B2 |"D7"AGAB |1"Gm"G4 :|2"Gm"G3 |]

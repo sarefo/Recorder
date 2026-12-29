@@ -7,6 +7,6 @@ Q:1/4=88
 L:1/8
 %%MIDI gchord fGHI
 K:F
-|: C |"F" F2 A F |"C" G2 B G |"F" A c B A |"C" G2 z :|
-A/A/ |"Bb" B B d B |"F" A c A F |"C7" G B G E |"F" F A "F7" c A |
-"Bb" B B d B |"F" A c A F |"Bb6" G B "C7" G G |"F" F2 z |]
+|: C |"F"F2 AF |"C"G2 BG |"F"Ac BA |"C"G2 z :|
+A/A/ |"Bb"BB dB |"F"Ac AF |"C7"GB GE |"F"FA "F7"cA |
+"Bb"BB dB |"F"Ac AF |"Bb6"GB "C7"GG |"F"F2 z |]

@@ -11,9 +11,9 @@ Q:1/4=100
 L:1/8
 %%MIDI gchord fGHIJI
 K:G
-"G" B3 G G B |"G" B3 G G B |"D7" c2 B2 A2 |"G" B3 G G d |
-"Em" e3 B B d |"Em" e3 B B d |"D7" f e d2 ^c2 |"Bm" d3 F F B |
-"G" B3 G G B |"G" B3 G G B |"D7" c2 B2 A2 |"G" B3 G G d |
-"Em" e3 B B d |"Em" e3 B B d |"D7" f e d2 ^c2 |"G" d3 B B d |
-"D" d3 A A d |"G" d3 B B d |"G" g3 d d g |"C" g3 e e g |
-"Am7" a3 e e g |"D7" g f e2 d2 |]
+"G"B3 G GB |"G"B3 G GB |"D7"c2 B2 A2 |"G"B3 G Gd |
+"Em"e3 B Bd |"Em"e3 B Bd |"D7"fe d2 ^c2 |"Bm"d3 F FB |
+"G"B3 G GB |"G"B3 G GB |"D7"c2 B2 A2 |"G"B3 G Gd |
+"Em"e3 B Bd |"Em"e3 B Bd |"D7"fe d2 ^c2 |"G"d3 B Bd |
+"D"d3 A Ad |"G"d3 B Bd |"G"g3 d dg |"C"g3 e eg |
+"Am7"a3 e eg |"D7"gf e2 d2 |]

@@ -7,10 +7,10 @@ Q:1/4=120
 L:1/8
 %%MIDI gchord bzzczzcz
 K:Gm
-D G B |"Gm"d2 B2"D7"c2 A2 |"Gm"B A G2 z D G B |"Gm"d2 B2"Cm"c2 e2 |
-"D"d4"Gm" z D G B |"Gm"d2 B2"D7"c2 A2 |"Gm"B A G2"Cm"e4 |"Gm"d e"D"c d"Gm"B c"D7"A B |
-"Gm"G4"F" z F G A |"Bb"B4"F" z F G A |"Bb"B4"F" z F G A |"Bb"B A c B"C"B A"F7"G A |
-"Bb"B4"F" z F G A |"Bb"B4"F" z F G A |"Bb"B B"Eb"e6 |"Gm"d e"D"c d"Gm"B c"D"A B |
-"Gm"G6 z2 |"Gm"d2 B2"D7"c2 A2 |"D7"B A"Gm"G6 |"Gm"d2 B2"Cm6"c2"D7"e2 |
-"Gm"d6 z2 |"Gm"d2 B2"D7"c2 A2 |"Eb"G G"Cm"e6 |"Gm"d e"D"c d"Cm"B c"D7"A B |
+D GB |"Gm"d2 B2 "D7"c2 A2 |"Gm"BA G2 z D GB |"Gm"d2 B2 "Cm"c2 e2 |
+"D"d4 "Gm"z D GB |"Gm"d2 B2 "D7"c2 A2 |"Gm"BA G2 "Cm"e4 |"Gm"de "D"cd "Gm"Bc "D7"AB |
+"Gm"G4 "F"z F GA |"Bb"B4 "F"z F GA |"Bb"B4 "F"z F GA |"Bb"BA cB "C"BA "F7"GA |
+"Bb"B4 "F"z F GA |"Bb"B4 "F"z F GA |"Bb"BB "Eb"e6 |"Gm"de "D"cd "Gm"Bc "D"AB |
+"Gm"G6 z2 |"Gm"d2 B2 "D7"c2 A2 |"D7"BA "Gm"G6 |"Gm"d2 B2 "Cm6"c2 "D7"e2 |
+"Gm"d6 z2 |"Gm"d2 B2 "D7"c2 A2 |"Eb"GG "Cm"e6 |"Gm"de "D"cd "Cm"Bc "D7"AB |
 "Gm"G4 z |]

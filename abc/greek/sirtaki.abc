@@ -1,0 +1,22 @@
+X:1
+T:Sirtaki (Zorba's Dance)
+C:Mikis Theodorakis, 1964
+O:Greece
+R:Hasaposerviko
+N:The iconic fast Hasaposerviko dance from Zorba the Greek (1964), transcribed in
+N:G major from two independent MIDI arrangements (bitmidi zorba-mid ch 4 and
+N:hamienet Kostas Papadopoulos ch 1; chords from both guitar tracks). Note values
+N:doubled from the 16th-note dance pulse so the moving value is an eighth. Range
+N:G4 to A5; use the tempo slider to accelerate through repeats as in the dance.
+M:4/4
+Q:1/4=180
+L:1/8
+%%MIDI gchord fzczfzcz
+K:G
+|:"G"z2 B2 B2 B2 |"G"Bc BA BA B2 |"G"z2 B2 B2 B2 |"G"Bc BA BA B2 |
+"G"z2 B2 B2 B2 |"G"Bc BA Bc d2 |"D7"z2 d2 e2 c2 |"G"Bc BA BA B2 |
+"Am"z2 e2 "D7"c2 d2 |"G"Bc BA BA B2 :|
+|:"G"z2 g4 g2 |"D7"f4 ef e2 |"D7"d2 e4 c2 |"G"Bc BA BA B2 :|
+"C"z2 g2 g2 g2 |"D7"ga gf fg fe |"D7"ef ed de dc |"G"Bc BA B2 G2 |
+"C"z2 g2 g2 g2 |"D7"fg fe ef ed |"D7"de dc cd cB |"G"Bc BA B2 G2 |
+|:"G"z2 g4 g2 |"D7"f4 a4 |"D7"f2 g4 e2 |"G"de dc d2 B2 :|

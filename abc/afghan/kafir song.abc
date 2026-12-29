@@ -7,6 +7,6 @@ Q:1/4=100
 L:1/8
 %%MIDI gchord fGHIfGHI
 K:Dm
-"Dm"z2 c d d d d e |"F"c2 B c B A A A |"Dm"A2 c d d d d e |"F"c2 B c B A A A |
-"Dm"A F G G "Gm"G G G A |"Dm"F2 E F F E D D |"Dm"D2 D D D D D D |"Dm"D D G G "Gm"G G G A |
-"Dm"F2 E G F E D D |"Dm"D2 D D D D D D |"Dm"D2 z6 |]
+"Dm"z2 cd dd de |"F"c2 Bc BA AA |"Dm"A2 cd dd de |"F"c2 Bc BA AA |
+"Dm"AF GG "Gm"GG GA |"Dm"F2 EF FE DD |"Dm"D2 DD DD DD |"Dm"DD GG "Gm"GG GA |
+"Dm"F2 EG FE DD |"Dm"D2 DD DD DD |"Dm"D2 z6 |]

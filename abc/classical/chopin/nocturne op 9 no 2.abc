@@ -17,7 +17,7 @@ Q:3/8=44
 L:1/8
 %%MIDI gchord fGHIHGfGHIHG
 K:F
-C | "F" A4 G A G3 F2 C | "D7" A2 D d2 A "G7" c3 B2 A |
-"C7" G3 A2 E "Dm" F3 D3 | "C7" C e d c/B/A/B/ D/E/ "F" F3 z2 C |
-"F" A3 G/A/ G/^F/G/A/ G =F2- F/G/ F/E/F/G/ | "D7" A/^C/D/_E/D/G/ ^F/B/A/_e/d/A/ "G7" c3 B2 A |
-"C7" G3 A A E "Dm" F3 D3 | "C7" C e d c/B/A/B/ D/E/ "F" F4 z |]
+C | "F"A4 GA G3 F2C | "D7"A2D d2A "G7"c3 B2A |
+"C7"G3 A2E "Dm"F3 D3 | "C7"Ced c/B/A/B/D/E/ "F"F3 z2 C |
+"F"A3 G/A/G/^F/G/A/ G=F2- F/G/F/E/F/G/ | "D7"A/^C/D/_E/D/G/ ^F/B/A/_e/d/A/ "G7"c3 B2A |
+"C7"G3 AAE "Dm"F3 D3 | "C7"Ced c/B/A/B/D/E/ "F"F4 z |]

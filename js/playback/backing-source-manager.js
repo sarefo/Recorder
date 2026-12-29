@@ -96,11 +96,25 @@ class BackingSourceManager {
         return Boolean(entry?.midi && Array.isArray(entry?.midiVariants) && entry.midiVariants.length > 0);
     }
 
+    /** Short 3-4 char pill labels for the compact main-bar button */
+    static SHORT_LABELS = {
+        abc: 'ABC',
+        midi: 'MIDI',
+        piano: 'Pno',
+        audio: 'Aud',
+        band: 'Band',
+        folk: 'Folk',
+        jazz: 'Jazz',
+        orchestra: 'Orch',
+        acoustic: 'Acst',
+        tango: 'Tang'
+    };
+
     /**
      * Returns metadata describing a backing mode for the given tune.
      * @param {string|null} filePath
      * @param {string} mode - 'abc' | 'midi' | 'midi:<variant>' | 'audio'
-     * @returns {{ id: string, label: string, kind: 'abc'|'midi'|'audio', detail: string, midiPath: string|null, midiHash: string|null }}
+     * @returns {{ id: string, label: string, shortLabel: string, kind: 'abc'|'midi'|'audio', detail: string, midiPath: string|null, midiHash: string|null }}
      */
     getModeDescriptor(filePath, mode) {
         const entry = this.getEntry(filePath);
@@ -108,6 +122,7 @@ class BackingSourceManager {
             return {
                 id: 'audio',
                 label: 'Audio',
+                shortLabel: BackingSourceManager.SHORT_LABELS.audio,
                 kind: 'audio',
                 detail: 'Baked realistic audio backing (supports tempo & key stretching)',
                 midiPath: null,
@@ -120,11 +135,15 @@ class BackingSourceManager {
                 ? entry.midiVariants.find(v => v?.id === varId)
                 : null;
             const fallbackLabel = varId.replace(/[_-]+/g, ' ').replace(/\b\w/g, c => c.toUpperCase());
+            const label = variant?.label || fallbackLabel;
+            const shortLabel = BackingSourceManager.SHORT_LABELS[varId.toLowerCase()]
+                || (label.length <= 4 ? label : label.slice(0, 4));
             return {
                 id: mode,
-                label: variant?.label || fallbackLabel,
+                label,
+                shortLabel,
                 kind: 'midi',
-                detail: variant?.source || `${variant?.label || fallbackLabel} MIDI accompaniment`,
+                detail: variant?.source || `${label} MIDI accompaniment`,
                 midiPath: variant?.file || null,
                 midiHash: variant?.hash || null
             };
@@ -134,6 +153,9 @@ class BackingSourceManager {
             return {
                 id: 'midi',
                 label: hasVariants ? 'Piano' : 'MIDI',
+                shortLabel: hasVariants
+                    ? BackingSourceManager.SHORT_LABELS.piano
+                    : BackingSourceManager.SHORT_LABELS.midi,
                 kind: 'midi',
                 detail: entry?.midiSource
                     ? `Piano accompaniment — ${entry.midiSource}`
@@ -145,6 +167,7 @@ class BackingSourceManager {
         return {
             id: 'abc',
             label: 'ABC',
+            shortLabel: BackingSourceManager.SHORT_LABELS.abc,
             kind: 'abc',
             detail: 'Built-in ABC chord accompaniment',
             midiPath: null,

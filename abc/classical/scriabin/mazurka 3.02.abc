@@ -12,23 +12,23 @@ Q:1/4=132
 L:1/8
 %%MIDI gchord fzczcz
 K:Gm
-"D7"DG A_A =AB | "Gm"G3/2A/ Bc d2 | "Cm7b5"e2- e "F7"d ef | "Bb"dc B4 |
-"Am7b5"A2- A "D7"_A =AB | "Gdim"G3/2A/ B "Gm"c d2 | "D7"cB A2 BA | "Gm"G6 |
-"D7"DG A_A =AB | "Gm"G3/2A/ Bc d2 | "Cm7b5"e2- e "F7"d ef | "Bb"dc B4 |
-"Am7b5"A2- A "D7"_A =AB | "Gdim"G3/2A/ B "Gm"c d2 | "D7"cB A2 BA | "Gm"G6 |
+"D7"DG A_A =AB | "Gm"G3/2A/ Bc d2 | "Cm7b5"e2- e"F7"d ef | "Bb"dc B4 |
+"Am7b5"A2- A"D7"_A =AB | "Gdim"G3/2A/ B"Gm"c d2 | "D7"cB A2 BA | "Gm"G6 |
+"D7"DG A_A =AB | "Gm"G3/2A/ Bc d2 | "Cm7b5"e2- e"F7"d ef | "Bb"dc B4 |
+"Am7b5"A2- A"D7"_A =AB | "Gdim"G3/2A/ B"Gm"c d2 | "D7"cB A2 BA | "Gm"G6 |
 "Bb"z2 f2 "F7"c2 | "Bb"B3/2c/ d4 | "Bb"z2 f2 "F7"c2 | "Bb"B3/2G/ F4 |
 "Bb"z2 f2 "F7"c2 | "Bb"B3/2c/ d4 | "Bb"z2 f2 "F7"c2 | "Bb"B3/2G/ F4 |
-"F7"cA GA F2 | "Bbmaj7"dB A "Gm7"B G2 | "F7"cA GA F2 | "Bb"Bc d4 |
-"F7"cA GA F2 | "Bbmaj7"dB A "Gm7"B G2 | "F7"cA GA F2 | "Bb"B3 c B_D |
-"Dm7"DG A "D7"_A =AB | "Gm"G3/2A/ Bc d2 | "Cm7b5"e2- e "F7"d ef | "Bb"dc B4 |
-"Am7b5"A2- A "D7"_A =AB | "Gdim"G3/2A/ B "Gm"c d2 | "D7"cB A2 BA | "Gm"G6 |
-"D7"DG A_A =AB | "Gm"G3/2A/ Bc d2 | "Cm7b5"e2- e "F7"d ef | "Bb"dc B4 |
-"Am7b5"A2- A "D7"_A =AB | "Gdim"G3/2A/ B "Gm"c d2 | "D7"cB A2 BA | "Gm"G6 |
-"Eb7"z2 B4 | "C7"B2 B4 | "Eb"e2 e "Ebmaj7"d ef | "Bb"dc B4 |
-"Eb7"z2 B4 | "C7"B2 B4 | "Am7b5"e2 c "F7"B cd | "Bb"B6 |
-"Eb7"z2 B4 | "C7"B2 B4 | "Eb"e2 e "Ebmaj7"d ef | "Bb"dc B4 |
-"Eb7"z2 B4 | "C7"B2 B4 | "Ebmaj7"e2 f "Bb7"e fg | "Eb"e3 "Eb7"c B_D |
-"D7"DG A_A =AB | "Gm"G3/2A/ Bc d2 | "Cm7b5"e2- e "F7"d ef | "Bb"dc B4 |
-"Am7b5"A2- A "D7"_A =AB | "Gdim"G3/2A/ B "Gm"c d2 | "D7"cB A2 BA | "Gm"G6 |
-"D7"DG A_A =AB | "Gm"G3/2A/ Bc d2 | "Cm7b5"e2- e "F7"d ef | "Bb"dc B4 |
-"Am7b5"A2- A "D7"_A =AB | "Gdim"G3/2A/ B "Gm"c d2 | z6 | "D7"cB A2 BA | "Gm"G2 g2 z2 |]
+"F7"cA GA F2 | "Bbmaj7"dB A"Gm7"B G2 | "F7"cA GA F2 | "Bb"Bc d4 |
+"F7"cA GA F2 | "Bbmaj7"dB A"Gm7"B G2 | "F7"cA GA F2 | "Bb"B3 c B_D |
+"Dm7"DG A"D7"_A =AB | "Gm"G3/2A/ Bc d2 | "Cm7b5"e2- e"F7"d ef | "Bb"dc B4 |
+"Am7b5"A2- A"D7"_A =AB | "Gdim"G3/2A/ B"Gm"c d2 | "D7"cB A2 BA | "Gm"G6 |
+"D7"DG A_A =AB | "Gm"G3/2A/ Bc d2 | "Cm7b5"e2- e"F7"d ef | "Bb"dc B4 |
+"Am7b5"A2- A"D7"_A =AB | "Gdim"G3/2A/ B"Gm"c d2 | "D7"cB A2 BA | "Gm"G6 |
+"Eb7"z2 B4 | "C7"B2 B4 | "Eb"e2 e"Ebmaj7"d ef | "Bb"dc B4 |
+"Eb7"z2 B4 | "C7"B2 B4 | "Am7b5"e2 c"F7"B cd | "Bb"B6 |
+"Eb7"z2 B4 | "C7"B2 B4 | "Eb"e2 e"Ebmaj7"d ef | "Bb"dc B4 |
+"Eb7"z2 B4 | "C7"B2 B4 | "Ebmaj7"e2 f"Bb7"e fg | "Eb"e3 "Eb7"c B_D |
+"D7"DG A_A =AB | "Gm"G3/2A/ Bc d2 | "Cm7b5"e2- e"F7"d ef | "Bb"dc B4 |
+"Am7b5"A2- A"D7"_A =AB | "Gdim"G3/2A/ B"Gm"c d2 | "D7"cB A2 BA | "Gm"G6 |
+"D7"DG A_A =AB | "Gm"G3/2A/ Bc d2 | "Cm7b5"e2- e"F7"d ef | "Bb"dc B4 |
+"Am7b5"A2- A"D7"_A =AB | "Gdim"G3/2A/ B"Gm"c d2 | z6 | "D7"cB A2 BA | "Gm"G2 g2 z2 |]

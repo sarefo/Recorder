@@ -8,12 +8,12 @@ Q: 3/8=132
 M: 6/8
 %%MIDI gchord fzcfzc
 K: Gm
-DF |: "Gm"G2 G2 GA | "Eb"B2 B2 Bc | "F"A2 A2 GF | "Gm"F G2 z DF |
+DF |: "Gm"G2 G2 GA | "Eb"B2 B2 Bc | "F"A2 A2 GF | "Gm"FG2 z DF |
 "Eb"G2 G2 GA | "Bb"B2 B2 Bc | "F"A2 A2 GF | "Gm"G3 z DF |
-"Gm"G2 G2 GB | "Cm"c2 c2 cd | e2 e2 dc | "Gm"d G2 z GA |
-"Eb"B2 B2 c2 | "Gm"d G2 z GB |1 "D7"A2 A2 BG | A3 z DF :|
+"Gm"G2 G2 GB | "Cm"c2 c2 cd | e2 e2 dc | "Gm"dG2 z GA |
+"Eb"B2 B2 c2 | "Gm"dG2 z GB |1 "D7"A2 A2 BG | A3 z DF :|
 |2 "F"A2 A2 GF | "Gm"G3 z GA ||
-"Gm"B3 c d2 | "F"c2 B2 A2 | "Bb"B2 c2 d2 | "F"c4 Bc |
-"Bb"d3 c B2 | "D7"A2 B2 A2 | "Gm"G3 "F"A F2 | "Gm"G3 z GA |
-"Gm"B3 A B2 | "F"c2 B2 c2 | "Bb"d2 c2 B2 | "Eb"G3 z GA |
-"Gm"B2 c2 d2 | "Cm"e2 G2 c2 | "Gm"B3 "D7"c A2 | "Gm"G4 |]
+"Gm"B3 cd2 | "F"c2 B2 A2 | "Bb"B2 c2 d2 | "F"c4 Bc |
+"Bb"d3 cB2 | "D7"A2 B2 A2 | "Gm"G3 "F"AF2 | "Gm"G3 z GA |
+"Gm"B3 AB2 | "F"c2 B2 c2 | "Bb"d2 c2 B2 | "Eb"G3 z GA |
+"Gm"B2 c2 d2 | "Cm"e2 G2 c2 | "Gm"B3 "D7"cA2 | "Gm"G4 |]

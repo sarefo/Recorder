@@ -1528,7 +1528,7 @@ class UIControls {
         if (pill) {
             pill.classList.toggle('hidden', !hasRich);
             pill.classList.toggle('has-menu', hasMenu);
-            pill.textContent = hasMenu ? `${activeDesc.label} ▾` : activeDesc.label;
+            pill.textContent = activeDesc.shortLabel || activeDesc.label;
             pill.dataset.backingMode = active;
             pill.classList.toggle('active', active !== 'abc' && Boolean(chordsOn));
             pill.setAttribute('aria-haspopup', hasMenu ? 'menu' : 'false');

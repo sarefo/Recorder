@@ -7,8 +7,8 @@ Q:3/8=44
 L:1/8
 %%MIDI gchord fGHIHG
 K:Gm
-DGB |"Gm" d3 gdc |"Gm" B3 dcB |"D7" A3 ced |"Gm" G3 BAB |
-"Cm" e3 cde |"Gm" d3 DGd |"D7" c3 BAd |"Gm" G3 |]
+DGB |"Gm"d3 gdc |"Gm"B3 dcB |"D7"A3 ced |"Gm"G3 BAB |
+"Cm"e3 cde |"Gm"d3 DGd |"D7"c3 BAd |"Gm"G3 |]
 
 X:2
 T:Ili-Ili Tulog Anay
@@ -18,5 +18,5 @@ M:6/8
 Q:3/8=44
 L:1/8
 K:Dm
-B, E G |"Em" B3 e B A |"Em" G3 B A G |"B7" F3 A c B |"Em" E3 G F G |
-"Am" c3 A B c |"Em" B3 B, E B |"B7" A3 G F B |"Em" E3 |]
+B,EG |"Em"B3 eBA |"Em"G3 BAG |"B7"F3 AcB |"Em"E3 GFG |
+"Am"c3 ABc |"Em"B3 B,EB |"B7"A3 GFB |"Em"E3 |]

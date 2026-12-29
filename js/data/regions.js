@@ -21,7 +21,7 @@ class RegionMap {
             label: 'Europe',
             accent: 210,
             categories: [
-                'albanian', 'austrian', 'bosnian', 'breton', 'bulgarian', 'catalan', 'cornish', 'czech', 'dutch',
+                'albanian', 'austrian', 'bosnian', 'breton', 'bulgarian', 'catalan', 'cornish', 'czech', 'danish', 'dutch',
                 'english', 'finnish', 'french', 'galician', 'georgian', 'german', 'greek',
                 'hungarian', 'irish', 'italian', 'klezmer', 'lithuanian', 'macedonian',
                 'maltese', 'manx', 'norwegian', 'occitan', 'polish', 'portuguese',

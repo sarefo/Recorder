@@ -640,23 +640,19 @@ body.mobile-controls-active #midi-status {
     display: none;
 }
 
-/* ----- Backing source toggle (ABC / Piano / Band / Orchestra / Audio) ----- */
+/* ----- Backing source toggle (ABC / Pno / Band / Orch / Aud) ----- */
 #mobile-control-bar #backing-source-pill {
-    font-size: 12px;
-    font-weight: 700;
-    letter-spacing: 0.02em;
-    min-width: 44px;
-    width: auto;
-    padding: 0 9px;
+    font-size: 13px;
+    font-weight: var(--font-weight-bold);
+    letter-spacing: 0.01em;
+    padding: 0 4px;
     white-space: nowrap;
 }
 
 #mobile-control-bar.bar-left #backing-source-pill {
-    width: 44px;
-    padding: 0 4px;
-    font-size: 10px;
-    overflow: hidden;
-    text-overflow: ellipsis;
+    width: 48px;
+    padding: 0 2px;
+    font-size: 12px;
 }
 
 #mobile-control-bar #backing-source-pill.hidden {

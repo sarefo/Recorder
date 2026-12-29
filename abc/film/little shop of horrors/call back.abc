@@ -14,6 +14,6 @@ M: 4/4
 %%MIDI gchord bzzczbzc
 K: Ab
 "Ab"A4 z3 A |"Db7"A2 F4- F z |"Eb7"z4 G A2 B |"Db7"A2 F4- F z |
-"Eb7"z2 G2 A2 B2 |"Eb7"=B2 =B2 _B2 _B2 |"Ab7"A2 A _G3 =E _E |
+"Eb7"z2 G2 A2 B2 |"Eb7"=B2 =B2 _B2 _B2 |"Ab7"A2 A _G3 =E_E |
 "Ab"z4 D2 F2 |"Ab"G4 E4 |"Eb"z2 E2 F2 A2 |"Bb7"B4 _G4 |
 "Bb7"z4 A2 B2 |"Eb"=B2 =B2 _B2 _B2 |"Ab"A2 A2 _G3 _G |"Db7"F2 _G2 A2 F2 |"Gb"_G2 z6 |]

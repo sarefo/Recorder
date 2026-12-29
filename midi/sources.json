@@ -114,9 +114,9 @@
   "bulgarian/pustono ludo i mlado.folk": {
     "origin": "arranged",
     "label": "Folk",
-    "style": "balkan-folk",
-    "instruments": "Accordion, Acoustic Guitar Nylon, Acoustic Bass, String Ensemble 1",
-    "source": "Folk (Accordion, Acoustic Guitar Nylon, Acoustic Bass, String Ensemble 1)"
+    "style": "acoustic-folk-ensemble",
+    "instruments": "Acoustic Guitar Nylon, Acoustic Guitar Steel, Acoustic Bass, Cello, String Ensemble 1",
+    "source": "Folk (Acoustic Guitar Nylon, Acoustic Guitar Steel, Acoustic Bass, Cello, String Ensemble 1)"
   },
   "bulgarian/rusi kosi imam": {
     "origin": "arranged",
@@ -125,15 +125,15 @@
   },
   "bulgarian/sadi moma bela loza": {
     "origin": "arranged",
-    "style": "klezmer-oompah",
-    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
+    "style": "balkan-78-piano",
+    "source": "Generated bar-locked 7/8 (3+2+2) piano arrangement from ABC chords & melody"
   },
   "bulgarian/sadi moma bela loza.folk": {
     "origin": "arranged",
     "label": "Folk",
-    "style": "balkan-folk",
-    "instruments": "Accordion, Acoustic Guitar Nylon, Acoustic Bass, String Ensemble 1",
-    "source": "Folk (Accordion, Acoustic Guitar Nylon, Acoustic Bass, String Ensemble 1)"
+    "style": "acoustic-folk-ensemble",
+    "instruments": "Acoustic Guitar Nylon, Acoustic Guitar Steel, Acoustic Bass, Cello, String Ensemble 1",
+    "source": "Folk (Acoustic Guitar Nylon, Acoustic Guitar Steel, Acoustic Bass, Cello, String Ensemble 1)"
   },
   "cajun/bosco stomp": {
     "origin": "arranged",
@@ -1782,26 +1782,38 @@
   "greek/o your eyes are dark and beautiful.folk": {
     "origin": "arranged",
     "label": "Folk",
-    "style": "balkan-folk",
-    "instruments": "Accordion, Acoustic Guitar Nylon, Acoustic Bass, String Ensemble 1",
-    "source": "Folk (Accordion, Acoustic Guitar Nylon, Acoustic Bass, String Ensemble 1)"
+    "style": "acoustic-folk-ensemble",
+    "instruments": "Acoustic Guitar Nylon, Acoustic Guitar Steel, Acoustic Bass, Cello, String Ensemble 1",
+    "source": "Folk (Acoustic Guitar Nylon, Acoustic Guitar Steel, Acoustic Bass, Cello, String Ensemble 1)"
   },
   "greek/seikilos epitaph": {
     "origin": "arranged",
     "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody",
     "style": "klezmer-oompah"
   },
-  "greek/yerakina": {
+  "greek/sirtaki": {
     "origin": "arranged",
     "style": "klezmer-oompah",
     "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody"
   },
+  "greek/sirtaki.folk": {
+    "origin": "arranged",
+    "label": "Folk",
+    "style": "acoustic-folk-ensemble",
+    "instruments": "Acoustic Guitar Nylon, Acoustic Guitar Steel, Acoustic Bass, Cello, String Ensemble 1",
+    "source": "Folk (Acoustic Guitar Nylon, Acoustic Guitar Steel, Acoustic Bass, Cello, String Ensemble 1)"
+  },
+  "greek/yerakina": {
+    "origin": "arranged",
+    "style": "balkan-78-piano",
+    "source": "Generated bar-locked 7/8 (3+2+2) piano arrangement from ABC chords & melody"
+  },
   "greek/yerakina.folk": {
     "origin": "arranged",
     "label": "Folk",
-    "style": "balkan-folk",
-    "instruments": "Accordion, Acoustic Guitar Nylon, Acoustic Bass, String Ensemble 1",
-    "source": "Folk (Accordion, Acoustic Guitar Nylon, Acoustic Bass, String Ensemble 1)"
+    "style": "acoustic-folk-ensemble",
+    "instruments": "Acoustic Guitar Nylon, Acoustic Guitar Steel, Acoustic Bass, Cello, String Ensemble 1",
+    "source": "Folk (Acoustic Guitar Nylon, Acoustic Guitar Steel, Acoustic Bass, Cello, String Ensemble 1)"
   },
   "hawaiian/aloha oe": {
     "origin": "arranged",
@@ -1826,9 +1838,9 @@
   "hungarian/csillagok csillagok.folk": {
     "origin": "arranged",
     "label": "Folk",
-    "style": "balkan-folk",
-    "instruments": "Accordion, Acoustic Guitar Nylon, Acoustic Bass, String Ensemble 1",
-    "source": "Folk (Accordion, Acoustic Guitar Nylon, Acoustic Bass, String Ensemble 1)"
+    "style": "acoustic-folk-ensemble",
+    "instruments": "Acoustic Guitar Nylon, Acoustic Guitar Steel, Acoustic Bass, Cello, String Ensemble 1",
+    "source": "Folk (Acoustic Guitar Nylon, Acoustic Guitar Steel, Acoustic Bass, Cello, String Ensemble 1)"
   },
   "hungarian/scatter morning dew": {
     "origin": "arranged",
@@ -1838,9 +1850,9 @@
   "hungarian/scatter morning dew.folk": {
     "origin": "arranged",
     "label": "Folk",
-    "style": "balkan-folk",
-    "instruments": "Accordion, Acoustic Guitar Nylon, Acoustic Bass, String Ensemble 1",
-    "source": "Folk (Accordion, Acoustic Guitar Nylon, Acoustic Bass, String Ensemble 1)"
+    "style": "acoustic-folk-ensemble",
+    "instruments": "Acoustic Guitar Nylon, Acoustic Guitar Steel, Acoustic Bass, Cello, String Ensemble 1",
+    "source": "Folk (Acoustic Guitar Nylon, Acoustic Guitar Steel, Acoustic Bass, Cello, String Ensemble 1)"
   },
   "hungarian/tavaszi szel vizet araszt": {
     "origin": "arranged",
@@ -3207,11 +3219,11 @@
     "source": "Generated tango-habanera piano arrangement from ABC chords & melody"
   },
   "latino/tango/por una cabeza.tango": {
-    "origin": "arranged",
+    "origin": "midi",
     "label": "Tango",
-    "style": "tango-quartet",
-    "instruments": "Tango Accordion, Acoustic Bass, Acoustic Grand Piano, String Ensemble 1",
-    "source": "Tango (Tango Accordion, Acoustic Bass, Acoustic Grand Piano, String Ensemble 1)"
+    "style": "tango-cuarteto-score",
+    "instruments": "Acoustic Grand Piano, Acoustic Bass, Cello, Acoustic Guitar Nylon, String Ensemble 1",
+    "source": "Tango Quartet (Argentine Cuarteto score: Piano, Upright Bass, Cello, Nylon Guitar, B-section Strings, 100% align)"
   },
   "lithuanian/a a vaikuci": {
     "origin": "arranged",
@@ -3391,9 +3403,9 @@
   "polish/kukuleczka.folk": {
     "origin": "arranged",
     "label": "Folk",
-    "style": "balkan-folk",
-    "instruments": "Accordion, Acoustic Guitar Nylon, Acoustic Bass, String Ensemble 1",
-    "source": "Folk (Accordion, Acoustic Guitar Nylon, Acoustic Bass, String Ensemble 1)"
+    "style": "acoustic-folk-ensemble",
+    "instruments": "Acoustic Guitar Nylon, Acoustic Guitar Steel, Acoustic Bass, Cello, String Ensemble 1",
+    "source": "Folk (Acoustic Guitar Nylon, Acoustic Guitar Steel, Acoustic Bass, Cello, String Ensemble 1)"
   },
   "polish/szla dzieweczka": {
     "origin": "arranged",
@@ -3403,9 +3415,9 @@
   "polish/szla dzieweczka.folk": {
     "origin": "arranged",
     "label": "Folk",
-    "style": "balkan-folk",
-    "instruments": "Accordion, Acoustic Guitar Nylon, Acoustic Bass, String Ensemble 1",
-    "source": "Folk (Accordion, Acoustic Guitar Nylon, Acoustic Bass, String Ensemble 1)"
+    "style": "acoustic-folk-ensemble",
+    "instruments": "Acoustic Guitar Nylon, Acoustic Guitar Steel, Acoustic Bass, Cello, String Ensemble 1",
+    "source": "Folk (Acoustic Guitar Nylon, Acoustic Guitar Steel, Acoustic Bass, Cello, String Ensemble 1)"
   },
   "pop/abba/gimme gimme gimme": {
     "origin": "arranged",
@@ -3727,9 +3739,9 @@
   "russian/song of the volga boatmen.folk": {
     "origin": "arranged",
     "label": "Folk",
-    "style": "balkan-folk",
-    "instruments": "Accordion, Acoustic Guitar Nylon, Acoustic Bass, String Ensemble 1",
-    "source": "Folk (Accordion, Acoustic Guitar Nylon, Acoustic Bass, String Ensemble 1)"
+    "style": "acoustic-folk-ensemble",
+    "instruments": "Acoustic Guitar Nylon, Acoustic Guitar Steel, Acoustic Bass, Cello, String Ensemble 1",
+    "source": "Folk (Acoustic Guitar Nylon, Acoustic Guitar Steel, Acoustic Bass, Cello, String Ensemble 1)"
   },
   "russian/the red army is the strongest": {
     "origin": "arranged-harmonized",
@@ -3744,9 +3756,9 @@
   "russian/tonkaya ryabina.folk": {
     "origin": "arranged",
     "label": "Folk",
-    "style": "balkan-folk",
-    "instruments": "Accordion, Acoustic Guitar Nylon, Acoustic Bass, String Ensemble 1",
-    "source": "Folk (Accordion, Acoustic Guitar Nylon, Acoustic Bass, String Ensemble 1)"
+    "style": "acoustic-folk-ensemble",
+    "instruments": "Acoustic Guitar Nylon, Acoustic Guitar Steel, Acoustic Bass, Cello, String Ensemble 1",
+    "source": "Folk (Acoustic Guitar Nylon, Acoustic Guitar Steel, Acoustic Bass, Cello, String Ensemble 1)"
   },
   "scottish/ae fond kiss": {
     "origin": "arranged",
@@ -3931,9 +3943,9 @@
   "turkish/damat halayi.folk": {
     "origin": "arranged",
     "label": "Folk",
-    "style": "balkan-folk",
-    "instruments": "Accordion, Acoustic Guitar Nylon, Acoustic Bass, String Ensemble 1",
-    "source": "Folk (Accordion, Acoustic Guitar Nylon, Acoustic Bass, String Ensemble 1)"
+    "style": "acoustic-folk-ensemble",
+    "instruments": "Acoustic Guitar Nylon, Acoustic Guitar Steel, Acoustic Bass, Cello, String Ensemble 1",
+    "source": "Folk (Acoustic Guitar Nylon, Acoustic Guitar Steel, Acoustic Bass, Cello, String Ensemble 1)"
   },
   "turkish/dandini dandini dastana": {
     "origin": "arranged",
@@ -3958,9 +3970,9 @@
   "turkish/yemen turkusu.folk": {
     "origin": "arranged",
     "label": "Folk",
-    "style": "balkan-folk",
-    "instruments": "Accordion, Acoustic Guitar Nylon, Acoustic Bass, String Ensemble 1",
-    "source": "Folk (Accordion, Acoustic Guitar Nylon, Acoustic Bass, String Ensemble 1)"
+    "style": "acoustic-folk-ensemble",
+    "instruments": "Acoustic Guitar Nylon, Acoustic Guitar Steel, Acoustic Bass, Cello, String Ensemble 1",
+    "source": "Folk (Acoustic Guitar Nylon, Acoustic Guitar Steel, Acoustic Bass, Cello, String Ensemble 1)"
   },
   "tv/a-team": {
     "matchPct": 100,
@@ -4340,9 +4352,9 @@
   "ukrainian/chornii brovy karii ochi.folk": {
     "origin": "arranged",
     "label": "Folk",
-    "style": "balkan-folk",
-    "instruments": "Accordion, Acoustic Guitar Nylon, Acoustic Bass, String Ensemble 1",
-    "source": "Folk (Accordion, Acoustic Guitar Nylon, Acoustic Bass, String Ensemble 1)"
+    "style": "acoustic-folk-ensemble",
+    "instruments": "Acoustic Guitar Nylon, Acoustic Guitar Steel, Acoustic Bass, Cello, String Ensemble 1",
+    "source": "Folk (Acoustic Guitar Nylon, Acoustic Guitar Steel, Acoustic Bass, Cello, String Ensemble 1)"
   },
   "ukrainian/nich yaka misyachna": {
     "origin": "arranged",
@@ -4357,9 +4369,9 @@
   "ukrainian/reve ta stohne dnipr shyrokyi.folk": {
     "origin": "arranged",
     "label": "Folk",
-    "style": "balkan-folk",
-    "instruments": "Accordion, Acoustic Guitar Nylon, Acoustic Bass, String Ensemble 1",
-    "source": "Folk (Accordion, Acoustic Guitar Nylon, Acoustic Bass, String Ensemble 1)"
+    "style": "acoustic-folk-ensemble",
+    "instruments": "Acoustic Guitar Nylon, Acoustic Guitar Steel, Acoustic Bass, Cello, String Ensemble 1",
+    "source": "Folk (Acoustic Guitar Nylon, Acoustic Guitar Steel, Acoustic Bass, Cello, String Ensemble 1)"
   },
   "unsorted/people united": {
     "origin": "arranged",
