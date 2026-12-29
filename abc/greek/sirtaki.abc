@@ -2,21 +2,22 @@ X:1
 T:Sirtaki (Zorba's Dance)
 C:Mikis Theodorakis, 1964
 O:Greece
-R:Hasaposerviko
-N:The iconic fast Hasaposerviko dance from Zorba the Greek (1964), transcribed in
-N:G major from two independent MIDI arrangements (bitmidi zorba-mid ch 4 and
-N:hamienet Kostas Papadopoulos ch 1; chords from both guitar tracks). Note values
-N:doubled from the 16th-note dance pulse so the moving value is an eighth. Range
-N:G4 to A5; use the tempo slider to accelerate through repeats as in the dance.
+R:Hasapiko / Hasaposerviko
+N:The iconic Zorba's Dance (Sirtaki) from Zorba the Greek (1964), transcribed in
+N:G major from two independent MIDI sources (hamienet Kostas Papadopoulos and
+N:bitmidi zorba-mid / zorbas-dance-1; chords from both guitar tracks). Includes
+N:the famous opening Hasapiko theme (up an octave to sit on F#4-A5), the soaring
+N:G-F-E-D-C-B bouzouki bridge, and the fast Hasaposerviko dance climax.
 M:4/4
-Q:1/4=180
+Q:1/4=124
 L:1/8
 %%MIDI gchord fzczfzcz
 K:G
-|:"G"z2 B2 B2 B2 |"G"Bc BA BA B2 |"G"z2 B2 B2 B2 |"G"Bc BA BA B2 |
-"G"z2 B2 B2 B2 |"G"Bc BA Bc d2 |"D7"z2 d2 e2 c2 |"G"Bc BA BA B2 |
-"Am"z2 e2 "D7"c2 d2 |"G"Bc BA BA B2 :|
-|:"G"z2 g4 g2 |"D7"f4 ef e2 |"D7"d2 e4 c2 |"G"Bc BA BA B2 :|
-"C"z2 g2 g2 g2 |"D7"ga gf fg fe |"D7"ef ed de dc |"G"Bc BA B2 G2 |
-"C"z2 g2 g2 g2 |"D7"fg fe ef ed |"D7"de dc cd cB |"G"Bc BA B2 G2 |
-|:"G"z2 g4 g2 |"D7"f4 a4 |"D7"f2 g4 e2 |"G"de dc d2 B2 :|
+^c |"G"d6 z ^c |"G"d6 e/d/^c/e/ |"G"d6 z ^c |"G"d6 z B |
+"Am"c6 d/c/B/c/ |"Am"c6 z ^A |"G"B6 c/B/A/G/ |"Am"A4- "D7"A2 B/A/G/F/ |"G"G8 ||
+"G"^fg g2 g2 g2 |"G7"e=f =f2 =f2 g/=f/e |"C"^de e2 e2 e2 |"D7"^cd d2 d2 e/d/^c |
+"Am"Bc c2 c2 d/c/B |"G"^cd d2 "Am"Bc c2 |"G"^AB B2 B2 B2 |"G"G8 ||
+|:"G"zB BB B/c/B/A/ B/A/B |"G"zB BB B/c/B/A/ B/c/d |"D7"zd ec "G"B/c/B/A/ B/A/B |
+"Am"ze "D7"cd "G"B/c/B/A/ B/A/B |"G"zg2 g "D7"f2 e/f/e |"D7"de2 c "G"B/c/B/A/ B/A/B |
+"C"zg gg "D7"g/a/g/f/ f/g/f/e/ |1 "D7"e/f/e/d/ d/e/d/c/ "G"B/c/B/A/ BG :|
+|2 "D7"e/f/e/d/ d/e/d/c/ "G"B/c/B/A/ BG |"G"G6 z |]

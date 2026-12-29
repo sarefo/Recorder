@@ -332,7 +332,7 @@ class AbcNoteIndex {
         "greek/misirlou.abc": [62,63,66,67,69,70,72,73,74,75],
         "greek/o your eyes are dark and beautiful.abc": [62,64,66,67,69,71],
         "greek/seikilos epitaph.abc": [0,1,62,64,65,67,69,71,72,74,120],
-        "greek/sirtaki.abc": [67,69,71,72,74,76,78,79,81],
+        "greek/sirtaki.abc": [66,67,69,70,71,72,73,74,75,76,77,78,79,81],
         "greek/yerakina.abc": [67,69,71,72,74,76],
         "hawaiian/aloha oe.abc": [0,48,62,64,66,67,68,69,71,72],
         "hungarian/bujj bujj zold ag.abc": [0,48,60,62,64,65,67,69],
