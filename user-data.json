@@ -380,12 +380,13 @@
       "createdAt": "2026-09-07T16:39:38.477Z"
     },
     "classical/bach/chorales/es ist das heil uns kommen her.abc": {
-      "status": null,
-      "favorite": false,
+      "status": "needs-practice",
+      "favorite": true,
       "notes": "",
       "lastPlayed": "2026-12-29T04:58:40.351Z",
       "playCount": 2,
-      "createdAt": "2026-09-07T16:39:38.477Z"
+      "createdAt": "2026-09-07T16:39:38.477Z",
+      "updatedAt": "2026-12-29T04:59:45.377Z"
     },
     "classical/bach/chorales/es ist genug.abc": {
       "status": null,
@@ -5218,6 +5219,11 @@
       "path": "pop/abba/gimme gimme gimme.abc",
       "status": "needs-practice",
       "at": "2026-12-29T04:56:30.074Z"
+    },
+    {
+      "path": "classical/bach/chorales/es ist das heil uns kommen her.abc",
+      "status": "needs-practice",
+      "at": "2026-12-29T04:59:45.377Z"
     }
   ],
   "marks": {
