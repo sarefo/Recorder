@@ -2389,8 +2389,8 @@
       "status": "needs-practice",
       "favorite": false,
       "notes": "",
-      "lastPlayed": "2026-11-03T08:30:01.319Z",
-      "playCount": 2,
+      "lastPlayed": "2026-12-29T05:22:10.505Z",
+      "playCount": 3,
       "createdAt": "2026-11-02T12:53:18.132Z",
       "updatedAt": "2026-11-02T13:04:10.662Z"
     },
@@ -3181,6 +3181,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "pop/jamiroquai/deeper underground.abc",
+      "timestamp": "2026-12-29T05:22:10.505Z"
+    },
+    {
       "filePath": "pop/the bangles/eternal flame.abc",
       "timestamp": "2026-12-29T05:20:17.344Z"
     },
@@ -3255,10 +3259,6 @@
     {
       "filePath": "scottish/birkhall.abc",
       "timestamp": "2026-12-28T07:05:58.761Z"
-    },
-    {
-      "filePath": "japanese/sakura.abc",
-      "timestamp": "2026-12-28T07:05:55.746Z"
     }
   ],
   "activity": {
@@ -4134,6 +4134,7 @@
       "classical/bach/chorales/es ist genug.abc": 2,
       "greek/kritikos syrtos.abc": 3,
       "pop/abba/gimme gimme gimme.abc": 1,
+      "pop/jamiroquai/deeper underground.abc": 1,
       "pop/the bangles/eternal flame.abc": 1
     }
   },
