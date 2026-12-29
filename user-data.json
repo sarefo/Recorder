@@ -2107,8 +2107,8 @@
       "status": "practicing",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-12-29T05:25:21.202Z",
-      "playCount": 27,
+      "lastPlayed": "2026-12-29T06:20:50.563Z",
+      "playCount": 28,
       "createdAt": "2026-09-26T08:25:28.534Z"
     },
     "macedonian/oj jano jano.abc": {
@@ -3257,6 +3257,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "latino/tango/por una cabeza.abc",
+      "timestamp": "2026-12-29T06:20:50.563Z"
+    },
+    {
       "filePath": "italian/tarantella napoletana.abc",
       "timestamp": "2026-12-29T06:02:38.154Z"
     },
@@ -3291,10 +3295,6 @@
     {
       "filePath": "greek/o your eyes are dark and beautiful.abc",
       "timestamp": "2026-12-29T05:57:40.382Z"
-    },
-    {
-      "filePath": "latino/tango/por una cabeza.abc",
-      "timestamp": "2026-12-29T05:25:21.202Z"
     },
     {
       "filePath": "irish/londonderry air.abc",
@@ -4218,7 +4218,7 @@
       "irish/londonderry air.abc": 1,
       "italian/tarantella napoletana.abc": 1,
       "jazz/autumn leaves.abc": 1,
-      "latino/tango/por una cabeza.abc": 3,
+      "latino/tango/por una cabeza.abc": 6,
       "macedonian/oj jano jano.abc": 1,
       "manx/ny kirree fo niaghtey.abc": 1,
       "pop/abba/gimme gimme gimme.abc": 1,
