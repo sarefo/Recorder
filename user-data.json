@@ -1522,6 +1522,14 @@
       "playCount": 1,
       "createdAt": "2026-12-29T06:22:26.540Z"
     },
+    "hong kong/a chinese ghost story.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": "2027-01-01T11:49:39.202Z",
+      "playCount": 1,
+      "createdAt": "2027-01-01T11:49:39.202Z"
+    },
     "hong kong/below the lion rock.abc": {
       "status": "needs-practice",
       "favorite": true,
@@ -3397,6 +3405,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "hong kong/a chinese ghost story.abc",
+      "timestamp": "2027-01-01T11:49:39.202Z"
+    },
+    {
       "filePath": "classical/schubert/forelle.abc",
       "timestamp": "2027-01-01T11:28:37.036Z"
     },
@@ -3471,10 +3483,6 @@
     {
       "filePath": "breton/toutouic.abc",
       "timestamp": "2027-01-01T10:31:08.972Z"
-    },
-    {
-      "filePath": "film/angel heart/the right key but the wrong keyhole.abc",
-      "timestamp": "2027-01-01T10:29:47.763Z"
     }
   ],
   "activity": {
@@ -4383,6 +4391,7 @@
       "classical/schubert/forelle.abc": 5,
       "film/angel heart/girl of my dreams.abc": 7,
       "film/angel heart/the right key but the wrong keyhole.abc": 2,
+      "hong kong/a chinese ghost story.abc": 1,
       "hong kong/below the lion rock.abc": 1,
       "hong kong/boundless oceans vast skies.abc": 1,
       "hong kong/cai yun zhui yue.abc": 1,
