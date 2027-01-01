@@ -16,11 +16,16 @@ class VersionChecker {
     constructor(currentBuild) {
         this.currentBuild = currentBuild;
         this.latestBuild = null;
+        this.dismissedBuild = null;
+        this.isUpdating = false;
         this.lastCheck = 0;
         this.minCheckInterval = 60 * 1000;
 
         this.label = this.createLabel();
         this.banner = null;
+        this.bannerDetail = null;
+        this.reloadButton = null;
+        this.dismissButton = null;
         this.render('checking...');
 
         this.handleVisibilityChange = this.handleVisibilityChange.bind(this);
@@ -90,25 +95,89 @@ class VersionChecker {
         }
 
         if (this.latestBuild === this.currentBuild) {
+            this.dismissedBuild = null;
             this.render('latest');
             this.hideBanner();
         } else {
             this.render(`newer build ${this.latestBuild} available`);
-            this.showBanner();
+            if (force || this.dismissedBuild !== this.latestBuild) {
+                this.showBanner();
+            }
         }
     }
 
     /**
-     * Shows a tappable notice that reloads into the new build
+     * Shows a polished toast card with a Reload action and Dismiss button
+     * when the deployed build is newer than the running page.
      */
     showBanner() {
         if (!this.banner) {
-            this.banner = document.createElement('button');
-            this.banner.className = 'update-banner';
-            this.banner.addEventListener('click', () => this.reload());
-            document.body.appendChild(this.banner);
+            const banner = document.createElement('div');
+            banner.className = 'update-banner';
+            banner.setAttribute('role', 'status');
+            banner.setAttribute('aria-live', 'polite');
+
+            const icon = document.createElement('span');
+            icon.className = 'update-banner-icon';
+            icon.setAttribute('aria-hidden', 'true');
+            icon.innerHTML =
+                '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">' +
+                '<path d="M21 12a9 9 0 1 1-2.64-6.36"/>' +
+                '<polyline points="21 3 21 9 15 9"/>' +
+                '</svg>';
+
+            const textWrap = document.createElement('div');
+            textWrap.className = 'update-banner-text';
+
+            const title = document.createElement('span');
+            title.className = 'update-banner-title';
+            title.textContent = 'Update available';
+
+            const detail = document.createElement('span');
+            detail.className = 'update-banner-detail';
+            this.bannerDetail = detail;
+
+            textWrap.append(title, detail);
+
+            const actions = document.createElement('div');
+            actions.className = 'update-banner-actions';
+
+            const reloadBtn = document.createElement('button');
+            reloadBtn.type = 'button';
+            reloadBtn.className = 'update-banner-reload';
+            reloadBtn.textContent = 'Reload';
+            reloadBtn.addEventListener('click', () => this.reload());
+            this.reloadButton = reloadBtn;
+
+            const dismissBtn = document.createElement('button');
+            dismissBtn.type = 'button';
+            dismissBtn.className = 'update-banner-dismiss';
+            dismissBtn.setAttribute('aria-label', 'Dismiss update notice');
+            dismissBtn.title = 'Dismiss';
+            dismissBtn.innerHTML = '&times;';
+            dismissBtn.addEventListener('click', () => {
+                this.dismissedBuild = this.latestBuild;
+                this.hideBanner();
+            });
+            this.dismissButton = dismissBtn;
+
+            actions.append(reloadBtn, dismissBtn);
+            banner.append(icon, textWrap, actions);
+            document.body.appendChild(banner);
+            this.banner = banner;
         }
-        this.banner.textContent = 'New version available · tap to reload';
+
+        if (this.bannerDetail) {
+            this.bannerDetail.textContent = this.latestBuild ? `Build ${this.latestBuild}` : 'Tap Reload to update';
+        }
+        if (this.reloadButton) {
+            this.reloadButton.disabled = this.isUpdating;
+            this.reloadButton.textContent = this.isUpdating ? 'Updating…' : 'Reload';
+        }
+        if (this.dismissButton) {
+            this.dismissButton.disabled = this.isUpdating;
+        }
+        this.banner.classList.toggle('is-updating', this.isUpdating);
         this.banner.hidden = false;
     }
 
@@ -124,7 +193,16 @@ class VersionChecker {
      * files (the abcjs library, soundfonts, tunes) are kept.
      */
     async reload() {
-        this.banner.textContent = 'Updating...';
+        if (this.isUpdating) return;
+        this.isUpdating = true;
+        if (this.banner) this.banner.classList.add('is-updating');
+        if (this.reloadButton) {
+            this.reloadButton.disabled = true;
+            this.reloadButton.textContent = 'Updating…';
+        }
+        if (this.dismissButton) {
+            this.dismissButton.disabled = true;
+        }
         try {
             const registration = await navigator.serviceWorker?.getRegistration();
             await registration?.update();
