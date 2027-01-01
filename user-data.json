@@ -1110,13 +1110,13 @@
       "createdAt": "2026-11-07T03:10:49.713Z"
     },
     "film/silvestri/forrest gump.abc": {
-      "status": null,
+      "status": "practicing",
       "favorite": true,
       "notes": "",
       "lastPlayed": "2027-01-01T15:02:41.445Z",
       "playCount": 1,
       "createdAt": "2027-01-01T15:02:41.445Z",
-      "updatedAt": "2027-01-01T15:02:56.393Z"
+      "updatedAt": "2027-01-01T15:02:57.784Z"
     },
     "film/silvestri/who framed roger rabbit.abc": {
       "status": null,
@@ -5775,6 +5775,11 @@
       "path": "film/poledouris/robocop.abc",
       "status": "practicing",
       "at": "2027-01-01T14:10:27.995Z"
+    },
+    {
+      "path": "film/silvestri/forrest gump.abc",
+      "status": "practicing",
+      "at": "2027-01-01T15:02:57.784Z"
     }
   ],
   "marks": {
