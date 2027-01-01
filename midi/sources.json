@@ -708,11 +708,9 @@
     "url": "https://bitmidi.com/can-can-mid"
   },
   "classical/schubert/forelle": {
-    "matchPct": 100,
-    "mode": "global",
-    "origin": "midi",
-    "source": "mfiles.co.uk (franz-schubert-the-trout-die-forelle.mid)",
-    "url": "https://www.mfiles.co.uk/downloads/franz-schubert-the-trout-die-forelle.mid"
+    "origin": "arranged",
+    "source": "Hand-arranged Schubertian Lied piano inspired by D. 550 (sparkling sextuplet brook-and-trout ripples, crisp Viennese offbeat bounces, G-D7-G pivot, solo Bar 12 trout flourish, warm F refrain with una corda breath & bright cadence)",
+    "style": "schubert-lied-piano"
   },
   "classical/schubert/impromptus/impromptus 1": {
     "origin": "arranged-harmonized",
