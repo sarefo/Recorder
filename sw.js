@@ -3,7 +3,7 @@
  * Handles offline caching of app shell and ABC music files
  */
 
-const CACHE_VERSION = 'abc-player-v3-2027-01-01-20';
+const CACHE_VERSION = 'abc-player-v3-2027-01-01-21';
 const APP_SHELL_CACHE = `${CACHE_VERSION}-app-shell`;
 // Not keyed by CACHE_VERSION: a deploy used to wipe every cached tune, so
 // after each one all tunes were downloaded again and a tune the user opened
