@@ -3443,13 +3443,13 @@
       "updatedAt": "2027-01-01T12:09:50.733Z"
     },
     "yiddish/sheyn vi di levone.abc": {
-      "status": null,
+      "status": "needs-practice",
       "favorite": true,
       "notes": "",
       "lastPlayed": "2027-01-01T12:09:54.569Z",
       "playCount": 1,
       "createdAt": "2027-01-01T12:09:54.569Z",
-      "updatedAt": "2027-01-01T12:09:58.429Z"
+      "updatedAt": "2027-01-01T12:10:57.748Z"
     },
     "zambian/kankuluwe.abc": {
       "status": null,
@@ -5735,6 +5735,11 @@
       "path": "yiddish/in kamf.abc",
       "status": "needs-practice",
       "at": "2027-01-01T12:09:50.733Z"
+    },
+    {
+      "path": "yiddish/sheyn vi di levone.abc",
+      "status": "needs-practice",
+      "at": "2027-01-01T12:10:57.748Z"
     }
   ],
   "marks": {
