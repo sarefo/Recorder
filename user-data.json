@@ -57,8 +57,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2027-01-01T10:07:18.731Z",
-      "playCount": 16,
+      "lastPlayed": "2027-01-01T10:21:42.836Z",
+      "playCount": 17,
       "createdAt": "2026-01-18T20:46:38.366Z",
       "updatedAt": "2026-10-08T02:37:54.128Z"
     },
@@ -3317,6 +3317,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "austrian/es wird scho gleich dumpa.abc",
+      "timestamp": "2027-01-01T10:21:42.836Z"
+    },
+    {
       "filePath": "yiddish/in kamf.abc",
       "timestamp": "2027-01-01T10:18:39.067Z"
     },
@@ -3335,10 +3339,6 @@
     {
       "filePath": "french/la vie en rose.abc",
       "timestamp": "2027-01-01T10:07:54.626Z"
-    },
-    {
-      "filePath": "austrian/es wird scho gleich dumpa.abc",
-      "timestamp": "2027-01-01T10:07:18.731Z"
     },
     {
       "filePath": "film/angel heart/the right key but the wrong keyhole.abc",
@@ -4297,7 +4297,7 @@
       "breton/toutouic.abc": 5
     },
     "2027-01-01": {
-      "austrian/es wird scho gleich dumpa.abc": 2,
+      "austrian/es wird scho gleich dumpa.abc": 3,
       "breton/toutouic.abc": 6,
       "film/angel heart/girl of my dreams.abc": 2,
       "film/angel heart/the right key but the wrong keyhole.abc": 1,
