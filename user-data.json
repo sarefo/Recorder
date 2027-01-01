@@ -3300,8 +3300,8 @@
       "status": null,
       "favorite": false,
       "notes": "",
-      "lastPlayed": "2026-07-14T07:05:02.808Z",
-      "playCount": 1,
+      "lastPlayed": "2027-01-01T10:18:39.067Z",
+      "playCount": 2,
       "createdAt": "2026-01-18T20:46:38.367Z"
     },
     "zambian/kankuluwe.abc": {
@@ -3316,6 +3316,10 @@
   "collections": {},
   "deletedCollections": {},
   "recentlyPlayed": [
+    {
+      "filePath": "yiddish/in kamf.abc",
+      "timestamp": "2027-01-01T10:18:39.067Z"
+    },
     {
       "filePath": "yiddish/daloy politsey.abc",
       "timestamp": "2027-01-01T10:17:58.657Z"
@@ -3391,10 +3395,6 @@
     {
       "filePath": "greek/misirlou.abc",
       "timestamp": "2026-12-29T06:22:40.082Z"
-    },
-    {
-      "filePath": "greek/yerakina.abc",
-      "timestamp": "2026-12-29T06:22:26.540Z"
     }
   ],
   "activity": {
@@ -4307,7 +4307,8 @@
       "pop/mad world.abc": 1,
       "unsorted/people united.abc": 3,
       "yiddish/daloy politsey.abc": 1,
-      "yiddish/dos kelbl.abc": 2
+      "yiddish/dos kelbl.abc": 2,
+      "yiddish/in kamf.abc": 1
     }
   },
   "statusLog": [
