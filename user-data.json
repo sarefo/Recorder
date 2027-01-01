@@ -636,8 +636,8 @@
       "status": "practicing",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-10-25T03:18:14.248Z",
-      "playCount": 17,
+      "lastPlayed": "2027-01-01T10:53:32.266Z",
+      "playCount": 18,
       "createdAt": "2026-01-18T20:46:38.366Z",
       "updatedAt": "2026-10-25T03:23:55.763Z"
     },
@@ -3319,6 +3319,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "classical/schubert/forelle.abc",
+      "timestamp": "2027-01-01T10:53:32.266Z"
+    },
+    {
       "filePath": "japanese/hana.abc",
       "timestamp": "2027-01-01T10:50:44.573Z"
     },
@@ -3393,10 +3397,6 @@
     {
       "filePath": "pop/derniere danse.abc",
       "timestamp": "2027-01-01T07:42:52.333Z"
-    },
-    {
-      "filePath": "pop/mad world.abc",
-      "timestamp": "2027-01-01T07:40:58.008Z"
     }
   ],
   "activity": {
@@ -4302,6 +4302,7 @@
       "austrian/es wird scho gleich dumpa.abc": 3,
       "breton/toutouic.abc": 6,
       "chinese/zou xikou.abc": 2,
+      "classical/schubert/forelle.abc": 1,
       "film/angel heart/girl of my dreams.abc": 7,
       "film/angel heart/the right key but the wrong keyhole.abc": 2,
       "japanese/hana.abc": 2,
