@@ -1109,6 +1109,14 @@
       "playCount": 1,
       "createdAt": "2026-11-07T03:10:49.713Z"
     },
+    "film/silvestri/who framed roger rabbit.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": "2027-01-01T15:01:53.415Z",
+      "playCount": 1,
+      "createdAt": "2027-01-01T15:01:53.415Z"
+    },
     "film/singin in the rain.abc": {
       "status": null,
       "favorite": false,
@@ -3473,6 +3481,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "film/silvestri/who framed roger rabbit.abc",
+      "timestamp": "2027-01-01T15:01:53.415Z"
+    },
+    {
       "filePath": "film/poledouris/robocop.abc",
       "timestamp": "2027-01-01T14:59:20.681Z"
     },
@@ -3547,10 +3559,6 @@
     {
       "filePath": "pop/danger dan/keine angst.abc",
       "timestamp": "2027-01-01T11:11:29.395Z"
-    },
-    {
-      "filePath": "pop/danger dan/das ist alles von der kunstfreiheit gedeckt.abc",
-      "timestamp": "2027-01-01T11:09:42.331Z"
     }
   ],
   "activity": {
@@ -4460,6 +4468,7 @@
       "film/angel heart/girl of my dreams.abc": 7,
       "film/angel heart/the right key but the wrong keyhole.abc": 2,
       "film/poledouris/robocop.abc": 2,
+      "film/silvestri/who framed roger rabbit.abc": 1,
       "hong kong/a chinese ghost story.abc": 1,
       "hong kong/below the lion rock.abc": 1,
       "hong kong/boundless oceans vast skies.abc": 2,
