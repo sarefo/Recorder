@@ -2393,12 +2393,21 @@
       "createdAt": "2026-01-18T20:46:38.367Z"
     },
     "pop/danger dan/das ist alles von der kunstfreiheit gedeckt.abc": {
-      "status": null,
-      "favorite": false,
+      "status": "needs-practice",
+      "favorite": true,
       "notes": "",
       "lastPlayed": "2027-01-01T11:09:42.331Z",
       "playCount": 1,
-      "createdAt": "2027-01-01T11:09:42.331Z"
+      "createdAt": "2027-01-01T11:09:42.331Z",
+      "updatedAt": "2027-01-01T11:11:25.267Z"
+    },
+    "pop/danger dan/keine angst.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": "2027-01-01T11:11:29.395Z",
+      "playCount": 1,
+      "createdAt": "2027-01-01T11:11:29.395Z"
     },
     "pop/derniere danse.abc": {
       "status": "good",
@@ -3336,6 +3345,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "pop/danger dan/keine angst.abc",
+      "timestamp": "2027-01-01T11:11:29.395Z"
+    },
+    {
       "filePath": "pop/danger dan/das ist alles von der kunstfreiheit gedeckt.abc",
       "timestamp": "2027-01-01T11:09:42.331Z"
     },
@@ -3410,10 +3423,6 @@
     {
       "filePath": "french/la vie en rose.abc",
       "timestamp": "2027-01-01T10:07:54.626Z"
-    },
-    {
-      "filePath": "yiddish/dos kelbl.abc",
-      "timestamp": "2027-01-01T09:28:49.030Z"
     }
   ],
   "activity": {
@@ -4328,6 +4337,7 @@
       "occitan/la cambo me fai mau.abc": 13,
       "philippine/bahay kubo.abc": 1,
       "pop/danger dan/das ist alles von der kunstfreiheit gedeckt.abc": 1,
+      "pop/danger dan/keine angst.abc": 1,
       "pop/derniere danse.abc": 2,
       "pop/jamiroquai/canned heat.abc": 1,
       "pop/mad world.abc": 1,
@@ -5513,6 +5523,11 @@
       "path": "unsorted/dota/alles dur.abc",
       "status": "needs-practice",
       "at": "2027-01-01T11:00:54.507Z"
+    },
+    {
+      "path": "pop/danger dan/das ist alles von der kunstfreiheit gedeckt.abc",
+      "status": "needs-practice",
+      "at": "2027-01-01T11:11:23.778Z"
     }
   ],
   "marks": {
