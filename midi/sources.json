@@ -484,11 +484,9 @@
     "url": "https://bitmidi.com/piano-version-of-bachs-two-part-inventions-no-1-mid"
   },
   "classical/bach/minuet_in_g_major": {
-    "matchPct": 96,
-    "mode": "global",
-    "origin": "midi",
-    "source": "mfiles.co.uk (petzold-minuet-in-g-major-bwv114.mid)",
-    "url": "https://www.mfiles.co.uk/downloads/petzold-minuet-in-g-major-bwv114.mid"
+    "origin": "arranged",
+    "style": "baroque-chamber-piano",
+    "source": "Hand-arranged Baroque chamber piano continuo (Petzold Anna Magdalena bass line in F with parallel 10ths, translucent airy inner voices, terraced una corda echoes, crisp touch pedaling, zero doubled melody)"
   },
   "classical/bach/minuet_in_g_minor": {
     "matchPct": 98,
@@ -853,11 +851,9 @@
     "style": "waltz-romantic"
   },
   "classical/tchaikovsky/swan lake theme": {
-    "matchPct": 95,
-    "mode": "stitched(8)",
-    "origin": "midi",
-    "source": "BitMidi (theme-from-the-swan-lake-mid, 94% align)",
-    "url": "https://bitmidi.com/theme-from-the-swan-lake-mid"
+    "origin": "arranged",
+    "style": "tchaikovsky-harp-nocturne-piano",
+    "source": "Hand-arranged Tchaikovsky solo piano nocturne (silky rolling harp arpeggios, singing cello-register bass, una corda twilight opening & fading coda, dramatic F-F#7-B7 bloom, clean legato pedal)"
   },
   "congolese/amawole": {
     "origin": "arranged",
@@ -1272,11 +1268,9 @@
     "style": "waltz-romantic"
   },
   "film/rodgers/edelweiss": {
-    "matchPct": 100,
-    "mode": "global",
-    "origin": "midi",
-    "source": "BitMidi (edelweiss-from-the-sound-of-music-mid, 100% align)",
-    "url": "https://bitmidi.com/edelweiss-from-the-sound-of-music-mid"
+    "origin": "arranged",
+    "style": "alpine-parlor-waltz-piano",
+    "source": "Hand-arranged tender Austrian parlor waltz piano (una corda Alpine opening & fading coda, singing stepwise bass, floating broken-waltz inner breaths during held notes, warm sunlit bridge bloom)"
   },
   "film/rodgers/my favorite things": {
     "matchPct": 100,
@@ -2315,8 +2309,8 @@
   },
   "jazz/girl from ipanema": {
     "origin": "arranged",
-    "source": "Generated jazz-bossa piano arrangement from ABC chords & melody",
-    "style": "jazz-bossa"
+    "style": "bossa-nova-piano",
+    "source": "Hand-arranged Jobim/Gilberto solo bossa nova piano (buoyant anticipated half-bar bossa bass, feathery translucent chord whispers, crisp bridge modulations, una corda Rio sunset Gmaj9 fade)"
   },
   "jazz/in a mellow tone": {
     "origin": "arranged",
@@ -2349,11 +2343,9 @@
     "style": "jazz-swing"
   },
   "jazz/someone to watch over me": {
-    "matchPct": 90,
-    "mode": "global",
-    "origin": "midi",
-    "source": "BitMidi (n-costa-someone-to-watch-over-me-mid, 90% align)",
-    "url": "https://bitmidi.com/n-costa-someone-to-watch-over-me-mid"
+    "origin": "arranged",
+    "style": "jazz-ballad-piano",
+    "source": "Hand-arranged Bill-Evans-inspired jazz ballad piano (Gershwin chromatic descending bass, airy open voicings with zero melody clashes, una corda opening & shimmering C6/9 coda, clean half-bar legato pedal)"
   },
   "jazz/summertime": {
     "origin": "arranged",
@@ -4483,8 +4475,8 @@
   },
   "welsh/ar hyd y nos": {
     "origin": "arranged",
-    "source": "Generated celtic-folk piano arrangement from ABC chords & melody",
-    "style": "celtic-folk"
+    "style": "welsh-lullaby-harp-piano",
+    "source": "Hand-arranged hushed Welsh harp-cradle lullaby piano (una corda moonlit framing, flowing silky eighth-note waves, contrapuntal passing bass, warm pastoral bridge swell, seamless legato pedal)"
   },
   "welsh/llwyn onn": {
     "origin": "arranged",
