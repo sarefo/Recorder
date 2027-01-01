@@ -1,0 +1,19 @@
+X: 1
+T: Girl of My Dreams
+O: Sunny Clapp, Angel Heart, 1987
+N: 32-bar waltz chorus in original C major (E4-E5).
+N: Melody & chords from the 1927 Mills Music score (Archive.org SM001417),
+N: cross-checked with the 1927 Bob Haring and Bing Crosby recordings.
+L: 1/8
+Q: 1/4=104
+M: 3/4
+%%MIDI gchord fzczcz
+K: C
+(3EF^F | "C"G2 c2 "G7"B2 | "C7"_B6 | "F"A2 d2 c2 | "Fm6"_A6 |
+"C"G6 | "G+"G4 G2 | "C"G6- | "G+"G4 (3EF^F |
+"C"G2 c2 "G7"B2 | "C7"_B4 "C+"^G2 | "F"A2 d2 c2 | "Ab7"_A6 |
+"C"G2 c2 e2 | "D7"A4 "G7"B2 | "C"c6- | c3 Bcd |
+"E7"e6 | B6 | "Am"c3 dec | A6 |
+"D7"d6 | A2 e2 _e2 | "G7"d6- | d4 (3EF^F |
+"C"G2 c2 "G7"B2 | "C7"_B6 | "F"A2 d2 c2 | "Ab7"_A6 |
+"C"G2 c2 e2 | "D7"A4 "G7"B2 | "C"c6- | c3 z |]

@@ -1,0 +1,21 @@
+X: 1
+T: The Right Key, But the Wrong Keyhole
+O: Williams & Green, Angel Heart, 1987
+N: Words & music by Clarence Williams & Eddie Green (1924).
+N: 40-bar chorus in original F major (C4-Bb4) from Virginia Liston &
+N: Clarence Williams' Blue Five (1924), checked vs Clarence Williams (1933).
+L: 1/8
+Q: 1/4=174
+M: 4/4
+%%MIDI gchord fzczfzcz
+K: F
+A2 AG |"D7"^F4- ^F D3- |D2 z2 ^F2 A2 |B4 A2 ^F2- |^F4 z2 CC |
+"G7"D2 E2 D2 E2 |F2 D2 E2 F2 |E2 F2 D4- |D4 z2 CC |
+"C7"D2 D2 C2 D2 |E4 D2 E2 |E2 E2 D2 D2 |C4 z2 CC |
+"F"C2 D2 D2 C2 |D2 D2 C4 |"F7"_E4 C4- |"F"C4 A2 AG |
+"D7"^F4- ^F D3- |D2 z2 ^F2 A2 |B4 A2 ^F2- |^F4 z2 CC |
+"G7"D2 E2 D2 E2 |F2 D2 E2 F2 |E2 F2 D4- |D4 z2 GG |
+"Bb"F2 G2 F2 G2 |F2 D4 zG |"Bdim7"FG _AG- G F3- |F4 z2 CD |
+"F"C2 D2 D2 C2 |D2 E2 D2 C2 |"D7"_E4 C2 ^F2 |D6 DE |
+"G7"F2 D2 EF ^F2 |D4 z2 EF |"C7"E2 D2 E4 |E2 E2 C4 |
+"F"F8- |F4 z4 |"Bb"z4 "C7"z4 |"F"z4 |]
