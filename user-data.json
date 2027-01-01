@@ -2701,6 +2701,14 @@
       "createdAt": "2026-10-27T14:01:49.066Z",
       "updatedAt": "2026-10-28T02:44:12.110Z"
     },
+    "pop/metallica/nothing else matters.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": "2027-01-01T15:37:26.396Z",
+      "playCount": 1,
+      "createdAt": "2027-01-01T15:37:26.395Z"
+    },
     "pop/mr sandman.abc": {
       "status": "practicing",
       "favorite": true,
@@ -3516,6 +3524,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "pop/metallica/nothing else matters.abc",
+      "timestamp": "2027-01-01T15:37:26.396Z"
+    },
+    {
       "filePath": "jazz/fever.abc",
       "timestamp": "2027-01-01T15:04:59.491Z"
     },
@@ -3590,10 +3602,6 @@
     {
       "filePath": "classical/schubert/forelle.abc",
       "timestamp": "2027-01-01T11:28:37.036Z"
-    },
-    {
-      "filePath": "hong kong/shanghai bund.abc",
-      "timestamp": "2027-01-01T11:19:54.171Z"
     }
   ],
   "activity": {
@@ -4531,6 +4539,7 @@
       "pop/derniere danse.abc": 2,
       "pop/jamiroquai/canned heat.abc": 1,
       "pop/mad world.abc": 1,
+      "pop/metallica/nothing else matters.abc": 1,
       "unsorted/dota/alles dur.abc": 2,
       "unsorted/people united.abc": 3,
       "yiddish/daloy politsey.abc": 2,
