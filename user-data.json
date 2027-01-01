@@ -2501,8 +2501,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-12-11T11:15:40.583Z",
-      "playCount": 11,
+      "lastPlayed": "2027-01-01T07:40:58.008Z",
+      "playCount": 12,
       "createdAt": "2026-10-27T14:01:49.066Z",
       "updatedAt": "2026-10-28T02:44:12.110Z"
     },
@@ -3301,6 +3301,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "pop/mad world.abc",
+      "timestamp": "2027-01-01T07:40:58.008Z"
+    },
+    {
       "filePath": "occitan/la cambo me fai mau.abc",
       "timestamp": "2027-01-01T07:02:45.335Z"
     },
@@ -3375,10 +3379,6 @@
     {
       "filePath": "irish/londonderry air.abc",
       "timestamp": "2026-12-29T05:25:01.550Z"
-    },
-    {
-      "filePath": "jazz/autumn leaves.abc",
-      "timestamp": "2026-12-29T05:24:44.172Z"
     }
   ],
   "activity": {
@@ -4282,7 +4282,8 @@
     },
     "2027-01-01": {
       "breton/toutouic.abc": 6,
-      "occitan/la cambo me fai mau.abc": 13
+      "occitan/la cambo me fai mau.abc": 13,
+      "pop/mad world.abc": 1
     }
   },
   "statusLog": [
