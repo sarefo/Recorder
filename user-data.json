@@ -3417,12 +3417,13 @@
       "createdAt": "2026-01-18T20:46:38.367Z"
     },
     "yiddish/daloy politsey.abc": {
-      "status": null,
-      "favorite": false,
+      "status": "practicing",
+      "favorite": true,
       "notes": "",
-      "lastPlayed": "2027-01-01T10:17:58.657Z",
-      "playCount": 3,
-      "createdAt": "2026-01-18T20:46:38.367Z"
+      "lastPlayed": "2027-01-01T12:08:08.100Z",
+      "playCount": 4,
+      "createdAt": "2026-01-18T20:46:38.367Z",
+      "updatedAt": "2027-01-01T12:08:57.909Z"
     },
     "yiddish/dos kelbl.abc": {
       "status": "good",
@@ -3452,6 +3453,10 @@
   "collections": {},
   "deletedCollections": {},
   "recentlyPlayed": [
+    {
+      "filePath": "yiddish/daloy politsey.abc",
+      "timestamp": "2027-01-01T12:08:08.100Z"
+    },
     {
       "filePath": "hong kong/truly love you.abc",
       "timestamp": "2027-01-01T11:57:58.753Z"
@@ -3527,10 +3532,6 @@
     {
       "filePath": "philippine/bahay kubo.abc",
       "timestamp": "2027-01-01T10:35:33.264Z"
-    },
-    {
-      "filePath": "japanese/kojo no tsuki.abc",
-      "timestamp": "2027-01-01T10:34:23.049Z"
     }
   ],
   "activity": {
@@ -4463,7 +4464,7 @@
       "pop/mad world.abc": 1,
       "unsorted/dota/alles dur.abc": 2,
       "unsorted/people united.abc": 3,
-      "yiddish/daloy politsey.abc": 1,
+      "yiddish/daloy politsey.abc": 2,
       "yiddish/dos kelbl.abc": 2,
       "yiddish/in kamf.abc": 1
     }
@@ -5708,6 +5709,16 @@
       "path": "hong kong/truly love you.abc",
       "status": "needs-practice",
       "at": "2027-01-01T11:58:47.055Z"
+    },
+    {
+      "path": "yiddish/daloy politsey.abc",
+      "status": "needs-practice",
+      "at": "2027-01-01T12:08:27.077Z"
+    },
+    {
+      "path": "yiddish/daloy politsey.abc",
+      "status": "practicing",
+      "at": "2027-01-01T12:08:57.909Z"
     }
   ],
   "marks": {
