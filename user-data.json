@@ -1085,12 +1085,13 @@
       "createdAt": "2026-12-26T09:37:14.869Z"
     },
     "film/poledouris/robocop.abc": {
-      "status": null,
-      "favorite": false,
+      "status": "practicing",
+      "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-12-25T19:19:30.816Z",
-      "playCount": 2,
-      "createdAt": "2026-11-07T03:10:49.713Z"
+      "lastPlayed": "2027-01-01T14:09:54.926Z",
+      "playCount": 3,
+      "createdAt": "2026-11-07T03:10:49.713Z",
+      "updatedAt": "2027-01-01T14:10:27.995Z"
     },
     "film/raiders march.abc": {
       "status": null,
@@ -3446,8 +3447,8 @@
       "status": "needs-practice",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2027-01-01T12:09:54.569Z",
-      "playCount": 1,
+      "lastPlayed": "2027-01-01T14:09:39.644Z",
+      "playCount": 2,
       "createdAt": "2027-01-01T12:09:54.569Z",
       "updatedAt": "2027-01-01T12:10:57.748Z"
     },
@@ -3464,8 +3465,12 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "film/poledouris/robocop.abc",
+      "timestamp": "2027-01-01T14:09:54.926Z"
+    },
+    {
       "filePath": "yiddish/sheyn vi di levone.abc",
-      "timestamp": "2027-01-01T12:09:54.569Z"
+      "timestamp": "2027-01-01T14:09:39.644Z"
     },
     {
       "filePath": "yiddish/in kamf.abc",
@@ -3538,10 +3543,6 @@
     {
       "filePath": "unsorted/dota/alles dur.abc",
       "timestamp": "2027-01-01T10:56:02.295Z"
-    },
-    {
-      "filePath": "japanese/hana.abc",
-      "timestamp": "2027-01-01T10:50:44.573Z"
     }
   ],
   "activity": {
@@ -4450,6 +4451,7 @@
       "classical/schubert/forelle.abc": 5,
       "film/angel heart/girl of my dreams.abc": 7,
       "film/angel heart/the right key but the wrong keyhole.abc": 2,
+      "film/poledouris/robocop.abc": 1,
       "hong kong/a chinese ghost story.abc": 1,
       "hong kong/below the lion rock.abc": 1,
       "hong kong/boundless oceans vast skies.abc": 2,
@@ -4477,7 +4479,7 @@
       "yiddish/daloy politsey.abc": 2,
       "yiddish/dos kelbl.abc": 2,
       "yiddish/in kamf.abc": 2,
-      "yiddish/sheyn vi di levone.abc": 1
+      "yiddish/sheyn vi di levone.abc": 2
     }
   },
   "statusLog": [
@@ -5740,6 +5742,11 @@
       "path": "yiddish/sheyn vi di levone.abc",
       "status": "needs-practice",
       "at": "2027-01-01T12:10:57.748Z"
+    },
+    {
+      "path": "film/poledouris/robocop.abc",
+      "status": "practicing",
+      "at": "2027-01-01T14:10:27.995Z"
     }
   ],
   "marks": {
