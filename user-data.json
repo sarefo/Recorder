@@ -7572,6 +7572,24 @@
         "at": "2026-11-02T06:04:27.780Z"
       }
     },
+    "hong kong/a chinese ghost story.abc": {
+      "34": {
+        "pitch": "_A",
+        "prev": "_B",
+        "pitchSeen": 6,
+        "transSeen": 2,
+        "count": 1,
+        "at": "2027-01-01T11:50:53.632Z"
+      },
+      "36": {
+        "pitch": "_d",
+        "prev": null,
+        "pitchSeen": 5,
+        "transSeen": 0,
+        "count": 1,
+        "at": "2027-01-01T11:51:00.255Z"
+      }
+    },
     "israeli/hevenu shalom aleichem.abc": {
       "2": {
         "pitch": "_B",
@@ -11413,6 +11431,19 @@
         "2": {
           "state": "red",
           "pitch": "_B"
+        }
+      }
+    },
+    "hong kong/a chinese ghost story.abc": {
+      "at": "2027-01-01T11:50:50.249Z",
+      "notes": {
+        "34": {
+          "state": "red",
+          "pitch": "_A"
+        },
+        "36": {
+          "state": "red",
+          "pitch": "_d"
         }
       }
     },
