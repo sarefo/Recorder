@@ -125,8 +125,8 @@
       "status": "practicing",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-12-29T06:32:12.470Z",
-      "playCount": 18,
+      "lastPlayed": "2027-01-01T10:31:08.972Z",
+      "playCount": 19,
       "createdAt": "2026-09-22T12:46:37.240Z",
       "updatedAt": "2026-10-17T05:42:00.320Z"
     },
@@ -854,12 +854,13 @@
       "updatedAt": "2027-01-01T10:25:26.779Z"
     },
     "film/angel heart/the right key but the wrong keyhole.abc": {
-      "status": null,
+      "status": "needs-practice",
       "favorite": false,
       "notes": "",
       "lastPlayed": "2027-01-01T10:29:47.763Z",
       "playCount": 2,
-      "createdAt": "2027-01-01T10:01:22.924Z"
+      "createdAt": "2027-01-01T10:01:22.924Z",
+      "updatedAt": "2027-01-01T10:30:52.938Z"
     },
     "film/anything goes.abc": {
       "status": "good",
@@ -1820,8 +1821,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-12-20T03:53:18.839Z",
-      "playCount": 2,
+      "lastPlayed": "2027-01-01T10:31:23.572Z",
+      "playCount": 3,
       "createdAt": "2026-10-24T11:46:54.432Z",
       "updatedAt": "2026-12-20T03:54:58.698Z"
     },
@@ -1997,8 +1998,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-11-23T05:42:56.737Z",
-      "playCount": 4,
+      "lastPlayed": "2027-01-01T10:31:22.200Z",
+      "playCount": 5,
       "createdAt": "2026-10-13T03:57:34.036Z",
       "updatedAt": "2026-11-15T07:14:19.689Z"
     },
@@ -2482,8 +2483,8 @@
       "status": "needs-practice",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2027-01-01T07:48:52.969Z",
-      "playCount": 6,
+      "lastPlayed": "2027-01-01T10:31:13.292Z",
+      "playCount": 8,
       "createdAt": "2026-11-02T12:53:18.132Z",
       "updatedAt": "2026-11-02T13:06:05.893Z"
     },
@@ -3301,8 +3302,8 @@
       "status": null,
       "favorite": false,
       "notes": "",
-      "lastPlayed": "2027-01-01T10:18:39.067Z",
-      "playCount": 2,
+      "lastPlayed": "2027-01-01T10:31:12.037Z",
+      "playCount": 3,
       "createdAt": "2026-01-18T20:46:38.367Z"
     },
     "zambian/kankuluwe.abc": {
@@ -3318,6 +3319,26 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "japanese/koinobori.abc",
+      "timestamp": "2027-01-01T10:31:23.572Z"
+    },
+    {
+      "filePath": "jazz/my funny valentine.abc",
+      "timestamp": "2027-01-01T10:31:22.200Z"
+    },
+    {
+      "filePath": "pop/jamiroquai/canned heat.abc",
+      "timestamp": "2027-01-01T10:31:13.292Z"
+    },
+    {
+      "filePath": "yiddish/in kamf.abc",
+      "timestamp": "2027-01-01T10:31:12.037Z"
+    },
+    {
+      "filePath": "breton/toutouic.abc",
+      "timestamp": "2027-01-01T10:31:08.972Z"
+    },
+    {
       "filePath": "film/angel heart/the right key but the wrong keyhole.abc",
       "timestamp": "2027-01-01T10:29:47.763Z"
     },
@@ -3328,10 +3349,6 @@
     {
       "filePath": "austrian/es wird scho gleich dumpa.abc",
       "timestamp": "2027-01-01T10:21:42.836Z"
-    },
-    {
-      "filePath": "yiddish/in kamf.abc",
-      "timestamp": "2027-01-01T10:18:39.067Z"
     },
     {
       "filePath": "yiddish/daloy politsey.abc",
@@ -3354,10 +3371,6 @@
       "timestamp": "2027-01-01T09:28:49.030Z"
     },
     {
-      "filePath": "pop/jamiroquai/canned heat.abc",
-      "timestamp": "2027-01-01T07:48:52.969Z"
-    },
-    {
       "filePath": "tv/the waltons.abc",
       "timestamp": "2027-01-01T07:48:51.498Z"
     },
@@ -3374,10 +3387,6 @@
       "timestamp": "2027-01-01T07:02:45.335Z"
     },
     {
-      "filePath": "breton/toutouic.abc",
-      "timestamp": "2026-12-29T06:32:12.470Z"
-    },
-    {
       "filePath": "pop/game/mario theme.abc",
       "timestamp": "2026-12-29T06:32:10.091Z"
     },
@@ -3388,14 +3397,6 @@
     {
       "filePath": "turkish/damat halayi.abc",
       "timestamp": "2026-12-29T06:25:43.788Z"
-    },
-    {
-      "filePath": "turkish/tin tin tinimini hanim.abc",
-      "timestamp": "2026-12-29T06:25:28.279Z"
-    },
-    {
-      "filePath": "greek/misirlou.abc",
-      "timestamp": "2026-12-29T06:22:40.082Z"
     }
   ],
   "activity": {
@@ -4302,6 +4303,7 @@
       "breton/toutouic.abc": 6,
       "film/angel heart/girl of my dreams.abc": 7,
       "film/angel heart/the right key but the wrong keyhole.abc": 2,
+      "japanese/koinobori.abc": 1,
       "occitan/la cambo me fai mau.abc": 13,
       "pop/derniere danse.abc": 2,
       "pop/jamiroquai/canned heat.abc": 1,
@@ -5472,6 +5474,11 @@
       "path": "film/angel heart/girl of my dreams.abc",
       "status": "practicing",
       "at": "2027-01-01T10:25:26.779Z"
+    },
+    {
+      "path": "film/angel heart/the right key but the wrong keyhole.abc",
+      "status": "needs-practice",
+      "at": "2027-01-01T10:30:52.938Z"
     }
   ],
   "marks": {
