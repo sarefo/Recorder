@@ -1110,12 +1110,13 @@
       "createdAt": "2026-11-07T03:10:49.713Z"
     },
     "film/silvestri/back to the future.abc": {
-      "status": null,
-      "favorite": false,
+      "status": "needs-practice",
+      "favorite": true,
       "notes": "",
       "lastPlayed": "2027-01-01T15:03:50.790Z",
       "playCount": 1,
-      "createdAt": "2027-01-01T15:03:50.790Z"
+      "createdAt": "2027-01-01T15:03:50.790Z",
+      "updatedAt": "2027-01-01T15:04:42.383Z"
     },
     "film/silvestri/cast away.abc": {
       "status": null,
@@ -5798,6 +5799,11 @@
       "path": "film/silvestri/forrest gump.abc",
       "status": "practicing",
       "at": "2027-01-01T15:02:57.784Z"
+    },
+    {
+      "path": "film/silvestri/back to the future.abc",
+      "status": "needs-practice",
+      "at": "2027-01-01T15:04:42.383Z"
     }
   ],
   "marks": {
