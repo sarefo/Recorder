@@ -4440,8 +4440,8 @@
   },
   "yiddish/daloy politsey": {
     "origin": "arranged",
-    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody",
-    "style": "klezmer-oompah"
+    "source": "Hand-arranged Yiddish folk-protest march piano inspired by Isabel Frey (una corda street-rumble A, driving B with walking bass & V7 pickups, anthemic F-C-Dm-A7 chorus with shout stabs)",
+    "style": "yiddish-protest-march-piano"
   },
   "yiddish/dos kelbl": {
     "origin": "arranged",
@@ -4450,8 +4450,8 @@
   },
   "yiddish/in kamf": {
     "origin": "arranged",
-    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody",
-    "style": "klezmer-oompah"
+    "source": "Hand-arranged Yiddish revolutionary march-ballad piano inspired by Isabel Frey (una corda opening, radiant Bb/F7 bloom, descending Gm-Gm/F-Eb-D7 lament bass, driving B2 climax)",
+    "style": "yiddish-march-ballad-piano"
   },
   "yiddish/papirossen": {
     "origin": "arranged",

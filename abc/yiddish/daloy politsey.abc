@@ -1,35 +1,64 @@
 X:1
 T:Daloy Politsey
-N:Original
-C:
 O:Yiddish
+S:Traditional (Beregovski & Skuditsky; phrasing after Isabel Frey)
+N:aka "In Ale Gasn / Hey, Hey, Daloy Politsey". Combines the strike verse
+N:"In Ale Gasn" (A) with "Brider un Shvester" (B) and the refrain (C).
 M:2/4
-Q:1/4=120
+Q:1/4=128
 L:1/8
-K:F
-z [P:A] "Dm"A dA|"Bb"dA BB|"Dm"A>G FF|"Gm"GG AA-|"Dm"A z dA|
-"Bb"dA BB|"Dm"A>G FF|"Dm"EE DD-|"Dm"D z dA|"Bb"dA BB|
-"Dm"A>G FF|"Dm"EE DD-|: "Dm"D z [P:B] A2|"Dm"F>E D2|
-"Gm"z A BG|"Gm"GG G2| "Gm"z2 AG|"Bb"AB AG|
-"C7"FE FD|"Dm"DD D2:|"Dm"z2 [P:C] A2-|"Gm"A2 G2-|"F"Gc A2|
-"Gm"AA G2|"Dm"z G F2|"C"FF E2|"Dm"A2 z2|"Dm"D2 D2|
-"Dm"z2 A2-|"Gm"A2 G2-|"F"Gc A2|"Gm"AA G2|
-"Dm"z G F2|"C"FF E2|"Dm"A2 z2|"Dm"d2 d2|]
+%%MIDI gchord fcfc
+K:Dm
+zA | [P:A] "Dm"dA dA | "Gm"BB "Dm"A>G | "Dm"FF "Gm"GG | "A7"AA- Az |
+"Dm"dA dA | "Gm"BB "Dm"A>G | "Dm"FF "A7"EE | "Dm"DD- Dz |
+"Dm"dA dA | "Bb"BB "Dm"A>G | "Dm"FF "A7"EE | "Dm"DD- Dz ||
+|: [P:B] "Dm"A2 F>E | "Dm"D2 zA | "Gm"BG GG | "Gm"G2 z2 |
+"Gm"AG AB | "Dm"AG "A7"FE | "Dm"FD DD | "Dm"D2 z2 |
+[P:C] "F"A4 | "C"G3c | "F"A2 AA | "C"G2 zG |
+"Dm"F2 FF | "A7"E2 A2 | "Dm"z2 d2 | "Dm"d2 z2 |
+"F"A4 | "C"G3c | "F"A2 AA | "C"G2 zG |
+"Dm"F2 FF | "A7"E2 A2 | "Dm"z2 d2 |1 "Dm"d2 z2 :|2 "Dm"d2 |]
 
-X:1
-T:Daloy Politsey
-N:Deepest Transposition
-C:
-O:Yiddish
-M:2/4
-L:1/8
-Q:1/4=140
-K:D
-z F BF|BF GG|F>E DD|EE FF-|F z BF|
-BF GG|F>E DD|CC B,B,-|B, z BF|BF GG|
-F>E DD|CC B,B,-|B, z F2|D>C B,2|
-z F GE|EE E2| z2 FE|FG FE|
-DC DB,|B,B, B,2|z2 F2-|F2 E2-|EA F2|
-FF E2|z E D2|DD C2|F2 z2|B,2 B,2|
-z2 F2-|F2 E2-|EA F2|FF E2|
-z E D2|DD C2|F2 z2|B2 B2|]
+% Reference: Isabel Frey, "Daloy Politsey" (Millenial Bundist, 2020)
+% https://www.youtube.com/watch?v=87yFefoIu_o
+%
+% אין אַלע גאַסן — דאָלוי פּאָליציי
+%
+% [A] In ale gasn vu men geyt, hert men zabastovkes,
+%     Yinglekh, meydlekh, kind-un-keyt shmuesn fun nabovkes.
+%     Genug shoyn, brider, horeven, genug shoyn borgn-layen,
+%     Makht a zabastovke, lomir, brider, zikh bafrayen!
+%
+% [B] Brider un shvester, lomir zikh gebn di hent,
+%     Lomir Nikolaykelen tsebrekhn di vent!
+%
+% [C] Hey, hey, daloy politsey!
+%     Daloy samoderzhavye v'rasey! (x2)
+%
+% [B] Brider un shvester, lomir zikh nit irtsn,
+%     Lomir Nikolaykelen di yorelekh farkirtsn!
+%
+% [B] Nekhtn hot er gefirt a vegele mit mist,
+%     Haynt iz er gevorn a kapitalist!
+%
+% [B] Brider un shvester, lomir geyn tsuzamen,
+%     Lomir Nikolaykelen bagrobn mit der mamen!
+%
+% [B] Kozakn, zhandarmen, arop fun di ferd!
+%     Der rusisher keyser ligt shoyn in dr'erd!
+%
+% אין אַלע גאַסן וווּ מען גייט, הערט מען זאַבאַסטאָווקעס,
+% ייִנגלעך, מיידלעך, קינד־און־קייט שמועסן פֿון נאַבאָווקעס.
+% גענוג שוין, ברידער, האָרעווען, גענוג שוין באָרגן־לײַען,
+% מאַכט אַ זאַבאַסטאָווקע, לאָמיר, ברידער, זיך באַפֿרײַען!
+%
+% ברידער און שוועסטער, לאָמיר זיך געבן די הענט,
+% לאָמיר ניקאָלײַקעלען צעברעכן די ווענט!
+% היי, היי, דאָלוי פּאָליציי!
+% דאָלוי סאַמאָדערזשאַוויע וו׳ראָסיי!
+%
+% נעכטן האָט ער געפֿירט אַ וועגעלע מיט מיסט,
+% הײַנט איז ער געוואָרן אַ קאַפּיטאַליסט!
+%
+% קאָזאַקן, זשאַנדאַרמען, אַראָפּ פֿון די פֿערד!
+% דער רוסישער קײסער ליגט שוין אין דר׳ערד!

@@ -823,7 +823,7 @@ class AbcNoteIndex {
         "yiddish/chiribim.abc": [60,63,64,65,67,68,70,72,73,75,77],
         "yiddish/daloy politsey.abc": [62,64,65,67,69,70,72,74],
         "yiddish/dos kelbl.abc": [0,48,62,64,65,67,69,70,72],
-        "yiddish/in kamf.abc": [60,63,64,65,67,68,70,71,72,73,75,77,79,80],
+        "yiddish/in kamf.abc": [61,62,63,65,66,67,69,70,72,74,75,77],
         "yiddish/papirossen.abc": [0,48,62,64,65,67,69,70,72,73,74,76,77],
         "yiddish/sheyn vi di levone.abc": [0,15,48,64,67,69,71,72,74,76,77,79,81],
         "zambian/kankuluwe.abc": [0,15,48,62,67,69,71,74,76],
