@@ -1559,12 +1559,30 @@
       "updatedAt": "2027-01-01T11:17:46.825Z"
     },
     "hong kong/dimpled smile.abc": {
-      "status": null,
-      "favorite": false,
+      "status": "needs-practice",
+      "favorite": true,
       "notes": "",
       "lastPlayed": "2027-01-01T11:52:53.174Z",
       "playCount": 1,
-      "createdAt": "2027-01-01T11:52:53.174Z"
+      "createdAt": "2027-01-01T11:52:53.174Z",
+      "updatedAt": "2027-01-01T11:53:22.904Z"
+    },
+    "hong kong/han tian lei.abc": {
+      "status": "needs-practice",
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": "2027-01-01T11:53:26.320Z",
+      "playCount": 1,
+      "createdAt": "2027-01-01T11:53:26.320Z",
+      "updatedAt": "2027-01-01T11:53:46.408Z"
+    },
+    "hong kong/it seems an old friend has returned.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": "2027-01-01T11:53:49.640Z",
+      "playCount": 1,
+      "createdAt": "2027-01-01T11:53:49.640Z"
     },
     "hong kong/nan er dang zi qiang.abc": {
       "status": "needs-practice",
@@ -3415,6 +3433,14 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "hong kong/it seems an old friend has returned.abc",
+      "timestamp": "2027-01-01T11:53:49.640Z"
+    },
+    {
+      "filePath": "hong kong/han tian lei.abc",
+      "timestamp": "2027-01-01T11:53:26.320Z"
+    },
+    {
       "filePath": "hong kong/dimpled smile.abc",
       "timestamp": "2027-01-01T11:52:53.174Z"
     },
@@ -3485,14 +3511,6 @@
     {
       "filePath": "jazz/my funny valentine.abc",
       "timestamp": "2027-01-01T10:31:22.200Z"
-    },
-    {
-      "filePath": "pop/jamiroquai/canned heat.abc",
-      "timestamp": "2027-01-01T10:31:13.292Z"
-    },
-    {
-      "filePath": "yiddish/in kamf.abc",
-      "timestamp": "2027-01-01T10:31:12.037Z"
     }
   ],
   "activity": {
@@ -4406,6 +4424,8 @@
       "hong kong/boundless oceans vast skies.abc": 2,
       "hong kong/cai yun zhui yue.abc": 1,
       "hong kong/dimpled smile.abc": 1,
+      "hong kong/han tian lei.abc": 1,
+      "hong kong/it seems an old friend has returned.abc": 1,
       "hong kong/nan er dang zi qiang.abc": 2,
       "hong kong/shanghai bund.abc": 2,
       "hong kong/truly love you.abc": 1,
@@ -5636,6 +5656,16 @@
       "path": "hong kong/boundless oceans vast skies.abc",
       "status": "needs-practice",
       "at": "2027-01-01T11:52:29.168Z"
+    },
+    {
+      "path": "hong kong/dimpled smile.abc",
+      "status": "needs-practice",
+      "at": "2027-01-01T11:53:22.904Z"
+    },
+    {
+      "path": "hong kong/han tian lei.abc",
+      "status": "needs-practice",
+      "at": "2027-01-01T11:53:46.408Z"
     }
   ],
   "marks": {
