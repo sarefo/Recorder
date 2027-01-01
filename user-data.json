@@ -1830,8 +1830,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-12-20T03:55:00.289Z",
-      "playCount": 46,
+      "lastPlayed": "2027-01-01T10:34:23.049Z",
+      "playCount": 47,
       "createdAt": "2026-01-18T20:46:38.366Z"
     },
     "japanese/momiji.abc": {
@@ -3319,6 +3319,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "japanese/kojo no tsuki.abc",
+      "timestamp": "2027-01-01T10:34:23.049Z"
+    },
+    {
       "filePath": "japanese/hana.abc",
       "timestamp": "2027-01-01T10:33:17.001Z"
     },
@@ -3393,10 +3397,6 @@
     {
       "filePath": "pop/game/mario theme.abc",
       "timestamp": "2026-12-29T06:32:10.091Z"
-    },
-    {
-      "filePath": "greek/sirtaki.abc",
-      "timestamp": "2026-12-29T06:30:58.693Z"
     }
   ],
   "activity": {
@@ -4305,6 +4305,7 @@
       "film/angel heart/the right key but the wrong keyhole.abc": 2,
       "japanese/hana.abc": 1,
       "japanese/koinobori.abc": 1,
+      "japanese/kojo no tsuki.abc": 1,
       "occitan/la cambo me fai mau.abc": 13,
       "pop/derniere danse.abc": 2,
       "pop/jamiroquai/canned heat.abc": 1,
