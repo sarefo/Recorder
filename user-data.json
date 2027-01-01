@@ -4300,7 +4300,7 @@
     "2027-01-01": {
       "austrian/es wird scho gleich dumpa.abc": 3,
       "breton/toutouic.abc": 6,
-      "film/angel heart/girl of my dreams.abc": 5,
+      "film/angel heart/girl of my dreams.abc": 7,
       "film/angel heart/the right key but the wrong keyhole.abc": 1,
       "occitan/la cambo me fai mau.abc": 13,
       "pop/derniere danse.abc": 2,
@@ -6613,6 +6613,24 @@
         "transSeen": 1,
         "count": 1,
         "at": "2026-12-27T06:36:57.167Z"
+      }
+    },
+    "film/angel heart/girl of my dreams.abc": {
+      "10": {
+        "pitch": "_A",
+        "prev": "c",
+        "pitchSeen": 3,
+        "transSeen": 3,
+        "count": 1,
+        "at": "2027-01-01T10:28:14.913Z"
+      },
+      "48": {
+        "pitch": "_e",
+        "prev": "e",
+        "pitchSeen": 1,
+        "transSeen": 1,
+        "count": 1,
+        "at": "2027-01-01T10:28:50.852Z"
       }
     },
     "film/anything goes.abc": {
@@ -10641,6 +10659,19 @@
         "40": {
           "state": "red",
           "pitch": "^F"
+        }
+      }
+    },
+    "film/angel heart/girl of my dreams.abc": {
+      "at": "2027-01-01T10:28:40.835Z",
+      "notes": {
+        "10": {
+          "state": "red",
+          "pitch": "_A"
+        },
+        "48": {
+          "state": "red",
+          "pitch": "_e"
         }
       }
     },
