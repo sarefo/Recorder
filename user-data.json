@@ -2378,8 +2378,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-12-27T05:07:43.079Z",
-      "playCount": 11,
+      "lastPlayed": "2027-01-01T07:42:52.333Z",
+      "playCount": 12,
       "createdAt": "2026-10-14T17:54:41.333Z",
       "updatedAt": "2026-11-14T02:31:44.969Z"
     },
@@ -3301,6 +3301,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "pop/derniere danse.abc",
+      "timestamp": "2027-01-01T07:42:52.333Z"
+    },
+    {
       "filePath": "pop/mad world.abc",
       "timestamp": "2027-01-01T07:40:58.008Z"
     },
@@ -3375,10 +3379,6 @@
     {
       "filePath": "greek/o your eyes are dark and beautiful.abc",
       "timestamp": "2026-12-29T05:57:40.382Z"
-    },
-    {
-      "filePath": "irish/londonderry air.abc",
-      "timestamp": "2026-12-29T05:25:01.550Z"
     }
   ],
   "activity": {
@@ -4283,6 +4283,7 @@
     "2027-01-01": {
       "breton/toutouic.abc": 6,
       "occitan/la cambo me fai mau.abc": 13,
+      "pop/derniere danse.abc": 1,
       "pop/mad world.abc": 1
     }
   },
