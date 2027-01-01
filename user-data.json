@@ -1111,11 +1111,12 @@
     },
     "film/silvestri/forrest gump.abc": {
       "status": null,
-      "favorite": false,
+      "favorite": true,
       "notes": "",
       "lastPlayed": "2027-01-01T15:02:41.445Z",
       "playCount": 1,
-      "createdAt": "2027-01-01T15:02:41.445Z"
+      "createdAt": "2027-01-01T15:02:41.445Z",
+      "updatedAt": "2027-01-01T15:02:56.393Z"
     },
     "film/silvestri/who framed roger rabbit.abc": {
       "status": null,
