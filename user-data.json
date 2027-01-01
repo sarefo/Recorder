@@ -12704,6 +12704,15 @@
         }
       }
     },
+    "pop/metallica/fade to black.abc": {
+      "at": "2027-01-01T15:40:42.032Z",
+      "notes": {
+        "67": {
+          "state": "red",
+          "pitch": "_B"
+        }
+      }
+    },
     "pop/mr sandman.abc": {
       "at": "2026-11-14T10:56:49.879Z",
       "notes": {
