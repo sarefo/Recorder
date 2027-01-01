@@ -65,6 +65,13 @@ class BackGuard {
             return true;
         }
 
+        const openDialog = document.querySelector('dialog[open]');
+        if (openDialog) {
+            if (typeof openDialog.close === 'function') openDialog.close();
+            else openDialog.removeAttribute('open');
+            return true;
+        }
+
         const tuningModal = this.player.uiControls?.tuningModal;
         if (tuningModal?.modal && tuningModal.modal.style.display !== 'none') {
             tuningModal.close();

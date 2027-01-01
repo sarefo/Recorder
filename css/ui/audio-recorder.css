@@ -1,0 +1,431 @@
+/* =========================================================================
+   Air-recording UI: overlay Record button, draggable floating recording pill,
+   and native <dialog> preview/download modal.
+   Uses design tokens from css/tokens.css for light and dark themes.
+   ========================================================================= */
+
+/* ----- Screen-reader-only live region ----- */
+.recorder-sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+    border: 0;
+}
+
+/* ----- Record button inside the More overlay ----- */
+#mobile-overlay .mobile-overlay-group:has(#record-button) {
+    gap: 6px;
+}
+
+#mobile-overlay .mobile-overlay-group:has(#record-button) button {
+    flex: 1 1 auto;
+    min-width: 0;
+    padding: 0 7px;
+    font-size: 13px;
+}
+
+#record-button {
+    gap: 5px;
+}
+
+#record-button .record-btn-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: var(--radius-full);
+    background-color: var(--color-danger);
+    flex-shrink: 0;
+}
+
+#record-button.recording {
+    background-color: var(--color-danger);
+    border-color: var(--color-danger);
+    color: var(--color-text-on-primary);
+}
+
+#record-button.recording:hover {
+    background-color: var(--color-danger);
+    border-color: var(--color-danger);
+    filter: brightness(0.92);
+}
+
+#record-button.recording .record-btn-dot {
+    background-color: var(--color-text-on-primary);
+    border-radius: var(--radius-xs);
+}
+
+/* ----- Floating recording status pill ----- */
+.recorder-pill {
+    position: fixed;
+    right: calc(env(safe-area-inset-right) + var(--space-4));
+    bottom: calc(env(safe-area-inset-bottom) + var(--space-4));
+    z-index: calc(var(--z-modal-backdrop) + 2);
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-2);
+    padding: var(--space-1) var(--space-2) var(--space-1) var(--space-1);
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    border: 1px solid var(--color-border-strong);
+    border-radius: var(--radius-pill);
+    box-shadow: var(--shadow-lg);
+    font-family: var(--font-family-base);
+    font-size: var(--font-size-base);
+}
+
+.recorder-pill[hidden] {
+    display: none;
+}
+
+/* Keep toast feedback stacked cleanly above the floating recording pill */
+body.audio-recording .feedback {
+    bottom: calc(env(safe-area-inset-bottom) + 72px);
+}
+
+.recorder-pill-drag {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 36px;
+    padding: 0;
+    margin: 0;
+    border: none;
+    border-radius: var(--radius-pill);
+    background: transparent;
+    color: var(--color-text-muted);
+    cursor: grab;
+    touch-action: none;
+    -webkit-user-select: none;
+    user-select: none;
+    flex-shrink: 0;
+    transition: background-color var(--motion-fast) var(--ease-standard),
+                color var(--motion-fast) var(--ease-standard);
+}
+
+.recorder-pill-drag:hover {
+    background-color: var(--color-surface-sunken);
+    color: var(--color-text);
+}
+
+.recorder-pill-drag:focus-visible {
+    outline: none;
+    box-shadow: var(--shadow-focus);
+}
+
+.recorder-pill-drag.dragging {
+    cursor: grabbing;
+    background-color: var(--color-surface-sunken);
+    color: var(--color-text);
+}
+
+.recorder-pill-drag svg {
+    display: block;
+    pointer-events: none;
+}
+
+.recorder-pill-status {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-2);
+    padding-right: var(--space-1);
+}
+
+.recorder-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: var(--radius-full);
+    background-color: var(--color-danger);
+    flex-shrink: 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .recorder-dot {
+        animation: recorder-dot-pulse 1.4s ease-in-out infinite;
+    }
+}
+
+@keyframes recorder-dot-pulse {
+    0%, 100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+    50% {
+        opacity: 0.35;
+        transform: scale(0.85);
+    }
+}
+
+.recorder-timer {
+    font-family: var(--font-family-mono);
+    font-size: var(--font-size-base);
+    font-weight: var(--font-weight-semibold);
+    font-variant-numeric: tabular-nums;
+    min-width: 3.1em;
+    color: var(--color-text);
+    -webkit-user-select: none;
+    user-select: none;
+}
+
+.recorder-stop-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    height: 36px;
+    padding: 0 var(--space-3);
+    border: 1px solid var(--color-danger);
+    border-radius: var(--radius-pill);
+    background-color: var(--color-danger);
+    color: var(--color-text-on-primary);
+    font-family: inherit;
+    font-size: var(--font-size-sm);
+    font-weight: var(--font-weight-semibold);
+    cursor: pointer;
+    white-space: nowrap;
+    transition: filter var(--motion-fast) var(--ease-standard),
+                box-shadow var(--motion-fast) var(--ease-standard);
+}
+
+.recorder-stop-btn:hover {
+    filter: brightness(0.92);
+}
+
+.recorder-stop-btn:focus-visible {
+    outline: none;
+    box-shadow: var(--shadow-focus);
+}
+
+.recorder-stop-btn svg {
+    display: block;
+    pointer-events: none;
+}
+
+/* ----- Preview & download modal (<dialog>) ----- */
+.recorder-dialog {
+    padding: 0;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    box-shadow: var(--shadow-xl);
+    width: min(440px, calc(100vw - 24px));
+    max-width: none;
+    max-height: 90dvh;
+    overflow: hidden;
+}
+
+.recorder-dialog[open] {
+    display: flex;
+    flex-direction: column;
+}
+
+.recorder-dialog:modal {
+    overscroll-behavior: contain;
+}
+
+.recorder-dialog::backdrop {
+    background-color: var(--color-overlay);
+    backdrop-filter: blur(2px);
+    -webkit-backdrop-filter: blur(2px);
+    overflow: hidden;
+    overscroll-behavior: contain;
+}
+
+.recorder-dialog-surface {
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+    max-height: 90dvh;
+}
+
+.recorder-dialog-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-3);
+    padding: var(--space-4) var(--space-5);
+    border-bottom: 1px solid var(--color-border-subtle);
+}
+
+.recorder-dialog-heading {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    min-width: 0;
+}
+
+.recorder-dialog-badge {
+    width: 10px;
+    height: 10px;
+    border-radius: var(--radius-full);
+    background-color: var(--color-danger);
+    flex-shrink: 0;
+}
+
+.recorder-dialog-title {
+    margin: 0;
+    font-size: var(--font-size-lg);
+    font-weight: var(--font-weight-semibold);
+    line-height: var(--line-height-tight);
+    color: var(--color-text);
+}
+
+.recorder-dialog-close {
+    background: none;
+    border: none;
+    color: var(--color-text-muted);
+    font-size: 24px;
+    line-height: 1;
+    cursor: pointer;
+    padding: 0;
+    width: 32px;
+    height: 32px;
+    flex-shrink: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: var(--radius-full);
+    transition: background-color var(--motion-fast) var(--ease-standard),
+                color var(--motion-fast) var(--ease-standard);
+}
+
+.recorder-dialog-close:hover {
+    background-color: var(--color-surface);
+    color: var(--color-text);
+}
+
+.recorder-dialog-close:focus-visible {
+    outline: none;
+    box-shadow: var(--shadow-focus);
+}
+
+.recorder-dialog-body {
+    padding: var(--space-4) var(--space-5);
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3);
+    overflow-y: auto;
+}
+
+.recorder-dialog-info {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: var(--space-2);
+    flex-wrap: wrap;
+}
+
+.recorder-dialog-tune {
+    font-size: var(--font-size-base);
+    font-weight: var(--font-weight-semibold);
+    color: var(--color-text);
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    max-width: 100%;
+}
+
+.recorder-dialog-meta {
+    font-family: var(--font-family-mono);
+    font-size: var(--font-size-sm);
+    color: var(--color-text-muted);
+    white-space: nowrap;
+}
+
+.recorder-audio-player {
+    width: 100%;
+    height: 44px;
+    border-radius: var(--radius-md);
+}
+
+.recorder-dialog-filename {
+    font-family: var(--font-family-mono);
+    font-size: var(--font-size-xs);
+    color: var(--color-text-soft);
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.recorder-dialog-footer {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2);
+    padding: var(--space-3) var(--space-5) var(--space-4);
+    border-top: 1px solid var(--color-border-subtle);
+}
+
+.recorder-btn {
+    flex: 1 1 0;
+    min-width: 96px;
+    min-height: 40px;
+    padding: var(--space-2) var(--space-3);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    background-color: var(--color-surface);
+    color: var(--color-text);
+    font-family: inherit;
+    font-size: var(--font-size-base);
+    font-weight: var(--font-weight-medium);
+    cursor: pointer;
+    white-space: nowrap;
+    transition: background-color var(--motion-fast) var(--ease-standard),
+                border-color var(--motion-fast) var(--ease-standard),
+                color var(--motion-fast) var(--ease-standard);
+}
+
+.recorder-btn:hover {
+    background-color: var(--color-surface-sunken);
+    border-color: var(--color-border-strong);
+}
+
+.recorder-btn:focus-visible {
+    outline: none;
+    box-shadow: var(--shadow-focus);
+}
+
+.recorder-btn-primary {
+    background-color: var(--color-primary);
+    border-color: var(--color-primary);
+    color: var(--color-text-on-primary);
+}
+
+.recorder-btn-primary:hover {
+    background-color: var(--color-primary-hover);
+    border-color: var(--color-primary-hover);
+}
+
+.recorder-btn-danger {
+    color: var(--color-danger);
+    border-color: var(--color-border);
+}
+
+.recorder-btn-danger:hover {
+    background-color: var(--color-danger-soft);
+    border-color: var(--color-danger);
+}
+
+/* Compact adjustments for landscape phones (e.g. Pixel 7a 915x412) */
+@media (max-height: 500px) {
+    .recorder-dialog-header {
+        padding: var(--space-3) var(--space-4);
+    }
+
+    .recorder-dialog-body {
+        padding: var(--space-3) var(--space-4);
+        gap: var(--space-2);
+    }
+
+    .recorder-dialog-footer {
+        padding: var(--space-2) var(--space-4) var(--space-3);
+    }
+
+    .recorder-btn {
+        min-height: 36px;
+    }
+}

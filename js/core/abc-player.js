@@ -50,6 +50,7 @@ class AbcPlayer {
         this.backingSourceManager = new BackingSourceManager(this.settingsManager);
         this.midiPlayer = new MidiPlayer();
         this.midiPlayer.backingSourceManager = this.backingSourceManager;
+        this.audioRecorder = new AudioRecorder(this);
         this.autoScrollManager = new AutoScrollManager(this);
         this.midiPlayer.autoScrollManager = this.autoScrollManager;
 
@@ -567,7 +568,7 @@ class AbcPlayer {
             (target?.tagName === 'INPUT' && (target.type || '').toLowerCase() === 'range');
 
         const isDialogOpen = () => !!document.querySelector(
-            '.notes-dialog-overlay, .settings-menu-overlay, .files-dialog-overlay, ' +
+            'dialog[open], .notes-dialog-overlay, .settings-menu-overlay, .files-dialog-overlay, ' +
             '.practice-dashboard-overlay, .shortcuts-dialog-overlay, ' +
             '.tempo-overlay.active, #mobile-overlay.open, .file-context-menu, ' +
             '.song-status-selector, #tuning-modal[style*="flex"]'

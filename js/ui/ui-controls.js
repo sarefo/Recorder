@@ -10,6 +10,7 @@ class UIControls {
     constructor(player) {
         this.player = player;
         this.tuningModal = new TuningModal(player);
+        this.recorderUI = new RecorderUI(player);
     }
 
     /**
@@ -484,6 +485,9 @@ class UIControls {
 
         // Add tuning control
         playbackSection.appendChild(this.createTuningButton());
+
+        // Add air-recording control
+        playbackSection.appendChild(this.createRecordButton());
 
         playbackSection.appendChild(this.createDashboardButton());
 
@@ -1274,6 +1278,14 @@ class UIControls {
      */
     createTuningButton() {
         return this.tuningModal.createButton();
+    }
+
+    /**
+     * Creates audio record button
+     * @returns {HTMLElement} The record button
+     */
+    createRecordButton() {
+        return this.recorderUI.createButton();
     }
 
     /**

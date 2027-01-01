@@ -653,7 +653,7 @@ class MobileUI {
 
         // Playback
         group([document.querySelector('.tempo-control')]).classList.add('mobile-overlay-wide');
-        group([byId('chart-toggle'), byId('scale-toggle'), byId('tuning-button'), byId('dashboard-button')]);
+        group([byId('chart-toggle'), byId('scale-toggle'), byId('tuning-button'), byId('record-button'), byId('dashboard-button')]);
         group([byId('chords-toggle'), byId('voices-toggle'), byId('metronome-toggle')]);
         group([byId('backing-source-control')]);
 
