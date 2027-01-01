@@ -1,0 +1,18 @@
+X:1
+T:A Chinese Ghost Story 倩女幽魂
+T:Sin Neoi Jau Wan
+C:James Wong (1987)
+O:Hong Kong
+N:Theme of the 1987 film A Chinese Ghost Story, originally sung by
+N:Leslie Cheung. Cross-checked from hamienet MIDIs 13961 (Am, ch 7 vocal)
+N:and 13962 (Dm, ch 2 melody), transposed to Fm for recorder.
+M:4/4
+L:1/8
+Q:1/4=120
+%%MIDI gchord fzczfzcz
+K:Fm
+F3f |: "Fm"c8- | "Db"c2 AG "Eb"A3G | "Fm"F8- | "Fm"F4 "Eb"c2 e2 |
+"Db"a2 a4 f2 | "Cm"ee2c "Fm"A2 FA | "Bbm"B8- | "Bbm"B4 "Eb"B3B |
+"Db"d8 | "Bbm"z2 dc d2 ef | "Fm"c3B "Eb"A4 | "Bbm"z3d c2 B2 |
+"C7"G2 G4 Gd | "Fm"c3B "Db"A4 | "Cm"G3E E2 CE | "Fm"F8- |1 "Fm"F4 F3f :|
+|2 "Fm"F4 |]

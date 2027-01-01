@@ -1,0 +1,18 @@
+X:1
+T:Dimpled Smile 梨渦淺笑
+T:Lei Wo Cin Siu
+C:Sam Hui (1976)
+O:Hong Kong
+N:Iconic 1970s Cantopop folk serenade by Sam Hui; lyrics by Sam Hui and
+N:Peter Lai. From hamienet MIDI 14360 (ch 2 melody, ch 0 guitar chords)
+N:in the native key of F major.
+M:4/4
+L:1/8
+Q:1/4=120
+%%MIDI gchord fzczfzcz
+K:F
+z2 C2 A3 G|:"F"F8 |"A7"z2 GA G3 E |"Dm"D8 |"D7"z2 AA d2 c2 |
+"Gm"B3 A G4 |"C7"z2 G2 c2 B2 |"F"A4 "A7"GA- AG |"Dm"F6 DF |
+"Gm"B3 A G4 |"G7"z2 AG D2 EF |"C"G8 |"C7"z2 C2 A3 G :|
+"C7"z2 AG ED- DC |"F"F8- |"Dm"F4 z2 DF |"Gm"G8 |
+"G7"z2 AG "C7"ED- DC |"Db"F8- |"F"F8 |]

@@ -1828,6 +1828,11 @@
     "source": "Generated cinematic-lyrical piano arrangement from ABC chords & melody",
     "style": "cinematic-lyrical"
   },
+  "hong kong/a chinese ghost story": {
+    "origin": "arranged",
+    "source": "Hand-arranged nocturnal wuxia cinema solo piano after James Wong (una corda mist-veiled guzheng arpeggios, tolling Fm fifths, dramatic C7 breath before Db5 pickup, sweeping passionate verse 2, spectral moonlight fade)",
+    "style": "cantopop-wuxia-nocturne-piano"
+  },
   "hong kong/below the lion rock": {
     "origin": "arranged",
     "source": "Hand-arranged noble Cantopop orchestral-piano ballad (una corda verse 1, Joseph Koo descending bass F-C/E-Bb/D-F/C, soaring borrowed-minor bridge Bbm-Eb7-Fm-Db-C7, serene una corda coda)",
@@ -1843,10 +1848,35 @@
     "source": "Hand-arranged moonlit Guangdong yangqin/guzheng-inspired solo piano after Ren Guang & Wang Jianzhong (una corda opening, 1935 Cantonese habanera pulse, shimmering pentatonic arpeggios, moonlight fade)",
     "style": "guangdong-pentatonic-piano"
   },
+  "hong kong/dimpled smile": {
+    "origin": "arranged",
+    "source": "Hand-arranged warm 1976 Sam Hui folk-guitar piano serenade (una corda fingerpicked verse 1, singing chromatic bass F-A7/E-Dm-D7/F#-Gm-C7, affectionate verse 2 bloom, velvet borrowed Db-F twilight fade)",
+    "style": "cantopop-folk-serenade-piano"
+  },
+  "hong kong/han tian lei": {
+    "origin": "arranged",
+    "source": "Hand-arranged sparkling Guangdong yangqin/gaohu showcase piano after Yan Laolie (thunderclap C2-C3 opening, hammered pentatonic cascades through traditional rest breaks, jubilant Da Segno concert coda)",
+    "style": "guangdong-yangqin-showcase-piano"
+  },
+  "hong kong/it seems an old friend has returned": {
+    "origin": "arranged",
+    "source": "Hand-arranged poetic classical-Cantopop solo piano after Lo Ta-yu (una corda water-ink pipa tonic ostinato in Bb, bittersweet Gm-Cm-F ballad sweep, radiant Eb/C7 bridge bloom, serene fading coda)",
+    "style": "cantopop-classical-poetry-piano"
+  },
   "hong kong/nan er dang zi qiang": {
     "origin": "arranged",
     "source": "Hand-arranged heroic Guangdong martial-arts piano after Jiangjun Ling (commanding Gm/F fanfare strikes, brass-inspired cadence fills, bold marching stride, triumphant climax)",
     "style": "guangdong-martial-fanfare-piano"
+  },
+  "hong kong/next station tin hau": {
+    "origin": "arranged",
+    "source": "Hand-arranged bright 2003 Hong Kong pop-anthem piano after Ronald Ng (una corda sparkling studio-ballad verse, rising pre-chorus urgency, sweeping Canon-bass F-C/E-Dm-C-Am-F-Gm-C chorus bloom)",
+    "style": "cantopop-2000s-anthem-piano"
+  },
+  "hong kong/red bean": {
+    "origin": "arranged",
+    "source": "Hand-arranged intimate crystalline 1998 Cantopop ballad piano after Jim Lau (una corda music-box verse with descending bass F-C/E-Dm-Dm/C-Bb-F/A-Gm-C, warm unfolding chorus sweep, tender wistful fade)",
+    "style": "cantopop-intimate-ballad-piano"
   },
   "hong kong/shanghai bund": {
     "origin": "arranged",

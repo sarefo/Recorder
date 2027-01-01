@@ -1,0 +1,21 @@
+X:1
+T:Red Bean 紅豆
+T:Hong Dou / Soeng Waan 償還
+C:Jim Lau (1998)
+O:Hong Kong
+N:Beloved ballad by Faye Wong; lyrics by Lin Xi (Cantonese: Soeng Waan).
+N:From hamienet MIDI 14454 (ch 1 vocal, ch 3 harmony), transposed down a
+N:fifth from C to F with note values doubled; verse chords from lead sheet.
+M:4/4
+L:1/8
+Q:1/4=112
+%%MIDI gchord fzczfzcz
+K:F
+z4 C2 D2 |"F"G2 FG- G2 F2 |"C"G4 C2 D2 |"Dm"G2 FG- G2 A2 |"Dm"G4 C2 D2 |
+"Bb"G2 FF- F2 D2 |"F"G2 AG- G2 F2 |"Gm"G2 FF- F2 D2 |"C"C4 C2 D2 |
+"F"G2 FG- G2 F2 |"C"G4 C2 D2 |"Dm"G2 FG- G2 A2 |"Dm"G4 C2 D2 |
+"Bb"G2 FF- F2 D2 |"F"G2 AG- G2 F2 |"Gm"d2 cc- c2 A2 |"C"G4 F2 G2 | |
+"F"c4 F2 GA- |"C"A3 z AG GF |"Dm"A2 f2 e2 d2 |"Dm"A4 ed- dc |
+"Bb"d4 dc- cB |"F"c4 AG- GF |"Gm"G2 F2 DA- AG |"C"G4 F2 G2 |
+"F"c4 F2 GA- |"C"A3 z AG GF |"Dm"A2 f2 e2 f2 |"Dm"d4 d2 a2 |
+"Am"g2 e2 c2 A2 |"Dm"d4 AG- GF |"Gm"G2 d2 d2 cG |"C"A6 G2 |"F"F8 |]

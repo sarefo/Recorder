@@ -1,0 +1,28 @@
+X:1
+T:Han Tian Lei 旱天雷
+T:Thunder in a Dry Sky
+C:Traditional Cantonese / Yan Laolie (c. 1920s)
+O:Guangdong / Hong Kong
+N:One of the celebrated pillars of traditional Cantonese instrumental music.
+N:From trillian.mit.edu Han_Tian_Lie-G--.abc (after printed jianpu),
+N:transposed up a fourth to C (Zhi mode) with note values doubled.
+M:4/4
+L:1/8
+Q:1/4=220
+%%MIDI gchord fzczfzcz
+K:C
+|: "C"C4 c4 | "C"C2 z2 dcAc | "G"G4 "C"C4 | "G"G2 z6 |
+"C"c6 d2 | "C"E3G E2 "G"D2 | "C"C4 C3D | "C"C2 c4 "G"d2 |
+"C"E3g eged | "C"c2 "F"f2 "Am"A2 c2 | "G"d4 d3e | "G"d2 d4 "C"c2 |
+"F"F4 F3D | "F"F2 "G"G2 "C"dcAc | "G"G2 z2 G2 z2 | "G"G2 z6 |
+"F"z2 F2 z2 F2 | "F"z2 F2 z2 F2 | "G"z2 G2 G3A | "G"G2 G4 A2 |
+"C"c4 "F"f2 "G"d2 | "C"c3d c2 "Am"A2 |1 "G"G2 z6 | "G"z8 |
+"Dm"D3F "C"GcAG | "C"E3G "Dm"D2 F2 | "C"C8- | "C"C4 z2 "G"d2 |
+"C"c3d "F"f3e | "Dm"dfdc "Bb"_B2 "F"A2 | "C"c6 "G"d2 | "C"c3d "F"f2 "C"e2 |
+"Dm"d2 zf dfdc | "Am"AGAc "Dm"dcdf | "C"c6 "G"d2 | "C"c2 c4 "F"f2 |
+"G"d2 z6 | "G"z8 | "G"z8 | "C"z6 Ac |
+"G"G3A "F"F3D | "G"G3A "Dm"dfdc | "Am"A8- | "Am"A4 "C"c3A |
+"G"G3A GAGE | "Dm"D2 A2 "C"C2 "G"D2 | "F"F2 D2 F4- | "F"F4 "C"cGAE |
+"G"D2 "C"C4 c2 | "F"A2 z_B "Bb"A_BAG | "F"F6 "C"c2 | "C"Cccc Cccc |
+"Dm"D3F "C"GcAG | "C"E3G "Dm"DCDF | "C"C8- | "C"C4 dcAc :|
+|2 "G"Gccc "Am"Accc | "Dm"Dccc "C"Cccc | "Dm"d3f "G"g2 "Am"a2 | "C"e2 "G"g2 "Dm"d2 "F"f2 | "C"c8 |]
