@@ -9234,6 +9234,16 @@
         "at": "2026-10-28T02:36:48.602Z"
       }
     },
+    "pop/metallica/fade to black.abc": {
+      "67": {
+        "pitch": "_B",
+        "prev": "c",
+        "pitchSeen": 9,
+        "transSeen": 4,
+        "count": 1,
+        "at": "2027-01-01T15:40:52.045Z"
+      }
+    },
     "pop/mr sandman.abc": {
       "12": {
         "pitch": "_B",
