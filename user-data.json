@@ -3234,12 +3234,13 @@
       "updatedAt": "2026-12-29T06:01:01.812Z"
     },
     "unsorted/dota/alles dur.abc": {
-      "status": null,
-      "favorite": false,
+      "status": "practicing",
+      "favorite": true,
       "notes": "",
       "lastPlayed": "2027-01-01T10:56:02.295Z",
       "playCount": 1,
-      "createdAt": "2027-01-01T10:56:02.295Z"
+      "createdAt": "2027-01-01T10:56:02.295Z",
+      "updatedAt": "2027-01-01T10:57:53.181Z"
     },
     "unsorted/people united.abc": {
       "status": "practicing",
@@ -5493,6 +5494,11 @@
       "path": "film/angel heart/the right key but the wrong keyhole.abc",
       "status": "needs-practice",
       "at": "2027-01-01T10:30:52.938Z"
+    },
+    {
+      "path": "unsorted/dota/alles dur.abc",
+      "status": "practicing",
+      "at": "2027-01-01T10:57:53.181Z"
     }
   ],
   "marks": {
