@@ -1,0 +1,20 @@
+X:1
+T:Nothing Else Matters
+C:James Hetfield & Lars Ulrich (Metallica, 1991)
+O:USA, 1991
+N:Intro theme, Verse 1, Bridge, and Chorus in original E minor (D4-G5).
+N:Verified vs bitmidi /metallica-nothing-else-matter-k-mid,
+N:/metallica-nothing-else-mattersacustica-k-mid & Apocalyptica MIDI.
+M:6/8
+Q:3/8=46
+L:1/8
+%%MIDI gchord fGHfGH
+K:Em
+"Em"z3 z2B | "Em"B3 B3 | [M:9/8]"Em"z2B cBA BA/G/E | [M:6/8]"Am"E3 F/E/E2 |
+"Am"E6 | "C"E3 G/E/E2 | "D"F3 A/F/E2 | "Em"zGB e3 ||
+"Em"z2E E3/2E/E/E/ | "D"F/E/E2- "C"E3 | "Em"z2D/E/ EEE/D/ | "D"DD/D/E- "C"E3 |
+"Em"z2z/F/ G/GGD/ | "D"DD/D/E- "C"E3 | "G"z2G "B7"FF/F/G | "Em"F/E/-E2- E3 ||
+"Em"zGG G3/2G/G | "D"AB/G/G- "C"G3 | "Em"z2e/B/ B/c/c/A3/2 | "D"ABB- "C"B/c/-c2 |
+"Em"z2A/B/ A/BAG/ | "D"ABG- "C"G3 | "G"z2B "B7"AA/A3/2 | "Em"A/A/B2- B3 ||
+"D"z2f/f/ gf/ef/ | "C"f/e/-e2- "Am"e3 | "D"z2f/f/ gf/ef/ | [M:9/8]"C"f/g/e2- "Am"e2-e/f/ "D"fz/f/f |
+[M:6/8]"Em"f/e/-e2- e3 | "Em"e6 |]

@@ -1,0 +1,17 @@
+X:1
+T:One
+C:James Hetfield & Lars Ulrich (Metallica, 1988)
+O:USA, 1988
+N:Haunting slow ballad verses & chorus in 3/4, -2st from Bm to Am (C4-C5).
+N:Verified vs bitmidi /metallica-one-mid & hamienet 2559.
+M:3/4
+Q:1/4=108
+L:1/8
+%%MIDI gchord fGHfGH
+K:Am
+"Am"z2 EE/E/ EE | "Fmaj7"F2 EE3 | "Am"z2 EE/E/ EE | "Fmaj7"F2 EC "G"C2 |
+"Am"z2 EE/E/ EC | "C/G"D2 EE/F/ E2 | "Fmaj7"zG AA/A/ AG | [M:2/4]"Dm"FE "Am/E"E2 |
+[M:3/4]"Am"z2 EE/E/ EE | "Fmaj7"F2 EE3 | "Am"z2 AA/A/ A2 | "Fmaj7"B2 AE "G"E2 |
+"Am"z2 EE/E/ EC | "C/G"D2 EE3 | "Fmaj7"z2 AA/A/ AG | [M:2/4]"Dm"FE "Am/E"E2 |
+[M:3/4]|: "F"F3 "G"G "Am"AG | "F"F2 "Em"E2 "Am"FG- | "G"G4 zG | "C/G"c2 "G"B2 "Am"c2- |
+|1 "C"c6 :|2 "C"c6- | "Am"c6 |]

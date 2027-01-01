@@ -1,0 +1,18 @@
+X:1
+T:Fade to Black
+C:James Hetfield, Lars Ulrich, Cliff Burton & Kirk Hammett (1984)
+O:USA, 1984
+N:Acoustic intro solo (Am) & ballad verse/chorus (Gm), -2st from Bm/Am.
+N:Verified vs bitmidi /fade-to-black-2-mid & hamienet 2536 (F4-A5).
+M:4/4
+Q:1/4=116
+L:1/8
+%%MIDI gchord fzczfzcz
+K:Am
+"Am"A3 e/f/ g3 f/g/ | "C/G"a3/2gf3/2 g4 | "Am"za/g/ fe fe de | "G"e/f/e2 d e3/2d/ c2 |
+"Am"G2 A4 zc | "C/G"B4- Bc Bf | "Am"e6 zf | "G"g6 ef |
+"Am"e2 cA- A2 ef | "C/G"e2 cG- G2 ef | "Am"e2 cg- g2 f2 | "G"e8 ||
+[K:Gm]"Gm"z2 GG G2 AB- | "Bb"Bc B6 | "F"z2 FF F2 GA- | "Dm"AF F6 |
+"Gm"z2 GG G2 AB- | "Bb"Bc2 d/c/ B4 | "F"z2 FF F2 Fc- | "Dm"cG/F/ F6 |
+"Gm"z2 GG G2 AB- | "Bb"Bc/B/ B6 | "F"z2 FF F2 GA- | "Dm"AF F6 |
+"Gm"z2 GG G2 AB- | "Bb"Bc2 c/d/ c/B3/2- B2 | "F"z2 FF F2 Fc- | "Dm"cG/F/ F6 |]

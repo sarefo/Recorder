@@ -1,0 +1,19 @@
+X:1
+T:The Unforgiven
+C:James Hetfield, Lars Ulrich & Kirk Hammett (Metallica, 1991)
+O:USA, 1991
+N:Acoustic intro theme (+12st), Verse 1, Pre-Chorus & Chorus in orig. Am.
+N:Verified vs bitmidi /metallica-the-unforgiven-k-mid & hamienet 16517.
+M:4/4
+Q:1/4=69
+L:1/8
+%%MIDI gchord fzczfzcz
+K:Am
+"Am"z2 A2 c2 c/B/A- | "Am"A2 A2 c2 c/A3/2- | "Am"A2 A2 "C"c2 c3/2c/ | "G"c/B/G2 B "E"E2 zB |
+"Am"A2 A2 "C"c2 e3/2e/ | "G"e/d/B2 B "E7"^G2 B/^G/A/B/ | "Am"A6 z2 ||
+"Am"dc/B/ B/c/B- "Em"Bz2 g | "D"g^f ^fc "Am"c2 zd | "Am"dc/B/- B/cA/ "Em"B2 zG/G/- | "D"G/G/A Ac "Am"z/A3/2 zd |
+"Am"dc/z/ z/c3/2 "Em"BG zg | "D"g/^f^f/ cc "Am"c2 zd | "Am"dc/B/- B/B/c "Em"B2 zG/G/- | [M:2/4]"D"G/G/A A/A/B/A/ |
+[M:4/4]"Am"Az ce/A/- Az dd | "C"cB A/BA/ "G"B2 zz/e/ | "Am"e/dd/ B/cB/ c2 z2 | "C"cB A/BA/ "G"B4 |
+[M:2/4]"E7"B2 ^G2 | [M:4/4]"Am"z2 c/BB/ "C"cz c/BA/ | "G"Bz B/BB/ "E"GG/G/ A/B/A | "Am"A2 c/BB/ "C"cz c/BB/ |
+"G"Bz2 G "E7"^G^G/A/- A/A/B/A/ | "Am"z2 c/BB/ "C"cz c/BA/ | "G"B2 zB/z/ "E"dd/d/ d/d3/2 | "Am"Az c/BB/ "C"cz c/B/B- |
+"G"Bz2 d/d/ "E7"BB cd/d/ | "Am"e8 |]

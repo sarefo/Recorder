@@ -1,0 +1,17 @@
+X:1
+T:Welcome Home (Sanitarium)
+C:James Hetfield, Lars Ulrich & Kirk Hammett (Metallica, 1986)
+O:USA, 1986
+N:Clean ballad verses (5-chord 10-beat cycle) & chorus in orig. Em (E4-G5).
+N:Verified vs bitmidi /metallica-welcome-home-sanitarium-k-mid & hamienet 2564.
+M:4/4
+Q:1/4=98
+L:1/8
+%%MIDI gchord fzczfzcz
+K:Em
+"Em"BB BG "C"AB B2 | "D"BB BA/B/- "A"BE2 E- | [M:2/4]"G"E2 z2 |
+[M:4/4]"Em"B/B3/2 B3/2G/- "C"G/AB/ G3/2G/ | "D"BB BB/B/- "A"BG2 G- | [M:2/4]"G"G2 z2 |
+[M:4/4]"Em"BB/B/- BG "C"AB/B/- BG | "D"BB BB/A/- "A"AE2 E- | [M:2/4]"G"E2 z2 |
+[M:4/4]"Em"BB/B/- BG "C"AB/B/- B/B/B | "D"BB BB "A"ed- dB- | [M:2/4]"G"B4 |
+[M:4/4]"Em"B8 | "D"z4 B2 A2 | "Em"A/B/G3 z4 | "Bm"z4 "G"G2 "D"A2 |
+"Em"B2 z6 | "D"z4 g2 f2 | "Em"f/g/g3 z4 | "B7"z2 F=F F/F/F3 | "Em"E8 |]

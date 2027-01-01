@@ -1,0 +1,16 @@
+X:1
+T:Master of Puppets (Interlude)
+C:James Hetfield, Lars Ulrich, Cliff Burton & Kirk Hammett (1986)
+O:USA, 1986
+N:Clean baroque-metal interlude, slow melody & upper twin-guitar harmony.
+N:Transposed -7st from E minor to A minor (C4-G5); verified vs bitmidi
+N:/master-of-the-puppets-1-mid & hamienet 2551.
+M:4/4
+Q:1/4=110
+L:1/8
+%%MIDI gchord fzczfzcz
+K:Am
+|: "Am"AecA "G"dB GG/G/ | "G"GdBG "F"cA FF/F/ | "F"FcAF "Dm"BA/B/ "E7"^GF | "E7"EFGF "E7/G#"^GABc :|
+"Am"A3 A/B/ "G"c3 B/c/ | "G"d/c/B/e/ cA "F"F4 | "F"G4 "Dm"c/B/E c/B/E/G/ | "E7"E3 C/D/ "E7/G#"E4 ||
+|: "Am"cgec "G"fd BB/B/ | "G"BfdB "F"ec AA/A/ | "F"AecA "Dm"dc/d/ "E7"BA | "E7"^GABA "E7/G#"Bcde :|
+"Am"A8 |]

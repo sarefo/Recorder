@@ -1,0 +1,19 @@
+X:1
+T:Love of My Life
+C:Queen (Freddie Mercury, 1975)
+O:United Kingdom
+N:Verse, bridge, and reprise from hamienet 368593624732336 (ch 0/12),
+N:cross-checked against hamienet 63846 (ch 2/0/6). Transposed up a fifth
+N:(+7 semitones, C/F to G/C) to sit in C4-G5 for recorder/flute.
+M:4/4
+L:1/8
+Q:1/4=80
+%%MIDI gchord fzczfzcz
+K:C
+"G"G^F Gd- d2 z^F | "Em"^FE E4 zE | "Am7"cB ce- e2 zE | "D"D2 d2 "D7"d2 c2 |
+"G7"BA Ge- ed ze | "C"e6 cB | "Am"c2 cA "Em"B3 B | "F"cB AA- "C"AG ED |
+"C/E"C2 G2 "Am"c2 ed- | "Dm7"dz AG "G7"A2 cc- | "C"c6 z2 ||
+"Am"cc cc- cc zc | "Em"BB eB- BG zE | "F"FG Ac- "C"cC- CE | "C"E4 "E7"z4 |
+"Am"cc cc- cc- cz | "Em"BB BB- BA GB- | "C#dim7"BA G^A- ^A=A zG | "Dm7"F2 dd- dd- d2 |
+"G7"z2 ef- fg- g2- | "C"g4 z2 cB | "Am"c2 cA "Em"B3 B | "F"cB AA- "C"AG ED |
+"C/E"C2 G2 "Am"c2 ed- | "Dm7"dz AG "G7"A2 cc- | "C"c8 |]

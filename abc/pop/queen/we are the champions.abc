@@ -1,0 +1,22 @@
+X:1
+T:We Are the Champions
+C:Queen (Freddie Mercury, 1977)
+O:United Kingdom
+N:Verse and chorus from hamienet 352675699020324 (ch 3/0/1), cross-checked
+N:against hamienet 591 (ch 3) and bitmidi we-are-the-champions-1-mid
+N:(ch 6). Transposed +7 semitones (Cm/F to Gm/C) for D4-G5. Final bar
+N:pays back the 3-eighth pickup so it loops seamlessly.
+M:6/8
+L:1/8
+Q:3/8=64
+%%MIDI gchord fzcfzc
+K:Gm
+DFG | "Gm"G6 | "Dm7/G"z3 DFA/G/- | "Gm"G6 | "Dm7/G"z3 DFG- |
+"Gm"GGD z3 | "Dm7/G"z2 D/D/ A/GG3/2 | "Gm"G4 z2 | "Dm7/G"z3 FAB |
+"Bb"B2 z4 | "Eb/Bb"z3 FA/BB/- | "Bb"B3/2G/F z3 | "Eb/Bb"z3 FAB |
+"Bb"B/B3/2c "F/A"c/c3/2d | "Gm7"d2 z/d/ "C7"=e2 f- | "F"f6 | "F7"z3 "G7"z3 ||
+[K:C]"C"c4 Bc | "Em"B2 G2 zE | "Am"A2 E4 | "F"z3 "G"z2 G |
+"C"c4 de | "Em"g2 e2 zA/B/ | "F"A6 | "C#dim7"z6 |
+"Dm7"A3 G2 A | "G7/D"G3 F3 | "F6"f3 e2 f | "G#dim7"e3 d3 |
+"C"e3 c2 f | "Bb/C"e3 c2 f | "Cm7"_e3 c2 f | "F7"_e3 c3 |
+"G7"z4 _BG | "C"c6- | c3 |]

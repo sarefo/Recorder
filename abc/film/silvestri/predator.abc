@@ -1,0 +1,20 @@
+X: 1
+T: Predator
+O: Alan Silvestri, Predator, 1987
+N: Main Title suite (jungle ostinato, eerie call, main brass theme, action stabs,
+N: chase & ending stinger) in orig. E Phrygian/octatonic (D4-A5).
+N: Transcribed & verified vs 1987 soundtrack audio and bitmidi /predator-mid.
+L: 1/8
+Q: 1/4=132
+M: 4/4
+%%MIDI gchord bzczbzcz
+K: Ephr
+"Em"(3EEE GF E2 (3EEE | "Em"GF E2 "Bm"d4 | "Em"B4 "A"^c4 | "Em"B4 (3EEE GF |:
+"Em"B6 B2- | "Em"B4 "Bbm"_B3 F/_B/ | "Em"B6 B2- | "Em"B4 "Bbm"_B3 F/_B/ |
+"Em"B3 ^c "Dm"d4- | "Dm"d6 d2 |1 "Dm"d3 ^G d3 ^c |
+"Em"B4 "G"D2 G2 | "G"G4 "D"D2 A2 | "Em"B4 "A"^c2 e2 | "D"a2 z2 "Em"(3EEE GF :|
+|2 "Dm"d3 ^G d3 e | "F"f6 f2 | "Db"f2 _d2 _a4 | "Db"_a2 f2 "Fm"c4 |
+"Fm"z F2 G2 _A2 G- | "G"G3 "E"^G3 Be | "Fm"z F2 G2 _A2 G- | "G"G3 "E"^G3 Be |
+"Abm"z _A2 _B2 =B2 _B- | "Bb"_B3 "G"=B3 dg | "G#m"^d3 B ^G2 B2 | "E"e3 B ^G2 E2 |
+"Bm"^f3 d B2 d2 | "G"g3 d B2 G2 | "Bb"_B2 df "Db"_d2 f_a | "Em"g4 (3eee gf |
+"Em"e4 (3EEE GF | "Em"E8 |]

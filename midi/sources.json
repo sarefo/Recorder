@@ -1294,6 +1294,11 @@
     "source": "Hand-arranged Alan Silvestri Feather Theme solo piano (gossamer una corda rocking fifths opening pass, blooming cello-register C-C/B-Am-Am/G-F-F/E-Dm7-G7 descending bass arpeggios on Pass 2, hushed una corda Cadd9 fade)",
     "style": "feather-cantabile-piano"
   },
+  "film/silvestri/predator": {
+    "origin": "arranged",
+    "source": "Hand-arranged Alan Silvestri jungle-action orchestral solo piano in E Phrygian/octatonic (dry una corda stealth 3+5 jungle-march pulse & eerie Bm-Em-A mist in Intro/Pass 1, open concert grand rising Em-G-D-A horn swell with low timpani shock, driving Pass 2 military command into soaring F-Db horizon bloom, razor-dry Fm-G-E & Abm-Bb-G commando action stabs, pounding G#m-E / Bm-G alien chase ostinato, Bb-Db octatonic climb & unison Phrygian bII-i final slam)",
+    "style": "cinematic-action-march-piano"
+  },
   "film/silvestri/the avengers": {
     "origin": "arranged",
     "source": "Hand-arranged Alan Silvestri heroic orchestral solo piano (una corda brooding Dm tonic-pedal ostinato, resonant Pass 2 bass anchors, sweeping brass-to-piano octave climb into radiant triumphant Bm anthem & open-tenth Bm cadence)",
@@ -1306,7 +1311,7 @@
   },
   "film/silvestri/who framed roger rabbit": {
     "origin": "arranged",
-    "source": "Hand-arranged Alan Silvestri 1940s Hollywood jazz-noir solo piano after Valiant and Valiant (hushed una corda twilight G-G+-E7-Am-F-Eb7-D7 voicings, smoky walking noir bass across Bm7-E7-Am7-F#m7b5-B7-Em7-A7, velvety una corda G6/9 sigh)",
+    "source": "Hand-arranged Alan Silvestri 1940s Hollywood jazz-noir solo piano after Eddie's Theme / Valiant & Valiant (32-bar A1-A2 form at 100 BPM: hushed una corda twilight G-G+-Bm7b5-E7-Am-F/A-Eb7-D7 shells & walking A-G-F#-B bass on Pass 1, warm orchestral-jazz bloom on Pass 2, velvety una corda G6/9 coda)",
     "style": "noir-jazz-ballad-piano"
   },
   "film/singin in the rain": {
@@ -3554,6 +3559,11 @@
     "source": "Generated pop-groove piano arrangement from ABC chords & melody",
     "style": "pop-groove"
   },
+  "pop/aerosmith/dream on": {
+    "origin": "arranged",
+    "source": "Hand-arranged rock power-ballad solo piano (una corda baroque descending intro D-C-B-Bb, brooding ballad verse, pulsing dominant build, sweeping Sing With Me chorus, stop-time ascending Dream On climax, grand Dm-Em-F-G-A-Dm finale)",
+    "style": "rock-power-ballad-piano"
+  },
   "pop/bert kaempfert/a swingin safari": {
     "origin": "arranged",
     "source": "Generated pop-groove piano arrangement from ABC chords & melody",
@@ -3704,6 +3714,36 @@
     "source": "Generated pop-ballad piano arrangement from ABC chords & melody",
     "style": "pop-ballad"
   },
+  "pop/metallica/fade to black": {
+    "origin": "arranged",
+    "source": "Hand-arranged Metallica acoustic-ballad solo piano (una corda fingerpicked Am-C/G-Am-G intro arpeggios, open-grand cello climax, whole-step shift to shadowed una corda Gm-Bb-F-Dm ballad verse, sweeping chorus bloom & hushed una corda Dm twilight farewell)",
+    "style": "rock-ballad-piano"
+  },
+  "pop/metallica/master of puppets interlude": {
+    "origin": "arranged",
+    "source": "Hand-arranged Metallica baroque-metal solo piano (una corda lute-delicate Am-G-F-Dm-E7 classical arpeggios on Pass 1, deep cello-octave Pass 2, singing cantabile bridge with Bach-style E-D-E-G#-A bass counterpoint, majestic twin-guitar climax & cathedral una corda Am close)",
+    "style": "baroque-metal-piano"
+  },
+  "pop/metallica/nothing else matters": {
+    "origin": "arranged",
+    "source": "Hand-arranged Metallica Apocalyptica-inspired solo piano in Em (iconic una corda E2-G3-B3-E4-B3-G3 open-string 6/8 intro & intimate Verse 1 arpeggios, open concert grand cello-octave Bridge swell, sweeping D-C-Am-D 9/8 Chorus climax & hushed una corda Em echo)",
+    "style": "rock-ballad-piano"
+  },
+  "pop/metallica/one": {
+    "origin": "arranged",
+    "source": "Hand-arranged Metallica haunting 3/4 ballad solo piano in Am (crystalline una corda Am-Fmaj7-C/G-Dm-Am/E arpeggios with clean 2/4 turnarounds, fuller Verse 2 resonance, solemn choral F-G-Am-Em-G-C chorus pillars & ghostly una corda Am coda)",
+    "style": "rock-ballad-piano"
+  },
+  "pop/metallica/the unforgiven": {
+    "origin": "arranged",
+    "source": "Hand-arranged Metallica cinematic Western-ballad solo piano in Am (sparse una corda desert-acoustic intro, dark solemn Am-Em-D-Am chamber-march Verse 1, rolling Am-C-G-E7 Pre-Chorus with 2/4 breath, sweeping Apocalyptica-style Chorus & una corda Am twilight cadence)",
+    "style": "cinematic-rock-ballad-piano"
+  },
+  "pop/metallica/welcome home sanitarium": {
+    "origin": "arranged",
+    "source": "Hand-arranged Metallica gothic rock-ballad solo piano in Em (moonlit una corda 10-beat Em-C-D-A-G 5-chord acoustic cycles in Verse 1, gathering cello-octave Verse 2 drive, dramatic chamber-metal Em-D-Bm-G-B7 Chorus & hushed una corda Em close)",
+    "style": "gothic-ballad-piano"
+  },
   "pop/mr sandman": {
     "origin": "arranged",
     "source": "Generated pop-groove piano arrangement from ABC chords & melody",
@@ -3730,6 +3770,36 @@
     "origin": "arranged",
     "source": "Generated waltz-romantic piano arrangement from ABC chords & melody",
     "style": "waltz-romantic"
+  },
+  "pop/queen/dont stop me now": {
+    "origin": "arranged",
+    "source": "Hand-arranged Freddie Mercury glam-rock solo piano (crisp driving straight-quarter bounce over agile half-note walking bass in C, chromatic C7/Bb-F-Dm7-A7 pre-chorus climb, iconic dry stair-step C-Dm-Em-Am and Dm-C-G chorus hits, resonant F-C finale)",
+    "style": "glam-rock-piano"
+  },
+  "pop/queen/killer queen": {
+    "origin": "arranged",
+    "source": "Hand-arranged Freddie Mercury vaudeville-cabaret 6/8 solo piano (cheeky una corda Bm-A7/C# music-hall opening, agile alternating stride bass with crisp dry off-beat shuffle comps across D-D/C#-Cdim7-G-Gm-A7, sparkling open-grand chorus modulations & D-major cabaret cadence)",
+    "style": "vaudeville-cabaret-piano"
+  },
+  "pop/queen/love of my life": {
+    "origin": "arranged",
+    "source": "Hand-arranged Freddie Mercury harp-ballad solo piano (hushed una corda silky eighth-note broken chords & singing G-Em-Am7-D-G7-C-Am-Em-F-C bass in verse, open concert-grand emotional bloom through Am-Em-C#dim7-Dm7-G7-C bridge, tender una corda reprise & shimmering open-tenth C coda)",
+    "style": "harp-ballad-piano"
+  },
+  "pop/queen/somebody to love": {
+    "origin": "arranged",
+    "source": "Hand-arranged Freddie Mercury 6/8 gospel-soul solo piano (warm una corda C-G/B-Am descending bass opening, uplifting open-grand gospel sway with secondary D7 colors, soulful church-piano F-Bb-Bbm-D7-G bridge with dramatic stop-bar, radiant C-major final chorus)",
+    "style": "gospel-soul-piano"
+  },
+  "pop/queen/the show must go on": {
+    "origin": "arranged",
+    "source": "Hand-arranged Queen dramatic minor ballad solo piano (brooding una corda Brian May eighth-note pulsing ostinato over dark Dm-Bb-Gm-Asus4-A-Gm bass, sweeping open concert-grand chorus surges, shimmering una corda butterfly bridge into soaring Em7b5-C7-F climb & solemn Dm climax)",
+    "style": "dramatic-rock-ballad-piano"
+  },
+  "pop/queen/we are the champions": {
+    "origin": "arranged",
+    "source": "Hand-arranged Freddie Mercury 6/8 anthem-ballad solo piano (intimate una corda Gm-Dm7/G rocking verse pulse climbing through Bb-F/A-Gm7-C7-F-G7, majestic open concert-grand C-major stadium chorus with chromatic C#dim7 suspense, iconic F6-G#dim7-C-Bb/C-Cm7-F7-G7 cadence & noble resonant C finale)",
+    "style": "anthem-ballad-piano"
   },
   "pop/queen/who wants to live forever": {
     "origin": "arranged",

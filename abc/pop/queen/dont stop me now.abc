@@ -1,0 +1,22 @@
+X:1
+T:Don't Stop Me Now
+C:Queen (Freddie Mercury, 1978)
+O:United Kingdom
+N:Uptempo verse, pre-chorus, and chorus from hamienet 367872137941569
+N:(ch 0/4/5/3), cross-checked against bitmidi dont-stop-me-now-mid (ch 3)
+N:and hamienet 90416 (ch 1). Transposed +7 semitones (F to C) for C4-F5.
+N:Final 6-eighth bar pays back the 2-eighth pickup for seamless looping.
+M:4/4
+L:1/8
+Q:1/4=156
+%%MIDI gchord fczcfczc
+K:C
+EE | "C"DC C2 CE Gc | "Em"B4- BG ED- | "Am"DC zC ED CD- | "Dm"D2- DE F2 G2- |
+"G7"G4 z2 EE | "C"DC C2 zG cB- | "Em"B2 zG ee ed- | "Am"dc- c2 zE DC |
+"Dm"D2 zE- E2 F2 | "G7"zG- GG AB c2- | "C"c6 zG || "C7/Bb"e2 fe- ed- dc- |
+"F"c2 A2- Az ze | "Dm7"ee fe- ed dd | "A7"^c^c ^c^c de ze | "Dm"d6 zd |
+"A7"^c^c ^c^c de f2- | "Dm"f2 zf fe dc | "G7"cc cc cc cd- | "G7"d4 z4 ||
+"C"G2 z"Dm"A- A"Em"B2 "Am"e- | "Am"e2 zE EE DC | "Dm"DE- E4 zE | "G7"EE GE- E4 |
+"C"G2 z"Dm"A- A"Em"B2 "Am"e- | "Am"e2 zc EE DC | "Dm"D2 E4 ze | "A7"ee fe F4 |
+"Dm"f2 z"C"e- e"G"d dd | "Dm"FF FG- GA- A2 | "Dm"f2 z"C"e- e"G"d z2 | "Dm"FF FG- GA- AA |
+"G7"B2 BB cd- dc- | "F"c8- | "C"c6 |]

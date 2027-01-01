@@ -1,0 +1,35 @@
+X:1
+T:Dream On
+C:Steven Tyler (Aerosmith, 1973)
+O:USA
+N:Intro riff, verse 1, chorus, "Dream On" climax, and final chorus.
+N:Transcribed from hamienet.com MIDI track 369050536616635 (ch. 6 vocal,
+N:ch. 0 guitar) and cross-checked against tracks 20715 and 67263.
+N:Transposed up a major sixth (+9st) from F minor to D minor (C4-A5);
+N:the "Dream On" buildup/climax sits an octave lower as a unit to keep
+N:its soaring octave leap inside C4-A5. Notated at double note values
+N:(Q:1/4=156 for 78 bpm half-time) so quarters and eighths replace 16ths.
+M:4/4
+Q:1/4=156
+L:1/8
+%%MIDI gchord fczcfczc
+K:Dm
+"Dm"f2 A2 f2 A2 |"Am/C"e2 A2 e2 A2 |"Dm6/B"f2 A2 f2 A2 |"Gm6"e2 A2 e2 A2 |
+"Dm"f2 A2 f2 A2 |"Dsus4"g2 A2 g2 A2 |"Dm"a2 A2 a2 A2 |"Dm"a4 z4 ||
+"Dm"z4 G A3 |"Am/C"d4- dA F2 |"Dm6/B"A4 G2 AG- |"Bb"G F3 z4 |
+"Dm"z4 G2 A2 |"Am/C"d4- dA F2 |"Dm6/B"A4 G2 AG- |"Bb"G2 F6 |
+"Dm"z8 |"Am/C"z2 G F3 G2 |"Dm6/B"D8- |"Bb"D4 z4 |
+"Dm"e4 d4 |"Am/C"c4 z2 AG |"Dm6/B"F4 G2 AF- |"Bb"FC D4 z2 |
+"Dm"z2 DE F2 GA- |"Am/C"A4 z2 zf- |"Dm"ff ff e d2 d- |"Am/C"dc c2 AG F2 |
+"A"A4 z4 |"A"z8 ||
+"Dm"z2 f2 e d3 |"C"e2 ef e d3 |"Bb"f2 dc d2 cd- |"C"d2 dc d d3 |
+"Dm"z2 f2 e d2 d |"C"e2 ef e d3 |"Bb"ff fe- e d2 d |"C"ff- f2 e e2 d |
+"A"e8- |"A"e4 z4 ||
+"Gm"z2 F2 E D3 |"A"z2 F2 E D3 |"Bb"zD F2 E D2 z |"C"FF ED D2 D2 |
+"Dm"F6 z2 |"Dm"z8 |
+"Gm"z2 F2 E D3 |"A"z2 F2 E D3 |"Bb"z2 F2 E D3 |"C"z2 F2 E D3 |
+"Dm"z2 f2 e d3 |"Em"z2 f2 e d3 |"F"z2 f2 e d3 |"G"ef- f6 |
+"A"e2 f2 e2 f2 |"A"e2 f2 e2 f2 ||
+"Dm"z2 f2 e d3 |"C"e2 ef e d3 |"Bb"f2 dc d2 cd- |"C"d2 dc d d3 |
+"Dm"z2 f2 e d2 d |"Em"e2 ef e d3 |"F"ff fe- e d2 d |"G"ff- f2 e e2 d |
+"A"e8 |"A"e2 f2 e2 f2 |"Dm"e2 d6- |"Dm"d8 |]

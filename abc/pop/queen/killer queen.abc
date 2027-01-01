@@ -1,0 +1,23 @@
+X:1
+T:Killer Queen
+C:Queen (Freddie Mercury, 1974)
+O:United Kingdom
+N:Verse 1 and chorus from bitmidi killer-queen-1-mid (ch 3/0/1),
+N:cross-checked against hamienet 368867524457140 (ch 0/10). Notated in
+N:6/8 so the half-bar before the chorus stays in one meter. Transposed
+N:+11 semitones (Cm/Eb to Bm/D) for C#4-A5; final bar pays back pickup.
+M:6/8
+L:1/8
+Q:3/8=117
+%%MIDI gchord fzcfzc
+K:D
+FA2 A | "Bm"B2 B A2 B- | B2 F3 z | "A7/C#"c2 B c2 d | c2 B B2 z |
+"Bm"B2 B A2 B- | B2 F F2 z | "A7/B"c2 c2 cc | "D"def2 zA |
+"D"f2 f3 d | "D/C#"ede2 zc | "Cdim7"d2 d3 d | "G"BdB2 zB |
+"Gm"_B=d_B2 zB | "D/A"A2 A2 zA | "A7"A2 A2 A2 | "A7"f6- | f6 ||
+"F#7"ffef2 f | "Bm"dcB2 z2 | "A7"a2 a3 g | "D"fed2 zC |
+"C#7"A2 ^G F^EC | "F#m"A2 z "E"B2 B | "A"c2 e2 z2 | "C#m"c3 e3 |
+"F#m"a2 a3 ^g | "C#m"ece3 z | "F#m"aaa2 ^gg | "G#7"f^d "C#m"e3 f |
+"F#7"f^gf2 zf | "B7"^d2 d c3- | "E7"c2 z "A"a3 | "G#7"^g^g^f ^g2 ^g |
+"C#m"e^dc2 zF | "F#7"f2 f f2 e | "B7"^dcB d2 z | "A7"z3 cBc- |
+"A7"c6 | "D"e6- | e2 |]

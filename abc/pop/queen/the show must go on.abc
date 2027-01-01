@@ -1,0 +1,22 @@
+X:1
+T:The Show Must Go On
+C:Queen (Brian May, 1991)
+O:United Kingdom
+N:Verse 1, chorus, bridge, and final chorus from hamienet 367872943391354
+N:(ch 0/11/7), cross-checked against bitmidi the-show-must-go-on-mid
+N:(ch 3/7/1). Transposed +3 semitones (Bm to Dm) for C4-F5. Final 6-eighth
+N:bar pays back the 2-eighth pickup for seamless looping.
+M:4/4
+L:1/8
+Q:1/4=84
+%%MIDI gchord fczcfczc
+K:Dm
+DF | "Dm"EF3 zF FE | "Dm"E2 DD z3/2D/ FF | "Bb"EF3 z3/2E/ FG/A/- | "Bb"A2 BG z4 |
+"Gm"A2 B/G3/2- G2 z3/2G/ | "Asus4"A/B/z/A/ B/G3/2- "A"GG F/E3/2 | "Gm"E/D/D- D2 z3/2F/ F/FE/- | "Dm"E/F3/2- F2 z3/2F/ F/E/z/E/- |
+"Dm"E2 DD z2 F/FF/ | "Bb"EF3 z2 FG/A/- | "Bb"A2 B/G3/2 z4 | "Gm"c2- c/B/A G2 z3/2G/ |
+"Asus4"A/B/z/A/ B/A_A/ "A"G3/2G/ F/E/G/F/ | "Gm"D2 z2 z/d/d dd || "Dm"d3/2c/ A2 z4 | "Dm"z4 z/D/d dd |
+"Bb"d3/2c/ B2 zB- Bz | "Bb"z6 zB | "Gm"AB A/B/z/A/ Bz z3/2B/ | "Asus4"A/B/z/A/ B/c3/2- "A"cB AG |
+"Gm"Gz z2 zF3 | "Dm"EF3 z4 || "Ab"zC _EC/F/- "Bb"F_E F/_E3/2 | "Gm"G3/2_A/ G/F/F/_E/- "Cm"_E2 z2 |
+"Ab"_E/C/_E- _EC/F/- "Bb"F/_E/F/G/ z3/2G/ | "Gm"B3/2G/ B/G/c- "Cm"c/B/G/F/ _E3/2G/ | "Em7b5"z/B/d- d2 "C7"z/f/d- d/^c/=c | "F"cc- c2 z/d/d dd ||
+"Dm"d3/2c/ A2 z2 d3/2A/ | "Dm"dd/f/ z2 z/d/d dd | "Bb"d3/2c/ B2 z4 | "Bb"z6 zB |
+"Gm"B/A/B/c/ d2 z2 zd | "Asus4"d/^c/d/^c/ e2 "A"zf- fe- | "Gm"ed/^c/ ed- d4 | "Dm"d6 |]

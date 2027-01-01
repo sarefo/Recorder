@@ -1,0 +1,23 @@
+X:1
+T:Somebody to Love
+C:Queen (Freddie Mercury, 1976)
+O:United Kingdom
+N:Verse 1, chorus, bridge, and final chorus from hamienet 32399 (ch 3/0/1,
+N:in G), cross-checked against hamienet 352643636298331 (ch 3, in Ab).
+N:Transposed to C major (+5 from G / +4 from Ab) for C4-C5. Final 5-eighth
+N:bar pays back the 1-eighth pickup so it loops seamlessly.
+M:6/8
+L:1/8
+Q:3/8=72
+%%MIDI gchord fzcfzc
+K:C
+G | "C"GGG "G/B"GGG | "Am"E/D/C2 z2 c | "C"ccc "D7"ccc | "G"B/A/G2 zGF |
+"C"G3 "G/B"zAG | "Am"E/D/C2 z3 | "D7"A2 A zA2 | "G"A/G/G3 zE |
+"C"EE^F "D7"^F^FG | "G"GGG z2 G | "G"GG/G/A "D7/F#"AA/A/B | "G"B3 "F"c3 ||
+"C"E/z/DC z3 | "C"AAc z3 | "C"E2 E "G/B"F2 F | "Am"G3 "F"c3- |
+"G"c zE DC/C/C- | "C"C6 || "F"z3 A3 | "F"G3 F2 A |
+"F"A2 A A2 A | "F"c3- c2 _B | "Bb"_B2 _B _B2 _B | "Bb"c2 c _B2 _B |
+"Bbm"F2 G F2 c- | "Bbm"c2 _B3 z | "D7"z2 A/B/ A/B/A/B/A/B/ | "D7"AB2 z3 |
+"D7"BAA zAA | "D7"AAA BBB | "G"A2 G4 | "G"z6 ||
+"C"E/z/DC z3 | "C"AAc z3 | "C"E2 E "G/B"F2 F | "Am"G3 "F"c3- |
+"G"c zE DC/C/C- | "C"C3- C2 |]
