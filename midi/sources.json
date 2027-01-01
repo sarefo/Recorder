@@ -4555,8 +4555,8 @@
   },
   "yiddish/sheyn vi di levone": {
     "origin": "arranged",
-    "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody",
-    "style": "klezmer-oompah"
+    "source": "Hand-arranged moonlit Yiddish-theater parlor-jazz piano (una corda A1 with chromatic Am-Am/G#-Am7/G-Dm7/F bass & warm E7 turnaround, open-grand A2 with singing counter-melody echoes & Am6/F#-Dm7/F / G#dim7 voice leading, lyrical descending-bass Dm bridge, radiant open-tenth C bloom & poised longing E7 cadence)",
+    "style": "yiddish-parlor-jazz-piano"
   },
   "zambian/kankuluwe": {
     "origin": "arranged",
