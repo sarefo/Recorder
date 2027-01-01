@@ -1622,12 +1622,13 @@
       "updatedAt": "2027-01-01T11:23:08.055Z"
     },
     "hong kong/truly love you.abc": {
-      "status": null,
-      "favorite": false,
+      "status": "needs-practice",
+      "favorite": true,
       "notes": "",
       "lastPlayed": "2027-01-01T11:57:58.753Z",
       "playCount": 2,
-      "createdAt": "2027-01-01T11:27:47.599Z"
+      "createdAt": "2027-01-01T11:27:47.599Z",
+      "updatedAt": "2027-01-01T11:58:48.911Z"
     },
     "hungarian/tavaszi szel vizet araszt.abc": {
       "status": "good",
@@ -5702,6 +5703,11 @@
       "path": "hong kong/red bean.abc",
       "status": "needs-practice",
       "at": "2027-01-01T11:57:53.807Z"
+    },
+    {
+      "path": "hong kong/truly love you.abc",
+      "status": "needs-practice",
+      "at": "2027-01-01T11:58:47.055Z"
     }
   ],
   "marks": {
