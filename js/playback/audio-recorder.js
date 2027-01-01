@@ -354,6 +354,73 @@ class AudioRecorder {
     }
 
     /**
+     * Builds a shareable File object for the current recording using a base MIME type
+     * (some browsers, including Android Chrome, reject codec parameters in canShare).
+     * @returns {File|null}
+     * @private
+     */
+    _createShareFile() {
+        if (!this.currentBlob || typeof File !== 'function') {
+            return null;
+        }
+        const filename = this.currentFilename || this.buildFilename(this.currentMimeType);
+        const rawType = this.currentMimeType || this.currentBlob.type || 'audio/webm';
+        const baseType = rawType.split(';')[0].trim() || 'audio/webm';
+        return new File([this.currentBlob], filename, { type: baseType });
+    }
+
+    /**
+     * Checks whether the current browser can share the recorded audio file via the Web Share API.
+     * @returns {boolean} True when navigator.share supports sharing this recording file
+     */
+    canShare() {
+        if (typeof navigator === 'undefined' ||
+            typeof navigator.share !== 'function' ||
+            typeof navigator.canShare !== 'function') {
+            return false;
+        }
+        const file = this._createShareFile();
+        if (!file) return false;
+        try {
+            return navigator.canShare({ files: [file] });
+        } catch (error) {
+            return false;
+        }
+    }
+
+    /**
+     * Opens the native OS share sheet for the current recording (e.g. Android share sheet).
+     * @returns {Promise<boolean>} True if shared, false if unsupported, cancelled, or failed
+     */
+    async share() {
+        if (!this.currentBlob) {
+            Utils.showFeedback('No recording available to share.', true);
+            return false;
+        }
+
+        const file = this._createShareFile();
+        if (!file || !this.canShare()) {
+            Utils.showFeedback('Sharing audio files is not supported in this browser.', true);
+            return false;
+        }
+
+        try {
+            await navigator.share({
+                files: [file],
+                title: this.currentTuneTitle || 'Recording'
+            });
+            return true;
+        } catch (error) {
+            if (error?.name === 'AbortError') {
+                return false;
+            }
+            console.error('Error sharing recording:', error);
+            Utils.showFeedback('Could not share recording.', true);
+            return false;
+        }
+    }
+
+    /**
      * Discards any current recording, revokes its object URL, and stops any active capture.
      */
     discard() {

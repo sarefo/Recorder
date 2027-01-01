@@ -718,6 +718,11 @@ class RecorderUI {
             filenameEl.title = recording.filename || '';
         }
 
+        const shareBtn = this.dialog.querySelector('#recorder-share-btn');
+        if (shareBtn) {
+            shareBtn.hidden = !this.player.audioRecorder?.canShare();
+        }
+
         if (this.audioEl) {
             this.audioEl.src = recording.url;
             this.audioEl.load();
@@ -765,6 +770,7 @@ class RecorderUI {
                 </div>
                 <div class="recorder-dialog-footer">
                     <button type="button" class="recorder-btn recorder-btn-primary" id="recorder-download-btn" autofocus>Download</button>
+                    <button type="button" class="recorder-btn" id="recorder-share-btn" hidden>Share</button>
                     <button type="button" class="recorder-btn" id="recorder-again-btn">Record again</button>
                     <button type="button" class="recorder-btn recorder-btn-danger" id="recorder-discard-btn">Discard</button>
                 </div>
@@ -788,6 +794,10 @@ class RecorderUI {
             if (this.player.audioRecorder?.download()) {
                 Utils.showFeedback('Recording download started');
             }
+        });
+
+        dialog.querySelector('#recorder-share-btn').addEventListener('click', () => {
+            this.player.audioRecorder?.share();
         });
 
         dialog.querySelector('#recorder-again-btn').addEventListener('click', () => {
