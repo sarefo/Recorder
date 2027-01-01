@@ -1,0 +1,19 @@
+X:1
+T:Mutter
+C:Rammstein (2001)
+O:Germany, 2001
+N:Intro arpeggio, Verse 1, Chorus & Bridge, +5st from Em to Am (E4-F5).
+N:Verified vs bitmidi /mutter-mid, hamienet 352637206586085 & 352637210505958.
+M:4/4
+Q:1/4=108
+L:1/8
+%%MIDI gchord fGHGfGHG
+K:Am
+"Am"A3 c A2 c2 | "Am"e2 c2 A2 E2 | "E"z3 ^G Be B^G | "E"z3 ^G Be B=G ||
+"Am"zA AA A2 A2 | "C"c2 c2 c4 | "Em"zB BB B2 B2 | "C"c2 "Em"B2 "C"c2 "Em"B2 |
+"Am"zA AA A2 A2 | "Am"E2 E2 "F"F2 F2 | "Em"zB BB BB BB | "C"c "Em"B2 "C"c3 "Em"B2 ||
+|: "Am"GA- A4 Bc | "C"e4- "Em"e3 d | "G"ed "Em"B6 | "Em"z2 B2 "F"c2 "Em"B2 :|
+"F"dc3 d4- | "F"d4 dc3 | "G"d8 | "Em"e8 |
+"F"f8 | "F"A4 c4 | "G"d8 | "Em"c2 d2 c2 B2 ||
+"Am"GA- A4 Bc | "C"e4- "Em"e3 d | "G"ed "Em"B6 | "Em"z2 B2 "F"c2 "Em"B2 |
+"Am"A8 |]

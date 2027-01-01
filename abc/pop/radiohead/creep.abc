@@ -1,0 +1,26 @@
+X:1
+T:Creep
+C:Radiohead (1992)
+O:United Kingdom
+N:Verse 1, Chorus, soaring Bridge, and hushed Coda in the Scala & Kolacny
+N:Brothers ballad feel. Transcribed from bitmidi /radiohead-creep-mid
+N:(ch 0/1/2/3), cross-checked against freemidi 14426 (acoustic) and
+N:midis101 56481. Transposed -2st (G to F major, +3st from Scala's D) to
+N:fit C4-A5 with the high Bridge intact; "angel" (D4) and "feather" (C4)
+N:follow freemidi 14426 / Scala's floor. Final 3/8 bar pays back pickup.
+M:4/4
+L:1/8
+Q:1/4=84
+%%MIDI gchord fzczfzcz
+K:F
+C GF EF- | "F"F8- | "F"F2 zC GF FE- | "A"E8- | "A"E2 zG GF EF |
+"Bb"D6 z2 | "Bb"z2 zC GF EF- | "Bbm"F8- | "Bbm"F2 z_D GF EF |
+"F"C6 z2 | "F"z2 CC G/G/F- FE- | "A"E8- | "A"E2 zG GG FA |
+"Bb"F8- | "Bb"F2 z2 FG F_A | "Bbm"F8- | "Bbm"F2 zF FA- AA- ||
+"F"A8- | "F"A2 z2 FA- AA | "A"E3 D ^C4- | "A"^C2 AA BA A/G/A- |
+"Bb"A8- | "Bb"A2 z2 FG F_A | "Bbm"F6 zc- | "Bbm"cB zc- cB- B2 ||
+"F"f8 | "F"g2 ff- fc- c^c- | "A"^c2 ea- a2- ag/f/ | "A"e8 |
+"Bb"f8 | "Bb"g2 ff- fc- c_d- | "Bbm"_d4 _e4 | "Bbm"f4 g4 |
+"F"g8 | "F"f4 e2 fe- | "A"e8- | "A"e8 |
+"Bb"g8 | "Bb"f4 e2 ff- | "Bbm"f8 | "Bbm"z4 FG F_A ||
+"F"F8- | "F"F3 |]

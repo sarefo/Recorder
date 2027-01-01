@@ -2188,6 +2188,11 @@
     "source": "Generated classical-alberti piano arrangement from ABC chords & melody",
     "style": "classical-alberti"
   },
+  "jamaican/no woman no cry": {
+    "origin": "arranged",
+    "source": "Hand-arranged Nenes-inspired airy island-ballad solo piano in C (una corda sunrise Chorus 1 with Bob Marley's C-G/B-Am-F pulse, signature F-C/E-Dm-C descending gospel walk & G-A-B-C turnaround, sparkling Okinawan sanshin-like pentatonic upper-register chimes in breathing spaces, open-grand gospel-reggae Verse 1 & uplifting Everything's Gonna Be Alright bridge, una corda sunlit C sunset coda)",
+    "style": "island-ballad-reggae-piano"
+  },
   "japanese/akai kutsu": {
     "origin": "arranged",
     "source": "Generated east-asian-pentatonic piano arrangement from ABC chords & melody",
@@ -3805,6 +3810,36 @@
     "origin": "arranged",
     "source": "Generated pop-ballad piano arrangement from ABC chords & melody",
     "style": "pop-ballad"
+  },
+  "pop/radiohead/creep": {
+    "origin": "arranged",
+    "source": "Hand-arranged Scala & Kolacny Brothers-inspired choral-ballad solo piano in F (delicate una corda crystalline F-A-Bb-Bbm rolling arpeggios & glass high overtones in Verse 1 with dramatic pre-chorus breath, warm open concert-grand emotional swell in Chorus, cascading soaring Bridge waves through 'She's running out / run, run, run' climax, and fragile una corda Bbm-to-F plagal coda fading to a shimmering A5 harmonic halo)",
+    "style": "choral-ballad-piano"
+  },
+  "pop/rammstein/engel": {
+    "origin": "arranged",
+    "source": "Hand-arranged Scala & Kolacny Brothers-inspired choral solo piano in Dm (glassy una corda descending D3-C3-B2-A2 Dorian intro arpeggios, hushed narrative verse chords with crystalline harp replies, open concert-grand cathedral chorus swell through Dm-Am-G-Dm-C, sweeping outro whistle climax with poignant Bb turn, and fragile una corda reprise fading on Dm)",
+    "style": "scala-choral-piano"
+  },
+  "pop/rammstein/mutter": {
+    "origin": "arranged",
+    "source": "Hand-arranged Rammstein gothic nocturne solo piano in Am (delicate una corda Am-E music-box cradle intro and hushed Verse 1 with crisp C-Em harmonic oscillations, open concert-grand emotional bloom in the soaring Chorus, gathering tragic F-G-Em Bridge swell with Am/E suspension, and whispered una corda Am farewell)",
+    "style": "gothic-ballad-piano"
+  },
+  "pop/rammstein/ohne dich": {
+    "origin": "arranged",
+    "source": "Hand-arranged Rammstein chamber-elegy solo piano in Dm (unhurried una corda Dm-Am-Gm-F-Am eighth-note arpeggio cradles in Verse 1, open concert-grand resonant Chorus swells, tender flowing Oboe Interlude arpeggios, soaring Gm climax under the violin theme, and hushed una corda Dm twilight close)",
+    "style": "chamber-ballad-piano"
+  },
+  "pop/rammstein/seemann": {
+    "origin": "arranged",
+    "source": "Hand-arranged Rammstein ocean-wave ballad solo piano in Em (hypnotic una corda C-Bm-Am-Em rolling sea-cradle arpeggios in Verse 1, open concert-grand Em-D-C-G-Bm Chorus swells, sweeping violin-outro crests, and peaceful moonlit una corda Em horizon close)",
+    "style": "gothic-ballad-piano"
+  },
+  "pop/rammstein/sonne": {
+    "origin": "arranged",
+    "source": "Hand-arranged Rammstein gothic cathedral solo piano in Dm (solemn una corda Dm-Gm-F-Eb Neapolitan chorale waves rising into open concert grand, glassy crystalline una corda shimmer beneath the ethereal soprano vocalise, monumental final chorale bloom, and echoing una corda cathedral Dm close)",
+    "style": "cathedral-choral-piano"
   },
   "pop/tequila": {
     "origin": "arranged",

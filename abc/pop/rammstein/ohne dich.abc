@@ -1,0 +1,19 @@
+X:1
+T:Ohne dich
+C:Rammstein (2004)
+O:Germany, 2004
+N:Verse 1, Chorus, Oboe Interlude & Violin Climax in orig. Dm (D4-G5).
+N:Verified vs hamienet 25780 (Ohne Dich) & hamienet 69772.
+M:4/4
+Q:1/4=68
+L:1/8
+%%MIDI gchord fGHGfGHG
+K:Dm
+"Dm"z3 D AA AB | "Am"AE2 E- E4 | "Gm"GG3 G2 AG | "F"F3/2G3/2F "Am"E2 z2 |
+"Dm"z2 DD/D3/2E FD | "Am"E3/2F3/2 E- E4 | "Gm"zG GG/A3/2G AG | "F"F3/2G3/2F "Am"E2 z2 |
+"Dm"z2 DD/D3/2E FD | "Am"E3/2F3/2 E- E4 | "Gm"G2 AG G4 | "F"zF/F/ GF "Am"EF E2 ||
+|: "Dm"DD/D3/2D DD/D/-D2 | "Am"EF/E/-E2 z4 | "Gm"GG/G3/2G GA/G/-G2 | "F"FG/F/-F2 "Am"z4 :|
+"Dm"D6 EF | "Am"A4 E4 | "Gm"D6 EF | "F"A4 "Gm"B2 "Am"A2 |
+"Dm"D6 EF | "Am"A4 E4 | "Gm"D6 EF | "F"A4 "Gm"B2 "Am"A2 ||
+"Dm"d6 fd | "Am"e6 "F"f2 | "Gm"g8 | "F"f4 "Am"e2 g2 |
+"Dm"d8 |]

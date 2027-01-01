@@ -1,0 +1,17 @@
+X:1
+T:Seemann
+C:Rammstein (1995)
+O:Germany, 1995
+N:Verse 1, Chorus & Soaring Violin Outro, +3st from C#m to Em (D4-A5).
+N:Verified vs bitmidi /seemann-mid & hamienet 367976030753308.
+M:4/4
+Q:1/4=72
+L:1/8
+%%MIDI gchord fGHGfGHG
+K:Em
+"C"e4 e2 d3/2c/ | "Bm"d3 z4 d | "Am"cc/c/- c2 zB c/c3/2 | "Em"B2 z6 |
+"C"e4 ed d3/2c/ | "Bm"d3 z z4 | "Am"c/c c/-c2 zB/c3/2 c | "Em"B2 z4 zD ||
+"Em"E3/2E/ E2 zE F3/2G/ | "D"F2 D2 z3 G | "C"A2 A2 z2 G3/2F/ | "G"G2 z2 "Bm"z3 D |
+"Em"E3/2E/ E2 zE F3/2G/ | "D"F2 D2 z3 F | "C"A3/2A/ A2 zA G3/2F/ | "G"G2 z2 "Bm"z4 ||
+|: "Em"e4- ef g3/2a/ | "D"f6 d2 | "C"e4- eg g3/2f/ | "Em"g3 f/e/ "Bm"Be fg :|
+"Em"e8 |]

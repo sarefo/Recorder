@@ -1,0 +1,35 @@
+X:1
+T:No Woman, No Cry
+C:Vincent Ford (Bob Marley & The Wailers, 1974)
+O:Jamaica
+N:Chorus, Verse 1, "Everything's gonna be alright" bridge, and Final Chorus.
+N:Transcribed from hamienet.com MIDI 369036768858645 (ch 1 vocal, ch 0 guitar)
+N:and cross-checked against BitMidi marley-no-woman-no-cry-k-mid (-1st, ch 3).
+N:Inspired by Nenes's Okinawan cover (Ashibi, 1993) at 75 bpm in C major.
+N:Raised an octave (+12st) to G4-G5 for flute/recorder and written at double
+N:note values (Q:1/2=75) so quarters and eighths replace sixteenths.
+M:4/4
+Q:1/2=75
+L:1/8
+%%MIDI gchord fzczfzcz
+K:C
+"C"z4 c4 |"G/B"B2 c2 B2 A2- |"Am"A4 z4 |"F"z8 |
+"C"z4 e4 |"F"f2 e2 d2 c2- |"C"c4 z4 |"G"z8 |
+"C"z4 z2 zc |"G/B"B2 d4 c2 |"Am"B2 A4 z2 |"F"z8 |
+"C"z4 e4 |"F"f2 e2 d2 c2- |"C"c4 z4 |"G"z8 ||
+"C"z4 z2 ee |"G/B"g g2 e- e4 |"Am"e2 e e2 c2 A- |"F"A4 z4 |
+"C"z4 ee ee |"G/B"e d2 f2 c2 d- |"Am"d c3 z4 |"F"z8 |
+"C"z4 ee ee |"G/B"g2 e3 f2 g- |"Am"g e2 c4 z |"F"z8 |
+"C"z4 ee ee |"G/B"d2 f3 e d2 |"Am"c4 z4 |"F"z8 |
+"C"z4 z2 ze- |"G/B"e g2 e g4 |"Am"z2 c2 gg ze |"F"c4 z4 |
+"C"z4 z2 ze |"G/B"d4 zc e2 |"Am"e4 z2 ef- |"F"f3 z z4 |
+"C"z4 e2 e2 |"G/B"f2 g2 e2 f2 |"Am"g2 e g2 e2 c- |"F"c3 z z4 |
+"C"z4 z2 e2 |"G/B"d e2 f- f4 |"Am"B2 c2 z4 |"F"z8 ||
+"C"z2 cc c2 AG |"G/B"c2 c2 A2 z2 |"Am"z2 cc c2 AG |"F"c2 c2 d4 |
+"C"z2 cc c2 AG |"G/B"c2 c2 c4 |"Am"z2 cc c2 AG |"F"c2 c2 d4 |
+"C"z2 ee e2 ee |"G/B"g2 g2 e4 |"Am"z2 cc c2 AG |"F"c2 c2 d2 c2 |
+"C"z2 cc c2 AG |"G/B"c2 c2 c4 |"Am"z2 ee e2 cc |"F"c2 c2 c4 ||
+"C"ef zg c4 |"G/B"d2 e2 d2 d2 |"Am"c4 z4 |"F"z4 z2 f2 |
+"C"ge z2 e4 |"F"f2 e2 d2 c2- |"C"c4 z4 |"G"z8 |
+"C"z4 ee ee |"G/B"d2 c2 z4 |"Am"c2 c2 f2 d2 |"F"z8 |
+"C"z4 e4 |"F"f2 e2 d2 c2- |"C"c8- |"C"c8 |]

@@ -1,0 +1,18 @@
+X:1
+T:Sonne
+C:Rammstein (2001)
+O:Germany, 2001
+N:Cathedral Chorus Chorale & Ethereal Soprano Vocalise, +3st Bm to Dm.
+N:Range D4-A5; verified vs hamienet 83045, 69301, 368624670638693 & bitmidi.
+M:4/4
+Q:1/4=75
+L:1/8
+%%MIDI gchord fGHGfGHG
+K:Dm
+"Dm"D4 "Gm"B4 | "F"A4 "Eb"G4 | "Dm"D4 "Gm"c4 | "Bb/F"B4 "Eb"_e4 |
+"Gm"d4 "Dm"f4 | "Bb"d4 "Am"c4 | "Gm"G4 "Dm"A4 | "Bb"B3 d2 "Am"c3 ||
+"Dm"Ad/e/ f2 "Gm"a2 d2 | "F"A4 "Eb"G4 | "Dm"Ad/e/ f2 "Gm"a2 d2 | "Bb/F"B4 "Eb"_e4 |
+"Dm"A3 "Gm"B "Dm"D4 | "Dm"zA/d/ f3/2g/ "Am"e4 | "Dm"A3 "Gm"B "Dm"D4 | "Dm"zA/d/ f3/2g/ "Am"e4 ||
+"Dm"Ad/e/ f2 "Gm"a2 d2 | "F"A4 "Eb"G4 | "Dm"Ad/e/ f2 "Gm"a2 d2 | "Bb/F"B4 "Eb"_e4 |
+"Gm"d4 "Dm"f4 | "Bb"d4 "Am"c4 | "Gm"G4 "Dm"A4 | "Bb"B3 d2 "Am"c3 |
+"Dm"d8 |]
