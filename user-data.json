@@ -845,12 +845,13 @@
       "updatedAt": "2026-12-26T02:51:16.419Z"
     },
     "film/angel heart/girl of my dreams.abc": {
-      "status": null,
-      "favorite": false,
+      "status": "practicing",
+      "favorite": true,
       "notes": "",
       "lastPlayed": "2027-01-01T10:23:12.006Z",
       "playCount": 2,
-      "createdAt": "2027-01-01T09:59:55.926Z"
+      "createdAt": "2027-01-01T09:59:55.926Z",
+      "updatedAt": "2027-01-01T10:25:26.779Z"
     },
     "film/angel heart/the right key but the wrong keyhole.abc": {
       "status": null,
@@ -4299,7 +4300,7 @@
     "2027-01-01": {
       "austrian/es wird scho gleich dumpa.abc": 3,
       "breton/toutouic.abc": 6,
-      "film/angel heart/girl of my dreams.abc": 3,
+      "film/angel heart/girl of my dreams.abc": 5,
       "film/angel heart/the right key but the wrong keyhole.abc": 1,
       "occitan/la cambo me fai mau.abc": 13,
       "pop/derniere danse.abc": 2,
@@ -5466,6 +5467,11 @@
       "path": "greek/sirtaki.abc",
       "status": "needs-practice",
       "at": "2026-12-29T06:32:06.142Z"
+    },
+    {
+      "path": "film/angel heart/girl of my dreams.abc",
+      "status": "practicing",
+      "at": "2027-01-01T10:25:26.779Z"
     }
   ],
   "marks": {
