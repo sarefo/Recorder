@@ -848,8 +848,8 @@
       "status": null,
       "favorite": false,
       "notes": "",
-      "lastPlayed": "2027-01-01T09:59:55.926Z",
-      "playCount": 1,
+      "lastPlayed": "2027-01-01T10:23:12.006Z",
+      "playCount": 2,
       "createdAt": "2027-01-01T09:59:55.926Z"
     },
     "film/angel heart/the right key but the wrong keyhole.abc": {
@@ -3317,6 +3317,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "film/angel heart/girl of my dreams.abc",
+      "timestamp": "2027-01-01T10:23:12.006Z"
+    },
+    {
       "filePath": "austrian/es wird scho gleich dumpa.abc",
       "timestamp": "2027-01-01T10:21:42.836Z"
     },
@@ -3343,10 +3347,6 @@
     {
       "filePath": "film/angel heart/the right key but the wrong keyhole.abc",
       "timestamp": "2027-01-01T10:01:22.924Z"
-    },
-    {
-      "filePath": "film/angel heart/girl of my dreams.abc",
-      "timestamp": "2027-01-01T09:59:55.926Z"
     },
     {
       "filePath": "yiddish/dos kelbl.abc",
@@ -4299,7 +4299,7 @@
     "2027-01-01": {
       "austrian/es wird scho gleich dumpa.abc": 3,
       "breton/toutouic.abc": 6,
-      "film/angel heart/girl of my dreams.abc": 2,
+      "film/angel heart/girl of my dreams.abc": 3,
       "film/angel heart/the right key but the wrong keyhole.abc": 1,
       "occitan/la cambo me fai mau.abc": 13,
       "pop/derniere danse.abc": 2,
