@@ -175,6 +175,7 @@ class AbcNoteIndex {
         "fijian/isa lei.abc": [1,62,63,65,67,69,70,72,74,75,77,82,84,86,87,89],
         "film/20th century fox fanfare.abc": [60,62,64,65,67,68,69,72],
         "film/a whole new world.abc": [0,48,60,62,64,65,66,67,69,70,72,74,76,77],
+        "film/angel heart/girl of my dreams.abc": [64,65,66,67,68,69,70,71,72,74,75,76],
         "film/anything goes.abc": [63,64,67,69,70,71,72,73,74,75,76],
         "film/as time goes by.abc": [60,62,64,65,67,68,69,70,71,72,74],
         "film/axel f.abc": [62,65,67,69,70,72,74,75,77,79],

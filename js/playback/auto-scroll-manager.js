@@ -182,7 +182,7 @@ class AutoScrollManager {
             if (this.isRepeatLeadIn(ev)) {
                 pendingScroll = 'loopStart';
             } else {
-                pendingScroll = this._computeScrollDelta(ev.top);
+                pendingScroll = this._computeScrollDelta(ev.top, ev.elements);
             }
         }
 
@@ -226,9 +226,12 @@ class AutoScrollManager {
 
     /**
      * Computes scroll delta needed (or null if within threshold) without mutating DOM
+     * @param {number} top - Top position of note in SVG (SVG user units)
+     * @param {Array} [elements=null] - ABCJS timing event elements for staff-line lookup
+     * @returns {number|null}
      * @private
      */
-    _computeScrollDelta(top) {
+    _computeScrollDelta(top, elements = null) {
         if (top === undefined) return null;
         let svg = this._cachedSvg;
         if (!svg || !svg.isConnected) {
@@ -238,24 +241,219 @@ class AutoScrollManager {
         if (!svg) return null;
 
         const svgRect = svg.getBoundingClientRect();
+        const topObstruction = this.player?.sheetMagnifier?.getTopObstructionHeight?.() || 0;
+        if (topObstruction > 0) {
+            return this._computeStripScrollDelta(top, elements, svg, svgRect, topObstruction);
+        }
+
         const viewportHeight = window.innerHeight;
         const absoluteTop = svgRect.top + top;
         const isMobile = this.player?.isMobile || window.innerWidth < 1024;
-        const topObstruction = this.player?.sheetMagnifier?.getTopObstructionHeight?.() || 0;
-        const usableHeight = Math.max(120, viewportHeight - topObstruction);
-        const targetPosition = topObstruction + usableHeight * (isMobile ? 0.3 : this.viewportOffset);
+        const targetPosition = viewportHeight * (isMobile ? 0.3 : this.viewportOffset);
         const scrollNeeded = absoluteTop - targetPosition;
         const threshold = isMobile ? 30 : this.scrollThreshold;
         return Math.abs(scrollNeeded) > threshold ? scrollNeeded : null;
     }
 
     /**
+     * Computes scroll delta while the docked Reading Strip is active so the
+     * original sheet music below places the current staff line near the top of
+     * the visible area beneath the Strip and keeps the complete next staff line
+     * inside the viewport. Pure DOM read (runs before .playing writes).
+     * @param {number} top - Top position of note in SVG (SVG user units)
+     * @param {Array|null} elements - ABCJS timing event elements
+     * @param {SVGSVGElement} svg - Live score SVG
+     * @param {DOMRect} svgRect - Live score SVG bounding rect
+     * @param {number} topObstruction - Bottom Y of docked Strip in viewport px
+     * @returns {number|null}
+     * @private
+     */
+    _computeStripScrollDelta(top, elements, svg, svgRect, topObstruction) {
+        const viewportHeight = window.innerHeight;
+        const usableHeight = Math.max(120, viewportHeight - topObstruction);
+        const lineNumber = this._resolveLineNumber(top, elements, svg, svgRect);
+
+        let curTop;
+        let pairBottom;
+
+        if (lineNumber !== null) {
+            const bounds = this._measureStripLinePairBounds(svg, lineNumber);
+            if (bounds) {
+                curTop = bounds.curTop;
+                pairBottom = bounds.pairBottom;
+            }
+        }
+
+        // Fallback when SVG wrapper classes are unavailable
+        if (curTop === undefined) {
+            const vb = svg.viewBox?.baseVal;
+            const scaleY = (vb && vb.height > 0 && svgRect.height > 0)
+                ? (svgRect.height / vb.height)
+                : 1;
+            curTop = svgRect.top + (top - (vb?.y || 0)) * scaleY;
+            pairBottom = curTop + 180 * scaleY;
+        }
+
+        const pairHeight = Math.max(0, pairBottom - curTop);
+        const slack = usableHeight - pairHeight;
+        const idealMargin = Math.min(12, Math.max(8, Math.round(usableHeight * 0.02)));
+
+        let topMargin;
+        if (slack >= idealMargin * 2) {
+            topMargin = idealMargin;
+        } else if (slack > 0) {
+            // On tight landscape screens, balance top clearance and bottom breathing room
+            topMargin = Math.max(4, Math.floor(slack * 0.45));
+        } else {
+            // Ultra-short viewport fallback: never let the current line slip under the Strip
+            topMargin = 6;
+        }
+
+        const targetTop = topObstruction + topMargin;
+        const scrollNeeded = curTop - targetTop;
+
+        const clipped = curTop < topObstruction + 2 || pairBottom > viewportHeight - 2;
+        const threshold = clipped ? 2 : Math.min(8, Math.max(3, Math.floor(Math.max(0, slack) * 0.25)));
+        if (Math.abs(scrollNeeded) <= threshold) return null;
+
+        // Clamp against document scroll bounds so final lines stay framed without over-scrolling
+        const maxScrollY = Math.max(0, document.documentElement.scrollHeight - viewportHeight);
+        const targetScrollY = Math.max(0, Math.min(maxScrollY, window.scrollY + scrollNeeded));
+        const clampedDelta = targetScrollY - window.scrollY;
+        return Math.abs(clampedDelta) > 1 ? clampedDelta : null;
+    }
+
+    /**
+     * Extracts the 0-based abcjs staff line index (`abcjs-lN`) from a classList.
+     * @param {DOMTokenList|null} classList
+     * @returns {number|null}
+     * @private
+     */
+    _extractLineClass(classList) {
+        if (!classList) return null;
+        for (let i = 0; i < classList.length; i++) {
+            const cls = classList[i];
+            if (cls.startsWith('abcjs-l')) {
+                const parsed = parseInt(cls.slice(7), 10);
+                if (!Number.isNaN(parsed)) return parsed;
+            }
+        }
+        return null;
+    }
+
+    /**
+     * Resolves the 0-based abcjs staff line number from a timing event's DOM
+     * elements, falling back to scaled SVG Y matching when elements are omitted.
+     * @param {number} top - ABCJS timing event top in SVG user units
+     * @param {Array|null} elements - ABCJS timing event elements
+     * @param {SVGSVGElement} svg
+     * @param {DOMRect} svgRect
+     * @returns {number|null}
+     * @private
+     */
+    _resolveLineNumber(top, elements, svg, svgRect) {
+        if (Array.isArray(elements)) {
+            for (let g = 0; g < elements.length; g++) {
+                const group = elements[g];
+                if (!Array.isArray(group)) continue;
+                for (let k = 0; k < group.length; k++) {
+                    const ln = this._extractLineClass(group[k]?.classList);
+                    if (ln !== null) return ln;
+                }
+            }
+        }
+
+        const vb = svg.viewBox?.baseVal;
+        const scaleY = (vb && vb.height > 0 && svgRect.height > 0)
+            ? (svgRect.height / vb.height)
+            : 1;
+        const targetY = svgRect.top + (top - (vb?.y || 0)) * scaleY;
+        const wrappers = svg.querySelectorAll('.abcjs-staff-wrapper');
+        let bestLine = null;
+        let bestDist = Infinity;
+        for (let i = 0; i < wrappers.length; i++) {
+            const ln = this._extractLineClass(wrappers[i].classList);
+            if (ln === null) continue;
+            const rect = wrappers[i].getBoundingClientRect();
+            const dist = Math.abs(rect.top - targetY);
+            if (dist < bestDist) {
+                bestDist = dist;
+                bestLine = ln;
+            }
+        }
+        return bestLine;
+    }
+
+    /**
+     * Measures the visual top of the current staff line (including chord symbols,
+     * stems, tempo mark, and any overlaid fingering diagrams) and the visual bottom
+     * of the complete next staff line (or current line when on the last line).
+     * @param {SVGSVGElement} svg
+     * @param {number} lineNumber
+     * @returns {{curTop: number, pairBottom: number}|null}
+     * @private
+     */
+    _measureStripLinePairBounds(svg, lineNumber) {
+        const wrappers = svg.querySelectorAll('.abcjs-staff-wrapper');
+        let curTop = Infinity;
+        let curBottom = -Infinity;
+        let curStaffTop = Infinity;
+        let nextLineNumber = null;
+        let nextBottom = -Infinity;
+
+        for (let i = 0; i < wrappers.length; i++) {
+            const w = wrappers[i];
+            const ln = this._extractLineClass(w.classList);
+            if (ln === null) continue;
+
+            if (ln === lineNumber) {
+                const r = w.getBoundingClientRect();
+                if (r.top < curTop) curTop = r.top;
+                if (r.bottom > curBottom) curBottom = r.bottom;
+                const staffEl = w.querySelector('.abcjs-staff');
+                if (staffEl) {
+                    const sr = staffEl.getBoundingClientRect();
+                    if (sr.top < curStaffTop) curStaffTop = sr.top;
+                }
+            } else if (ln > lineNumber) {
+                if (nextLineNumber === null || ln < nextLineNumber) {
+                    nextLineNumber = ln;
+                    nextBottom = w.getBoundingClientRect().bottom;
+                } else if (ln === nextLineNumber) {
+                    const r = w.getBoundingClientRect();
+                    if (r.bottom > nextBottom) nextBottom = r.bottom;
+                }
+            }
+        }
+
+        if (!Number.isFinite(curTop) || !Number.isFinite(curBottom)) return null;
+
+        // Account for overlaid HTML fingering diagrams sitting above the staff
+        if (Number.isFinite(curStaffTop) && this.player?.fingeringManager?.hasVisibleDiagrams?.()) {
+            const sampleDiagram = document.querySelector('#fingering-layer .fingering-diagram-container');
+            if (sampleDiagram) {
+                const diagHeight = sampleDiagram.getBoundingClientRect().height;
+                const vOffset = this.player?.fingeringConfig?.verticalOffset ?? 12;
+                if (diagHeight > 0) {
+                    curTop = Math.min(curTop, curStaffTop - vOffset - diagHeight);
+                }
+            }
+        }
+
+        return {
+            curTop,
+            pairBottom: nextLineNumber !== null ? nextBottom : curBottom
+        };
+    }
+
+    /**
      * Scroll viewport to keep note at target position using ABCJS position data
      * @param {number} top - Top position of note in SVG (pixels from top of SVG)
      * @param {number} height - Height of the note
+     * @param {Array} [elements=null] - Optional ABCJS timing elements for line-aware framing
      */
-    scrollToPosition(top, height) {
-        const scrollNeeded = this._computeScrollDelta(top);
+    scrollToPosition(top, height, elements = null) {
+        const scrollNeeded = this._computeScrollDelta(top, elements);
         if (scrollNeeded !== null) {
             window.scrollBy({
                 top: scrollNeeded,
@@ -321,7 +519,7 @@ class AutoScrollManager {
             this.isSoundingEvent(t) && t.milliseconds >= from);
 
         if (timing) {
-            this.scrollToPosition(timing.top, timing.height);
+            this.scrollToPosition(timing.top, timing.height, timing.elements);
         } else {
             this.scrollToTop();
         }

@@ -1184,9 +1184,9 @@ class SheetMagnifier {
             s.diagramTopY = topY;
 
             const tightBottom = s.lowNoteBottom !== null
-                ? Math.max(s.staffBottom + 14, Math.min(s.staffBottom + 24, s.lowNoteBottom + 5))
-                : Math.min(s.baseContentBottom, s.staffBottom + 20);
-            s.contentTop = topY - 5;
+                ? Math.max(s.staffBottom + 12, Math.min(s.staffBottom + 22, s.lowNoteBottom + 3))
+                : Math.min(s.baseContentBottom, s.staffBottom + 18);
+            s.contentTop = topY - 3;
             s.contentBottom = Math.min(this._viewBox.y + this._viewBox.height + 8, tightBottom);
             s.centerY = (s.contentTop + s.contentBottom) / 2;
             s.spanH = Math.max(100, s.contentBottom - s.contentTop);

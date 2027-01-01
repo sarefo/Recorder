@@ -433,7 +433,7 @@ body.mobile-controls-active.mobile-bar-hidden .sheet-magnifier[data-mode="strip"
 
 /* Push page content below the docked reading strip so bar 1 stays readable */
 body.mobile-controls-active.magnifier-strip-active:not(.mobile-bar-hidden):not(.mobile-bar-left) {
-    padding-top: calc(var(--mobile-bar-size) + env(safe-area-inset-top) + var(--magnifier-strip-height-live, var(--magnifier-strip-height)));
+    padding-top: calc(var(--mobile-bar-size) + 1px + env(safe-area-inset-top) + var(--magnifier-strip-height-live, var(--magnifier-strip-height)));
 }
 
 body.mobile-controls-active.magnifier-strip-active.mobile-bar-left:not(.mobile-bar-hidden),
@@ -442,7 +442,7 @@ body.mobile-controls-active.magnifier-strip-active.mobile-bar-hidden {
 }
 
 body.magnifier-strip-active #abc-notation {
-    scroll-margin-top: calc(var(--mobile-bar-size) + env(safe-area-inset-top) + var(--magnifier-strip-height-live, var(--magnifier-strip-height)) + var(--space-2));
+    scroll-margin-top: calc(var(--mobile-bar-size) + 1px + env(safe-area-inset-top) + var(--magnifier-strip-height-live, var(--magnifier-strip-height)) + var(--space-2));
 }
 
 body.mobile-controls-active.magnifier-strip-active.mobile-bar-left:not(.mobile-bar-hidden) #abc-notation,
@@ -452,7 +452,7 @@ body.mobile-controls-active.magnifier-strip-active.mobile-bar-hidden #abc-notati
 
 /* Stack sticky scale ribbon cleanly below the docked strip if both are open */
 body.mobile-controls-active.magnifier-strip-active:not(.mobile-bar-hidden):not(.mobile-bar-left) .scale-ribbon {
-    top: calc(var(--mobile-bar-size) + env(safe-area-inset-top) + var(--magnifier-strip-height-live, var(--magnifier-strip-height)));
+    top: calc(var(--mobile-bar-size) + 1px + env(safe-area-inset-top) + var(--magnifier-strip-height-live, var(--magnifier-strip-height)));
 }
 
 body.mobile-controls-active.magnifier-strip-active.mobile-bar-left:not(.mobile-bar-hidden) .scale-ribbon,
@@ -508,7 +508,7 @@ body.mobile-controls-active.magnifier-strip-active.mobile-bar-hidden .scale-ribb
 @media (max-height: 500px) {
     :root {
         --magnifier-strip-height: 128px;
-        --magnifier-strip-height-fingering: 178px;
+        --magnifier-strip-height-fingering: 150px;
     }
 
     .sheet-magnifier[data-mode="loupe"] {
