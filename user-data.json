@@ -1566,6 +1566,14 @@
       "createdAt": "2027-01-01T11:19:54.171Z",
       "updatedAt": "2027-01-01T11:23:08.055Z"
     },
+    "hong kong/truly love you.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": "2027-01-01T11:27:47.599Z",
+      "playCount": 1,
+      "createdAt": "2027-01-01T11:27:47.599Z"
+    },
     "hungarian/tavaszi szel vizet araszt.abc": {
       "status": "good",
       "favorite": true,
@@ -3389,6 +3397,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "hong kong/truly love you.abc",
+      "timestamp": "2027-01-01T11:27:47.599Z"
+    },
+    {
       "filePath": "hong kong/shanghai bund.abc",
       "timestamp": "2027-01-01T11:19:54.171Z"
     },
@@ -3463,10 +3475,6 @@
     {
       "filePath": "film/angel heart/the right key but the wrong keyhole.abc",
       "timestamp": "2027-01-01T10:29:47.763Z"
-    },
-    {
-      "filePath": "film/angel heart/girl of my dreams.abc",
-      "timestamp": "2027-01-01T10:23:12.006Z"
     }
   ],
   "activity": {
@@ -4380,6 +4388,7 @@
       "hong kong/cai yun zhui yue.abc": 1,
       "hong kong/nan er dang zi qiang.abc": 2,
       "hong kong/shanghai bund.abc": 2,
+      "hong kong/truly love you.abc": 1,
       "japanese/hana.abc": 2,
       "japanese/koinobori.abc": 1,
       "japanese/kojo no tsuki.abc": 1,
