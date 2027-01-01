@@ -810,6 +810,7 @@ class AbcNoteIndex {
         "ukrainian/chornii brovy karii ochi.abc": [64,66,67,69,70,71,72,73,74,75,76,78,79],
         "ukrainian/nich yaka misyachna.abc": [1,62,66,67,69,70,72,74,75,77,79],
         "ukrainian/reve ta stohne dnipr shyrokyi.abc": [62,64,65,67,69,70,72,74,76,77],
+        "unsorted/dota/alles dur.abc": [60,61,62,64,65,66,67,69],
         "unsorted/people united.abc": [62,66,67,69,70,72,73,74,75,77],
         "unsorted/spin the wheel.abc": [62,64,65,67,69,70,72,74],
         "uruguayan/chiu chiu chiu.abc": [62,63,64,65,67,69,70,72],

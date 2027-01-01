@@ -2113,8 +2113,8 @@
   },
   "japanese/hana": {
     "origin": "arranged",
-    "source": "Generated east-asian-pentatonic piano arrangement from ABC chords & melody",
-    "style": "east-asian-pentatonic"
+    "source": "Hand-arranged romantic Meiji art-song piano (flowing Sumida-river arpeggios, una corda morning mist, lyrical bass voice leading, blossom cadence echoes, deep concert-grand Pass 2 & fading twilight coda)",
+    "style": "romantic-art-song-piano"
   },
   "japanese/hanagasa ondo": {
     "origin": "arranged",
