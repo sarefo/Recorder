@@ -2119,6 +2119,15 @@
       "playCount": 1,
       "createdAt": "2026-10-13T03:57:34.035Z"
     },
+    "jazz/fever.abc": {
+      "status": "practicing",
+      "favorite": true,
+      "notes": "",
+      "lastPlayed": "2027-01-01T15:04:59.491Z",
+      "playCount": 1,
+      "createdAt": "2027-01-01T15:04:59.491Z",
+      "updatedAt": "2027-01-01T15:05:13.553Z"
+    },
     "jazz/girl from ipanema.abc": {
       "status": "practicing",
       "favorite": true,
@@ -3507,6 +3516,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "jazz/fever.abc",
+      "timestamp": "2027-01-01T15:04:59.491Z"
+    },
+    {
       "filePath": "film/silvestri/back to the future.abc",
       "timestamp": "2027-01-01T15:03:50.790Z"
     },
@@ -3581,10 +3594,6 @@
     {
       "filePath": "hong kong/shanghai bund.abc",
       "timestamp": "2027-01-01T11:19:54.171Z"
-    },
-    {
-      "filePath": "hong kong/nan er dang zi qiang.abc",
-      "timestamp": "2027-01-01T11:17:57.094Z"
     }
   ],
   "activity": {
@@ -4513,6 +4522,7 @@
       "japanese/hana.abc": 2,
       "japanese/koinobori.abc": 1,
       "japanese/kojo no tsuki.abc": 1,
+      "jazz/fever.abc": 1,
       "klezmer/di grine kusine.abc": 1,
       "occitan/la cambo me fai mau.abc": 13,
       "philippine/bahay kubo.abc": 1,
@@ -5804,6 +5814,11 @@
       "path": "film/silvestri/back to the future.abc",
       "status": "needs-practice",
       "at": "2027-01-01T15:04:42.383Z"
+    },
+    {
+      "path": "jazz/fever.abc",
+      "status": "practicing",
+      "at": "2027-01-01T15:05:13.553Z"
     }
   ],
   "marks": {
