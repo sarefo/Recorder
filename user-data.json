@@ -1777,8 +1777,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2027-01-01T10:33:17.001Z",
-      "playCount": 55,
+      "lastPlayed": "2027-01-01T10:50:44.573Z",
+      "playCount": 56,
       "createdAt": "2026-01-18T20:46:38.366Z"
     },
     "japanese/hanagasa ondo.abc": {
@@ -3319,6 +3319,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "japanese/hana.abc",
+      "timestamp": "2027-01-01T10:50:44.573Z"
+    },
+    {
       "filePath": "chinese/zou xikou.abc",
       "timestamp": "2027-01-01T10:37:07.806Z"
     },
@@ -3329,10 +3333,6 @@
     {
       "filePath": "japanese/kojo no tsuki.abc",
       "timestamp": "2027-01-01T10:34:23.049Z"
-    },
-    {
-      "filePath": "japanese/hana.abc",
-      "timestamp": "2027-01-01T10:33:17.001Z"
     },
     {
       "filePath": "japanese/koinobori.abc",
@@ -4304,7 +4304,7 @@
       "chinese/zou xikou.abc": 2,
       "film/angel heart/girl of my dreams.abc": 7,
       "film/angel heart/the right key but the wrong keyhole.abc": 2,
-      "japanese/hana.abc": 1,
+      "japanese/hana.abc": 2,
       "japanese/koinobori.abc": 1,
       "japanese/kojo no tsuki.abc": 1,
       "occitan/la cambo me fai mau.abc": 13,
