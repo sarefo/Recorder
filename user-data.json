@@ -3434,12 +3434,13 @@
       "createdAt": "2026-01-18T20:46:38.367Z"
     },
     "yiddish/in kamf.abc": {
-      "status": null,
-      "favorite": false,
+      "status": "needs-practice",
+      "favorite": true,
       "notes": "",
-      "lastPlayed": "2027-01-01T10:31:12.037Z",
-      "playCount": 3,
-      "createdAt": "2026-01-18T20:46:38.367Z"
+      "lastPlayed": "2027-01-01T12:09:07.347Z",
+      "playCount": 5,
+      "createdAt": "2026-01-18T20:46:38.367Z",
+      "updatedAt": "2027-01-01T12:09:50.733Z"
     },
     "zambian/kankuluwe.abc": {
       "status": null,
@@ -3453,6 +3454,10 @@
   "collections": {},
   "deletedCollections": {},
   "recentlyPlayed": [
+    {
+      "filePath": "yiddish/in kamf.abc",
+      "timestamp": "2027-01-01T12:09:07.347Z"
+    },
     {
       "filePath": "yiddish/daloy politsey.abc",
       "timestamp": "2027-01-01T12:08:08.100Z"
@@ -3528,10 +3533,6 @@
     {
       "filePath": "chinese/zou xikou.abc",
       "timestamp": "2027-01-01T10:37:07.806Z"
-    },
-    {
-      "filePath": "philippine/bahay kubo.abc",
-      "timestamp": "2027-01-01T10:35:33.264Z"
     }
   ],
   "activity": {
@@ -4466,7 +4467,7 @@
       "unsorted/people united.abc": 3,
       "yiddish/daloy politsey.abc": 2,
       "yiddish/dos kelbl.abc": 2,
-      "yiddish/in kamf.abc": 1
+      "yiddish/in kamf.abc": 2
     }
   },
   "statusLog": [
@@ -5719,6 +5720,11 @@
       "path": "yiddish/daloy politsey.abc",
       "status": "practicing",
       "at": "2027-01-01T12:08:57.909Z"
+    },
+    {
+      "path": "yiddish/in kamf.abc",
+      "status": "needs-practice",
+      "at": "2027-01-01T12:09:50.733Z"
     }
   ],
   "marks": {
