@@ -636,8 +636,8 @@
       "status": "practicing",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2027-01-01T11:12:25.515Z",
-      "playCount": 19,
+      "lastPlayed": "2027-01-01T11:28:37.036Z",
+      "playCount": 20,
       "createdAt": "2026-01-18T20:46:38.366Z",
       "updatedAt": "2026-10-25T03:23:55.763Z"
     },
@@ -3397,6 +3397,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "classical/schubert/forelle.abc",
+      "timestamp": "2027-01-01T11:28:37.036Z"
+    },
+    {
       "filePath": "hong kong/truly love you.abc",
       "timestamp": "2027-01-01T11:27:47.599Z"
     },
@@ -3419,10 +3423,6 @@
     {
       "filePath": "hong kong/below the lion rock.abc",
       "timestamp": "2027-01-01T11:13:27.556Z"
-    },
-    {
-      "filePath": "classical/schubert/forelle.abc",
-      "timestamp": "2027-01-01T11:12:25.515Z"
     },
     {
       "filePath": "pop/danger dan/keine angst.abc",
@@ -4380,7 +4380,7 @@
       "austrian/es wird scho gleich dumpa.abc": 3,
       "breton/toutouic.abc": 6,
       "chinese/zou xikou.abc": 2,
-      "classical/schubert/forelle.abc": 4,
+      "classical/schubert/forelle.abc": 5,
       "film/angel heart/girl of my dreams.abc": 7,
       "film/angel heart/the right key but the wrong keyhole.abc": 2,
       "hong kong/below the lion rock.abc": 1,
