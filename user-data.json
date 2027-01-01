@@ -2392,6 +2392,14 @@
       "playCount": 19,
       "createdAt": "2026-01-18T20:46:38.367Z"
     },
+    "pop/danger dan/das ist alles von der kunstfreiheit gedeckt.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": "2027-01-01T11:09:42.331Z",
+      "playCount": 1,
+      "createdAt": "2027-01-01T11:09:42.331Z"
+    },
     "pop/derniere danse.abc": {
       "status": "good",
       "favorite": true,
@@ -3328,6 +3336,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "pop/danger dan/das ist alles von der kunstfreiheit gedeckt.abc",
+      "timestamp": "2027-01-01T11:09:42.331Z"
+    },
+    {
       "filePath": "unsorted/dota/alles dur.abc",
       "timestamp": "2027-01-01T10:56:02.295Z"
     },
@@ -3402,10 +3414,6 @@
     {
       "filePath": "yiddish/dos kelbl.abc",
       "timestamp": "2027-01-01T09:28:49.030Z"
-    },
-    {
-      "filePath": "tv/the waltons.abc",
-      "timestamp": "2027-01-01T07:48:51.498Z"
     }
   ],
   "activity": {
@@ -4319,6 +4327,7 @@
       "japanese/kojo no tsuki.abc": 1,
       "occitan/la cambo me fai mau.abc": 13,
       "philippine/bahay kubo.abc": 1,
+      "pop/danger dan/das ist alles von der kunstfreiheit gedeckt.abc": 1,
       "pop/derniere danse.abc": 2,
       "pop/jamiroquai/canned heat.abc": 1,
       "pop/mad world.abc": 1,
