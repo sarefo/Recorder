@@ -1558,12 +1558,13 @@
       "updatedAt": "2027-01-01T11:18:48.095Z"
     },
     "hong kong/shanghai bund.abc": {
-      "status": null,
-      "favorite": false,
+      "status": "practicing",
+      "favorite": true,
       "notes": "",
       "lastPlayed": "2027-01-01T11:19:54.171Z",
       "playCount": 1,
-      "createdAt": "2027-01-01T11:19:54.171Z"
+      "createdAt": "2027-01-01T11:19:54.171Z",
+      "updatedAt": "2027-01-01T11:23:08.055Z"
     },
     "hungarian/tavaszi szel vizet araszt.abc": {
       "status": "good",
@@ -5591,6 +5592,11 @@
       "path": "hong kong/nan er dang zi qiang.abc",
       "status": "needs-practice",
       "at": "2027-01-01T11:18:48.095Z"
+    },
+    {
+      "path": "hong kong/shanghai bund.abc",
+      "status": "practicing",
+      "at": "2027-01-01T11:23:08.055Z"
     }
   ],
   "marks": {
