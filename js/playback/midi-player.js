@@ -83,6 +83,9 @@ class MidiPlayer {
         /** @type {Function|null} Callback invoked when playback reaches a natural end */
         this.onPlaybackFinished = null;
 
+        /** @type {Function|null} Callback invoked when music starts (after any count-in) */
+        this.onMusicStart = null;
+
         // Track whether the current synth was initialized with count-in
         // Used for gapless looping - need to reinitialize once to remove count-in
         this.synthHasCountIn = false;
@@ -1049,6 +1052,10 @@ class MidiPlayer {
                     // Start MIDI player after count-in
                     await this.midiPlayer.start();
                 }
+            }
+
+            if (typeof this.onMusicStart === 'function') {
+                this.onMusicStart();
             }
 
             // Start timing callbacks for note highlighting (always) and auto-scroll (mobile only)

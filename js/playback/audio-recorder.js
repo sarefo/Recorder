@@ -174,7 +174,66 @@ class AudioRecorder {
     }
 
     /**
-     * Requests raw microphone access and starts recording via MediaRecorder.
+     * Pre-acquires and warms the raw microphone stream without starting MediaRecorder yet.
+     * Lets permission prompts happen before a count-in so recording starts cleanly on beat 1.
+     * @returns {Promise<boolean>} True if a microphone stream is ready
+     */
+    async prepareStream() {
+        if (this.mediaStream) {
+            const hasLiveTrack = this.mediaStream.getAudioTracks().some(t => t.readyState === 'live');
+            if (hasLiveTrack) {
+                return true;
+            }
+            this._releaseStream();
+        }
+
+        if (!AudioRecorder.isSupported()) {
+            const msg = 'Audio recording is not supported in this browser.';
+            Utils.showFeedback(msg, true);
+            this._emitState('error', { error: msg });
+            return false;
+        }
+
+        const token = ++this._sessionToken;
+        try {
+            const stream = await navigator.mediaDevices.getUserMedia({
+                audio: {
+                    echoCancellation: false,
+                    noiseSuppression: false,
+                    autoGainControl: false
+                }
+            });
+
+            if (token !== this._sessionToken) {
+                stream.getTracks().forEach(track => track.stop());
+                return false;
+            }
+
+            this.mediaStream = stream;
+            return true;
+        } catch (error) {
+            console.error('Error accessing microphone:', error);
+            const message = this._formatStartError(error);
+            Utils.showFeedback(message, true);
+            this._emitState('error', { error: message });
+            return false;
+        }
+    }
+
+    /**
+     * Releases any pre-acquired microphone stream when not actively recording.
+     */
+    releasePreparedStream() {
+        if (this.isRecording || this.isStarting) {
+            return;
+        }
+        this._sessionToken++;
+        this._releaseStream();
+    }
+
+    /**
+     * Requests raw microphone access (or reuses a stream prepared via prepareStream())
+     * and starts recording via MediaRecorder.
      * Disables echo cancellation, noise suppression, and auto-gain control so
      * the app's speaker output and the acoustic instrument are captured together.
      * @returns {Promise<boolean>} True if recording started successfully
@@ -197,13 +256,18 @@ class AudioRecorder {
         this._emitState('starting');
 
         try {
-            const stream = await navigator.mediaDevices.getUserMedia({
-                audio: {
-                    echoCancellation: false,
-                    noiseSuppression: false,
-                    autoGainControl: false
-                }
-            });
+            let stream = this.mediaStream;
+            const hasLiveTrack = stream && stream.getAudioTracks().some(t => t.readyState === 'live');
+            if (!hasLiveTrack) {
+                this._releaseStream();
+                stream = await navigator.mediaDevices.getUserMedia({
+                    audio: {
+                        echoCancellation: false,
+                        noiseSuppression: false,
+                        autoGainControl: false
+                    }
+                });
+            }
 
             // If stop() or discard() ran while awaiting mic permission, release tracks immediately
             if (token !== this._sessionToken) {

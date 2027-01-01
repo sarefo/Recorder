@@ -30,12 +30,14 @@ class RecorderUI {
         this._skipDiscardOnClose = false;
 
         this.isArmed = false;
+        this._waitingForCountIn = false;
         this._takeToken = 0;
         this._startedPlaybackForTake = false;
         this._autoStopTimer = null;
 
         this._bindRecorderCallbacks();
         this._bindPlaybackFinished();
+        this._bindMusicStart();
         this._setupLiveRegion();
         this._bindResizeClamp();
     }
@@ -112,7 +114,7 @@ class RecorderUI {
         const recorder = this.player.audioRecorder;
         if (!recorder) return;
 
-        if (recorder.isRecording || recorder.isStarting) {
+        if (recorder.isRecording || recorder.isStarting || this._waitingForCountIn) {
             this.stopRecording();
         } else if (this.isArmed) {
             await this.startRecordingWithPlayback();
@@ -152,6 +154,10 @@ class RecorderUI {
      */
     dismissArmed() {
         const recorder = this.player.audioRecorder;
+        if (this._waitingForCountIn) {
+            this.stopRecording();
+            return true;
+        }
         if (!this.isArmed || recorder?.isRecording || recorder?.isStarting) {
             return false;
         }
@@ -164,14 +170,15 @@ class RecorderUI {
     }
 
     /**
-     * Starts microphone recording first (so the count-in is never clipped),
-     * then starts tune playback from the beginning with count-in metronome.
-     * @returns {Promise<boolean>} True if recording started
+     * Pre-acquires the microphone (so permission prompts happen before the count-in),
+     * plays the intro count-in metronome, and starts MediaRecorder as soon as the
+     * music actually begins (via midiPlayer.onMusicStart).
+     * @returns {Promise<boolean>} True if the take started (or is counting in)
      */
     async startRecordingWithPlayback() {
         const recorder = this.player.audioRecorder;
         const midiPlayer = this.player.midiPlayer;
-        if (!recorder || recorder.isRecording || recorder.isStarting) {
+        if (!recorder || recorder.isRecording || recorder.isStarting || this._waitingForCountIn) {
             return false;
         }
 
@@ -195,50 +202,65 @@ class RecorderUI {
 
         this.isArmed = false;
         this._ensurePill();
-        this._setPillMode('starting');
+        this._setPillMode('starting', 'Starting…');
         this._showPill();
         this._updateRecordButton();
 
-        const started = await recorder.start();
-        if (!started || takeToken !== this._takeToken) {
+        // Warm mic stream before count-in so there's no permission prompt mid-tune
+        const ready = await recorder.prepareStream();
+        if (!ready || takeToken !== this._takeToken) {
             if (takeToken === this._takeToken) {
-                // Keep the pill armed so the user can retry after granting permission
                 if (AudioRecorder.isSupported()) {
                     this.openArmed();
                 } else {
                     this._hidePill();
                 }
+            } else {
+                recorder.releasePreparedStream();
             }
             return false;
         }
 
-        // Brief pre-roll so the encoder/mic stream is warm before the first count-in click
-        await new Promise((resolve) => setTimeout(resolve, RecorderUI.RECORD_PREROLL_MS));
-        if (takeToken !== this._takeToken || !recorder.isRecording) {
+        if (midiPlayer) {
+            const singlePass = this.isAutoStopEnabled();
+            this._waitingForCountIn = true;
+            this._startedPlaybackForTake = true;
+            this._setPillMode('starting', 'Count-in…');
+            this._updateRecordButton();
+            this._announce('Count-in started. Recording will begin after the intro metronome.');
+
+            const playStarted = await midiPlayer.restart({ singlePass });
+            if (takeToken !== this._takeToken) {
+                recorder.releasePreparedStream();
+                return false;
+            }
+            if (!playStarted) {
+                this._waitingForCountIn = false;
+                this._startedPlaybackForTake = false;
+                recorder.releasePreparedStream();
+                this.openArmed();
+                return false;
+            }
+
+            // Fallback in case playback started without invoking onMusicStart
+            if (this._waitingForCountIn && !recorder.isRecording && !recorder.isStarting) {
+                this._waitingForCountIn = false;
+                await recorder.start();
+            }
             return true;
         }
 
-        if (midiPlayer) {
-            const singlePass = this.isAutoStopEnabled();
-            this._startedPlaybackForTake = true;
-            const playStarted = await midiPlayer.restart({ singlePass });
-            // If user stopped recording while playback was still preparing/counting in, silence playback
-            if (!recorder.isRecording || takeToken !== this._takeToken) {
-                if (midiPlayer.isPlaying || midiPlayer.isPreparingToPlay) {
-                    midiPlayer.stopPlayback();
-                }
-            } else if (!playStarted) {
-                this._startedPlaybackForTake = false;
-            }
-        }
-
-        return true;
+        // No midiPlayer available: start recording immediately
+        return recorder.start();
     }
 
     /**
-     * Stops an active recording (and stops playback if this take started it).
+     * Stops an active recording or cancels a pending count-in (and stops playback
+     * if this take started it).
      */
     stopRecording() {
+        const wasWaiting = this._waitingForCountIn;
+        this._waitingForCountIn = false;
         this._takeToken++;
         this._clearAutoStopTimer();
 
@@ -251,7 +273,14 @@ class RecorderUI {
         }
         this._startedPlaybackForTake = false;
 
-        recorder?.stop();
+        if (recorder?.isRecording || recorder?.isStarting) {
+            recorder.stop();
+        } else {
+            recorder?.releasePreparedStream();
+            if (wasWaiting) {
+                this.openArmed();
+            }
+        }
     }
 
     /**
@@ -286,6 +315,49 @@ class RecorderUI {
             }
             this._handlePlaybackFinished(info);
         };
+    }
+
+    /**
+     * Hooks into MidiPlayer's post-count-in music start callback so recording
+     * begins right after the intro metronome finishes.
+     * @private
+     */
+    _bindMusicStart() {
+        const midiPlayer = this.player.midiPlayer;
+        if (!midiPlayer) return;
+
+        const previousHandler = midiPlayer.onMusicStart;
+        midiPlayer.onMusicStart = () => {
+            if (typeof previousHandler === 'function') {
+                previousHandler();
+            }
+            this._handleMusicStart();
+        };
+    }
+
+    /**
+     * Starts MediaRecorder on the pre-acquired stream once count-in ends.
+     * @private
+     */
+    _handleMusicStart() {
+        if (!this._waitingForCountIn) {
+            return;
+        }
+        const takeToken = this._takeToken;
+        this._waitingForCountIn = false;
+
+        const recorder = this.player.audioRecorder;
+        if (!recorder || recorder.isRecording || recorder.isStarting) {
+            return;
+        }
+
+        recorder.start().then((started) => {
+            if (!started && takeToken === this._takeToken) {
+                this._startedPlaybackForTake = false;
+                recorder.releasePreparedStream();
+                this.openArmed();
+            }
+        });
     }
 
     /**
@@ -368,7 +440,7 @@ class RecorderUI {
         if (!btn) return;
 
         const recorder = this.player.audioRecorder;
-        const recording = Boolean(recorder?.isRecording || recorder?.isStarting);
+        const recording = Boolean(recorder?.isRecording || recorder?.isStarting || this._waitingForCountIn);
 
         btn.classList.toggle('recording', recording);
         btn.classList.toggle('armed', !recording && this.isArmed);
@@ -410,16 +482,17 @@ class RecorderUI {
     /**
      * Sets the visual mode of the floating pill ('armed', 'starting', 'recording').
      * @param {'armed'|'starting'|'recording'} mode
+     * @param {string} [startingLabel='Starting…'] - Button label while in 'starting' mode
      * @private
      */
-    _setPillMode(mode) {
+    _setPillMode(mode, startingLabel = 'Starting…') {
         if (!this.pill) return;
         this.pill.dataset.mode = mode;
         if (this.startBtn) {
             this.startBtn.disabled = mode === 'starting';
             const label = this.startBtn.querySelector('.recorder-start-label');
             if (label) {
-                label.textContent = mode === 'starting' ? 'Starting…' : 'Record';
+                label.textContent = mode === 'starting' ? startingLabel : 'Record';
             }
         }
     }
