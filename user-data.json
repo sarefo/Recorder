@@ -857,8 +857,8 @@
       "status": null,
       "favorite": false,
       "notes": "",
-      "lastPlayed": "2027-01-01T10:01:22.924Z",
-      "playCount": 1,
+      "lastPlayed": "2027-01-01T10:29:47.763Z",
+      "playCount": 2,
       "createdAt": "2027-01-01T10:01:22.924Z"
     },
     "film/anything goes.abc": {
@@ -3318,6 +3318,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "film/angel heart/the right key but the wrong keyhole.abc",
+      "timestamp": "2027-01-01T10:29:47.763Z"
+    },
+    {
       "filePath": "film/angel heart/girl of my dreams.abc",
       "timestamp": "2027-01-01T10:23:12.006Z"
     },
@@ -3344,10 +3348,6 @@
     {
       "filePath": "french/la vie en rose.abc",
       "timestamp": "2027-01-01T10:07:54.626Z"
-    },
-    {
-      "filePath": "film/angel heart/the right key but the wrong keyhole.abc",
-      "timestamp": "2027-01-01T10:01:22.924Z"
     },
     {
       "filePath": "yiddish/dos kelbl.abc",
@@ -4301,7 +4301,7 @@
       "austrian/es wird scho gleich dumpa.abc": 3,
       "breton/toutouic.abc": 6,
       "film/angel heart/girl of my dreams.abc": 7,
-      "film/angel heart/the right key but the wrong keyhole.abc": 1,
+      "film/angel heart/the right key but the wrong keyhole.abc": 2,
       "occitan/la cambo me fai mau.abc": 13,
       "pop/derniere danse.abc": 2,
       "pop/jamiroquai/canned heat.abc": 1,
