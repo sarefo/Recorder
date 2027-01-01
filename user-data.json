@@ -2301,8 +2301,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-12-28T06:58:09.566Z",
-      "playCount": 27,
+      "lastPlayed": "2027-01-01T10:35:33.264Z",
+      "playCount": 28,
       "createdAt": "2026-08-01T05:59:20.044Z",
       "updatedAt": "2026-11-01T10:05:28.377Z"
     },
@@ -3319,6 +3319,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "philippine/bahay kubo.abc",
+      "timestamp": "2027-01-01T10:35:33.264Z"
+    },
+    {
       "filePath": "japanese/kojo no tsuki.abc",
       "timestamp": "2027-01-01T10:34:23.049Z"
     },
@@ -3393,10 +3397,6 @@
     {
       "filePath": "occitan/la cambo me fai mau.abc",
       "timestamp": "2027-01-01T07:02:45.335Z"
-    },
-    {
-      "filePath": "pop/game/mario theme.abc",
-      "timestamp": "2026-12-29T06:32:10.091Z"
     }
   ],
   "activity": {
@@ -4307,6 +4307,7 @@
       "japanese/koinobori.abc": 1,
       "japanese/kojo no tsuki.abc": 1,
       "occitan/la cambo me fai mau.abc": 13,
+      "philippine/bahay kubo.abc": 1,
       "pop/derniere danse.abc": 2,
       "pop/jamiroquai/canned heat.abc": 1,
       "pop/mad world.abc": 1,
