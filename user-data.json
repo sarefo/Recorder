@@ -1604,12 +1604,13 @@
       "updatedAt": "2027-01-01T11:55:37.879Z"
     },
     "hong kong/red bean.abc": {
-      "status": null,
-      "favorite": false,
+      "status": "needs-practice",
+      "favorite": true,
       "notes": "",
       "lastPlayed": "2027-01-01T11:57:16.676Z",
       "playCount": 1,
-      "createdAt": "2027-01-01T11:57:16.676Z"
+      "createdAt": "2027-01-01T11:57:16.676Z",
+      "updatedAt": "2027-01-01T11:57:55.722Z"
     },
     "hong kong/shanghai bund.abc": {
       "status": "practicing",
@@ -1624,8 +1625,8 @@
       "status": null,
       "favorite": false,
       "notes": "",
-      "lastPlayed": "2027-01-01T11:27:47.599Z",
-      "playCount": 1,
+      "lastPlayed": "2027-01-01T11:57:58.753Z",
+      "playCount": 2,
       "createdAt": "2027-01-01T11:27:47.599Z"
     },
     "hungarian/tavaszi szel vizet araszt.abc": {
@@ -3451,6 +3452,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "hong kong/truly love you.abc",
+      "timestamp": "2027-01-01T11:57:58.753Z"
+    },
+    {
       "filePath": "hong kong/red bean.abc",
       "timestamp": "2027-01-01T11:57:16.676Z"
     },
@@ -3481,10 +3486,6 @@
     {
       "filePath": "classical/schubert/forelle.abc",
       "timestamp": "2027-01-01T11:28:37.036Z"
-    },
-    {
-      "filePath": "hong kong/truly love you.abc",
-      "timestamp": "2027-01-01T11:27:47.599Z"
     },
     {
       "filePath": "hong kong/shanghai bund.abc",
@@ -4448,7 +4449,7 @@
       "hong kong/next station tin hau.abc": 1,
       "hong kong/red bean.abc": 1,
       "hong kong/shanghai bund.abc": 2,
-      "hong kong/truly love you.abc": 1,
+      "hong kong/truly love you.abc": 2,
       "japanese/hana.abc": 2,
       "japanese/koinobori.abc": 1,
       "japanese/kojo no tsuki.abc": 1,
@@ -5696,6 +5697,11 @@
       "path": "hong kong/next station tin hau.abc",
       "status": "needs-practice",
       "at": "2027-01-01T11:55:37.879Z"
+    },
+    {
+      "path": "hong kong/red bean.abc",
+      "status": "needs-practice",
+      "at": "2027-01-01T11:57:53.807Z"
     }
   ],
   "marks": {
