@@ -57,8 +57,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2027-01-01T07:49:45.491Z",
-      "playCount": 15,
+      "lastPlayed": "2027-01-01T10:07:18.731Z",
+      "playCount": 16,
       "createdAt": "2026-01-18T20:46:38.366Z",
       "updatedAt": "2026-10-08T02:37:54.128Z"
     },
@@ -3317,6 +3317,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "austrian/es wird scho gleich dumpa.abc",
+      "timestamp": "2027-01-01T10:07:18.731Z"
+    },
+    {
       "filePath": "film/angel heart/the right key but the wrong keyhole.abc",
       "timestamp": "2027-01-01T10:01:22.924Z"
     },
@@ -3327,10 +3331,6 @@
     {
       "filePath": "yiddish/dos kelbl.abc",
       "timestamp": "2027-01-01T09:28:49.030Z"
-    },
-    {
-      "filePath": "austrian/es wird scho gleich dumpa.abc",
-      "timestamp": "2027-01-01T07:49:45.491Z"
     },
     {
       "filePath": "pop/jamiroquai/canned heat.abc",
@@ -4297,7 +4297,7 @@
       "breton/toutouic.abc": 5
     },
     "2027-01-01": {
-      "austrian/es wird scho gleich dumpa.abc": 1,
+      "austrian/es wird scho gleich dumpa.abc": 2,
       "breton/toutouic.abc": 6,
       "film/angel heart/girl of my dreams.abc": 2,
       "film/angel heart/the right key but the wrong keyhole.abc": 1,
