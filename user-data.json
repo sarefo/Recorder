@@ -1522,6 +1522,14 @@
       "playCount": 1,
       "createdAt": "2026-12-29T06:22:26.540Z"
     },
+    "hong kong/below the lion rock.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": "2027-01-01T11:13:27.556Z",
+      "playCount": 1,
+      "createdAt": "2027-01-01T11:13:27.556Z"
+    },
     "hungarian/tavaszi szel vizet araszt.abc": {
       "status": "good",
       "favorite": true,
@@ -3345,6 +3353,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "hong kong/below the lion rock.abc",
+      "timestamp": "2027-01-01T11:13:27.556Z"
+    },
+    {
       "filePath": "classical/schubert/forelle.abc",
       "timestamp": "2027-01-01T11:12:25.515Z"
     },
@@ -3419,10 +3431,6 @@
     {
       "filePath": "pop/abba/gimme gimme gimme.abc",
       "timestamp": "2027-01-01T10:07:56.468Z"
-    },
-    {
-      "filePath": "french/la vie en rose.abc",
-      "timestamp": "2027-01-01T10:07:54.626Z"
     }
   ],
   "activity": {
@@ -4328,9 +4336,10 @@
       "austrian/es wird scho gleich dumpa.abc": 3,
       "breton/toutouic.abc": 6,
       "chinese/zou xikou.abc": 2,
-      "classical/schubert/forelle.abc": 3,
+      "classical/schubert/forelle.abc": 4,
       "film/angel heart/girl of my dreams.abc": 7,
       "film/angel heart/the right key but the wrong keyhole.abc": 2,
+      "hong kong/below the lion rock.abc": 1,
       "japanese/hana.abc": 2,
       "japanese/koinobori.abc": 1,
       "japanese/kojo no tsuki.abc": 1,
