@@ -1,9 +1,33 @@
-X:
-T: Alles Dur
-C: Dota
-TODO
-
-
-https://www.youtube.com/watch?v=4CkrH8fyEqg
-
-tabs + lyrics: https://www.911tabs.com/link/?7502882
+X:1
+T:Alles du, alles Dur
+C:Dota Kehr
+O:Germany, 2003
+N:Verse and chorus from Berlin Sessions live video (YouTube 4CkrH8fyEqg).
+N:Transposed up a fourth (+5) from A minor/C major to D minor/F major.
+M:4/4
+Q:1/4=131
+L:1/8
+%%MIDI gchord fzcfzcfc
+K:Dm
+"Bm"^FF FG "C"GG GG | "Bm"^FF EF "A"EE ^CE |
+w: Zäh-ne-klap-pern, Zäh-ne-knir-schen und da-zu die bar-schen, wir-schen
+"Bm"^FF FF "C"GG GG | "Bm"z E ^FF "A"E^C EE |
+w: Mie-nen, Bli-cke, Kom-men-ta-re. Das muss das har-te, wah-re
+"Dm"FE F2 "A"E2 ^CE | "Dm"F2 FF "A"G2 F^C |
+w: Le-ben sein, je-dem sein Los, sei-ne Last, sei-nen
+"Dm"F2 z D "A"E^C- CD | "Bb"DD DF FG FE |
+w: Trost, ich wär fast _ ver-zwei-felt ob der Müh der lan-gen
+"A"E^C3 ED/C/ ED | "Bb"DE FF FF GF |
+w: Stra-ßen. Was soll ich hier? Seh kei-ne wei-ten We-ge, seh nur
+"A"E^C CE CE E2 | "Dm"D4 "A"z4 | "Dm"z6 z C |:
+w: Flucht-punk-te auf dem Weg zu dir. Und
+"F"FA AG AG FG- | "C"GG FG- GA GF- |
+w: dann in dei-nem Arm, al-les gut, _ al-les an- _ dre e-gal,
+"Dm"FD DE- "A"E^C EF- | "Dm"FD FG- "A"G2 z F |
+w: _ al-les Du, _ al-les Dur, _ al-les nur _ ein
+"F"GA GA- A2 FE | "C"GG GG GA GF- |
+w: Kit-zel-la-chen, _ fühl mich wohl, sind Mo-men-te wie Ge-schen-
+"Dm"FD F/F/D/D/ "A"E/E/E/E/ ^CC |1 "Dm"DD D4 z C :|
+w: _ ke, wie Ge-trän-ke mit Li-met-ten-saft und Al-ko-hol. Und
+|2 "Dm"DD D4 z2 |]
+w: Al-ko-hol.

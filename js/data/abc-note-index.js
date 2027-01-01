@@ -649,6 +649,8 @@ class AbcNoteIndex {
         "pop/abba/take a chance on me.abc": [60,62,65,67,69,70,72,74,76,77],
         "pop/bert kaempfert/a swingin safari.abc": [60,62,63,64,65,67,68,69,70,71,72,73,75],
         "pop/bert kaempfert/tootie flutie.abc": [60,62,64,65,67,68,69,70,72,74],
+        "pop/danger dan/das ist alles von der kunstfreiheit gedeckt.abc": [60,61,62,64,65,67,69,70,72,74],
+        "pop/danger dan/keine angst.abc": [60,62,63,64,65,67,68,69,70,72],
         "pop/derniere danse.abc": [0,48,62,65,67,69,70,72,74,75,77,79],
         "pop/earth angel.abc": [0,1,60,62,64,66,67,69,70,71,120],
         "pop/enjoy the silence.abc": [63,65,66,67,68,70],

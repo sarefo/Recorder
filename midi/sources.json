@@ -4383,6 +4383,11 @@
     "instruments": "Acoustic Guitar Nylon, Acoustic Guitar Steel, Acoustic Bass, Cello, String Ensemble 1",
     "source": "Folk (Acoustic Guitar Nylon, Acoustic Guitar Steel, Acoustic Bass, Cello, String Ensemble 1)"
   },
+  "unsorted/dota/alles dur": {
+    "origin": "arranged",
+    "source": "Hand-arranged bossa-folk Liedermacher piano (una corda fingerpicked Bm-C-Bm-A verse, warm arpeggiated pre-chorus, dry percussive turnaround taps, radiant F-F/C-C-C/E chorus with glockenspiel bell sparkles)",
+    "style": "bossa-folk-piano"
+  },
   "unsorted/people united": {
     "origin": "arranged",
     "source": "Generated classical-alberti piano arrangement from ABC chords & melody",
