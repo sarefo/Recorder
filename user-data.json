@@ -1603,6 +1603,14 @@
       "createdAt": "2027-01-01T11:54:24.038Z",
       "updatedAt": "2027-01-01T11:55:37.879Z"
     },
+    "hong kong/red bean.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": "2027-01-01T11:57:16.676Z",
+      "playCount": 1,
+      "createdAt": "2027-01-01T11:57:16.676Z"
+    },
     "hong kong/shanghai bund.abc": {
       "status": "practicing",
       "favorite": true,
@@ -3443,6 +3451,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "hong kong/red bean.abc",
+      "timestamp": "2027-01-01T11:57:16.676Z"
+    },
+    {
       "filePath": "hong kong/next station tin hau.abc",
       "timestamp": "2027-01-01T11:54:24.038Z"
     },
@@ -3517,10 +3529,6 @@
     {
       "filePath": "japanese/kojo no tsuki.abc",
       "timestamp": "2027-01-01T10:34:23.049Z"
-    },
-    {
-      "filePath": "japanese/koinobori.abc",
-      "timestamp": "2027-01-01T10:31:23.572Z"
     }
   ],
   "activity": {
@@ -4438,6 +4446,7 @@
       "hong kong/it seems an old friend has returned.abc": 1,
       "hong kong/nan er dang zi qiang.abc": 2,
       "hong kong/next station tin hau.abc": 1,
+      "hong kong/red bean.abc": 1,
       "hong kong/shanghai bund.abc": 2,
       "hong kong/truly love you.abc": 1,
       "japanese/hana.abc": 2,
