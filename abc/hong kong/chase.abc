@@ -1,0 +1,23 @@
+X:1
+T:Chase 追
+T:Zeoi
+C:Dick Lee (1994)
+O:Hong Kong
+N:Theme of He's a Woman, She's a Man; lyrics by Lin Xi, sung by Leslie
+N:Cheung (1994 HK Film Award Best Original Song). From hamienet MIDI
+N:13958 (ch 0 melody, ch 2 piano, ch 3 bass), D to C, doubled note values.
+M:4/4
+L:1/8
+Q:1/4=98
+%%MIDI gchord fzczfzcz
+K:C
+"C"z2 GG GF EF | "Em"G2 GG GF ED | "F"C2 FF FE DE | "Dm"F2 c2 "G"B2 AG- |
+"C"G2 GG GF EF | "Em"G2 GG Gd Bc- | "F"c2 FF FE DE | "Dm"F2 G2 "E7"A2 Bc- ||
+"Am"c2 zE Ac Bc- | "G"c2 zE dc Bc- | "F"c2 A4 z2 | "E7"^G2 ^G2 AB- Bc- |
+"Am"c2 zE dc Bc- | "G"c2 zE dc Bc | "Dm"e2 d2 c2 A2 | "G7"d8 |
+"G7"e2 d2 c2 d2 | "G7"z8 ||
+"C"cccc c2 EF- | "Dm"F2 cB- B2 AG- | "Em"G4 z2 G^G- | "E7"^G f2 e2 d2 c- |
+"Am"c4 z2 cB- | "G"B c2 G- G2 EA- | "F"A8 | "G7"e2 d2 c2 d2 |
+"C"cccc c2 EF- | "Dm"F2 cB- B2 AG- | "Em"G4 z2 G^G- | "E7"^G f2 e2 d2 e- |
+"Am"e4 z4 | "G"z8 | "F"cccc c2 EF- | "Dm"F c2 z cB- Bc- |
+"C"c8- | "C"c8 |]

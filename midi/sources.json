@@ -1832,6 +1832,11 @@
     "source": "Hand-arranged noble Cantopop orchestral-piano ballad (una corda verse 1, Joseph Koo descending bass F-C/E-Bb/D-F/C, soaring borrowed-minor bridge Bbm-Eb7-Fm-Db-C7, serene una corda coda)",
     "style": "cantopop-orchestral-ballad-piano"
   },
+  "hong kong/blessing": {
+    "origin": "arranged",
+    "source": "Hand-arranged warm 1988 Cantopop ballad piano after Liang Hongzhi (una corda candlelit acoustic-style verse 1, warm Bb-C-F verse 2 bloom, sweeping affectionate F-Dm-Bb-C chorus, serene una corda benediction coda)",
+    "style": "cantopop-warm-blessing-piano"
+  },
   "hong kong/boundless oceans vast skies": {
     "origin": "arranged",
     "source": "Hand-arranged Beyond arena rock-ballad piano (una corda crystalline verse arpeggios, warm swelling verse 2, anthemic driving choruses F-G-C-G/B-Am, dramatic climbing bridge)",
@@ -1842,10 +1847,25 @@
     "source": "Hand-arranged moonlit Guangdong yangqin/guzheng-inspired solo piano after Ren Guang & Wang Jianzhong (una corda opening, 1935 Cantonese habanera pulse, shimmering pentatonic arpeggios, moonlight fade)",
     "style": "guangdong-pentatonic-piano"
   },
+  "hong kong/chase": {
+    "origin": "arranged",
+    "source": "Hand-arranged intimate 1994 cinema-ballad solo piano after Dick Lee (una corda conversational verse, descending Am-Am/G-F-E7 pre-chorus with dramatic G7 breath, soaring C-Dm-Em-E7/G#-Am chorus with vocal-pause cascade, hushed una corda coda)",
+    "style": "cantopop-cinema-ballad-piano"
+  },
   "hong kong/dimpled smile": {
     "origin": "arranged",
     "source": "Hand-arranged warm 1976 Sam Hui folk-guitar piano serenade (una corda fingerpicked verse 1, singing chromatic bass F-A7/E-Dm-D7/F#-Gm-C7, affectionate verse 2 bloom, velvet borrowed Db-F twilight fade)",
     "style": "cantopop-folk-serenade-piano"
+  },
+  "hong kong/forgotten in the mist and water": {
+    "origin": "arranged",
+    "source": "Hand-arranged poetic 1982 TVB wuxia-duet solo piano after Joseph Koo (una corda mist-veiled guzheng ripples in A with D7-G7 and F-C/G-G7 cadences, noble sweeping B1 duet dialogue, impassioned B2 climax vanishing softly into mist)",
+    "style": "cantopop-wuxia-duet-piano"
+  },
+  "hong kong/glorious years": {
+    "origin": "arranged",
+    "source": "Hand-arranged anthemic 1990 Beyond rock-ballad piano in D (una corda clean-guitar shimmer verse 1, warm A/C# bass verse 2, rising Bm-A-G-A pre-chorus swell, open arena choruses, serene una corda twilight resolution)",
+    "style": "cantopop-rock-anthem-piano"
   },
   "hong kong/han tian lei": {
     "origin": "arranged",
@@ -1876,6 +1896,16 @@
     "origin": "arranged",
     "source": "Hand-arranged sweeping TVB cinematic ballad piano (rolling surging-river left-hand arpeggios, theatrical dramatic accents, passionate chorus swell, grand triumphant reprise)",
     "style": "cantopop-cinematic-ballad-piano"
+  },
+  "hong kong/speechless gratitude": {
+    "origin": "arranged",
+    "source": "Hand-arranged 1986 Cantopop gratitude-anthem solo piano (una corda reflective Dm-C-Bb-C verse 1, gathering verse 2 momentum, soaring C/E-Dm-F-Bb-C-F chorus lift, serene una corda tonic close)",
+    "style": "cantopop-80s-ballad-anthem-piano"
+  },
+  "hong kong/thousands of songs": {
+    "origin": "arranged",
+    "source": "Hand-arranged bittersweet 1989 Cantopop farewell-ballad solo piano after Koji Makaino (una corda sunset verse 1 with whole-note echoes, yearning pre-chorus climb, soaring C-Am-Em chorus with iconic F-Em-Dm-C descending bass, lingering una corda dusk fade)",
+    "style": "cantopop-farewell-ballad-piano"
   },
   "hong kong/truly love you": {
     "origin": "arranged",

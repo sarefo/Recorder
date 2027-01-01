@@ -1,0 +1,23 @@
+X:1
+T:Blessing 祝福
+T:Zuk Fuk
+C:Liang Hongzhi (1988)
+O:Hong Kong
+N:1988 Hong Kong Song of the Year by Sally Yeh; lyrics by Poon Wai-yuen.
+N:From hamienet MIDI 14630 (ch 5 clarinet melody, ch 1 bass, ch 2 piano),
+N:transposed from D to F with note values doubled (tempo unchanged).
+M:4/4
+L:1/8
+Q:1/4=120
+%%MIDI gchord fzczfzcz
+K:F
+"F"CC- CC C2 D2 | "F"F6 FG | "Am"A2 A2 A2 G2 | "Am"A8 |
+"Gm"GF- FF F2 DC | "Gm"D2 FD- D2 DF | "C"G2 G2 G2 A2 | "C"C8 |
+"F"CC- CC C2 D2 | "F"F6 FG | "Am"A2 A2 A2 G2 | "Am"A8 |
+"Bb"GF- FF F2 DC | "Bb"D2 FD- D2 DF | "C"G2 GG G2 A2 | "F"F8- |
+"F"F8 | "F"z2 F2 G2 A2 ||
+"F"cc- cc c4 | "F"z2 A2 G2 F2 | "Dm"GF- FD- D4- | "Dm"D8 |
+"Bb"GG- GG G4 | "Bb"z2 G2 A2 F2 | "C"d6 A2 | "C"c6 A2 |
+"F"cc- cc c4 | "F"z2 AA A2 c2 | "Dm"d6 AG | "Dm"F4 FF- FA |
+"Bb"G2 F2 D4- | "Bb"D4 A2 c2 | "C"d2 c6- | "C"c6 AG |
+"F"A2 F6- | "F"F8 |]

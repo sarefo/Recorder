@@ -1,0 +1,21 @@
+X:1
+T:Glorious Years 光輝歲月
+T:Gwong Fai Seoi Jyut
+C:Wong Ka Kui / Beyond (1990)
+O:Hong Kong
+N:Anthemic Hong Kong rock classic by Beyond in tribute to Nelson Mandela.
+N:Cross-checked from hamienet MIDIs 369001254752774 (ch 0/3),
+N:352665510138595 (ch 6), and 368730340373009 (ch 4); E to D,
+N:note values doubled for clarity (sounding tempo unchanged).
+M:4/4
+L:1/8
+Q:1/4=140
+%%MIDI gchord fzczfzcz
+K:D
+|: "D"z4 AAAA | "A"A2 AA G2 GF- | "Bm"F8 | "F#m"z2 EF EC- CD- |
+"G"D8 | "A"z2 EE DE- E2 | "D"F6 GF | "A"E8 :|
+"Bm"z4 Bc- cd | "A"c2 A2 A2 F2 | "G"B6 cB | "A"A8 |
+"Bm"z4 Bc- cd | "A"c2 A2 A2 F2 | "G"B8 | "A"c8 ||
+|: "D"z4 fffd | "A"e2 eg- g2 f2 | "Bm"d4 z2 Bd | "F#m"f2 e2 dc- cB- |
+"G"B4 z2 B2 | "A"A2 BA- A2 B2 |1 "D"F6 GF | "A"E8 :|
+|2 "D"d8- | "D"d8 |]

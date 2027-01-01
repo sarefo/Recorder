@@ -1,0 +1,22 @@
+X:1
+T:Speechless Gratitude 無言感激
+T:Mou Jin Gam Gik
+C:Hayato Kanbayashi & Toku Fukasawa (1986)
+O:Hong Kong
+N:Signature 1986 Cantopop anthem by Alan Tam; lyrics by Siu Mei.
+N:From hamienet MIDI 13927 (ch 0 melody, ch 2 accompaniment), transposed
+N:from G to F with note values doubled (sounding tempo unchanged).
+M:4/4
+L:1/8
+Q:1/4=132
+%%MIDI gchord fzczfzcz
+K:F
+|: "Dm"z2 FF EF- F2 | "C"E2 E2 EF E2 | "Bb"ED D6- | "C"D8 |
+"Dm"z2 FF F2 EF | "C"EE- E2 E2 F2 | "Bb"E2 DD- D4- | "C"D8 |
+"F"z2 A2 G2 AG- | "C"G2 G2 c2 GF- | "Dm"F4 z2 FF | "Am"EE- E2 A2 ED- |
+"Bb"D4 z2 F2 | "Am"FC- C6 |1 "Dm"D2 FF- F2 D2 | "C"G8 :|
+|2 "Dm"DF- F2 F2 D2 | "C"E4 c2 A2 ||
+"C"c4 g4 | "Dm"f2 AA- A4- | "F"A4 z2 d2 | "Bb"d2 c2 c2 B2 |
+"Bb"B6 d2 | "C"d2 B2 B2 B2 | "C"B2 A2 Bc- c2 | "F"z4 c2 A2 |
+"C"c4 g4 | "Dm"f2 AA- A4- | "F"A4 z2 d2 | "Bb"d2 B2 B2 A2 |
+"Bb"B6 d2 | "C"d2 B2 BB- B2 | "C"BA- A2 Bc- c2- | "F"c8 |]

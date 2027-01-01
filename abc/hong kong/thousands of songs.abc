@@ -1,0 +1,21 @@
+X:1
+T:Thousands of Songs 千千闋歌
+T:Cin Cin Kyut Go
+C:Koji Makaino (1989)
+O:Hong Kong
+N:Iconic 1989 Hong Kong farewell Cantopop ballad by Priscilla Chan;
+N:lyrics by Richard Lam (same melody as Anita Mui's Sunset Melody).
+N:From hamienet MIDI 14714 (ch 0 melody, ch 2/7/8 harmony), E to C.
+M:4/4
+L:1/8
+Q:1/4=120
+%%MIDI gchord fzczfzcz
+K:C
+|: "C"C4 C2 DE- | "C"E3G Ac- c2 | "Em"B2 B2 B2 GE- | "Em"E8 |
+"Dm"DD- D2 D2 EF- | "Dm"F3A ce- e2 | "G"d2 d2 d2 BG- | "G"G8 :|
+"F"A2 GA- A2 GA | "G"BB AB- B4 | "Dm"dd- dd "G"d2 B2 | "Em"cd- de- e4 |
+"Dm"dddd d2 ce- | "Em"e4 BA GA- | "Am"A8- | "Am"A4 GA cd ||
+"C"e4 e2 de- | "C"e4 ed cd | "Am"c2 AA- A4- | "Am"A4 GA cd |
+"C"e4 e2 de- | "C"e4 eg- ga | "Em"g2 ee- e4- | "Em"e6 ee |
+"Dm"d4 d2 c2 | "Dm"d2 cA- "Am"A2 ee | "F"f2 "Em"e2 "Dm"d2 "C"c2 | "Dm"d2 ee- "Em"e2 e2 |
+"Dm"d4 d2 cd- | "G"d2 c2 A2 cc- | "C"c8- | "C"c8 |]
