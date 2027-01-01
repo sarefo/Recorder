@@ -17,15 +17,13 @@ class SheetMagnifier {
     static LOUPE_TARGET_ZOOM = 1.8;
     static STRIP_TARGET_ZOOM = 1.65;
     static MIN_ZOOM = 1.25;
-    static MIN_ZOOM_FINGERING = 1.05;
+    static MIN_ZOOM_FINGERING = 1.2;
     static VIEWPORT_MARGIN = 10;
     static LINE_GLIDE_SEC = 0.16;
     static SVG_NS = 'http://www.w3.org/2000/svg';
-    static FINGERING_HOLE_R = 1.9;
-    static FINGERING_COL_STEP = 6.4;
-    static FINGERING_ROW_STEP = 5.8;
-    static FINGERING_PAD_X = 2.1;
-    static FINGERING_PAD_Y = 2.1;
+    static DEFAULT_CARD_PX_W = 21;
+    static DEFAULT_CARD_PX_H_4 = 39;
+    static DEFAULT_CARD_PX_H_3 = 31;
 
     /**
      * @param {AbcPlayer} player - Main application controller
@@ -725,6 +723,7 @@ class SheetMagnifier {
             const lineFirstX = new Map();
             const lineLastX = new Map();
             const highHeadTopByLine = new Map();
+            const lowNoteBottomByLine = new Map();
 
             for (let i = 0; i < srcEls.length; i++) {
                 const el = srcEls[i];
@@ -732,6 +731,7 @@ class SheetMagnifier {
                 if (!meta) continue;
                 srcMeta.set(el, meta);
                 const isNote = el.classList.contains('abcjs-note');
+                const isRest = el.classList.contains('abcjs-rest');
                 if (meta.dataIndex !== null && (isNote || !indexToMeta.has(meta.dataIndex))) {
                     indexToMeta.set(meta.dataIndex, meta);
                 }
@@ -748,6 +748,12 @@ class SheetMagnifier {
                         const prevTop = highHeadTopByLine.get(meta.lineNumber);
                         if (prevTop === undefined || meta.top < prevTop) {
                             highHeadTopByLine.set(meta.lineNumber, meta.top);
+                        }
+                    }
+                    if ((isNote || isRest) && typeof meta.fullBottom === 'number') {
+                        const prevBottom = lowNoteBottomByLine.get(meta.lineNumber);
+                        if (prevBottom === undefined || meta.fullBottom > prevBottom) {
+                            lowNoteBottomByLine.set(meta.lineNumber, meta.fullBottom);
                         }
                     }
                 }
@@ -774,7 +780,7 @@ class SheetMagnifier {
                 } catch (e) { /* detached element */ }
             }
 
-            const staves = this._measureStaves(sourceSvg, vb, lineFirstX, lineLastX, chordTopByLine, highHeadTopByLine);
+            const staves = this._measureStaves(sourceSvg, vb, lineFirstX, lineLastX, chordTopByLine, highHeadTopByLine, lowNoteBottomByLine);
             if (!staves.length) return false;
             this._staves = staves;
             this._stavesByLine = new Map(staves.map((s) => [s.lineNumber, s]));
@@ -904,10 +910,19 @@ class SheetMagnifier {
             const bbox = head.getBBox();
             if (!bbox || (bbox.width === 0 && bbox.height === 0)) return null;
 
+            let fullBottom = bbox.y + bbox.height;
+            if (head !== el) {
+                const fullBox = el.getBBox();
+                if (fullBox && fullBox.height > 0) {
+                    fullBottom = Math.max(fullBottom, fullBox.y + fullBox.height);
+                }
+            }
+
             return {
                 cx: bbox.x + bbox.width / 2,
                 cy: bbox.y + bbox.height / 2,
                 top: bbox.y,
+                fullBottom,
                 lineNumber: this._extractLineNumber(el),
                 dataIndex: el.getAttribute('data-index')
             };
@@ -925,10 +940,11 @@ class SheetMagnifier {
      * @param {Map<number, number>} lineLastX
      * @param {Map<number, number>} chordTopByLine
      * @param {Map<number, number>} highHeadTopByLine
+     * @param {Map<number, number>} lowNoteBottomByLine
      * @returns {Array<Object>}
      * @private
      */
-    _measureStaves(sourceSvg, vb, lineFirstX, lineLastX, chordTopByLine, highHeadTopByLine) {
+    _measureStaves(sourceSvg, vb, lineFirstX, lineLastX, chordTopByLine, highHeadTopByLine, lowNoteBottomByLine) {
         const staffEls = Array.from(sourceSvg.querySelectorAll('.abcjs-staff'));
         const byLine = new Map();
 
@@ -1003,6 +1019,7 @@ class SheetMagnifier {
             s.baseSpanH = Math.max(72, s.baseContentBottom - s.baseContentTop);
             s.chordTop = chordTopByLine?.get(s.lineNumber) ?? null;
             s.highHeadTop = highHeadTopByLine?.get(s.lineNumber) ?? null;
+            s.lowNoteBottom = lowNoteBottomByLine?.get(s.lineNumber) ?? null;
 
             s.contentTop = s.baseContentTop;
             s.contentBottom = s.baseContentBottom;
@@ -1033,7 +1050,7 @@ class SheetMagnifier {
             }
         }
         if (this._hasFingering) {
-            this._uniformStaffSpan = Math.max(106, Math.min(134, maxSpan));
+            this._uniformStaffSpan = Math.max(105, Math.min(148, maxSpan));
         } else {
             // Cap so unusually tall annotations never shrink magnification too far
             this._uniformStaffSpan = Math.max(80, Math.min(96, maxSpan));
@@ -1061,6 +1078,15 @@ class SheetMagnifier {
         }
 
         const liveDiagrams = document.querySelectorAll('#fingering-layer .fingering-diagram-container');
+        let origCardPxW = 0;
+        let origCardPxH = 0;
+        if (liveDiagrams.length > 0) {
+            const firstRect = liveDiagrams[0].getBoundingClientRect();
+            if (firstRect.width > 0 && firstRect.height > 0) {
+                origCardPxW = firstRect.width;
+                origCardPxH = firstRect.height;
+            }
+        }
         const byLine = new Map();
         let totalCount = 0;
         let maxRows = 4;
@@ -1120,33 +1146,50 @@ class SheetMagnifier {
         this._rootEl?.classList.add('has-fingering');
 
         const isDizi = this.player?.fingeringManager?.currentFingeringSystem === 'diziD';
-        const r = SheetMagnifier.FINGERING_HOLE_R;
-        const colStep = SheetMagnifier.FINGERING_COL_STEP;
-        const rowStep = SheetMagnifier.FINGERING_ROW_STEP;
-        const padX = SheetMagnifier.FINGERING_PAD_X;
-        const padY = SheetMagnifier.FINGERING_PAD_Y;
-        const cardW = colStep + r * 2 + padX * 2;
-        const cardH = Math.max(1, maxRows - 1) * rowStep + r * 2 + padY * 2;
+        const fallbackH = maxRows <= 3
+            ? SheetMagnifier.DEFAULT_CARD_PX_H_3
+            : SheetMagnifier.DEFAULT_CARD_PX_H_4;
+        const targetPxW = origCardPxW > 0 ? origCardPxW : SheetMagnifier.DEFAULT_CARD_PX_W;
+        const targetPxH = origCardPxH > 0 ? origCardPxH : fallbackH;
 
-        // Place diagrams consistently above chords/high notes on every staff line
+        // Size cards in SVG user units to match 1:1 with the live #fingering-layer
+        // cards at baseScale, so the magnifier's viewBox zoom enlarges fingering
+        // diagrams at the exact same magnification ratio as the musical notes.
+        const liveBaseScale = this._baseScale > 0 ? this._baseScale : 1;
+        const cardBaseScale = Math.max(0.82, liveBaseScale);
+        const cardW = targetPxW / cardBaseScale;
+        const cardH = targetPxH / cardBaseScale;
+        const holeR = cardW * 0.128;
+        const padX = cardW * 0.135;
+        const padY = cardH * 0.095;
+        const colStep = Math.max(holeR * 2.2, cardW - 2 * padX - 2 * holeR);
+        const rowStep = maxRows > 1
+            ? Math.max(holeR * 2.1, (cardH - 2 * padY - 2 * holeR) / (maxRows - 1))
+            : 0;
+        const cardMetrics = { cardW, cardH, holeR, padX, padY, colStep, rowStep };
+
+        // Place diagrams cleanly above chords/high notes and crop bottom tightly
+        // to the actual notes/stems so both notes and diagrams stay generously magnified.
         for (let i = 0; i < this._staves.length; i++) {
             const s = this._staves[i];
-            let bottomY = s.staffTop - 15;
+            let bottomY = s.staffTop - 13;
             if (s.chordTop !== null) {
-                bottomY = Math.min(bottomY, Math.max(s.staffTop - 44, s.chordTop - 4));
+                bottomY = Math.min(bottomY, Math.max(s.staffTop - 44, s.chordTop - 2.5));
             }
             if (s.highHeadTop !== null) {
-                bottomY = Math.min(bottomY, Math.max(s.staffTop - 32, s.highHeadTop - 5));
+                bottomY = Math.min(bottomY, Math.max(s.staffTop - 32, s.highHeadTop - 4));
             }
             const topY = bottomY - cardH;
             s.diagramBottomY = bottomY;
             s.diagramTopY = topY;
 
-            // Uniform fingering-inclusive framing across all lines avoids jumps on wrap
-            s.contentTop = Math.min(s.baseContentTop, topY - 7);
-            s.contentBottom = s.baseContentBottom;
+            const tightBottom = s.lowNoteBottom !== null
+                ? Math.max(s.staffBottom + 14, Math.min(s.staffBottom + 24, s.lowNoteBottom + 5))
+                : Math.min(s.baseContentBottom, s.staffBottom + 20);
+            s.contentTop = topY - 5;
+            s.contentBottom = Math.min(this._viewBox.y + this._viewBox.height + 8, tightBottom);
             s.centerY = (s.contentTop + s.contentBottom) / 2;
-            s.spanH = Math.max(96, s.contentBottom - s.contentTop);
+            s.spanH = Math.max(100, s.contentBottom - s.contentTop);
         }
         this._computeUniformStaffSpan();
 
@@ -1171,12 +1214,14 @@ class SheetMagnifier {
                 if (j > 0) minGap = Math.min(minGap, item.cx - items[j - 1].cx);
                 if (j < items.length - 1) minGap = Math.min(minGap, items[j + 1].cx - item.cx);
 
-                // Only gently scale down cards on cramped passages (e.g., dense 8th runs on 393px)
-                const scale = minGap < cardW + 1.2
-                    ? Math.max(0.68, Math.min(1, (minGap - 1.2) / cardW))
+                // Avoid aggressive downscaling below the original page's diagram size:
+                // keep full 1.0 scale whenever spacing allows, and cap shrink at 0.80
+                // even on ultra-dense passages (e.g., 393px portrait clusters).
+                const scale = minGap < cardW + 1.0
+                    ? Math.max(0.80, Math.min(1, (minGap - 1.0) / cardW))
                     : 1;
 
-                const card = this._createSvgFingeringCard(item, cardW, cardH, isDizi, scale, s.diagramBottomY);
+                const card = this._createSvgFingeringCard(item, cardMetrics, isDizi, scale, s.diagramBottomY);
                 lineGroup.appendChild(card);
                 this._indexToFingeringCard.set(item.noteIdx, card);
             }
@@ -1224,20 +1269,16 @@ class SheetMagnifier {
      * Builds a single pure-SVG fingering diagram card anchored at bottom-center
      * `(item.cx, bottomY)` with zero `<defs>` IDs.
      * @param {Object} item
-     * @param {number} cardW
-     * @param {number} cardH
+     * @param {{cardW: number, cardH: number, holeR: number, padX: number, padY: number, colStep: number, rowStep: number}} metrics
      * @param {boolean} isDizi
      * @param {number} scale
      * @param {number} bottomY
      * @returns {SVGGElement}
      * @private
      */
-    _createSvgFingeringCard(item, cardW, cardH, isDizi, scale, bottomY) {
+    _createSvgFingeringCard(item, metrics, isDizi, scale, bottomY) {
         const ns = SheetMagnifier.SVG_NS;
-        const r = SheetMagnifier.FINGERING_HOLE_R;
-        const colStep = SheetMagnifier.FINGERING_COL_STEP;
-        const rowStep = SheetMagnifier.FINGERING_ROW_STEP;
-        const padY = SheetMagnifier.FINGERING_PAD_Y;
+        const { cardW, cardH, holeR: r, colStep, rowStep, padY } = metrics;
 
         const g = document.createElementNS(ns, 'g');
         const classes = ['magnifier-fingering-card'];
@@ -1251,14 +1292,15 @@ class SheetMagnifier {
             : `translate(${item.cx.toFixed(2)} ${bottomY.toFixed(2)})`;
         g.setAttribute('transform', transform);
 
+        const radius = (cardW * 0.14).toFixed(2);
         const bg = document.createElementNS(ns, 'rect');
         bg.setAttribute('class', 'magnifier-fingering-card-bg');
         bg.setAttribute('x', (-cardW / 2).toFixed(2));
         bg.setAttribute('y', (-cardH).toFixed(2));
         bg.setAttribute('width', cardW.toFixed(2));
         bg.setAttribute('height', cardH.toFixed(2));
-        bg.setAttribute('rx', '2.4');
-        bg.setAttribute('ry', '2.4');
+        bg.setAttribute('rx', radius);
+        bg.setAttribute('ry', radius);
         g.appendChild(bg);
 
         const leftX = -colStep / 2;
@@ -1479,6 +1521,8 @@ class SheetMagnifier {
                     const card = this._indexToFingeringCard.get(dataIdx);
                     if (card) {
                         card.classList.add('magnifier-playing');
+                        // Bring active card to top of its SVG line group so it is never occluded
+                        card.parentNode?.appendChild(card);
                         this._playingCloneEls.push(card);
                     }
                 }
@@ -1508,6 +1552,7 @@ class SheetMagnifier {
                 const card = this._indexToFingeringCard.get(dataIdx);
                 if (card) {
                     card.classList.add('magnifier-playing');
+                    card.parentNode?.appendChild(card);
                     this._playingCloneEls.push(card);
                 }
             }

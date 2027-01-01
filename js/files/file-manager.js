@@ -254,8 +254,10 @@ class FileManager {
         // Create the "Help" button
         const helpButton = document.createElement('button');
         helpButton.id = 'help-button';
+        helpButton.type = 'button';
         helpButton.textContent = '❓';
         helpButton.title = 'Open help documentation';
+        helpButton.setAttribute('aria-label', 'Open help documentation');
 
         // Add event listener to the help button
         helpButton.addEventListener('click', () => {

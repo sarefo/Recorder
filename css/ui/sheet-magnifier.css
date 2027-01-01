@@ -8,7 +8,7 @@
 
 :root {
     --magnifier-strip-height: 168px;
-    --magnifier-strip-height-fingering: 214px;
+    --magnifier-strip-height-fingering: 232px;
     --magnifier-playhead-color: #ff6b35;
 }
 
@@ -46,6 +46,14 @@
     min-width: 44px;
     padding: 0 var(--space-1);
     font-weight: var(--font-weight-semibold);
+}
+
+@media (min-width: 720px) and (max-height: 500px) {
+    #mobile-overlay .magnifier-control button {
+        flex: 1 1 38px;
+        min-width: 38px;
+        padding: 0 4px;
+    }
 }
 
 /* ----- Shared magnifier shell ----- */
@@ -98,54 +106,54 @@
 
 .magnifier-fingering-card-bg {
     fill: rgba(240, 240, 180, 0.94);
-    stroke: rgba(0, 0, 0, 0.22);
-    stroke-width: 0.6;
+    stroke: rgba(0, 0, 0, 0.24);
+    stroke-width: 0.8;
 }
 
 .magnifier-fingering-card[data-state="red"] .magnifier-fingering-card-bg {
     fill: rgba(255, 200, 150, 0.95);
     stroke: var(--color-mark-red);
-    stroke-width: 0.85;
+    stroke-width: 1.15;
 }
 
 .magnifier-fingering-card[data-state="green"] .magnifier-fingering-card-bg {
     fill: rgba(144, 214, 144, 0.92);
     stroke: var(--color-mark-green);
-    stroke-width: 0.85;
+    stroke-width: 1.15;
 }
 
 .magnifier-fingering-card.baroque-diff .magnifier-fingering-card-bg {
     stroke: var(--color-baroque-diff);
-    stroke-width: 1.35;
+    stroke-width: 1.65;
 }
 
 .magnifier-fingering-card.magnifier-playing .magnifier-fingering-card-bg {
     stroke: var(--magnifier-playhead-color);
-    stroke-width: 1.55;
+    stroke-width: 1.95;
 }
 
 .magnifier-fingering-hole-open {
-    fill: rgba(255, 255, 255, 0.6);
+    fill: rgba(255, 255, 255, 0.65);
     stroke: #111111;
-    stroke-width: 0.62;
+    stroke-width: 0.82;
 }
 
 .magnifier-fingering-hole-closed {
     fill: #111111;
     stroke: #111111;
-    stroke-width: 0.62;
+    stroke-width: 0.82;
 }
 
 .magnifier-fingering-hole-thumb {
     fill: #777777;
     stroke: #111111;
-    stroke-width: 0.62;
+    stroke-width: 0.82;
 }
 
 .magnifier-fingering-hole-half-bg {
     fill: rgba(255, 255, 255, 0.85);
     stroke: #111111;
-    stroke-width: 0.62;
+    stroke-width: 0.82;
 }
 
 .magnifier-fingering-hole-half-fill {
@@ -159,7 +167,7 @@
 .magnifier-fingering-hole-outline {
     fill: none;
     stroke: #111111;
-    stroke-width: 0.62;
+    stroke-width: 0.82;
 }
 
 /* Hide header/tempo/footer text inside the magnified view so stray
@@ -472,7 +480,8 @@ body.mobile-controls-active.magnifier-strip-active.mobile-bar-hidden .scale-ribb
 }
 
 .sheet-magnifier[data-mode="loupe"].has-fingering {
-    height: 230px;
+    width: 392px;
+    height: 248px;
 }
 
 .sheet-magnifier[data-mode="loupe"] .magnifier-playhead {
@@ -499,7 +508,7 @@ body.mobile-controls-active.magnifier-strip-active.mobile-bar-hidden .scale-ribb
 @media (max-height: 500px) {
     :root {
         --magnifier-strip-height: 128px;
-        --magnifier-strip-height-fingering: 158px;
+        --magnifier-strip-height-fingering: 178px;
     }
 
     .sheet-magnifier[data-mode="loupe"] {
@@ -509,7 +518,8 @@ body.mobile-controls-active.magnifier-strip-active.mobile-bar-hidden .scale-ribb
     }
 
     .sheet-magnifier[data-mode="loupe"].has-fingering {
-        height: 194px;
+        width: 350px;
+        height: 214px;
     }
 
     .magnifier-hud {
@@ -527,7 +537,7 @@ body.mobile-controls-active.magnifier-strip-active.mobile-bar-hidden .scale-ribb
 @media (max-width: 480px) {
     :root {
         --magnifier-strip-height: 146px;
-        --magnifier-strip-height-fingering: 186px;
+        --magnifier-strip-height-fingering: 204px;
     }
 
     .sheet-magnifier[data-mode="loupe"] {
@@ -537,7 +547,8 @@ body.mobile-controls-active.magnifier-strip-active.mobile-bar-hidden .scale-ribb
     }
 
     .sheet-magnifier[data-mode="loupe"].has-fingering {
-        height: 198px;
+        width: min(344px, calc(100vw - 24px));
+        height: 218px;
     }
 }
 

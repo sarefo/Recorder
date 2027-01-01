@@ -246,6 +246,7 @@ body.mobile-bar-hidden .mobile-control-bar {
     inset: 0;
     z-index: calc(var(--z-modal-backdrop) - 1);
     overflow-y: auto;
+    overscroll-behavior: contain;
     background-color: rgba(0, 0, 0, 0.5);
     padding: calc(var(--mobile-bar-size) + env(safe-area-inset-top) + var(--space-3))
              var(--space-3) var(--space-3);
@@ -263,7 +264,7 @@ body.mobile-bar-left .mobile-overlay {
 .mobile-overlay-content {
     margin: auto;
     width: 100%;
-    max-width: 680px;
+    max-width: 720px;
     min-width: 0;
     display: grid;
     grid-template-columns: minmax(0, 1fr);
@@ -296,43 +297,13 @@ body.mobile-bar-left .mobile-overlay {
     }
 }
 
-@media (min-width: 560px) {
+@media (min-width: 600px) {
     .mobile-overlay-content {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
     #mobile-overlay .mobile-overlay-wide {
         grid-column: 1 / -1;
-    }
-}
-
-/* Compact 3-column layout for landscape phones (e.g. Pixel 7a 915x412) so the
-   entire More overlay fits inside 412px height without vertical scrolling */
-@media (min-width: 720px) and (max-height: 500px) {
-    .mobile-overlay {
-        padding: calc(var(--mobile-bar-size) + var(--space-1)) var(--space-2) var(--space-2);
-    }
-
-    body.mobile-bar-left .mobile-overlay {
-        padding: var(--space-2) var(--space-2) var(--space-2) calc(var(--mobile-bar-size) + var(--space-2));
-    }
-
-    .mobile-overlay-content {
-        max-width: 860px;
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-        gap: var(--space-2);
-        padding: var(--space-2);
-    }
-
-    #mobile-overlay .mobile-overlay-group {
-        min-height: 46px;
-        padding: var(--space-1);
-        gap: var(--space-1);
-    }
-
-    #mobile-overlay .mobile-overlay-group button {
-        height: 40px;
-        min-height: 40px;
     }
 }
 
@@ -377,6 +348,18 @@ body.mobile-bar-left .mobile-overlay {
 
 #mobile-overlay .mobile-overlay-group button:hover {
     transform: none;
+}
+
+/* Text-labelled audio toggles share space proportionally so longer labels
+   like Metronome breathe comfortably beside short labels like Jazz */
+#mobile-overlay .overlay-group-audio button {
+    flex: 1 1 auto;
+    min-width: 0;
+}
+
+/* Icon-only display buttons need zero horizontal padding so all 5 stay on one row */
+#mobile-overlay .overlay-group-display button {
+    padding: 0;
 }
 
 /* Last row: compact icon buttons for settings/reload beside compact copy/paste/share
@@ -437,6 +420,7 @@ body.mobile-bar-left .mobile-overlay {
 }
 
 #mobile-overlay #theme-toggle,
+#mobile-overlay #shortcuts-help-button,
 #mobile-overlay #help-button {
     font-size: 20px;
 }
@@ -514,6 +498,106 @@ body.mobile-bar-left .mobile-overlay {
 #mobile-overlay .tune-display {
     padding: 0 var(--space-1);
     font-variant-numeric: tabular-nums;
+}
+
+/* Compact 12-column weighted grid for landscape phones (e.g. Pixel 7a 915x412).
+   Defined AFTER the base overlay rules so compact heights, padding, gaps, and
+   weighted column spans (5 | 4 | 3) win the cascade cleanly and keep the entire
+   popup inside 412px height with zero vertical scrolling and zero wrapped rows. */
+@media (min-width: 720px) and (max-height: 500px) {
+    .mobile-overlay {
+        padding: calc(var(--mobile-bar-size) + env(safe-area-inset-top) + 6px)
+                 var(--space-2) var(--space-2);
+    }
+
+    body.mobile-bar-left .mobile-overlay {
+        padding: var(--space-2) var(--space-2) var(--space-2)
+                 calc(var(--mobile-bar-size) + env(safe-area-inset-left) + var(--space-2));
+    }
+
+    .mobile-overlay-content {
+        max-width: 880px;
+        grid-template-columns: repeat(12, minmax(0, 1fr));
+        gap: 6px;
+        padding: 8px;
+    }
+
+    #mobile-overlay .overlay-group-tools,
+    #mobile-overlay .overlay-group-display {
+        grid-column: span 5;
+    }
+
+    #mobile-overlay .overlay-group-audio,
+    #mobile-overlay .overlay-group-magnifier {
+        grid-column: span 4;
+    }
+
+    #mobile-overlay .overlay-group-backing,
+    #mobile-overlay .overlay-group-song {
+        grid-column: span 3;
+    }
+
+    #mobile-overlay .mobile-overlay-group {
+        min-height: 48px;
+        padding: 4px;
+        gap: 4px;
+    }
+
+    #mobile-overlay .overlay-group-tempo {
+        min-height: 46px;
+    }
+
+    #mobile-overlay .mobile-overlay-group button {
+        height: 44px;
+        min-height: 44px;
+        min-width: 38px;
+        padding: 0 6px;
+        font-size: 13px;
+    }
+
+    #mobile-overlay .overlay-group-tempo .tempo-nudge {
+        flex: 0 0 36px;
+        min-width: 36px;
+        height: 38px;
+        min-height: 38px;
+        padding: 0;
+    }
+
+    #mobile-overlay .overlay-group-display button {
+        padding: 0;
+        min-width: 38px;
+    }
+
+    #mobile-overlay #inline-tag-button {
+        flex: 0 0 44px;
+        width: 44px;
+        height: 44px;
+    }
+
+    #mobile-overlay #settings-button,
+    #mobile-overlay #reload-button {
+        flex: 0 0 44px;
+        min-width: 44px;
+        height: 44px;
+        padding: 0;
+    }
+
+    #mobile-overlay #copy-button,
+    #mobile-overlay #paste-button,
+    #mobile-overlay #share-button {
+        padding: 0;
+    }
+
+    #mobile-overlay .mobile-overlay-split {
+        gap: 6px;
+    }
+}
+
+@media (min-width: 720px) and (max-width: 840px) and (max-height: 500px) {
+    #mobile-overlay .mobile-overlay-group button {
+        padding: 0 4px;
+        font-size: 12px;
+    }
 }
 
 /* ----- Transpose panel -----
@@ -796,8 +880,16 @@ body.mobile-controls-active #midi-status {
 
 #mobile-overlay .backing-source-control button {
     flex: 1 1 0;
-    min-width: 56px;
+    min-width: 44px;
+    padding: 0 var(--space-1);
     font-weight: 600;
+}
+
+@media (min-width: 720px) and (max-height: 500px) {
+    #mobile-overlay .backing-source-control button {
+        min-width: 40px;
+        padding: 0 4px;
+    }
 }
 
 #mobile-overlay .backing-source-control button:disabled {

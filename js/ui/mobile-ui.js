@@ -652,40 +652,24 @@ class MobileUI {
         content.className = 'mobile-overlay-content';
         overlay.appendChild(content);
 
-        const group = (elements) => {
+        const group = (elements, extraClass = '') => {
             const row = document.createElement('div');
-            row.className = 'mobile-extras-row mobile-overlay-group';
+            row.className = extraClass
+                ? `mobile-extras-row mobile-overlay-group ${extraClass}`
+                : 'mobile-extras-row mobile-overlay-group';
             append(row, elements);
             content.appendChild(row);
             return row;
         };
 
         // Playback
-        group([document.querySelector('.tempo-control')]).classList.add('mobile-overlay-wide');
-        group([byId('chart-toggle'), byId('scale-toggle'), byId('tuning-button'), byId('record-button'), byId('dashboard-button')]);
-        group([byId('chords-toggle'), byId('voices-toggle'), byId('metronome-toggle')]);
-        group([byId('backing-source-control')]);
+        group([document.querySelector('.tempo-control')], 'mobile-overlay-wide overlay-group-tempo');
+        group([byId('chart-toggle'), byId('scale-toggle'), byId('tuning-button'), byId('record-button'), byId('dashboard-button')], 'overlay-group-tools');
+        group([byId('chords-toggle'), byId('voices-toggle'), byId('metronome-toggle')], 'overlay-group-audio');
+        group([byId('backing-source-control')], 'overlay-group-backing');
 
-        // Song: status/favorite, practice notes, note marks
+        // Display, magnifier, and song controls
         const player = this.player;
-        const notesButton = this.createIconButton('mobile-notes-button', MobileUI.ICONS.notes,
-            'Practice notes', () => {
-                const filePath = player.fileManager.currentFilePath;
-                if (!filePath) {
-                    Utils.showFeedback('No song loaded', true);
-                    return;
-                }
-                this.setOverlayOpen(false);
-                player.fileManager.metadataUI.showNotesDialog(filePath);
-            });
-        const clearButton = this.createIconButton('mobile-clear-marks', MobileUI.ICONS.clear,
-            'Clear note marks', () => {
-                const cleared = player.markTracker.clearAll();
-                Utils.showFeedback(cleared ? `Cleared ${cleared} marked note${cleared === 1 ? '' : 's'}` : 'No marked notes');
-            });
-        group([byId('inline-tag-button'), notesButton, clearButton]);
-
-        // Display and files
         const shortcutsButton = document.createElement('button');
         shortcutsButton.id = 'shortcuts-help-button';
         shortcutsButton.type = 'button';
@@ -704,16 +688,34 @@ class MobileUI {
                 'Hide controls (H)', () => this.setBarHidden(true)),
             shortcutsButton,
             byId('help-button'),
-        ]);
-        group([byId('magnifier-control')]);
+        ], 'overlay-group-display');
+        group([byId('magnifier-control')], 'overlay-group-magnifier');
+
+        const notesButton = this.createIconButton('mobile-notes-button', MobileUI.ICONS.notes,
+            'Practice notes', () => {
+                const filePath = player.fileManager.currentFilePath;
+                if (!filePath) {
+                    Utils.showFeedback('No song loaded', true);
+                    return;
+                }
+                this.setOverlayOpen(false);
+                player.fileManager.metadataUI.showNotesDialog(filePath);
+            });
+        const clearButton = this.createIconButton('mobile-clear-marks', MobileUI.ICONS.clear,
+            'Clear note marks', () => {
+                const cleared = player.markTracker.clearAll();
+                Utils.showFeedback(cleared ? `Cleared ${cleared} marked note${cleared === 1 ? '' : 's'}` : 'No marked notes');
+            });
+        group([byId('inline-tag-button'), notesButton, clearButton], 'overlay-group-song');
+
         // App-level buttons in a group of their own beside the clipboard group
         const lastRow = document.createElement('div');
         lastRow.className = 'mobile-overlay-split mobile-overlay-wide';
-        lastRow.appendChild(group([byId('settings-button'), byId('reload-button')]));
+        lastRow.appendChild(group([byId('settings-button'), byId('reload-button')], 'overlay-group-app'));
         lastRow.appendChild(group([
             byId('copy-button'), byId('paste-button'), byId('share-button'),
             document.querySelector('.tune-navigation'),
-        ]));
+        ], 'overlay-group-clipboard'));
         content.appendChild(lastRow);
 
         // --- Transpose panel: accept/reject beside key up/key down ---
