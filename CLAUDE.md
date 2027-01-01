@@ -47,6 +47,9 @@ This is a browser-based web application for displaying and playing ABC music not
   skill.
 - **Always include chord symbols** on every tune added to `abc/` — use sourced
   chords where available, otherwise derive them following the `abc-chords` skill.
+- **Always add a paired piano MIDI** in `midi/<same path>.mid` (and record it in
+  `midi/sources.json`) whenever adding a new tune to `abc/` — craft a musical,
+  style-appropriate accompaniment aligned to the ABC melody and tempo.
 
 ## Finishing Work
 
