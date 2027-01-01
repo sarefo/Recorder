@@ -1777,8 +1777,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-12-28T03:58:09.767Z",
-      "playCount": 54,
+      "lastPlayed": "2027-01-01T10:33:17.001Z",
+      "playCount": 55,
       "createdAt": "2026-01-18T20:46:38.366Z"
     },
     "japanese/hanagasa ondo.abc": {
@@ -3319,6 +3319,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "japanese/hana.abc",
+      "timestamp": "2027-01-01T10:33:17.001Z"
+    },
+    {
       "filePath": "japanese/koinobori.abc",
       "timestamp": "2027-01-01T10:31:23.572Z"
     },
@@ -3393,10 +3397,6 @@
     {
       "filePath": "greek/sirtaki.abc",
       "timestamp": "2026-12-29T06:30:58.693Z"
-    },
-    {
-      "filePath": "turkish/damat halayi.abc",
-      "timestamp": "2026-12-29T06:25:43.788Z"
     }
   ],
   "activity": {
@@ -4303,6 +4303,7 @@
       "breton/toutouic.abc": 6,
       "film/angel heart/girl of my dreams.abc": 7,
       "film/angel heart/the right key but the wrong keyhole.abc": 2,
+      "japanese/hana.abc": 1,
       "japanese/koinobori.abc": 1,
       "occitan/la cambo me fai mau.abc": 13,
       "pop/derniere danse.abc": 2,
