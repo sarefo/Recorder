@@ -3442,6 +3442,15 @@
       "createdAt": "2026-01-18T20:46:38.367Z",
       "updatedAt": "2027-01-01T12:09:50.733Z"
     },
+    "yiddish/sheyn vi di levone.abc": {
+      "status": null,
+      "favorite": true,
+      "notes": "",
+      "lastPlayed": "2027-01-01T12:09:54.569Z",
+      "playCount": 1,
+      "createdAt": "2027-01-01T12:09:54.569Z",
+      "updatedAt": "2027-01-01T12:09:58.429Z"
+    },
     "zambian/kankuluwe.abc": {
       "status": null,
       "favorite": false,
@@ -3454,6 +3463,10 @@
   "collections": {},
   "deletedCollections": {},
   "recentlyPlayed": [
+    {
+      "filePath": "yiddish/sheyn vi di levone.abc",
+      "timestamp": "2027-01-01T12:09:54.569Z"
+    },
     {
       "filePath": "yiddish/in kamf.abc",
       "timestamp": "2027-01-01T12:09:07.347Z"
@@ -3529,10 +3542,6 @@
     {
       "filePath": "japanese/hana.abc",
       "timestamp": "2027-01-01T10:50:44.573Z"
-    },
-    {
-      "filePath": "chinese/zou xikou.abc",
-      "timestamp": "2027-01-01T10:37:07.806Z"
     }
   ],
   "activity": {
@@ -4467,7 +4476,8 @@
       "unsorted/people united.abc": 3,
       "yiddish/daloy politsey.abc": 2,
       "yiddish/dos kelbl.abc": 2,
-      "yiddish/in kamf.abc": 2
+      "yiddish/in kamf.abc": 2,
+      "yiddish/sheyn vi di levone.abc": 1
     }
   },
   "statusLog": [
