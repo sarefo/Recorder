@@ -1088,8 +1088,8 @@
       "status": "practicing",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2027-01-01T14:09:54.926Z",
-      "playCount": 3,
+      "lastPlayed": "2027-01-01T14:59:20.681Z",
+      "playCount": 4,
       "createdAt": "2026-11-07T03:10:49.713Z",
       "updatedAt": "2027-01-01T14:10:27.995Z"
     },
@@ -3473,12 +3473,12 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
-      "filePath": "klezmer/di grine kusine.abc",
-      "timestamp": "2027-01-01T14:34:54.987Z"
+      "filePath": "film/poledouris/robocop.abc",
+      "timestamp": "2027-01-01T14:59:20.681Z"
     },
     {
-      "filePath": "film/poledouris/robocop.abc",
-      "timestamp": "2027-01-01T14:09:54.926Z"
+      "filePath": "klezmer/di grine kusine.abc",
+      "timestamp": "2027-01-01T14:34:54.987Z"
     },
     {
       "filePath": "yiddish/sheyn vi di levone.abc",
@@ -4459,7 +4459,7 @@
       "classical/schubert/forelle.abc": 5,
       "film/angel heart/girl of my dreams.abc": 7,
       "film/angel heart/the right key but the wrong keyhole.abc": 2,
-      "film/poledouris/robocop.abc": 1,
+      "film/poledouris/robocop.abc": 2,
       "hong kong/a chinese ghost story.abc": 1,
       "hong kong/below the lion rock.abc": 1,
       "hong kong/boundless oceans vast skies.abc": 2,
