@@ -95,6 +95,10 @@ class BackGuard {
             return true;
         }
 
+        if (this.player.uiControls?.recorderUI?.dismissArmed()) {
+            return true;
+        }
+
         return false;
     }
 }

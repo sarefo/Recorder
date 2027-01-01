@@ -60,10 +60,13 @@ class AbcPlayer {
                 this.midiPlayer.customMetronome.isConstantMode() &&
                 !this.midiPlayer.playbackSettings.voicesOn &&
                 !this.midiPlayer.playbackSettings.chordsOn) {
+                const wasSinglePass = this.midiPlayer.singlePassMode;
                 this.midiPlayer.customMetronome.stop();
                 this.midiPlayer.isPlaying = false;
+                this.midiPlayer.singlePassMode = false;
                 this.midiPlayer.updatePlayButtonState();
                 this.midiPlayer.updateStatusDisplay("Playback finished");
+                this.midiPlayer.onPlaybackFinished?.({ reason: 'metronome-end', singlePass: wasSinglePass });
             }
         });
 
@@ -504,6 +507,7 @@ class AbcPlayer {
             ['Backspace', 'Restart from start / anchor'],
             ['F  or  Ctrl+K', 'Quick-open / search tunes (↑/↓ + Enter)'],
             ['R', 'Random tune'],
+            ['Shift+R', 'Record: arm / start / stop'],
             ['N  /  P', 'Next / Previous file in folder'],
             ['←  /  →', 'Previous / Next tune in multi-tune file'],
             ['[  /  ]  /  0', 'Tempo −10% / +10% / 100%'],
@@ -598,6 +602,26 @@ class AbcPlayer {
                     this.pasteFromClipboard();
                 }
                 return;
+            }
+
+            // Shift+R cycles air-recording: closed -> armed pill -> record+play -> stop
+            if (event.shiftKey && !event.ctrlKey && !event.altKey && !event.metaKey &&
+                event.key.toLowerCase() === 'r') {
+                if (!isTextEntry(event.target) && !isDialogOpen()) {
+                    event.preventDefault();
+                    if (event.type === 'keydown' && !event.repeat) {
+                        this.uiControls?.recorderUI?.handleShortcut();
+                    }
+                    return false;
+                }
+            }
+
+            // Escape dismisses the armed (non-recording) recorder pill
+            if (event.key === 'Escape' && noMods && event.type === 'keydown' && !isDialogOpen()) {
+                if (this.uiControls?.recorderUI?.dismissArmed()) {
+                    event.preventDefault();
+                    return false;
+                }
             }
 
             if (event.key === ' ' && noMods) {

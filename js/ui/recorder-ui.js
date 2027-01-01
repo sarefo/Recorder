@@ -1,12 +1,16 @@
 /**
  * RecorderUI: Manages the Record button in the overlay, the compact floating
- * recording status pill (draggable via pointer or keyboard), and the native
- * <dialog> preview/download modal shown when a recording finishes.
+ * recording pill (armed/ready -> recording, draggable via pointer or keyboard),
+ * synchronized playback start with count-in, auto-stop on piece completion,
+ * and the native <dialog> preview/download modal.
  */
 class RecorderUI {
     static DRAG_THRESHOLD_PX = 4;
     static KEYBOARD_STEP_PX = 16;
     static VIEWPORT_MARGIN_PX = 8;
+    static RECORD_PREROLL_MS = 150;
+    static AUTO_STOP_TAIL_MS = 800;
+    static AUTO_STOP_SETTING = 'recordAutoStop';
 
     /**
      * @param {AbcPlayer} player - Main application controller
@@ -16,6 +20,8 @@ class RecorderUI {
         this.recordButton = null;
         this.pill = null;
         this.timerEl = null;
+        this.startBtn = null;
+        this.autoStopBtn = null;
         this.dialog = null;
         this.audioEl = null;
         this.liveRegion = null;
@@ -23,43 +29,229 @@ class RecorderUI {
         this._pillCustomPosition = false;
         this._skipDiscardOnClose = false;
 
+        this.isArmed = false;
+        this._takeToken = 0;
+        this._startedPlaybackForTake = false;
+        this._autoStopTimer = null;
+
         this._bindRecorderCallbacks();
+        this._bindPlaybackFinished();
         this._setupLiveRegion();
         this._bindResizeClamp();
     }
 
     /**
+     * Returns whether auto-stop on piece completion is currently enabled.
+     * Persisted in SettingsManager under 'recordAutoStop' (default true).
+     * @returns {boolean}
+     */
+    isAutoStopEnabled() {
+        const saved = this.player.settingsManager?.get(RecorderUI.AUTO_STOP_SETTING);
+        return saved !== false;
+    }
+
+    /**
+     * Updates the auto-stop preference and syncs the pill toggle and active playback.
+     * @param {boolean} enabled
+     */
+    setAutoStopEnabled(enabled) {
+        const next = Boolean(enabled);
+        this.player.settingsManager?.set(RecorderUI.AUTO_STOP_SETTING, next);
+        this._syncAutoStopButton();
+
+        if (!next) {
+            this._clearAutoStopTimer();
+        }
+
+        // If a take is actively recording, switch single-pass mode on the fly
+        if (this.player.audioRecorder?.isRecording && this._startedPlaybackForTake) {
+            this.player.midiPlayer?.setSinglePassMode(next);
+        }
+    }
+
+    /**
      * Creates the Record toggle button placed inside the overlay playback group.
+     * Clicking it closes the overlay and opens the floating pill in armed mode
+     * (or stops recording if a take is already in progress).
      * @returns {HTMLButtonElement} The record button element
      */
     createButton() {
         const button = document.createElement('button');
         button.id = 'record-button';
         button.type = 'button';
-        button.title = 'Record audio (speakers + instrument)';
-        button.setAttribute('aria-label', 'Record audio');
+        button.title = 'Open recorder controls (Shift+R)';
+        button.setAttribute('aria-label', 'Open recorder controls');
         button.setAttribute('aria-pressed', 'false');
         button.innerHTML =
             '<span class="record-btn-dot" aria-hidden="true"></span>' +
             '<span class="record-btn-label">Rec</span>';
 
-        button.addEventListener('click', async () => {
+        button.addEventListener('click', () => {
             const recorder = this.player.audioRecorder;
             if (!recorder) return;
 
+            this.player.mobileUI?.setOverlayOpen(false);
+
             if (recorder.isRecording || recorder.isStarting) {
-                this.player.mobileUI?.setOverlayOpen(false);
-                recorder.stop();
+                this.stopRecording();
                 return;
             }
 
-            // Close the overlay immediately so the score is unobstructed
-            this.player.mobileUI?.setOverlayOpen(false);
-            await recorder.start();
+            this.openArmed();
         });
 
         this.recordButton = button;
         return button;
+    }
+
+    /**
+     * Keyboard shortcut entry point (Shift+R):
+     * closed -> open armed pill -> start recording + playback -> stop recording.
+     */
+    async handleShortcut() {
+        const recorder = this.player.audioRecorder;
+        if (!recorder) return;
+
+        if (recorder.isRecording || recorder.isStarting) {
+            this.stopRecording();
+        } else if (this.isArmed) {
+            await this.startRecordingWithPlayback();
+        } else {
+            this.openArmed();
+        }
+    }
+
+    /**
+     * Opens the floating pill in armed/ready state without starting recording.
+     * @returns {boolean} True if opened
+     */
+    openArmed() {
+        if (!AudioRecorder.isSupported()) {
+            Utils.showFeedback('Audio recording is not supported in this browser.', true);
+            return false;
+        }
+
+        const recorder = this.player.audioRecorder;
+        if (recorder?.isRecording || recorder?.isStarting) {
+            return true;
+        }
+
+        this.isArmed = true;
+        this._ensurePill();
+        this._setPillMode('armed');
+        this._showPill();
+        this._syncAutoStopButton();
+        this._updateRecordButton();
+        this._announce('Recorder ready. Press Record or Shift+R to start.');
+        return true;
+    }
+
+    /**
+     * Dismisses the floating pill when armed (does nothing while recording).
+     * @returns {boolean} True if an armed pill was dismissed
+     */
+    dismissArmed() {
+        const recorder = this.player.audioRecorder;
+        if (!this.isArmed || recorder?.isRecording || recorder?.isStarting) {
+            return false;
+        }
+
+        this.isArmed = false;
+        this._hidePill();
+        this._updateRecordButton();
+        this._announce('Recorder closed');
+        return true;
+    }
+
+    /**
+     * Starts microphone recording first (so the count-in is never clipped),
+     * then starts tune playback from the beginning with count-in metronome.
+     * @returns {Promise<boolean>} True if recording started
+     */
+    async startRecordingWithPlayback() {
+        const recorder = this.player.audioRecorder;
+        const midiPlayer = this.player.midiPlayer;
+        if (!recorder || recorder.isRecording || recorder.isStarting) {
+            return false;
+        }
+
+        const takeToken = ++this._takeToken;
+        this._clearAutoStopTimer();
+        this._startedPlaybackForTake = false;
+
+        // Unlock AudioContext synchronously inside this user gesture so
+        // awaiting getUserMedia does not expire gesture activation for playback
+        if (midiPlayer) {
+            midiPlayer.createAudioContext();
+            if (midiPlayer.audioContext && midiPlayer.audioContext.state === 'suspended') {
+                midiPlayer.audioContext.resume().catch(() => {});
+            }
+            if (midiPlayer.isPlaying || midiPlayer.isPreparingToPlay) {
+                await midiPlayer.stopPlayback();
+            }
+        }
+
+        if (takeToken !== this._takeToken) return false;
+
+        this.isArmed = false;
+        this._ensurePill();
+        this._setPillMode('starting');
+        this._showPill();
+        this._updateRecordButton();
+
+        const started = await recorder.start();
+        if (!started || takeToken !== this._takeToken) {
+            if (takeToken === this._takeToken) {
+                // Keep the pill armed so the user can retry after granting permission
+                if (AudioRecorder.isSupported()) {
+                    this.openArmed();
+                } else {
+                    this._hidePill();
+                }
+            }
+            return false;
+        }
+
+        // Brief pre-roll so the encoder/mic stream is warm before the first count-in click
+        await new Promise((resolve) => setTimeout(resolve, RecorderUI.RECORD_PREROLL_MS));
+        if (takeToken !== this._takeToken || !recorder.isRecording) {
+            return true;
+        }
+
+        if (midiPlayer) {
+            const singlePass = this.isAutoStopEnabled();
+            this._startedPlaybackForTake = true;
+            const playStarted = await midiPlayer.restart({ singlePass });
+            // If user stopped recording while playback was still preparing/counting in, silence playback
+            if (!recorder.isRecording || takeToken !== this._takeToken) {
+                if (midiPlayer.isPlaying || midiPlayer.isPreparingToPlay) {
+                    midiPlayer.stopPlayback();
+                }
+            } else if (!playStarted) {
+                this._startedPlaybackForTake = false;
+            }
+        }
+
+        return true;
+    }
+
+    /**
+     * Stops an active recording (and stops playback if this take started it).
+     */
+    stopRecording() {
+        this._takeToken++;
+        this._clearAutoStopTimer();
+
+        const recorder = this.player.audioRecorder;
+        const midiPlayer = this.player.midiPlayer;
+
+        if (this._startedPlaybackForTake && midiPlayer &&
+            (midiPlayer.isPlaying || midiPlayer.isPreparingToPlay)) {
+            midiPlayer.stopPlayback();
+        }
+        this._startedPlaybackForTake = false;
+
+        recorder?.stop();
     }
 
     /**
@@ -80,6 +272,55 @@ class RecorderUI {
     }
 
     /**
+     * Hooks into MidiPlayer's natural end-of-playback callback for auto-stop.
+     * @private
+     */
+    _bindPlaybackFinished() {
+        const midiPlayer = this.player.midiPlayer;
+        if (!midiPlayer) return;
+
+        const previousHandler = midiPlayer.onPlaybackFinished;
+        midiPlayer.onPlaybackFinished = (info) => {
+            if (typeof previousHandler === 'function') {
+                previousHandler(info);
+            }
+            this._handlePlaybackFinished(info);
+        };
+    }
+
+    /**
+     * Stops recording after a short decay tail when playback ends naturally
+     * and Auto-stop is enabled.
+     * @param {Object} [info]
+     * @private
+     */
+    _handlePlaybackFinished() {
+        const recorder = this.player.audioRecorder;
+        if (!recorder?.isRecording || !this.isAutoStopEnabled() || this._autoStopTimer) {
+            return;
+        }
+
+        this._startedPlaybackForTake = false;
+        this._autoStopTimer = setTimeout(() => {
+            this._autoStopTimer = null;
+            if (recorder.isRecording && this.isAutoStopEnabled()) {
+                recorder.stop();
+            }
+        }, RecorderUI.AUTO_STOP_TAIL_MS);
+    }
+
+    /**
+     * Clears any pending post-playback auto-stop tail timer.
+     * @private
+     */
+    _clearAutoStopTimer() {
+        if (this._autoStopTimer) {
+            clearTimeout(this._autoStopTimer);
+            this._autoStopTimer = null;
+        }
+    }
+
+    /**
      * Updates the button, floating pill, and preview dialog on state transitions.
      * @param {Object} snapshot - Recorder state snapshot
      * @private
@@ -87,34 +328,53 @@ class RecorderUI {
     _handleStateChange(snapshot) {
         const { state } = snapshot;
 
-        this._updateRecordButton(state === 'recording' || state === 'starting');
-
-        if (state === 'recording') {
+        if (state === 'starting') {
+            this.isArmed = false;
+            this._ensurePill();
+            this._setPillMode('starting');
             this._showPill();
+        } else if (state === 'recording') {
+            this.isArmed = false;
+            this._ensurePill();
+            this._setPillMode('recording');
+            this._showPill();
+            this._syncAutoStopButton();
             this._updateTimer(snapshot.elapsedMs || 0);
             this._announce('Recording started');
         } else if (state === 'stopped') {
+            this._clearAutoStopTimer();
+            this._startedPlaybackForTake = false;
+            this.isArmed = false;
             this._hidePill();
             this._announce('Recording stopped. Preview ready.');
             this._showPreviewDialog(snapshot);
         } else if (state === 'idle' || state === 'error') {
-            this._hidePill();
+            this._clearAutoStopTimer();
+            this._startedPlaybackForTake = false;
+            if (!this.isArmed) {
+                this._hidePill();
+            }
         }
+
+        this._updateRecordButton();
     }
 
     /**
-     * Syncs the #record-button appearance and accessibility state.
-     * @param {boolean} recording - Whether recording is active
+     * Syncs the #record-button appearance and accessibility state in the overlay.
      * @private
      */
-    _updateRecordButton(recording) {
+    _updateRecordButton() {
         const btn = this.recordButton || document.getElementById('record-button');
         if (!btn) return;
 
+        const recorder = this.player.audioRecorder;
+        const recording = Boolean(recorder?.isRecording || recorder?.isStarting);
+
         btn.classList.toggle('recording', recording);
-        btn.setAttribute('aria-pressed', String(recording));
-        btn.setAttribute('aria-label', recording ? 'Stop recording' : 'Record audio');
-        btn.title = recording ? 'Stop recording' : 'Record audio (speakers + instrument)';
+        btn.classList.toggle('armed', !recording && this.isArmed);
+        btn.setAttribute('aria-pressed', String(recording || this.isArmed));
+        btn.setAttribute('aria-label', recording ? 'Stop recording' : 'Open recorder controls');
+        btn.title = recording ? 'Stop recording (Shift+R)' : 'Open recorder controls (Shift+R)';
 
         const label = btn.querySelector('.record-btn-label');
         if (label) {
@@ -123,15 +383,53 @@ class RecorderUI {
     }
 
     /**
-     * Creates (lazily) and shows the compact floating recording pill.
+     * Syncs the Auto-stop toggle button inside the floating pill.
      * @private
      */
-    _showPill() {
+    _syncAutoStopButton() {
+        if (!this.autoStopBtn) return;
+        const enabled = this.isAutoStopEnabled();
+        this.autoStopBtn.classList.toggle('active', enabled);
+        this.autoStopBtn.setAttribute('aria-pressed', String(enabled));
+        this.autoStopBtn.title = enabled
+            ? 'Auto-stop: ON — stops recording when the piece finishes'
+            : 'Auto-stop: OFF — keep recording until you press Stop';
+    }
+
+    /**
+     * Ensures the floating pill element exists in the DOM.
+     * @private
+     */
+    _ensurePill() {
         if (!this.pill) {
             this.pill = this._createPill();
             document.body.appendChild(this.pill);
         }
+    }
 
+    /**
+     * Sets the visual mode of the floating pill ('armed', 'starting', 'recording').
+     * @param {'armed'|'starting'|'recording'} mode
+     * @private
+     */
+    _setPillMode(mode) {
+        if (!this.pill) return;
+        this.pill.dataset.mode = mode;
+        if (this.startBtn) {
+            this.startBtn.disabled = mode === 'starting';
+            const label = this.startBtn.querySelector('.recorder-start-label');
+            if (label) {
+                label.textContent = mode === 'starting' ? 'Starting…' : 'Record';
+            }
+        }
+    }
+
+    /**
+     * Shows the floating pill and shifts toast feedback cleanly above it.
+     * @private
+     */
+    _showPill() {
+        this._ensurePill();
         this.pill.hidden = false;
         document.body.classList.add('audio-recording');
         if (this._pillCustomPosition) {
@@ -140,7 +438,7 @@ class RecorderUI {
     }
 
     /**
-     * Hides the floating recording pill.
+     * Hides the floating pill.
      * @private
      */
     _hidePill() {
@@ -162,8 +460,8 @@ class RecorderUI {
     }
 
     /**
-     * Builds the compact floating recording pill with a dedicated drag handle,
-     * pulsing red indicator dot, monospace timer, and Stop button.
+     * Builds the compact floating pill with drag handle, armed Record button,
+     * live timer, Auto-stop toggle, Stop button, and dismiss button.
      * @returns {HTMLElement} The pill element
      * @private
      */
@@ -171,9 +469,10 @@ class RecorderUI {
         const pill = document.createElement('div');
         pill.id = 'recorder-pill';
         pill.className = 'recorder-pill';
+        pill.dataset.mode = 'armed';
         pill.hidden = true;
         pill.setAttribute('role', 'region');
-        pill.setAttribute('aria-label', 'Active audio recording');
+        pill.setAttribute('aria-label', 'Audio recorder controls');
 
         // Dedicated drag handle (supports pointer drag and arrow keys)
         const dragHandle = document.createElement('button');
@@ -188,6 +487,21 @@ class RecorderUI {
             '<circle cx="3.5" cy="14" r="1.4"/><circle cx="8.5" cy="14" r="1.4"/>' +
             '</svg>';
 
+        // Armed mode: primary Record button (starts recording + playback with count-in)
+        const startBtn = document.createElement('button');
+        startBtn.type = 'button';
+        startBtn.className = 'recorder-start-btn';
+        startBtn.title = 'Start recording and playback with count-in (Shift+R)';
+        startBtn.setAttribute('aria-label', 'Start recording and playback');
+        startBtn.innerHTML =
+            '<span class="recorder-start-dot" aria-hidden="true"></span>' +
+            '<span class="recorder-start-label">Record</span>';
+        startBtn.addEventListener('click', () => {
+            this.startRecordingWithPlayback();
+        });
+        this.startBtn = startBtn;
+
+        // Recording mode: pulsing red dot + elapsed timer
         const statusWrap = document.createElement('div');
         statusWrap.className = 'recorder-pill-status';
 
@@ -202,10 +516,24 @@ class RecorderUI {
 
         statusWrap.append(dot, timer);
 
+        // Shared in armed & recording modes: Auto-stop toggle
+        const autoStopBtn = document.createElement('button');
+        autoStopBtn.type = 'button';
+        autoStopBtn.className = 'recorder-autostop-btn';
+        autoStopBtn.innerHTML =
+            '<span class="recorder-autostop-check" aria-hidden="true"></span>' +
+            '<span>Auto-stop</span>';
+        autoStopBtn.addEventListener('click', () => {
+            this.setAutoStopEnabled(!this.isAutoStopEnabled());
+        });
+        this.autoStopBtn = autoStopBtn;
+        this._syncAutoStopButton();
+
+        // Recording mode: Stop button
         const stopBtn = document.createElement('button');
         stopBtn.type = 'button';
         stopBtn.className = 'recorder-stop-btn';
-        stopBtn.title = 'Stop recording';
+        stopBtn.title = 'Stop recording (Shift+R)';
         stopBtn.setAttribute('aria-label', 'Stop recording');
         stopBtn.innerHTML =
             '<svg viewBox="0 0 16 16" width="12" height="12" fill="currentColor" aria-hidden="true">' +
@@ -213,10 +541,21 @@ class RecorderUI {
             '</svg>' +
             '<span>Stop</span>';
         stopBtn.addEventListener('click', () => {
-            this.player.audioRecorder?.stop();
+            this.stopRecording();
         });
 
-        pill.append(dragHandle, statusWrap, stopBtn);
+        // Armed mode: Dismiss/close button
+        const dismissBtn = document.createElement('button');
+        dismissBtn.type = 'button';
+        dismissBtn.className = 'recorder-dismiss-btn';
+        dismissBtn.title = 'Close recorder (Esc)';
+        dismissBtn.setAttribute('aria-label', 'Close recorder');
+        dismissBtn.innerHTML = '&times;';
+        dismissBtn.addEventListener('click', () => {
+            this.dismissArmed();
+        });
+
+        pill.append(dragHandle, startBtn, statusWrap, autoStopBtn, stopBtn, dismissBtn);
         this._attachPillDrag(pill, dragHandle);
         return pill;
     }
@@ -434,7 +773,7 @@ class RecorderUI {
 
         this.audioEl = dialog.querySelector('.recorder-audio-player');
 
-        // Pause app backing playback if the user plays back their recording
+        // Pause app backing playback cleanly if the user plays back their recording
         this.audioEl.addEventListener('play', () => {
             if (this.player.midiPlayer?.isPlaying) {
                 this.player.midiPlayer.pausePlayback();
@@ -451,12 +790,12 @@ class RecorderUI {
             }
         });
 
-        dialog.querySelector('#recorder-again-btn').addEventListener('click', async () => {
+        dialog.querySelector('#recorder-again-btn').addEventListener('click', () => {
             const recorder = this.player.audioRecorder;
             this._skipDiscardOnClose = true;
             this._closePreviewDialog();
             recorder?.discard();
-            await recorder?.start();
+            this.openArmed();
         });
 
         dialog.querySelector('#recorder-discard-btn').addEventListener('click', () => {
@@ -514,7 +853,9 @@ class RecorderUI {
         } else {
             this.dialog.removeAttribute('open');
             this._cleanupPreviewAudio();
-            this.player.audioRecorder?.discard();
+            if (!this._skipDiscardOnClose) {
+                this.player.audioRecorder?.discard();
+            }
         }
     }
 

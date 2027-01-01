@@ -73,6 +73,15 @@ class MidiPlayer {
         // playback once the latest init() settles (preserved across overlapping
         // toggles, cleared by explicit stop/pause/song-load)
         this._resumeAfterUpdate = false;
+        this._updateToken = 0;
+
+        // Transient single-pass override (used by air-recording auto-stop):
+        // plays one pass without looping even when loopEnabled is true, without
+        // mutating the user's saved loop preference
+        this.singlePassMode = false;
+
+        /** @type {Function|null} Callback invoked when playback reaches a natural end */
+        this.onPlaybackFinished = null;
 
         // Track whether the current synth was initialized with count-in
         // Used for gapless looping - need to reinitialize once to remove count-in
@@ -729,11 +738,18 @@ class MidiPlayer {
             this.scheduledStartSec = null;
             this.stopSeamlessLoop();
 
+            // Keep metronome and playing state in sync even for direct callers
+            if (this.customMetronome.isPlaying) {
+                this.customMetronome.stop();
+            }
+
             // Pause auto-scroll
             if (this.autoScrollManager) {
                 this.autoScrollManager.pause();
             }
 
+            this.isPlaying = false;
+            this.updatePlayButtonState();
             this.updateStatusDisplay("Playback paused");
             return true;
         } catch (error) {
@@ -1093,6 +1109,7 @@ class MidiPlayer {
             if (this.isPreparingToPlay) {
                 // Abort the in-flight start attempt (see startPlayback)
                 this.playSession++;
+                this._resumeAfterUpdate = false;
                 this._cancelPendingWaits();
                 this.isPreparingToPlay = false;
                 // Silence a count-in that is already ticking, and the music
@@ -1266,6 +1283,7 @@ class MidiPlayer {
             this._cancelPendingWaits();
             this.isPreparingToPlay = false;
             this.isPlaying = false;
+            this.singlePassMode = false;
             this.onEndedCallbackActive = false;
             this.isFirstPlay = true;
             this.updatePlayButtonState();
@@ -1302,9 +1320,12 @@ class MidiPlayer {
 
     /**
      * Restarts playback from the beginning
+     * @param {Object} [options={}]
+     * @param {boolean} [options.singlePass=false] - Play one pass and stop naturally even if loop is enabled
      * @returns {Promise<boolean>} Success state
      */
-    async restart() {
+    async restart(options = {}) {
+        const singlePass = Boolean(options?.singlePass);
         try {
             // Unlock AudioContext synchronously within the Backspace/hold gesture
             // so any suspended abcjs prime() or looper immediately wakes up
@@ -1313,6 +1334,7 @@ class MidiPlayer {
             }
 
             const myRestart = ++this._restartToken;
+            this._resumeAfterUpdate = false;
 
             // If a new file is mid-load (fetch / stopPlayback / render), wait
             // for it to finish before restarting so Backspace plays the new tune
@@ -1352,6 +1374,7 @@ class MidiPlayer {
 
             // Ensure everything is reset
             this.isPlaying = false;
+            this.singlePassMode = singlePass;
             this.updatePlayButtonState();
             this.customMetronome.stop();
 
@@ -1475,10 +1498,29 @@ class MidiPlayer {
      * @returns {boolean} Whether the seamless loop took over
      */
     startSeamlessLoop(fromSec, atSec) {
-        if (!this.playbackSettings.loopEnabled) return false;
+        if (!this.playbackSettings.loopEnabled || this.singlePassMode) return false;
         const loopWindow = this.getLoopWindowSec();
         const looper = loopWindow ? this._getLooper() : null;
         return !!looper && looper.start(loopWindow, fromSec, atSec);
+    }
+
+    /**
+     * Enables or disables transient single-pass mode without altering the user's
+     * saved loop preference. When playback is already running, smoothly disengages
+     * or re-engages the seamless loop at the current position.
+     * @param {boolean} enabled
+     */
+    async setSinglePassMode(enabled) {
+        const next = Boolean(enabled);
+        if (this.singlePassMode === next) return;
+        this.singlePassMode = next;
+
+        if (!this.isPlaying || !this.playbackSettings.loopEnabled) return;
+        if (next && this.isSeamlessLoopActive()) {
+            await this._disengageLoopKeepingPosition();
+        } else if (!next && !this.isSeamlessLoopActive()) {
+            this._engageLoopAtCurrentPosition();
+        }
     }
 
     /**
@@ -1527,7 +1569,7 @@ class MidiPlayer {
         this._lastRegionBoundaryAt = now;
         this._handlingRegionBoundary = true;
         try {
-            if (this.playbackSettings.loopEnabled) {
+            if (this.playbackSettings.loopEnabled && !this.singlePassMode) {
                 const anchorMs = window.app?.renderManager?.getAnchorStartMs?.();
                 const anchorSec = (typeof anchorMs === 'number' && !isNaN(anchorMs)) ? anchorMs / 1000 : 0;
 
@@ -1541,8 +1583,11 @@ class MidiPlayer {
                     this.autoScrollManager.timingCallbacks.setProgress(anchorSec, "seconds");
                 }
             } else {
+                const wasSinglePass = this.singlePassMode;
+                this.singlePassMode = false;
                 this.stopPlayback();
                 this.updateStatusDisplay("Reached end marker");
+                this.onPlaybackFinished?.({ reason: 'region-end', singlePass: wasSinglePass });
             }
         } finally {
             this._handlingRegionBoundary = false;
@@ -1592,7 +1637,7 @@ class MidiPlayer {
         this.isPlaying = false;
         this.updatePlayButtonState();
 
-        if (this.playbackSettings.loopEnabled === true) {
+        if (this.playbackSettings.loopEnabled === true && !this.singlePassMode) {
             this.isFirstPlay = false;
 
             // Gapless fallback loop: reset auto-scroll position and restart synth
@@ -1624,6 +1669,9 @@ class MidiPlayer {
             this.onEndedCallbackActive = false;
             // Note: Metronome continues running - don't stop/restart it for seamless rhythm
         } else {
+            const wasSinglePass = this.singlePassMode;
+            this.singlePassMode = false;
+
             // The song finished, so the next play starts fresh with a count-in
             this.isFirstPlay = true;
 
@@ -1639,6 +1687,7 @@ class MidiPlayer {
 
             this.updateStatusDisplay("Playback finished");
             this.onEndedCallbackActive = false;
+            this.onPlaybackFinished?.({ reason: 'ended', singlePass: wasSinglePass });
         }
     }
 
@@ -1672,7 +1721,8 @@ class MidiPlayer {
 
             // Remember whether playback should resume once the latest update
             // completes — preserved across rapid overlapping toggles and cleared
-            // if the user explicitly stops, pauses, or loads another song.
+            // if the user explicitly stops, pauses, cancels, or loads another song.
+            const updateToken = ++this._updateToken;
             const shouldResume = this.isPlaying || this.isPreparingToPlay || this._resumeAfterUpdate;
             this._resumeAfterUpdate = shouldResume;
 
@@ -1687,6 +1737,9 @@ class MidiPlayer {
             // instead of starting playback on the newer tune's half-baked buffer.
             const ok = await this.init(visualObj);
             if (!ok) {
+                if (updateToken === this._updateToken) {
+                    this._resumeAfterUpdate = false;
+                }
                 return this.playbackSettings;
             }
 
@@ -1698,13 +1751,13 @@ class MidiPlayer {
             }
 
             // Resume playback only if still requested and nothing superseded us
-            if (this._resumeAfterUpdate) {
+            if (this._resumeAfterUpdate && updateToken === this._updateToken) {
+                this._resumeAfterUpdate = false;
                 const isConstantMetronomeMode = this.customMetronome.isConstantMode() &&
                     this.playbackSettings.metronomeOn &&
                     !this.playbackSettings.chordsOn &&
                     !this.playbackSettings.voicesOn;
                 if (isConstantMetronomeMode) {
-                    this._resumeAfterUpdate = false;
                     await this.customMetronome.start(this.lastTempo, this.lastTimeSignature);
                     if (this.autoScrollManager) this.autoScrollManager.start();
                     this.isPlaying = true;
@@ -1712,7 +1765,6 @@ class MidiPlayer {
                 } else {
                     const started = await this.startPlayback();
                     if (started) {
-                        this._resumeAfterUpdate = false;
                         this.isPlaying = true;
                         this.updatePlayButtonState();
                     }

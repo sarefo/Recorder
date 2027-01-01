@@ -15,7 +15,8 @@ class SettingsManager {
             scaleStaffVisible: false,
             scaleChordOrder: 'pitch',   // 'pitch' (C to B) or 'play' (order of appearance)
             theme: 'auto',   // 'auto' follows the OS; 'light' / 'dark' override it
-            backingSourcesByFile: {}   // per-tune backing preference: 'abc' | 'midi' | 'audio'
+            backingSourcesByFile: {},   // per-tune backing preference: 'abc' | 'midi' | 'audio'
+            recordAutoStop: true   // auto-stop air recording when the piece finishes
         };
         this.settings = {};
         this.urlParams = {};
