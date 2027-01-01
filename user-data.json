@@ -2798,13 +2798,13 @@
       "updatedAt": "2027-01-01T16:27:54.974Z"
     },
     "pop/rammstein/sonne.abc": {
-      "status": null,
+      "status": "needs-practice",
       "favorite": true,
       "notes": "",
       "lastPlayed": "2027-01-01T16:29:09.139Z",
       "playCount": 1,
       "createdAt": "2027-01-01T16:29:09.139Z",
-      "updatedAt": "2027-01-01T16:29:17.366Z"
+      "updatedAt": "2027-01-01T16:29:57.717Z"
     },
     "pop/the bangles/eternal flame.abc": {
       "status": "good",
@@ -5905,6 +5905,11 @@
       "path": "pop/rammstein/engel.abc",
       "status": "practicing",
       "at": "2027-01-01T16:27:54.974Z"
+    },
+    {
+      "path": "pop/rammstein/sonne.abc",
+      "status": "needs-practice",
+      "at": "2027-01-01T16:29:57.717Z"
     }
   ],
   "marks": {
