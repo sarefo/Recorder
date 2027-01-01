@@ -1577,12 +1577,13 @@
       "updatedAt": "2027-01-01T11:53:46.408Z"
     },
     "hong kong/it seems an old friend has returned.abc": {
-      "status": null,
-      "favorite": false,
+      "status": "needs-practice",
+      "favorite": true,
       "notes": "",
       "lastPlayed": "2027-01-01T11:53:49.640Z",
       "playCount": 1,
-      "createdAt": "2027-01-01T11:53:49.640Z"
+      "createdAt": "2027-01-01T11:53:49.640Z",
+      "updatedAt": "2027-01-01T11:54:19.488Z"
     },
     "hong kong/nan er dang zi qiang.abc": {
       "status": "needs-practice",
@@ -1592,6 +1593,15 @@
       "playCount": 1,
       "createdAt": "2027-01-01T11:17:57.094Z",
       "updatedAt": "2027-01-01T11:18:48.095Z"
+    },
+    "hong kong/next station tin hau.abc": {
+      "status": null,
+      "favorite": true,
+      "notes": "",
+      "lastPlayed": "2027-01-01T11:54:24.038Z",
+      "playCount": 1,
+      "createdAt": "2027-01-01T11:54:24.038Z",
+      "updatedAt": "2027-01-01T11:54:31.000Z"
     },
     "hong kong/shanghai bund.abc": {
       "status": "practicing",
@@ -3433,6 +3443,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "hong kong/next station tin hau.abc",
+      "timestamp": "2027-01-01T11:54:24.038Z"
+    },
+    {
       "filePath": "hong kong/it seems an old friend has returned.abc",
       "timestamp": "2027-01-01T11:53:49.640Z"
     },
@@ -3507,10 +3521,6 @@
     {
       "filePath": "japanese/koinobori.abc",
       "timestamp": "2027-01-01T10:31:23.572Z"
-    },
-    {
-      "filePath": "jazz/my funny valentine.abc",
-      "timestamp": "2027-01-01T10:31:22.200Z"
     }
   ],
   "activity": {
@@ -4427,6 +4437,7 @@
       "hong kong/han tian lei.abc": 1,
       "hong kong/it seems an old friend has returned.abc": 1,
       "hong kong/nan er dang zi qiang.abc": 2,
+      "hong kong/next station tin hau.abc": 1,
       "hong kong/shanghai bund.abc": 2,
       "hong kong/truly love you.abc": 1,
       "japanese/hana.abc": 2,
@@ -5666,6 +5677,11 @@
       "path": "hong kong/han tian lei.abc",
       "status": "needs-practice",
       "at": "2027-01-01T11:53:46.408Z"
+    },
+    {
+      "path": "hong kong/it seems an old friend has returned.abc",
+      "status": "needs-practice",
+      "at": "2027-01-01T11:54:18.089Z"
     }
   ],
   "marks": {
