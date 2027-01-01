@@ -44,6 +44,12 @@
     --color-mark-green:        #43a047;
     --color-mark-green-halo:   rgba(76, 175, 80, 0.34);
 
+    /* Inline favorite star toggle (meets >= 3:1 non-text contrast in light & dark) */
+    --color-star-empty:         #767676;
+    --color-star-filled:        #f5b301;
+    --color-star-filled-stroke: #b45309;
+    --color-star-hover-bg:      rgba(245, 179, 1, 0.14);
+
     /* ----- Colors: Neutrals (light mode) ----- */
     --color-bg:               #ffffff;
     --color-surface:          #f8f9fa;
@@ -188,6 +194,10 @@
         --color-mark-red-halo:     rgba(244, 67, 54, 0.38);
         --color-mark-green:        #66bb6a;
         --color-mark-green-halo:   rgba(76, 175, 80, 0.38);
+        --color-star-empty:         #8f969e;
+        --color-star-filled:        #fbbf24;
+        --color-star-filled-stroke: #f59e0b;
+        --color-star-hover-bg:      rgba(251, 191, 36, 0.18);
 
         --color-overlay:        rgba(0, 0, 0, 0.65);
         --color-overlay-strong: rgba(0, 0, 0, 0.85);
@@ -231,6 +241,10 @@
     --color-mark-red-halo:     rgba(244, 67, 54, 0.38);
     --color-mark-green:        #66bb6a;
     --color-mark-green-halo:   rgba(76, 175, 80, 0.38);
+    --color-star-empty:         #8f969e;
+    --color-star-filled:        #fbbf24;
+    --color-star-filled-stroke: #f59e0b;
+    --color-star-hover-bg:      rgba(251, 191, 36, 0.18);
 
     --color-overlay:        rgba(0, 0, 0, 0.65);
     --color-overlay-strong: rgba(0, 0, 0, 0.85);

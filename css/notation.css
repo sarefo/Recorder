@@ -169,8 +169,91 @@
     stroke-dasharray: 2 2;
 }
 
-#abc-notation .score-title-star {
-    fill: #f5b301;
+/* Direct inline Star / Unstar toggle button beside the score title */
+#abc-notation .score-title-star-toggle {
+    cursor: pointer;
+    outline: none;
+}
+
+#abc-notation .score-title-star-bg {
+    fill: transparent;
+    stroke: none;
+    transition:
+        fill var(--motion-fast) var(--ease-standard),
+        stroke var(--motion-fast) var(--ease-standard);
+}
+
+#abc-notation .score-title-star-icon {
+    transform-origin: 0 0;
+    transition: transform var(--motion-fast) var(--ease-standard);
+}
+
+#abc-notation .score-title-star-path {
+    fill: none;
+    stroke: var(--color-star-empty);
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    transition:
+        fill var(--motion-fast) var(--ease-standard),
+        stroke var(--motion-fast) var(--ease-standard);
+}
+
+#abc-notation .score-title-star-toggle.is-starred .score-title-star-path {
+    fill: var(--color-star-filled);
+    stroke: var(--color-star-filled-stroke);
+}
+
+#abc-notation .score-title-star-toggle:hover .score-title-star-bg {
+    fill: var(--color-star-hover-bg);
+}
+
+#abc-notation .score-title-star-toggle:hover .score-title-star-path {
+    stroke: var(--color-star-filled-stroke);
+}
+
+#abc-notation .score-title-star-toggle:hover .score-title-star-icon {
+    transform: scale(1.12);
+}
+
+#abc-notation .score-title-star-toggle:active .score-title-star-icon {
+    transform: scale(0.92);
+}
+
+#abc-notation .score-title-star-toggle:focus-visible .score-title-star-bg {
+    fill: var(--color-star-hover-bg);
+    stroke: var(--color-primary);
+    stroke-width: 2;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    #abc-notation .score-title-star-toggle.is-toggling .score-title-star-icon {
+        animation: scoreTitleStarPop 260ms var(--ease-emphasis);
+    }
+}
+
+@keyframes scoreTitleStarPop {
+    0%   { transform: scale(1); }
+    45%  { transform: scale(1.26); }
+    100% { transform: scale(1); }
+}
+
+@media (forced-colors: active) {
+    #abc-notation .score-title-star-path {
+        fill: none;
+        stroke: ButtonText;
+    }
+
+    #abc-notation .score-title-star-toggle.is-starred .score-title-star-path {
+        fill: Highlight;
+        stroke: Highlight;
+    }
+
+    #abc-notation .score-title-star-toggle:focus-visible .score-title-star-bg {
+        fill: none;
+        stroke: Highlight;
+        stroke-width: 2;
+    }
 }
 
 /* Clears the red/green marks; only drawn while the tune has some */

@@ -790,6 +790,10 @@ body.mobile-controls-active:not(.mobile-bar-hidden):not(.mobile-bar-left) {
     padding-top: calc(var(--mobile-bar-size) + env(safe-area-inset-top));
 }
 
+body.mobile-controls-active:not(.mobile-bar-hidden):not(.mobile-bar-left) #abc-notation {
+    scroll-margin-top: calc(var(--mobile-bar-size) + env(safe-area-inset-top));
+}
+
 body.mobile-controls-active.mobile-bar-left:not(.mobile-bar-hidden) {
     padding-left: calc(var(--mobile-bar-size) + env(safe-area-inset-left) + var(--space-3));
 }

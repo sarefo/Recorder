@@ -180,7 +180,11 @@
 .magnifier-svg .abcjs-composer,
 .magnifier-svg .abcjs-author,
 .magnifier-svg .abcjs-top-text,
-.magnifier-svg .abcjs-bottom-text {
+.magnifier-svg .abcjs-bottom-text,
+.magnifier-svg .score-title-mark,
+.magnifier-svg .score-title-star-toggle,
+.magnifier-svg .score-title-clear,
+.magnifier-svg .score-title-clean {
     display: none;
 }
 

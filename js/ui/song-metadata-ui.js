@@ -9,6 +9,8 @@ class SongMetadataUI {
         'mastered': '#9c27b0'
     };
 
+    static STAR_ICON_PATH = 'M12 2.5l2.92 5.92 6.53.95-4.72 4.6 1.11 6.5L12 17.4l-5.84 3.07 1.11-6.5-4.72-4.6 6.53-.95L12 2.5z';
+
     constructor(userDataManager, fileManager) {
         this.userDataManager = userDataManager;
         this.fileManager = fileManager;
@@ -69,6 +71,11 @@ class SongMetadataUI {
             // Haptic feedback
             if (navigator.vibrate) {
                 navigator.vibrate(30);
+            }
+
+            // Keep inline score title star and tag button synced if this is the open tune
+            if (filePath === this.fileManager.currentFilePath) {
+                this.updateInlineTagButton(filePath);
             }
 
             // Only refresh if we're in favorites filter (item should disappear)
@@ -840,14 +847,19 @@ class SongMetadataUI {
 
     /**
      * Update the inline tag button appearance based on current metadata
-     * @param {string} filePath - Path to the song file, or null to hide
+     * @param {string|null} filePath - Path to the song file, or null to hide
+     * @param {Object} [options={}] - Update options
+     * @param {boolean} [options.skipScoreTitle=false] - Skip rebuilding score-title controls
      */
-    updateInlineTagButton(filePath) {
+    updateInlineTagButton(filePath, options = {}) {
         const button = this._inlineTagButton || document.getElementById('inline-tag-button');
         if (!button) return;
 
         if (!filePath) {
             button.classList.add('hidden');
+            if (!options.skipScoreTitle) {
+                this.updateScoreTitleMark();
+            }
             return;
         }
 
@@ -871,8 +883,10 @@ class SongMetadataUI {
             star.textContent = songData.favorite ? '★' : '';
         }
 
-        // The mark beside the score title shows the same tags
-        this.updateScoreTitleMark();
+        // The mark and star toggle beside the score title show the same tags
+        if (!options.skipScoreTitle) {
+            this.updateScoreTitleMark();
+        }
     }
 
     /**
@@ -892,14 +906,177 @@ class SongMetadataUI {
     }
 
     /**
-     * Draws the open tune's status (colored dot) and favorite (star) just
-     * right of the score title. An untagged tune gets a hollow dot, so the
-     * title always shows that it can be tagged.
+     * Updates the visual and accessibility state of the inline score-title
+     * star toggle button without rebuilding the SVG group.
+     * @param {SVGElement} starButton - The `.score-title-star-toggle` group
+     * @param {boolean} isStarred - Whether the tune is currently starred
+     */
+    applyScoreTitleStarState(starButton, isStarred) {
+        if (!starButton) return;
+        const starred = isStarred === true;
+        const label = starred ? 'Unstar tune' : 'Star tune';
+
+        starButton.classList.toggle('is-starred', starred);
+        starButton.setAttribute('aria-pressed', String(starred));
+        starButton.setAttribute('aria-label', label);
+        starButton.setAttribute('title', label);
+        starButton.dataset.starred = String(starred);
+
+        const svgTitle = starButton.querySelector('title');
+        if (svgTitle) {
+            svgTitle.textContent = label;
+        }
+    }
+
+    /**
+     * Creates the direct inline Star / Unstar SVG toggle button placed beside
+     * the engraved score title. Tapping or pressing Enter/Space toggles the
+     * tune's favorite status immediately without opening the title popup.
+     * @param {string} filePath - Path to the open tune file
+     * @param {number} cx - Horizontal center in SVG coordinates
+     * @param {number} cy - Vertical center in SVG coordinates
+     * @param {number} radius - Base scale unit derived from title height
+     * @param {number} hitWidth - Width of the invisible tap target in SVG units
+     * @param {number} hitHeight - Height of the invisible tap target in SVG units
+     * @param {boolean} isStarred - Initial favorite state
+     * @returns {SVGGElement} The interactive star toggle group
+     */
+    createScoreTitleStarButton(filePath, cx, cy, radius, hitWidth, hitHeight, isStarred) {
+        const svgNs = 'http://www.w3.org/2000/svg';
+        const starButton = document.createElementNS(svgNs, 'g');
+        starButton.setAttribute('class', 'score-title-star-toggle');
+        starButton.setAttribute('role', 'button');
+        starButton.setAttribute('tabindex', '0');
+
+        const svgTitle = document.createElementNS(svgNs, 'title');
+        starButton.appendChild(svgTitle);
+
+        // Local coordinate group centered at (cx, cy) so hover/tap scale
+        // animations stay anchored on (0, 0) in every SVG engine
+        const anchorGroup = document.createElementNS(svgNs, 'g');
+        anchorGroup.setAttribute('transform', `translate(${cx}, ${cy})`);
+
+        const bg = document.createElementNS(svgNs, 'circle');
+        bg.setAttribute('cx', '0');
+        bg.setAttribute('cy', '0');
+        bg.setAttribute('r', radius * 1.9);
+        bg.setAttribute('class', 'score-title-star-bg');
+        anchorGroup.appendChild(bg);
+
+        const starSize = radius * 2.8;
+        const iconScale = starSize / 24;
+        const iconGroup = document.createElementNS(svgNs, 'g');
+        iconGroup.setAttribute('class', 'score-title-star-icon');
+        iconGroup.setAttribute('aria-hidden', 'true');
+
+        const starPath = document.createElementNS(svgNs, 'path');
+        starPath.setAttribute('class', 'score-title-star-path');
+        starPath.setAttribute('d', SongMetadataUI.STAR_ICON_PATH);
+        starPath.setAttribute('transform', `scale(${iconScale}) translate(-12, -12)`);
+        iconGroup.appendChild(starPath);
+        anchorGroup.appendChild(iconGroup);
+
+        const hit = document.createElementNS(svgNs, 'rect');
+        hit.setAttribute('class', 'score-title-star-hit');
+        hit.setAttribute('x', -hitWidth / 2);
+        hit.setAttribute('y', -hitHeight / 2);
+        hit.setAttribute('width', hitWidth);
+        hit.setAttribute('height', hitHeight);
+        hit.setAttribute('fill', 'transparent');
+        hit.setAttribute('stroke', 'none');
+        anchorGroup.appendChild(hit);
+
+        starButton.appendChild(anchorGroup);
+
+        this.applyScoreTitleStarState(starButton, isStarred);
+
+        const toggleStar = (e) => {
+            e.stopPropagation();
+            try {
+                const activePath = this.fileManager.currentFilePath;
+                if (!activePath) return;
+
+                // Close any open title popup so it cannot display stale state
+                const openMenu = document.querySelector('.file-context-menu');
+                if (openMenu) {
+                    if (typeof openMenu._closePopup === 'function') openMenu._closePopup();
+                    else openMenu.remove();
+                }
+
+                const nextStarred = this.userDataManager.toggleFavorite(activePath);
+                this.applyScoreTitleStarState(starButton, nextStarred);
+
+                // Brief visual pop without rebuilding the element (preserves focus)
+                clearTimeout(starButton._popTimer);
+                starButton.classList.remove('is-toggling');
+                void starButton.getBoundingClientRect();
+                starButton.classList.add('is-toggling');
+                starButton._popTimer = setTimeout(() => {
+                    starButton.classList.remove('is-toggling');
+                }, 280);
+
+                if (navigator.vibrate) {
+                    navigator.vibrate(20);
+                }
+
+                // Sync the overlay tag button without tearing down the score star
+                this.updateInlineTagButton(activePath, { skipScoreTitle: true });
+
+                // If the files dialog is open in the background, sync its row too
+                const fileItem = document.querySelector(`.file-item[data-file="${CSS.escape(activePath)}"]`);
+                if (fileItem) {
+                    if (this.fileManager.currentFilter === 'favorites') {
+                        const filesList = document.querySelector('.files-list');
+                        if (filesList) {
+                            const expandedFolders = this.saveExpandedFolders();
+                            this.fileManager.populateFilesList(filesList);
+                            this.restoreExpandedFolders(expandedFolders);
+                        }
+                    } else {
+                        this.refreshFileItem(activePath, fileItem);
+                    }
+                }
+            } catch (error) {
+                console.error('Error toggling tune star:', error);
+            }
+        };
+
+        starButton.addEventListener('click', toggleStar);
+        starButton.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter') {
+                e.preventDefault();
+                toggleStar(e);
+            } else if (e.key === ' ') {
+                e.preventDefault();
+                e.stopPropagation();
+            }
+        });
+        starButton.addEventListener('keyup', (e) => {
+            if (e.key === ' ') {
+                e.preventDefault();
+                toggleStar(e);
+            }
+        });
+        // Prevent long-press / right-click on the star from triggering the title popup
+        starButton.addEventListener('contextmenu', (e) => {
+            e.preventDefault();
+            e.stopPropagation();
+        });
+
+        return starButton;
+    }
+
+    /**
+     * Draws the open tune's status (colored dot), direct star toggle button,
+     * and action controls just right of the score title. An untagged tune gets
+     * a hollow dot so the title always shows that it can be tagged.
      */
     updateScoreTitleMark() {
         const title = document.querySelector('#abc-notation .abcjs-title.score-title-taggable');
-        document.querySelectorAll('#abc-notation .score-title-mark, #abc-notation .score-title-clear, #abc-notation .score-title-clean')
-            .forEach(m => m.remove());
+        document.querySelectorAll(
+            '#abc-notation .score-title-mark, #abc-notation .score-title-star-toggle, ' +
+            '#abc-notation .score-title-clear, #abc-notation .score-title-clean'
+        ).forEach(m => m.remove());
         const filePath = this.fileManager.currentFilePath;
         if (!title || !filePath) return;
 
@@ -911,102 +1088,145 @@ class SongMetadataUI {
             return;
         }
 
-        const songData = this.userDataManager.getSongData(filePath);
-        const color = SongMetadataUI.STATUS_COLORS[songData.status];
-        const svgNs = 'http://www.w3.org/2000/svg';
-        const radius = Math.max(5, bbox.height * 0.22);
-        const cx = bbox.x + bbox.width + radius * 3;
-        const cy = bbox.y + bbox.height / 2;
+        try {
+            const songData = this.userDataManager.getSongData(filePath);
+            const color = SongMetadataUI.STATUS_COLORS[songData.status];
+            const svgNs = 'http://www.w3.org/2000/svg';
+            const radius = Math.max(5, bbox.height * 0.22);
+            const titleRight = bbox.x + bbox.width;
+            const cy = bbox.y + bbox.height / 2;
+            const hitHeight = Math.max(bbox.height + 16, 44);
+            const hitY = cy - hitHeight / 2;
+            const starSize = radius * 2.8;
 
-        const mark = document.createElementNS(svgNs, 'g');
-        mark.setAttribute('class', 'score-title-mark');
+            const svg = title.ownerSVGElement;
+            const vbWidth = svg?.viewBox?.baseVal?.width || 0;
+            const svgRenderedW = svg ? svg.getBoundingClientRect().width : 0;
+            const svgScale = (vbWidth > 0 && svgRenderedW > 0) ? (svgRenderedW / vbWidth) : 1;
+            // Ensure the star tap target is at least 26 CSS px wide even when the SVG scales down
+            const minStarHitW = Math.max(radius * 4.4, Math.ceil(26 / Math.max(svgScale, 0.5)));
 
-        const dot = document.createElementNS(svgNs, 'circle');
-        dot.setAttribute('cx', cx);
-        dot.setAttribute('cy', cy);
-        dot.setAttribute('r', radius);
-        dot.setAttribute('class', color ? 'score-title-dot' : 'score-title-dot untagged');
-        if (color) dot.setAttribute('fill', color);
-        mark.appendChild(dot);
+            let dotX = titleRight + radius * 1.9;
+            let dotHitHalf = radius * 1.35;
+            let starX = dotX + Math.max(radius * 3.8, dotHitHalf + minStarHitW / 2 + 0.5);
+            let starOnLeft = false;
 
-        if (songData.favorite) {
-            const star = document.createElementNS(svgNs, 'text');
-            star.setAttribute('x', cx + radius * 1.4);
-            star.setAttribute('y', cy);
-            star.setAttribute('class', 'score-title-star');
-            star.setAttribute('font-size', radius * 2.6);
-            star.setAttribute('dominant-baseline', 'central');
-            star.setAttribute('stroke', 'none');
-            star.textContent = '★';
-            mark.appendChild(star);
-        }
+            // Keep the star button unclipped inside the SVG viewBox on ultra-long titles
+            if (vbWidth > 0 && starX + starSize / 2 + 2 > vbWidth) {
+                const compactDotX = titleRight + radius * 1.7;
+                const compactStarX = compactDotX + radius * 3.4;
+                if (compactStarX + starSize / 2 + 2 <= vbWidth) {
+                    dotX = compactDotX;
+                    dotHitHalf = radius * 1.25;
+                    starX = compactStarX;
+                } else if (bbox.x >= starSize + radius * 2) {
+                    starX = bbox.x - radius * 2.4;
+                    starOnLeft = true;
+                }
+            }
 
-        // Padded transparent rect so a finger tap lands reliably
-        const hit = document.createElementNS(svgNs, 'rect');
-        hit.setAttribute('x', cx - radius * 2.5);
-        hit.setAttribute('y', bbox.y - 4);
-        hit.setAttribute('width', radius * (songData.favorite ? 7.5 : 4.5));
-        hit.setAttribute('height', bbox.height + 8);
-        hit.setAttribute('fill', 'transparent');
-        hit.setAttribute('stroke', 'none');
-        mark.appendChild(hit);
+            const mark = document.createElementNS(svgNs, 'g');
+            mark.setAttribute('class', 'score-title-mark');
 
-        this.bindScoreTagMenu(mark);
-        title.parentNode.insertBefore(mark, title.nextSibling);
+            const dot = document.createElementNS(svgNs, 'circle');
+            dot.setAttribute('cx', dotX);
+            dot.setAttribute('cy', cy);
+            dot.setAttribute('r', radius);
+            dot.setAttribute('class', color ? 'score-title-dot' : 'score-title-dot untagged');
+            if (color) dot.setAttribute('fill', color);
+            mark.appendChild(dot);
 
-        // Buttons after the tags, left to right
-        let x = cx + radius * (songData.favorite ? 7.6 : 4.8);
-        let anchor = mark;
-
-        // With red or green marks on the tune, a button beside the tags clears them
-        const marked = document.querySelectorAll(
-            '.note-marker-zone[data-state="red"], .note-marker-zone[data-state="green"]').length;
-        if (marked) {
-            const clear = document.createElementNS(svgNs, 'g');
-            clear.setAttribute('class', 'score-title-clear');
-
-            const label = document.createElementNS(svgNs, 'title');
-            label.textContent = 'Clear all marks on this tune';
-            clear.appendChild(label);
-
-            const ring = document.createElementNS(svgNs, 'circle');
-            ring.setAttribute('cx', x);
-            ring.setAttribute('cy', cy);
-            ring.setAttribute('r', radius * 1.15);
-            ring.setAttribute('class', 'score-title-clear-shape');
-            clear.appendChild(ring);
-
-            const cross = document.createElementNS(svgNs, 'path');
-            const arm = radius * 0.5;
-            cross.setAttribute('d', `M${x - arm},${cy - arm}L${x + arm},${cy + arm}M${x + arm},${cy - arm}L${x - arm},${cy + arm}`);
-            cross.setAttribute('class', 'score-title-clear-shape');
-            clear.appendChild(cross);
-
+            // Padded transparent rect so a finger tap lands reliably without overlapping the star
             const hit = document.createElementNS(svgNs, 'rect');
-            hit.setAttribute('x', x - radius * 2);
-            hit.setAttribute('y', bbox.y - 4);
-            hit.setAttribute('width', radius * 4);
-            hit.setAttribute('height', bbox.height + 8);
+            hit.setAttribute('x', dotX - dotHitHalf);
+            hit.setAttribute('y', hitY);
+            hit.setAttribute('width', dotHitHalf * 2);
+            hit.setAttribute('height', hitHeight);
             hit.setAttribute('fill', 'transparent');
             hit.setAttribute('stroke', 'none');
-            clear.appendChild(hit);
+            mark.appendChild(hit);
 
-            clear.addEventListener('click', (e) => {
-                e.stopPropagation();
-                const cleared = this.fileManager.player.markTracker.clearAll();
-                Utils.showFeedback(cleared ? `Cleared ${cleared} marked note${cleared === 1 ? '' : 's'}` : 'No marked notes');
-            });
-            // The score treats long-press and right-click as its own gestures
-            clear.addEventListener('contextmenu', (e) => {
-                e.preventDefault();
-                e.stopPropagation();
-            });
-            mark.parentNode.insertBefore(clear, mark.nextSibling);
-            anchor = clear;
-            x += radius * 4.2;
+            this.bindScoreTagMenu(mark);
+            title.parentNode.insertBefore(mark, title.nextSibling);
+
+            // Direct Star / Unstar toggle button (never opens the title popup)
+            const maxStarHitW = starOnLeft
+                ? Math.max(starSize + 6, bbox.x * 1.8)
+                : (starX - (dotX + dotHitHalf) - 0.5) * 2;
+            const starHitWidth = Math.max(starSize + 4, Math.min(minStarHitW, maxStarHitW));
+            const starButton = this.createScoreTitleStarButton(
+                filePath,
+                starX,
+                cy,
+                radius,
+                starHitWidth,
+                hitHeight,
+                songData.favorite === true
+            );
+
+            let anchor = mark;
+            let x;
+            if (starOnLeft) {
+                title.parentNode.insertBefore(starButton, title);
+                x = dotX + dotHitHalf + radius * 2.1;
+            } else {
+                mark.parentNode.insertBefore(starButton, mark.nextSibling);
+                anchor = starButton;
+                x = starX + Math.max(radius * 3.8, starHitWidth / 2 + radius * 1.5);
+            }
+
+            // With red or green marks on the tune, a button beside the tags clears them
+            const marked = document.querySelectorAll(
+                '.note-marker-zone[data-state="red"], .note-marker-zone[data-state="green"]').length;
+            if (marked) {
+                const clear = document.createElementNS(svgNs, 'g');
+                clear.setAttribute('class', 'score-title-clear');
+
+                const label = document.createElementNS(svgNs, 'title');
+                label.textContent = 'Clear all marks on this tune';
+                clear.appendChild(label);
+
+                const ring = document.createElementNS(svgNs, 'circle');
+                ring.setAttribute('cx', x);
+                ring.setAttribute('cy', cy);
+                ring.setAttribute('r', radius * 1.15);
+                ring.setAttribute('class', 'score-title-clear-shape');
+                clear.appendChild(ring);
+
+                const cross = document.createElementNS(svgNs, 'path');
+                const arm = radius * 0.5;
+                cross.setAttribute('d', `M${x - arm},${cy - arm}L${x + arm},${cy + arm}M${x + arm},${cy - arm}L${x - arm},${cy + arm}`);
+                cross.setAttribute('class', 'score-title-clear-shape');
+                clear.appendChild(cross);
+
+                const clearHit = document.createElementNS(svgNs, 'rect');
+                clearHit.setAttribute('x', x - radius * 1.45);
+                clearHit.setAttribute('y', bbox.y - 4);
+                clearHit.setAttribute('width', radius * 2.9);
+                clearHit.setAttribute('height', bbox.height + 8);
+                clearHit.setAttribute('fill', 'transparent');
+                clearHit.setAttribute('stroke', 'none');
+                clear.appendChild(clearHit);
+
+                clear.addEventListener('click', (e) => {
+                    e.stopPropagation();
+                    const cleared = this.fileManager.player.markTracker.clearAll();
+                    Utils.showFeedback(cleared ? `Cleared ${cleared} marked note${cleared === 1 ? '' : 's'}` : 'No marked notes');
+                });
+                // The score treats long-press and right-click as its own gestures
+                clear.addEventListener('contextmenu', (e) => {
+                    e.preventDefault();
+                    e.stopPropagation();
+                });
+                anchor.parentNode.insertBefore(clear, anchor.nextSibling);
+                anchor = clear;
+                x += radius * 4.0;
+            }
+
+            this.addCleanRunButton(anchor, x, cy, radius, bbox);
+        } catch (error) {
+            console.error('Error updating score title controls:', error);
         }
-
-        this.addCleanRunButton(anchor, x, cy, radius, bbox);
     }
 
     /**
