@@ -401,6 +401,7 @@ class AbcPlayer {
         const notes = this.notationParser.extractCleanedNotes();
         const abcContainer = document.getElementById('abc-notation');
         this.diagramRenderer.addFingeringDiagrams(abcContainer, notes);
+        this.sheetMagnifier?.refreshFingering();
     }
 
     /**
@@ -408,6 +409,7 @@ class AbcPlayer {
      */
     hideFingeringDiagrams() {
         this.diagramRenderer.clearFingeringDiagrams();
+        this.sheetMagnifier?.refreshFingering();
     }
 
     /**

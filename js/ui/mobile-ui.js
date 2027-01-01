@@ -474,8 +474,10 @@ class MobileUI {
         if (positionButton) {
             // Shows the layout the button switches TO
             const toLeft = this.barPosition !== 'left';
+            const posLabel = toLeft ? 'Move bar to the left edge' : 'Move bar to the top';
             positionButton.innerHTML = toLeft ? MobileUI.ICONS.barLeft : MobileUI.ICONS.barTop;
-            positionButton.title = toLeft ? 'Move bar to the left edge' : 'Move bar to the top';
+            positionButton.title = posLabel;
+            positionButton.setAttribute('aria-label', posLabel);
         }
 
         const body = document.body;
@@ -570,9 +572,13 @@ class MobileUI {
     createIconButton(id, icon, title, onClick) {
         const button = document.createElement('button');
         button.id = id;
+        button.type = 'button';
         button.className = 'mobile-icon-button';
         button.innerHTML = icon;
         button.title = title;
+        if (title) {
+            button.setAttribute('aria-label', title);
+        }
         button.addEventListener('click', onClick);
         return button;
     }
@@ -685,6 +691,7 @@ class MobileUI {
         shortcutsButton.type = 'button';
         shortcutsButton.textContent = '⌨';
         shortcutsButton.title = 'Keyboard shortcuts (?)';
+        shortcutsButton.setAttribute('aria-label', 'Keyboard shortcuts');
         shortcutsButton.addEventListener('click', () => {
             this.setOverlayOpen(false);
             player.toggleShortcutsHelp();

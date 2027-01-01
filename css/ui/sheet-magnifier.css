@@ -8,6 +8,7 @@
 
 :root {
     --magnifier-strip-height: 168px;
+    --magnifier-strip-height-fingering: 214px;
     --magnifier-playhead-color: #ff6b35;
 }
 
@@ -15,6 +16,7 @@
 
 #mobile-overlay .magnifier-control {
     display: flex;
+    flex-wrap: wrap;
     align-items: center;
     flex: 1 1 auto;
     gap: var(--space-1);
@@ -26,8 +28,8 @@
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    width: 26px;
-    height: 26px;
+    width: 24px;
+    height: 24px;
     color: var(--color-text-muted);
     flex-shrink: 0;
 }
@@ -40,8 +42,9 @@
 }
 
 #mobile-overlay .magnifier-control button {
-    flex: 1 1 0;
-    min-width: 48px;
+    flex: 1 1 44px;
+    min-width: 44px;
+    padding: 0 var(--space-1);
     font-weight: var(--font-weight-semibold);
 }
 
@@ -72,14 +75,97 @@
 }
 
 .magnifier-svg {
+    position: relative;
+    z-index: 1;
     display: block;
     width: 100%;
     height: 100%;
     pointer-events: none;
 }
 
+/* Mirrored SVG fingering diagrams inside the cloned score SVG */
+.magnifier-fingering-layer {
+    pointer-events: none;
+}
+
+.magnifier-fingering-line {
+    display: none;
+}
+
+.magnifier-fingering-line.is-active {
+    display: inline;
+}
+
+.magnifier-fingering-card-bg {
+    fill: rgba(240, 240, 180, 0.94);
+    stroke: rgba(0, 0, 0, 0.22);
+    stroke-width: 0.6;
+}
+
+.magnifier-fingering-card[data-state="red"] .magnifier-fingering-card-bg {
+    fill: rgba(255, 200, 150, 0.95);
+    stroke: var(--color-mark-red);
+    stroke-width: 0.85;
+}
+
+.magnifier-fingering-card[data-state="green"] .magnifier-fingering-card-bg {
+    fill: rgba(144, 214, 144, 0.92);
+    stroke: var(--color-mark-green);
+    stroke-width: 0.85;
+}
+
+.magnifier-fingering-card.baroque-diff .magnifier-fingering-card-bg {
+    stroke: var(--color-baroque-diff);
+    stroke-width: 1.35;
+}
+
+.magnifier-fingering-card.magnifier-playing .magnifier-fingering-card-bg {
+    stroke: var(--magnifier-playhead-color);
+    stroke-width: 1.55;
+}
+
+.magnifier-fingering-hole-open {
+    fill: rgba(255, 255, 255, 0.6);
+    stroke: #111111;
+    stroke-width: 0.62;
+}
+
+.magnifier-fingering-hole-closed {
+    fill: #111111;
+    stroke: #111111;
+    stroke-width: 0.62;
+}
+
+.magnifier-fingering-hole-thumb {
+    fill: #777777;
+    stroke: #111111;
+    stroke-width: 0.62;
+}
+
+.magnifier-fingering-hole-half-bg {
+    fill: rgba(255, 255, 255, 0.85);
+    stroke: #111111;
+    stroke-width: 0.62;
+}
+
+.magnifier-fingering-hole-half-fill {
+    fill: #111111;
+}
+
+.magnifier-fingering-hole-half-fill.is-thumb {
+    fill: #777777;
+}
+
+.magnifier-fingering-hole-outline {
+    fill: none;
+    stroke: #111111;
+    stroke-width: 0.62;
+}
+
 /* Hide header/tempo/footer text inside the magnified view so stray
    metronome markings (e.g. ♩ = 150) don't clip into the top of line 1. */
+.magnifier-svg .abcjs-meta-top,
+.magnifier-svg .abcjs-meta-bottom,
 .magnifier-svg .abcjs-tempo,
 .magnifier-svg .abcjs-title,
 .magnifier-svg .abcjs-subtitle,
@@ -88,6 +174,16 @@
 .magnifier-svg .abcjs-top-text,
 .magnifier-svg .abcjs-bottom-text {
     display: none;
+}
+
+/* Show only the active staff line inside the magnifier so adjacent staff
+   lines, low stems, or next-line chords never peek into the top/bottom edges. */
+.magnifier-svg.magnifier-line-isolated .abcjs-staff-wrapper {
+    display: none;
+}
+
+.magnifier-svg.magnifier-line-isolated .abcjs-staff-wrapper.magnifier-active-line {
+    display: inline;
 }
 
 /* Mirrored active note highlight inside the cloned SVG (separate class from
@@ -106,6 +202,7 @@
 
 .magnifier-playhead {
     position: absolute;
+    z-index: 0;
     top: 6px;
     bottom: 6px;
     left: 0;
@@ -156,6 +253,7 @@
 .magnifier-edge-fade {
     display: none;
     position: absolute;
+    z-index: 2;
     top: 0;
     bottom: 0;
     width: 28px;
@@ -306,6 +404,10 @@
     box-shadow: var(--shadow-md);
 }
 
+.sheet-magnifier[data-mode="strip"].has-fingering {
+    height: var(--magnifier-strip-height-fingering);
+}
+
 body.mobile-controls-active.mobile-bar-left:not(.mobile-bar-hidden) .sheet-magnifier[data-mode="strip"] {
     top: env(safe-area-inset-top);
     left: calc(var(--mobile-bar-size) + 1px + env(safe-area-inset-left));
@@ -369,6 +471,10 @@ body.mobile-controls-active.magnifier-strip-active.mobile-bar-hidden .scale-ribb
     will-change: transform;
 }
 
+.sheet-magnifier[data-mode="loupe"].has-fingering {
+    height: 230px;
+}
+
 .sheet-magnifier[data-mode="loupe"] .magnifier-playhead {
     top: 8px;
     bottom: 8px;
@@ -393,12 +499,17 @@ body.mobile-controls-active.magnifier-strip-active.mobile-bar-hidden .scale-ribb
 @media (max-height: 500px) {
     :root {
         --magnifier-strip-height: 128px;
+        --magnifier-strip-height-fingering: 158px;
     }
 
     .sheet-magnifier[data-mode="loupe"] {
         width: 324px;
         height: 166px;
         border-radius: 16px;
+    }
+
+    .sheet-magnifier[data-mode="loupe"].has-fingering {
+        height: 194px;
     }
 
     .magnifier-hud {
@@ -416,12 +527,17 @@ body.mobile-controls-active.magnifier-strip-active.mobile-bar-hidden .scale-ribb
 @media (max-width: 480px) {
     :root {
         --magnifier-strip-height: 146px;
+        --magnifier-strip-height-fingering: 186px;
     }
 
     .sheet-magnifier[data-mode="loupe"] {
         width: min(324px, calc(100vw - 24px));
         height: 162px;
         border-radius: 16px;
+    }
+
+    .sheet-magnifier[data-mode="loupe"].has-fingering {
+        height: 198px;
     }
 }
 

@@ -264,8 +264,9 @@ body.mobile-bar-left .mobile-overlay {
     margin: auto;
     width: 100%;
     max-width: 680px;
+    min-width: 0;
     display: grid;
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     gap: var(--space-3);
     padding: var(--space-4);
     background-color: var(--color-bg);
@@ -274,9 +275,30 @@ body.mobile-bar-left .mobile-overlay {
     box-shadow: var(--shadow-xl);
 }
 
+#mobile-overlay .mobile-overlay-content > * {
+    min-width: 0;
+}
+
+@media (max-width: 480px) {
+    .mobile-overlay {
+        padding: calc(var(--mobile-bar-size) + env(safe-area-inset-top) + var(--space-2))
+                 var(--space-2) var(--space-2);
+    }
+
+    body.mobile-bar-left .mobile-overlay {
+        padding: var(--space-2) var(--space-2) var(--space-2)
+                 calc(var(--mobile-bar-size) + env(safe-area-inset-left) + var(--space-2));
+    }
+
+    .mobile-overlay-content {
+        padding: var(--space-3);
+        gap: var(--space-2);
+    }
+}
+
 @media (min-width: 560px) {
     .mobile-overlay-content {
-        grid-template-columns: 1fr 1fr;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
     #mobile-overlay .mobile-overlay-wide {
@@ -296,8 +318,8 @@ body.mobile-bar-left .mobile-overlay {
     }
 
     .mobile-overlay-content {
-        max-width: 820px;
-        grid-template-columns: repeat(3, 1fr);
+        max-width: 860px;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
         gap: var(--space-2);
         padding: var(--space-2);
     }
@@ -305,6 +327,7 @@ body.mobile-bar-left .mobile-overlay {
     #mobile-overlay .mobile-overlay-group {
         min-height: 46px;
         padding: var(--space-1);
+        gap: var(--space-1);
     }
 
     #mobile-overlay .mobile-overlay-group button {
@@ -315,10 +338,12 @@ body.mobile-bar-left .mobile-overlay {
 
 #mobile-overlay .mobile-overlay-group {
     display: flex;
-    flex-wrap: nowrap;
+    flex-wrap: wrap;
     align-items: center;
     gap: var(--space-2);
     width: auto;
+    min-width: 0;
+    max-width: 100%;
     min-height: 64px;
     margin: 0;
     padding: var(--space-2);
@@ -326,6 +351,14 @@ body.mobile-bar-left .mobile-overlay {
     border: 1px solid var(--color-border);
     border-radius: var(--radius-md);
     box-shadow: none;
+}
+
+@media (max-width: 480px) {
+    #mobile-overlay .mobile-overlay-group {
+        gap: 6px;
+        padding: 6px;
+        min-height: 58px;
+    }
 }
 
 #mobile-overlay .mobile-overlay-group button {
@@ -346,28 +379,61 @@ body.mobile-bar-left .mobile-overlay {
     transform: none;
 }
 
-/* Single-glyph buttons: match the 24px SVG icons beside them */
-/* Last row: settings and reload on their own, then copy / paste / share */
+/* Last row: compact icon buttons for settings/reload beside compact copy/paste/share
+   (plus multi-tune navigation when present). Wraps cleanly on ultra-narrow viewports. */
 #mobile-overlay .mobile-overlay-split {
     display: flex;
+    flex-wrap: wrap;
     gap: var(--space-3);
     min-width: 0;
 }
 
+@media (max-width: 480px) {
+    #mobile-overlay .mobile-overlay-split {
+        gap: var(--space-2);
+    }
+}
+
+#mobile-overlay .mobile-overlay-split > .mobile-overlay-group:first-child {
+    flex: 0 1 auto;
+}
+
 #mobile-overlay .mobile-overlay-split > .mobile-overlay-group:last-child {
-    flex: 1 1 0;
+    flex: 1 1 160px;
     min-width: 0;
 }
 
 #mobile-overlay #settings-button,
 #mobile-overlay #reload-button {
-    flex: 0 0 64px;
+    flex: 0 0 48px;
+    min-width: 44px;
+    padding: 0;
+}
+
+#mobile-overlay #copy-button,
+#mobile-overlay #paste-button,
+#mobile-overlay #share-button {
+    flex: 1 1 44px;
+    min-width: 44px;
+    padding: 0;
+}
+
+@media (max-width: 480px) {
+    #mobile-overlay #settings-button,
+    #mobile-overlay #reload-button {
+        flex: 0 0 44px;
+    }
 }
 
 #mobile-overlay #settings-button svg,
-#mobile-overlay #reload-button svg {
-    width: 24px;
-    height: 24px;
+#mobile-overlay #reload-button svg,
+#mobile-overlay #copy-button svg,
+#mobile-overlay #paste-button svg,
+#mobile-overlay #share-button svg {
+    width: 22px;
+    height: 22px;
+    display: block;
+    pointer-events: none;
 }
 
 #mobile-overlay #theme-toggle,
@@ -383,6 +449,19 @@ body.mobile-bar-left .mobile-overlay {
     min-width: 0;
     max-width: none;
     padding: 0 var(--space-2);
+}
+
+@media (max-width: 480px) {
+    #mobile-overlay .tempo-control {
+        gap: var(--space-2);
+        padding: 0 var(--space-1);
+    }
+}
+
+#mobile-overlay .tempo-control .tempo-nudge {
+    flex: 0 0 38px;
+    min-width: 38px;
+    padding: 0;
 }
 
 #mobile-overlay .tempo-control label {
@@ -426,7 +505,8 @@ body.mobile-bar-left .mobile-overlay {
 /* Prev / count / next inside a multi-tune file; tune-navigation.css
    collapses the wrapper when the file has a single tune */
 #mobile-overlay .tune-navigation {
-    flex: 1.5 1 0;
+    flex: 1 1 auto;
+    min-width: 0;
     margin-left: 0;
     gap: var(--space-1);
 }
@@ -711,11 +791,12 @@ body.mobile-controls-active #midi-status {
     flex: 1 1 auto;
     gap: var(--space-1);
     width: 100%;
+    min-width: 0;
 }
 
 #mobile-overlay .backing-source-control button {
     flex: 1 1 0;
-    min-width: 68px;
+    min-width: 56px;
     font-weight: 600;
 }
 

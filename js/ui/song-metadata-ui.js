@@ -815,8 +815,10 @@ class SongMetadataUI {
     createInlineTagButton() {
         const button = document.createElement('button');
         button.id = 'inline-tag-button';
+        button.type = 'button';
         button.className = 'inline-tag-button hidden';
         button.title = 'Song tags';
+        button.setAttribute('aria-label', 'Song tags');
 
         // Star indicator (shown when favorited)
         const star = document.createElement('span');
