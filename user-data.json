@@ -3233,6 +3233,14 @@
       "createdAt": "2026-12-29T06:00:53.123Z",
       "updatedAt": "2026-12-29T06:01:01.812Z"
     },
+    "unsorted/dota/alles dur.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": "2027-01-01T10:56:02.295Z",
+      "playCount": 1,
+      "createdAt": "2027-01-01T10:56:02.295Z"
+    },
     "unsorted/people united.abc": {
       "status": "practicing",
       "favorite": true,
@@ -3319,6 +3327,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "unsorted/dota/alles dur.abc",
+      "timestamp": "2027-01-01T10:56:02.295Z"
+    },
+    {
       "filePath": "classical/schubert/forelle.abc",
       "timestamp": "2027-01-01T10:53:32.266Z"
     },
@@ -3393,10 +3405,6 @@
     {
       "filePath": "tv/the waltons.abc",
       "timestamp": "2027-01-01T07:48:51.498Z"
-    },
-    {
-      "filePath": "pop/derniere danse.abc",
-      "timestamp": "2027-01-01T07:42:52.333Z"
     }
   ],
   "activity": {
@@ -4313,6 +4321,7 @@
       "pop/derniere danse.abc": 2,
       "pop/jamiroquai/canned heat.abc": 1,
       "pop/mad world.abc": 1,
+      "unsorted/dota/alles dur.abc": 1,
       "unsorted/people united.abc": 3,
       "yiddish/daloy politsey.abc": 1,
       "yiddish/dos kelbl.abc": 2,
