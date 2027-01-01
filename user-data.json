@@ -291,8 +291,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-12-28T04:22:50.846Z",
-      "playCount": 29,
+      "lastPlayed": "2027-01-01T10:37:07.806Z",
+      "playCount": 30,
       "createdAt": "2026-07-31T10:42:24.803Z"
     },
     "classical/bach/adams_fall.abc": {
@@ -3319,6 +3319,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "chinese/zou xikou.abc",
+      "timestamp": "2027-01-01T10:37:07.806Z"
+    },
+    {
       "filePath": "philippine/bahay kubo.abc",
       "timestamp": "2027-01-01T10:35:33.264Z"
     },
@@ -3393,10 +3397,6 @@
     {
       "filePath": "pop/mad world.abc",
       "timestamp": "2027-01-01T07:40:58.008Z"
-    },
-    {
-      "filePath": "occitan/la cambo me fai mau.abc",
-      "timestamp": "2027-01-01T07:02:45.335Z"
     }
   ],
   "activity": {
@@ -4301,6 +4301,7 @@
     "2027-01-01": {
       "austrian/es wird scho gleich dumpa.abc": 3,
       "breton/toutouic.abc": 6,
+      "chinese/zou xikou.abc": 2,
       "film/angel heart/girl of my dreams.abc": 7,
       "film/angel heart/the right key but the wrong keyhole.abc": 2,
       "japanese/hana.abc": 1,
