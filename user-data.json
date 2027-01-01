@@ -1523,12 +1523,21 @@
       "createdAt": "2026-12-29T06:22:26.540Z"
     },
     "hong kong/below the lion rock.abc": {
-      "status": null,
-      "favorite": false,
+      "status": "needs-practice",
+      "favorite": true,
       "notes": "",
       "lastPlayed": "2027-01-01T11:13:27.556Z",
       "playCount": 1,
-      "createdAt": "2027-01-01T11:13:27.556Z"
+      "createdAt": "2027-01-01T11:13:27.556Z",
+      "updatedAt": "2027-01-01T11:15:29.769Z"
+    },
+    "hong kong/boundless oceans vast skies.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": "2027-01-01T11:15:34.609Z",
+      "playCount": 1,
+      "createdAt": "2027-01-01T11:15:34.609Z"
     },
     "hungarian/tavaszi szel vizet araszt.abc": {
       "status": "good",
@@ -3353,6 +3362,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "hong kong/boundless oceans vast skies.abc",
+      "timestamp": "2027-01-01T11:15:34.609Z"
+    },
+    {
       "filePath": "hong kong/below the lion rock.abc",
       "timestamp": "2027-01-01T11:13:27.556Z"
     },
@@ -3427,10 +3440,6 @@
     {
       "filePath": "unsorted/people united.abc",
       "timestamp": "2027-01-01T10:10:22.314Z"
-    },
-    {
-      "filePath": "pop/abba/gimme gimme gimme.abc",
-      "timestamp": "2027-01-01T10:07:56.468Z"
     }
   ],
   "activity": {
@@ -5537,6 +5546,11 @@
       "path": "pop/danger dan/das ist alles von der kunstfreiheit gedeckt.abc",
       "status": "needs-practice",
       "at": "2027-01-01T11:11:23.778Z"
+    },
+    {
+      "path": "hong kong/below the lion rock.abc",
+      "status": "needs-practice",
+      "at": "2027-01-01T11:15:29.769Z"
     }
   ],
   "marks": {
