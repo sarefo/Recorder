@@ -1109,6 +1109,14 @@
       "playCount": 1,
       "createdAt": "2026-11-07T03:10:49.713Z"
     },
+    "film/silvestri/forrest gump.abc": {
+      "status": null,
+      "favorite": false,
+      "notes": "",
+      "lastPlayed": "2027-01-01T15:02:41.445Z",
+      "playCount": 1,
+      "createdAt": "2027-01-01T15:02:41.445Z"
+    },
     "film/silvestri/who framed roger rabbit.abc": {
       "status": null,
       "favorite": false,
@@ -3481,6 +3489,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "film/silvestri/forrest gump.abc",
+      "timestamp": "2027-01-01T15:02:41.445Z"
+    },
+    {
       "filePath": "film/silvestri/who framed roger rabbit.abc",
       "timestamp": "2027-01-01T15:01:53.415Z"
     },
@@ -3555,10 +3567,6 @@
     {
       "filePath": "hong kong/below the lion rock.abc",
       "timestamp": "2027-01-01T11:13:27.556Z"
-    },
-    {
-      "filePath": "pop/danger dan/keine angst.abc",
-      "timestamp": "2027-01-01T11:11:29.395Z"
     }
   ],
   "activity": {
@@ -4468,6 +4476,7 @@
       "film/angel heart/girl of my dreams.abc": 7,
       "film/angel heart/the right key but the wrong keyhole.abc": 2,
       "film/poledouris/robocop.abc": 2,
+      "film/silvestri/forrest gump.abc": 1,
       "film/silvestri/who framed roger rabbit.abc": 1,
       "hong kong/a chinese ghost story.abc": 1,
       "hong kong/below the lion rock.abc": 1,
