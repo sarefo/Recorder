@@ -94,6 +94,7 @@ class AutoScrollManager {
             this._cachedSvg = document.querySelector('#abc-notation svg');
             this._cachedLastNoteMs = undefined;
             this._cachedLastNoteLimit = undefined;
+            this.player?.sheetMagnifier?.onTimingsUpdated(this.noteTimings);
         } catch (error) {
             console.error('AutoScrollManager: Error initializing timing callbacks:', error);
         }
@@ -163,6 +164,7 @@ class AutoScrollManager {
         if (!ev) return;
 
         this.player?.scaleRuler?.onNoteEvent(ev);
+        this.player?.sheetMagnifier?.onNoteEvent(ev);
 
         // A-B practice region: the first event past the end anchor means the
         // end note has finished — wrap to the start anchor (loop) or stop
@@ -239,7 +241,9 @@ class AutoScrollManager {
         const viewportHeight = window.innerHeight;
         const absoluteTop = svgRect.top + top;
         const isMobile = this.player?.isMobile || window.innerWidth < 1024;
-        const targetPosition = viewportHeight * (isMobile ? 0.3 : this.viewportOffset);
+        const topObstruction = this.player?.sheetMagnifier?.getTopObstructionHeight?.() || 0;
+        const usableHeight = Math.max(120, viewportHeight - topObstruction);
+        const targetPosition = topObstruction + usableHeight * (isMobile ? 0.3 : this.viewportOffset);
         const scrollNeeded = absoluteTop - targetPosition;
         const threshold = isMobile ? 30 : this.scrollThreshold;
         return Math.abs(scrollNeeded) > threshold ? scrollNeeded : null;
@@ -365,6 +369,7 @@ class AutoScrollManager {
         if (this.timingCallbacks) {
             try {
                 this.timingCallbacks.start();
+                this.player?.sheetMagnifier?.onPlaybackStart();
 
                 // Set up completion timer if we have a duration and callback
                 if (this.totalDurationMs && this.onFinishedCallback) {
@@ -399,6 +404,7 @@ class AutoScrollManager {
                 console.error('AutoScrollManager: Error pausing timing callbacks:', error);
             }
         }
+        this.player?.sheetMagnifier?.onPlaybackPause();
     }
 
     /**
@@ -424,6 +430,7 @@ class AutoScrollManager {
         // Reset scroll position
         this.preScrolledForRepeat = false;
         this.scrollToTop();
+        this.player?.sheetMagnifier?.onPlaybackStop();
     }
 
     /**
@@ -455,6 +462,7 @@ class AutoScrollManager {
         } else {
             this.scrollToTop();
         }
+        this.player?.sheetMagnifier?.onPlaybackReset();
     }
 
     /**
@@ -478,6 +486,7 @@ class AutoScrollManager {
                 this.timingCallbacks.start();
             }
             this.timingCallbacks.setProgress(seconds, "seconds");
+            this.player?.sheetMagnifier?.onPlaybackSeek(seconds);
         } catch (error) {
             console.error('AutoScrollManager: Error restarting timing callbacks:', error);
         }

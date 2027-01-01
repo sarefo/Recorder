@@ -80,6 +80,7 @@ class AbcPlayer {
             if (!options.batch) {
                 this.diagramRenderer.updateSingleNoteBubble(noteIndex, newState);
                 this.handleNoteMarkingChanged(noteIndex, newState, oldState);
+                this.sheetMagnifier?.refreshClone();
             }
         };
 
@@ -91,8 +92,12 @@ class AbcPlayer {
         this.keySignatureHighlighter = new KeySignatureHighlighter(this);
         this.scaleRuler = new ScaleRuler(this);
         this.scaleRuler.setup();
+        this.sheetMagnifier = new SheetMagnifier(this);
         // Fit marks follow the playing chord while playing, the whole score otherwise
-        this.midiPlayer.onPlayStateChange = () => this.scaleRuler.markFittingNotes();
+        this.midiPlayer.onPlayStateChange = () => {
+            this.scaleRuler.markFittingNotes();
+            this.sheetMagnifier?.onPlayStateChange();
+        };
         this.mobileUI = new MobileUI(this);
         this.swipeHandler = new SwipeHandler(this);
 
@@ -295,6 +300,7 @@ class AbcPlayer {
         }
         this.diagramRenderer.updateNoteBubbles(notes);
         this.updateMarkerZoneZIndexes();
+        this.sheetMagnifier?.refreshClone();
     }
 
     /**
@@ -385,6 +391,7 @@ class AbcPlayer {
         }
         this.diagramRenderer.updateNoteBubbles(notes);
         this.renderManager.applyAnchorMarker();
+        this.sheetMagnifier?.onLayoutChange();
     }
 
     /**
@@ -445,6 +452,7 @@ class AbcPlayer {
         this.uiControls.updateFingeringButtons();
         this.uiControls.updatePlaybackButtons();
         this.mobileUI.setupMobileControls();
+        this.sheetMagnifier.setup();
         this.setupKeyboardShortcuts();
         this.setupWindowResizeHandler();
         this.swipeHandler.init();
@@ -518,6 +526,7 @@ class AbcPlayer {
             ['G', 'Cycle fingering (Off / Full / Marked)'],
             ['B  /  D', 'Baroque↔German flip / Diff hints'],
             ['K', 'Toggle scale ribbon'],
+            ['Z', 'Cycle magnifier (Off / Strip / Loupe)'],
             ['H', 'Hide / show control bar'],
             ['Ctrl+C  /  Ctrl+V', 'Copy / paste ABC notation'],
             ['?', 'Toggle this shortcuts list']
@@ -732,6 +741,14 @@ class AbcPlayer {
                 } else if (k === 'k') {
                     event.preventDefault();
                     if (isDown) document.getElementById('scale-toggle')?.click();
+                    return false;
+                } else if (k === 'z') {
+                    event.preventDefault();
+                    if (isDown && this.sheetMagnifier) {
+                        const next = this.sheetMagnifier.cycleMode();
+                        const label = next.charAt(0).toUpperCase() + next.slice(1);
+                        Utils.showFeedback(`Magnifier: ${label}`, 1200);
+                    }
                     return false;
                 } else if (k === 'h') {
                     event.preventDefault();

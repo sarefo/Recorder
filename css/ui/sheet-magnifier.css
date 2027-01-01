@@ -1,0 +1,443 @@
+/* =========================================================================
+   Sheet-music magnifier:
+   - Segmented mode control (Off / Strip / Loupe) inside the More overlay
+   - Docked horizontal Reading Strip (fixed beneath control bar)
+   - Floating optical Loupe (compositor-positioned rounded lens)
+   Uses design tokens from css/tokens.css for light and dark themes.
+   ========================================================================= */
+
+:root {
+    --magnifier-strip-height: 168px;
+    --magnifier-playhead-color: #ff6b35;
+}
+
+/* ----- More-overlay segmented selector (#magnifier-control) ----- */
+
+#mobile-overlay .magnifier-control {
+    display: flex;
+    align-items: center;
+    flex: 1 1 auto;
+    gap: var(--space-1);
+    width: 100%;
+    min-width: 0;
+}
+
+#mobile-overlay .magnifier-control-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 26px;
+    height: 26px;
+    color: var(--color-text-muted);
+    flex-shrink: 0;
+}
+
+#mobile-overlay .magnifier-control-icon svg {
+    width: 20px;
+    height: 20px;
+    display: block;
+    pointer-events: none;
+}
+
+#mobile-overlay .magnifier-control button {
+    flex: 1 1 0;
+    min-width: 48px;
+    font-weight: var(--font-weight-semibold);
+}
+
+/* ----- Shared magnifier shell ----- */
+
+.sheet-magnifier {
+    position: fixed;
+    z-index: calc(var(--z-control-bar) + 50);
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    box-sizing: border-box;
+    overflow: hidden;
+    user-select: none;
+    -webkit-user-select: none;
+    contain: layout style;
+}
+
+.sheet-magnifier[hidden] {
+    display: none;
+}
+
+.magnifier-viewport {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    pointer-events: none;
+}
+
+.magnifier-svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+}
+
+/* Hide header/tempo/footer text inside the magnified view so stray
+   metronome markings (e.g. ♩ = 150) don't clip into the top of line 1. */
+.magnifier-svg .abcjs-tempo,
+.magnifier-svg .abcjs-title,
+.magnifier-svg .abcjs-subtitle,
+.magnifier-svg .abcjs-composer,
+.magnifier-svg .abcjs-author,
+.magnifier-svg .abcjs-top-text,
+.magnifier-svg .abcjs-bottom-text {
+    display: none;
+}
+
+/* Mirrored active note highlight inside the cloned SVG (separate class from
+   .playing so DOM queries against the main score remain unaffected). */
+.magnifier-svg .abcjs-note.magnifier-playing,
+.magnifier-svg .abcjs-note.magnifier-playing path,
+.magnifier-svg .abcjs-note.magnifier-playing rect,
+.magnifier-svg .abcjs-rest.magnifier-playing,
+.magnifier-svg .abcjs-rest.magnifier-playing path {
+    fill: var(--magnifier-playhead-color) !important;
+    stroke: var(--magnifier-playhead-color) !important;
+    transition: none !important;
+}
+
+/* ----- Playhead indicator ----- */
+
+.magnifier-playhead {
+    position: absolute;
+    top: 6px;
+    bottom: 6px;
+    left: 0;
+    width: 2px;
+    margin-left: -1px;
+    background: var(--magnifier-playhead-color);
+    opacity: 0.9;
+    border-radius: 1px;
+    pointer-events: none;
+    will-change: transform;
+    box-shadow: 0 0 8px rgba(255, 107, 53, 0.35);
+}
+
+/* Soft beat halo behind the playhead line */
+.magnifier-playhead::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: -9px;
+    width: 20px;
+    background: linear-gradient(
+        to right,
+        transparent 0%,
+        rgba(255, 107, 53, 0.14) 50%,
+        transparent 100%
+    );
+    pointer-events: none;
+}
+
+/* Top caret pip so the eye locks instantly onto the playhead X */
+.magnifier-playhead::after {
+    content: '';
+    position: absolute;
+    top: -4px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 0;
+    height: 0;
+    border-left: 5px solid transparent;
+    border-right: 5px solid transparent;
+    border-top: 6px solid var(--magnifier-playhead-color);
+    pointer-events: none;
+}
+
+/* ----- Subtle edge fades (strip mode) ----- */
+
+.magnifier-edge-fade {
+    display: none;
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 28px;
+    pointer-events: none;
+}
+
+.sheet-magnifier[data-mode="strip"] .magnifier-edge-fade {
+    display: block;
+}
+
+.magnifier-edge-fade-left {
+    left: 0;
+    background: linear-gradient(to right, var(--color-bg) 0%, transparent 100%);
+}
+
+.magnifier-edge-fade-right {
+    right: 0;
+    background: linear-gradient(to left, var(--color-bg) 0%, transparent 100%);
+}
+
+/* ----- Subtle line badge (top-left) ----- */
+
+.magnifier-hud {
+    position: absolute;
+    top: 6px;
+    left: 8px;
+    z-index: 2;
+    pointer-events: none;
+}
+
+.magnifier-line-badge {
+    display: inline-block;
+    padding: 2px 7px;
+    border-radius: var(--radius-pill);
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    color: var(--color-text-muted);
+    font-family: var(--font-family-mono);
+    font-size: var(--font-size-xs);
+    font-weight: var(--font-weight-semibold);
+    line-height: 1.3;
+    font-variant-numeric: tabular-nums;
+    opacity: 0.85;
+}
+
+.magnifier-line-badge:empty {
+    display: none;
+}
+
+/* ----- Floating top-right action pill (mode flip + close) ----- */
+
+.magnifier-actions {
+    position: absolute;
+    top: 6px;
+    right: 8px;
+    z-index: 3;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 2px;
+    border-radius: var(--radius-pill);
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    box-shadow: var(--shadow-xs);
+    pointer-events: auto;
+    opacity: 0.9;
+}
+
+.magnifier-actions:hover,
+.magnifier-actions:focus-within {
+    opacity: 1;
+}
+
+.magnifier-action-btn {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 26px;
+    min-height: 26px;
+    padding: 0 8px;
+    border: none;
+    border-radius: var(--radius-pill);
+    background: transparent;
+    color: var(--color-text-muted);
+    font-family: inherit;
+    font-size: var(--font-size-xs);
+    font-weight: var(--font-weight-semibold);
+    line-height: 1;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .magnifier-action-btn {
+        transition:
+            background-color var(--motion-fast) var(--ease-standard),
+            color var(--motion-fast) var(--ease-standard);
+    }
+}
+
+.magnifier-action-btn:hover {
+    background-color: var(--color-surface-sunken);
+    color: var(--color-text);
+}
+
+.magnifier-action-btn:focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 2px;
+}
+
+.magnifier-close-btn {
+    width: 26px;
+    padding: 0;
+    font-size: 17px;
+    font-weight: var(--font-weight-medium);
+}
+
+.magnifier-close-btn:hover {
+    background-color: var(--color-danger-soft);
+    color: var(--color-danger);
+}
+
+/* Comfortable touch targets on coarse-pointer devices */
+@media (pointer: coarse) {
+    .magnifier-action-btn {
+        min-height: 32px;
+        min-width: 32px;
+        padding: 0 10px;
+    }
+
+    .magnifier-close-btn {
+        width: 32px;
+        padding: 0;
+    }
+}
+
+/* =========================================================================
+   MODE 1: Docked Reading Strip (data-mode="strip")
+   ========================================================================= */
+
+.sheet-magnifier[data-mode="strip"] {
+    top: calc(var(--mobile-bar-size) + 1px + env(safe-area-inset-top));
+    left: env(safe-area-inset-left);
+    right: env(safe-area-inset-right);
+    height: var(--magnifier-strip-height);
+    border-bottom: 2px solid var(--color-primary);
+    box-shadow: var(--shadow-md);
+}
+
+body.mobile-controls-active.mobile-bar-left:not(.mobile-bar-hidden) .sheet-magnifier[data-mode="strip"] {
+    top: env(safe-area-inset-top);
+    left: calc(var(--mobile-bar-size) + 1px + env(safe-area-inset-left));
+}
+
+body.mobile-controls-active.mobile-bar-hidden .sheet-magnifier[data-mode="strip"] {
+    top: env(safe-area-inset-top);
+    left: env(safe-area-inset-left);
+}
+
+/* Clear the focus-mode restore button (#mobile-show-bar) at top-right */
+body.mobile-controls-active.mobile-bar-hidden .sheet-magnifier[data-mode="strip"] .magnifier-actions {
+    right: calc(env(safe-area-inset-right) + 58px);
+}
+
+/* Push page content below the docked reading strip so bar 1 stays readable */
+body.mobile-controls-active.magnifier-strip-active:not(.mobile-bar-hidden):not(.mobile-bar-left) {
+    padding-top: calc(var(--mobile-bar-size) + env(safe-area-inset-top) + var(--magnifier-strip-height-live, var(--magnifier-strip-height)));
+}
+
+body.mobile-controls-active.magnifier-strip-active.mobile-bar-left:not(.mobile-bar-hidden),
+body.mobile-controls-active.magnifier-strip-active.mobile-bar-hidden {
+    padding-top: calc(env(safe-area-inset-top) + var(--magnifier-strip-height-live, var(--magnifier-strip-height)));
+}
+
+body.magnifier-strip-active #abc-notation {
+    scroll-margin-top: calc(var(--mobile-bar-size) + env(safe-area-inset-top) + var(--magnifier-strip-height-live, var(--magnifier-strip-height)) + var(--space-2));
+}
+
+body.mobile-controls-active.magnifier-strip-active.mobile-bar-left:not(.mobile-bar-hidden) #abc-notation,
+body.mobile-controls-active.magnifier-strip-active.mobile-bar-hidden #abc-notation {
+    scroll-margin-top: calc(env(safe-area-inset-top) + var(--magnifier-strip-height-live, var(--magnifier-strip-height)) + var(--space-2));
+}
+
+/* Stack sticky scale ribbon cleanly below the docked strip if both are open */
+body.mobile-controls-active.magnifier-strip-active:not(.mobile-bar-hidden):not(.mobile-bar-left) .scale-ribbon {
+    top: calc(var(--mobile-bar-size) + env(safe-area-inset-top) + var(--magnifier-strip-height-live, var(--magnifier-strip-height)));
+}
+
+body.mobile-controls-active.magnifier-strip-active.mobile-bar-left:not(.mobile-bar-hidden) .scale-ribbon,
+body.mobile-controls-active.magnifier-strip-active.mobile-bar-hidden .scale-ribbon {
+    top: calc(env(safe-area-inset-top) + var(--magnifier-strip-height-live, var(--magnifier-strip-height)));
+}
+
+/* =========================================================================
+   MODE 2: Floating Loupe (data-mode="loupe")
+   ========================================================================= */
+
+.sheet-magnifier[data-mode="loupe"] {
+    top: 0;
+    left: 0;
+    width: 368px;
+    height: 190px;
+    border-radius: 18px;
+    border: 2px solid var(--color-primary);
+    box-shadow:
+        var(--shadow-xl),
+        0 0 0 4px var(--color-primary-soft),
+        inset 0 0 12px rgba(0, 0, 0, 0.05);
+    pointer-events: none;
+    will-change: transform;
+}
+
+.sheet-magnifier[data-mode="loupe"] .magnifier-playhead {
+    top: 8px;
+    bottom: 8px;
+}
+
+.sheet-magnifier[data-mode="loupe"] .magnifier-hud {
+    top: 7px;
+    left: 10px;
+}
+
+.sheet-magnifier[data-mode="loupe"] .magnifier-actions {
+    top: 6px;
+    right: 8px;
+}
+
+/* =========================================================================
+   Responsive sizing: landscape phones (Pixel 7a 915x412) & narrow portrait
+   (Pixel 4a 393x851)
+   ========================================================================= */
+
+/* Short landscape screens (e.g., Pixel 7a 915x412) */
+@media (max-height: 500px) {
+    :root {
+        --magnifier-strip-height: 128px;
+    }
+
+    .sheet-magnifier[data-mode="loupe"] {
+        width: 324px;
+        height: 166px;
+        border-radius: 16px;
+    }
+
+    .magnifier-hud {
+        top: 4px;
+        left: 6px;
+    }
+
+    .magnifier-actions {
+        top: 4px;
+        right: 6px;
+    }
+}
+
+/* Narrow portrait phones (e.g., Pixel 4a 393x851) */
+@media (max-width: 480px) {
+    :root {
+        --magnifier-strip-height: 146px;
+    }
+
+    .sheet-magnifier[data-mode="loupe"] {
+        width: min(324px, calc(100vw - 24px));
+        height: 162px;
+        border-radius: 16px;
+    }
+}
+
+/* Dark theme subtle inner ring tuning */
+@media (prefers-color-scheme: dark) {
+    :root:not([data-theme]) .sheet-magnifier[data-mode="loupe"] {
+        box-shadow:
+            var(--shadow-xl),
+            0 0 0 3px var(--color-primary-soft),
+            inset 0 0 14px rgba(255, 255, 255, 0.04);
+    }
+}
+
+:root[data-theme="dark"] .sheet-magnifier[data-mode="loupe"] {
+    box-shadow:
+        var(--shadow-xl),
+        0 0 0 3px var(--color-primary-soft),
+        inset 0 0 14px rgba(255, 255, 255, 0.04);
+}

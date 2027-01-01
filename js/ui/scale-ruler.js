@@ -244,6 +244,7 @@ ${tones.join(' ')}|]
             el.classList.toggle('scale-outside', outside);
             el.classList.toggle('scale-changed', changed);
         }
+        this.player.sheetMagnifier?.syncNoteClasses();
     }
 
     /**

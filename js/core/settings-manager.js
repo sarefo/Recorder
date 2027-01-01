@@ -16,7 +16,8 @@ class SettingsManager {
             scaleChordOrder: 'pitch',   // 'pitch' (C to B) or 'play' (order of appearance)
             theme: 'auto',   // 'auto' follows the OS; 'light' / 'dark' override it
             backingSourcesByFile: {},   // per-tune backing preference: 'abc' | 'midi' | 'audio'
-            recordAutoStop: true   // auto-stop air recording when the piece finishes
+            recordAutoStop: true,   // auto-stop air recording when the piece finishes
+            magnifierMode: 'off'    // 'off' | 'strip' | 'loupe'
         };
         this.settings = {};
         this.urlParams = {};
@@ -85,6 +86,12 @@ class SettingsManager {
         const theme = params.get('theme');
         if (theme === 'auto' || theme === 'light' || theme === 'dark') {
             this.urlParams.theme = theme;
+        }
+
+        // Parse magnifier mode
+        const magnifier = params.get('magnifier');
+        if (magnifier === 'off' || magnifier === 'strip' || magnifier === 'loupe') {
+            this.urlParams.magnifierMode = magnifier;
         }
     }
     

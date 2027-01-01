@@ -278,6 +278,9 @@ class UIControls {
         // Add share button
         notationSection.appendChild(this.createShareButton());
 
+        // Add magnifier mode control (moved into More overlay by MobileUI)
+        notationSection.appendChild(this.createMagnifierControl());
+
         // Add file selector (the theme toggle rides along inside it)
         notationSection.appendChild(this.createFileSelector());
 
@@ -455,6 +458,53 @@ class UIControls {
         });
 
         return shareButton;
+    }
+
+    /**
+     * Creates the segmented sheet-music magnifier mode selector (Off / Strip / Loupe)
+     * shown inside the More overlay.
+     * @returns {HTMLElement}
+     */
+    createMagnifierControl() {
+        const wrapper = document.createElement('div');
+        wrapper.id = 'magnifier-control';
+        wrapper.className = 'magnifier-control';
+        wrapper.setAttribute('role', 'group');
+        wrapper.setAttribute('aria-label', 'Sheet music magnifier');
+
+        const icon = document.createElement('span');
+        icon.className = 'magnifier-control-icon';
+        icon.setAttribute('aria-hidden', 'true');
+        icon.title = 'Sheet music magnifier (Z)';
+        icon.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35"/><path d="M11 8v6M8 11h6"/></svg>';
+        wrapper.appendChild(icon);
+
+        const modes = [
+            { id: 'off', label: 'Off', title: 'Magnifier off (Z)' },
+            { id: 'strip', label: 'Strip', title: 'Docked horizontal reading strip (Z)' },
+            { id: 'loupe', label: 'Loupe', title: 'Floating magnifying loupe (Z)' }
+        ];
+        const currentMode = this.player.sheetMagnifier?.getMode?.() || 'off';
+
+        modes.forEach(({ id, label, title }) => {
+            const btn = document.createElement('button');
+            btn.type = 'button';
+            btn.dataset.magnifierMode = id;
+            btn.textContent = label;
+            btn.title = title;
+            const selected = id === currentMode;
+            btn.classList.toggle('active', selected);
+            btn.setAttribute('aria-pressed', String(selected));
+            btn.addEventListener('click', () => {
+                this.player.sheetMagnifier?.setMode(id);
+                if (id !== 'off') {
+                    this.player.mobileUI?.setOverlayOpen(false);
+                }
+            });
+            wrapper.appendChild(btn);
+        });
+
+        return wrapper;
     }
 
     /**

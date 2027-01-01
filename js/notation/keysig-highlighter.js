@@ -79,6 +79,7 @@ class KeySignatureHighlighter {
     toggle() {
         this.enabled = !this.enabled;
         this.apply();
+        this.player.sheetMagnifier?.syncNoteClasses();
         if (this.enabled) {
             this.markFirstOccurrences(false);
         } else {

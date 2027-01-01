@@ -3,7 +3,7 @@
  * Handles offline caching of app shell and ABC music files
  */
 
-const CACHE_VERSION = 'abc-player-v3-2027-01-01-3';
+const CACHE_VERSION = 'abc-player-v3-2027-01-01-4';
 const APP_SHELL_CACHE = `${CACHE_VERSION}-app-shell`;
 // Not keyed by CACHE_VERSION: a deploy used to wipe every cached tune, so
 // after each one all tunes were downloaded again and a tune the user opened
@@ -40,6 +40,7 @@ const APP_SHELL_FILES = [
     '/Recorder/css/ui/song-metadata.css',
     '/Recorder/css/ui/practice-dashboard.css',
     '/Recorder/css/ui/audio-recorder.css',
+    '/Recorder/css/ui/sheet-magnifier.css',
     '/Recorder/css/dialogs/notes-dialog.css',
     '/Recorder/js/core/utils.js',
     '/Recorder/js/core/wake-lock.js',
@@ -81,6 +82,7 @@ const APP_SHELL_FILES = [
     '/Recorder/js/ui/practice-dashboard.js',
     '/Recorder/js/ui/ui-controls.js',
     '/Recorder/js/ui/scale-ruler.js',
+    '/Recorder/js/ui/sheet-magnifier.js',
     '/Recorder/js/ui/mobile-ui.js',
     '/Recorder/js/ui/orientation-handler.js',
     '/Recorder/js/ui/swipe-handler.js',

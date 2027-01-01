@@ -100,6 +100,9 @@ class RenderManager {
 
                 // Tapping the title opens the open tune's tag menu
                 this.player.fileManager?.metadataUI?.setupScoreTitle();
+
+                // Sync cloned SVG for the sheet-music magnifier if active
+                this.player.sheetMagnifier?.onRender();
             });
 
             // Update URL for sharing
@@ -551,6 +554,7 @@ class RenderManager {
                 if (autoScroll && autoScroll.timingCallbacks) {
                     autoScroll.start();
                     autoScroll.timingCallbacks.setProgress(startSec, "seconds");
+                    this.player.sheetMagnifier?.onPlaybackSeek(startSec);
                 }
 
                 midiPlayer.isPlaying = true;
