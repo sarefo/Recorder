@@ -43,8 +43,8 @@
   },
   "austrian/es wird scho gleich dumpa": {
     "origin": "arranged",
-    "source": "Generated waltz-romantic piano arrangement from ABC chords & melody",
-    "style": "waltz-romantic"
+    "source": "Hand-arranged pastoral Alpine lullaby piano (una corda cradle opening, singing bass voice leading, warm pastoral bloom, sparse fading coda)",
+    "style": "alpine-lullaby-piano"
   },
   "austrian/lieber augustin": {
     "origin": "arranged",
@@ -924,6 +924,16 @@
     "origin": "midi",
     "source": "BitMidi (a-whole-new-world-theme-from-aladdin-mid, 95% align)",
     "url": "https://bitmidi.com/a-whole-new-world-theme-from-aladdin-mid"
+  },
+  "film/angel heart/girl of my dreams": {
+    "origin": "arranged",
+    "source": "Hand-arranged 1920s jazz ballad waltz piano (una corda parlor A1 with descending chromatic bass, blooming A2 and bridge, tender final cadence)",
+    "style": "jazz-waltz-piano"
+  },
+  "film/angel heart/the right key but the wrong keyhole": {
+    "origin": "arranged",
+    "source": "Hand-arranged 1920s parlor stride blues piano (buoyant alternating stride bass, crisp inner-voice chords, call-and-response fills, vaudeville Bb-C7-F6 tag)",
+    "style": "stride-blues-piano"
   },
   "film/anything goes": {
     "matchPct": 100,
