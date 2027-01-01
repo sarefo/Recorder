@@ -1549,12 +1549,13 @@
       "updatedAt": "2027-01-01T11:17:46.825Z"
     },
     "hong kong/nan er dang zi qiang.abc": {
-      "status": null,
-      "favorite": false,
+      "status": "needs-practice",
+      "favorite": true,
       "notes": "",
       "lastPlayed": "2027-01-01T11:17:57.094Z",
       "playCount": 1,
-      "createdAt": "2027-01-01T11:17:57.094Z"
+      "createdAt": "2027-01-01T11:17:57.094Z",
+      "updatedAt": "2027-01-01T11:18:48.095Z"
     },
     "hungarian/tavaszi szel vizet araszt.abc": {
       "status": "good",
@@ -4368,7 +4369,7 @@
       "hong kong/below the lion rock.abc": 1,
       "hong kong/boundless oceans vast skies.abc": 1,
       "hong kong/cai yun zhui yue.abc": 1,
-      "hong kong/nan er dang zi qiang.abc": 1,
+      "hong kong/nan er dang zi qiang.abc": 2,
       "japanese/hana.abc": 2,
       "japanese/koinobori.abc": 1,
       "japanese/kojo no tsuki.abc": 1,
@@ -5576,6 +5577,11 @@
       "path": "hong kong/cai yun zhui yue.abc",
       "status": "needs-practice",
       "at": "2027-01-01T11:17:45.456Z"
+    },
+    {
+      "path": "hong kong/nan er dang zi qiang.abc",
+      "status": "needs-practice",
+      "at": "2027-01-01T11:18:48.095Z"
     }
   ],
   "marks": {
