@@ -1,0 +1,34 @@
+X:1
+T:Das ist alles von der Kunstfreiheit gedeckt
+C:Danger Dan (2021)
+O:Germany
+N:Piano theme, verse, and refrain in 4/4, transposed down a tritone from
+N:G# minor to D minor (C#4-D5) for recorder. Transcribed and verified from
+N:the 2021 studio recording (youtube.com/watch?v=Y-B0lXnierw).
+M:4/4
+Q:1/4=165
+L:1/8
+%%MIDI gchord fczcfczc
+K:Dm
+"Dm"A4 "C"GAc2 | "F"A4 F2 c2 | "F"F2 A2 "G"G4 | "Dm"A2 F2 D4 |
+"Dm"A4 "C"GAc2 | "F"A4 F4 | "F"F2 A2 "C"GE "A7"^C2 | "Dm"D4 "G"G4 |:
+"Dm"c/d/d dd "C"cc d2 | "F"A4 z2 EF |
+w:Al-so jetzt mal ganz spe-ku-la-tiv, an-ge-
+w:zwei-ten Teil der ers-ten Stro-phe dann wür-de
+"A7"GG AA AG AA | "Dm"D4 z F FG |
+w:nom-men, ich schrie-be mal ein _ Lied, in des-sen
+w:ich zu Ku-bi-tschek den Bo-gen spann'n, und da-mit
+"Dm"dd dd "C"cc dc | "F"AA AA AA EF |
+w:In-halt ich be-sän-ge, dass ich höchst-per-sön-lich fän-de, Jür-gen
+w:mein-te ich nicht nur die rhe-to-ri-sche Fi-gur, _ son-dern das
+"A7"GG AA GG AA |1 "Dm"D4 z2 FG :|2 "Dm"D4 "C"z2 AA |
+w:El-säs-ser sei An-ti-se- _ mit. Und im * * *
+w:Sport-ge-rät, das Pfei-le schie-ßen * * * kann! Ju-ris-
+"Bb"B2 BB "A7"AA AA | "Dm"A4 z F FF |
+w:tisch wär die Grau-zo-ne er-reicht, doch vor Ge-
+"Dm"DD AA "C"GG cB | "F"A4 z4 |
+w:richt mach-te ich es mir wie-der leicht!
+"Bb"FA B/B/B "A7"AA AG | "Gm"G4 z2 GG |
+w:Zeig mich an und ich öff-ne ei-nen Sekt, das ist
+"A7"AA "A7/G"GG "A7/F"FF "A7/E"EE | "Dm"D8 |]
+w:al-les von der Kunst-frei-heit ge-deckt!

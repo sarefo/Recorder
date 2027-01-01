@@ -3477,6 +3477,16 @@
     "source": "Generated pop-groove piano arrangement from ABC chords & melody",
     "style": "pop-groove"
   },
+  "pop/danger dan/das ist alles von der kunstfreiheit gedeckt": {
+    "origin": "arranged",
+    "source": "Hand-arranged German chanson piano ballad (romantic intro theme, una corda verse, fuller stride reprise, sweeping refrain with walking A-G-F-E cadence)",
+    "style": "chanson-piano-ballad"
+  },
+  "pop/danger dan/keine angst": {
+    "origin": "arranged",
+    "source": "Hand-arranged minimalist pulsing piano anthem (driving eighth-note bridge engine, una corda Picardy C-major bell interlude, anthemic chorus with C/Cm ostinato response)",
+    "style": "minimalist-piano-anthem"
+  },
   "pop/derniere danse": {
     "origin": "arranged",
     "source": "Generated pop-groove piano arrangement from ABC chords & melody",
