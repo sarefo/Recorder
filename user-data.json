@@ -2797,6 +2797,15 @@
       "createdAt": "2027-01-01T16:27:42.517Z",
       "updatedAt": "2027-01-01T16:27:54.974Z"
     },
+    "pop/rammstein/sonne.abc": {
+      "status": null,
+      "favorite": true,
+      "notes": "",
+      "lastPlayed": "2027-01-01T16:29:09.139Z",
+      "playCount": 1,
+      "createdAt": "2027-01-01T16:29:09.139Z",
+      "updatedAt": "2027-01-01T16:29:17.366Z"
+    },
     "pop/the bangles/eternal flame.abc": {
       "status": "good",
       "favorite": true,
@@ -3560,6 +3569,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "pop/rammstein/sonne.abc",
+      "timestamp": "2027-01-01T16:29:09.139Z"
+    },
+    {
       "filePath": "pop/rammstein/engel.abc",
       "timestamp": "2027-01-01T16:27:42.517Z"
     },
@@ -3634,10 +3647,6 @@
     {
       "filePath": "hong kong/it seems an old friend has returned.abc",
       "timestamp": "2027-01-01T11:53:49.640Z"
-    },
-    {
-      "filePath": "hong kong/han tian lei.abc",
-      "timestamp": "2027-01-01T11:53:26.320Z"
     }
   ],
   "activity": {
@@ -4587,7 +4596,8 @@
       "yiddish/sheyn vi di levone.abc": 2
     },
     "2027-01-02": {
-      "pop/rammstein/engel.abc": 1
+      "pop/rammstein/engel.abc": 1,
+      "pop/rammstein/sonne.abc": 1
     }
   },
   "statusLog": [
