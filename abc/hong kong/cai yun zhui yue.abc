@@ -1,0 +1,18 @@
+X:1
+T:Cai Yun Zhui Yue 彩雲追月
+T:Colorful Clouds Chasing the Moon
+C:Ren Guang (1935)
+O:Guangdong / Hong Kong
+N:Traditional Guangdong instrumental classic, beloved across Hong Kong.
+N:Melody and harmony from Wang Jianzhong's published piano score
+N:(bars 10-19 and 22-29), transposed down a major third from A to F.
+M:4/4
+L:1/8
+Q:1/4=84
+%%MIDI gchord fzzcfzcz
+K:F
+"F"C3D FG Ac | "Dm"d8 | "Dm"d f2 d "Am"cA c2 | "Dm"d f2 d "Am"cA c2 |
+"Dm"d f2 d "Gm"cA cd | "F"A8 | "Am"A c2 A "C"GF G2 | "Am"A c2 A "C"GF G2 |
+"Am"A c2 A "C"GF DF | "F"F8 ||
+"F"F G2 A "Dm"dc A2 | "Dm"f3c "F"d4 | "Am"f c2 e "C"d2 c2 | "Am"A8 |
+"C"GA cG "F"A3c | "Dm"A3G "Gm"D4 | "C"c3/2d/ cA "Am"Ac "C"G2 | "F"F8 |]

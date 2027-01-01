@@ -1,0 +1,20 @@
+X:1
+T:Nan Er Dang Zi Qiang 男兒當自強
+T:A Man Should Strengthen Himself (Jiangjun Ling 將軍令)
+C:Traditional Cantonese / arr. James Wong (1991)
+O:Guangdong / Hong Kong
+N:Based on the ancient Cantonese instrumental air Jiangjun Ling (General's
+N:Command); theme of Once Upon a Time in China, sung by George Lam.
+N:From hamienet MIDI 13857 (ch 0 melody, ch 1/5 harmony), transposed from
+N:Fm to Gm for recorder; one-bar percussion break omitted after bar 17.
+M:4/4
+L:1/8
+Q:1/4=138
+%%MIDI gchord fzczfzcz
+K:Gm
+"Gm"G4 B4 | "Gm"G2 B2 G2 F2 | "Gm"G8- | G8 |
+"Gm"G4 B4 | "Gm"G2 B2 F2 G2 | "F"c8- | c8 |
+"Bb"d4 B4 | "F"c4 f4 | "Gm"d4 c4 | "Gm"d4 B4 |
+"Cm"cd Bc "Gm"G4 | "Eb"Bc GB "F"F4 | "Eb"z2 G2 B2 c2 | "Gm"B2 GB "F"F4 |
+"Eb"G2 B2 "F"F4 || "Gm"G2 B2 G2 F2 | "Gm"G4 z4 | "Gm"G2 B2 G2 FG |
+"Dm"D4 z4 | "Eb"G2 B2 F2 G2 | "F"c4 z4 | "Dm"d2 f2 c2 d2 | "Gm"g8 |]

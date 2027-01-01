@@ -50,7 +50,7 @@ class RegionMap {
             label: 'Asia',
             accent: 0,
             categories: [
-                'afghan', 'bangladeshi', 'chinese', 'indian', 'indonesian', 'japanese', 'kazakh', 'korean', 'mongolian', 'pakistani',
+                'afghan', 'bangladeshi', 'chinese', 'hong kong', 'indian', 'indonesian', 'japanese', 'kazakh', 'korean', 'mongolian', 'pakistani',
                 'philippine', 'thai', 'vietnamese',
             ],
         },

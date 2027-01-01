@@ -1828,6 +1828,36 @@
     "source": "Generated cinematic-lyrical piano arrangement from ABC chords & melody",
     "style": "cinematic-lyrical"
   },
+  "hong kong/below the lion rock": {
+    "origin": "arranged",
+    "source": "Hand-arranged noble Cantopop orchestral-piano ballad (una corda verse 1, Joseph Koo descending bass F-C/E-Bb/D-F/C, soaring borrowed-minor bridge Bbm-Eb7-Fm-Db-C7, serene una corda coda)",
+    "style": "cantopop-orchestral-ballad-piano"
+  },
+  "hong kong/boundless oceans vast skies": {
+    "origin": "arranged",
+    "source": "Hand-arranged Beyond arena rock-ballad piano (una corda crystalline verse arpeggios, warm swelling verse 2, anthemic driving choruses F-G-C-G/B-Am, dramatic climbing bridge)",
+    "style": "cantopop-rock-ballad-piano"
+  },
+  "hong kong/cai yun zhui yue": {
+    "origin": "arranged",
+    "source": "Hand-arranged moonlit Guangdong yangqin/guzheng-inspired solo piano after Ren Guang & Wang Jianzhong (una corda opening, 1935 Cantonese habanera pulse, shimmering pentatonic arpeggios, moonlight fade)",
+    "style": "guangdong-pentatonic-piano"
+  },
+  "hong kong/nan er dang zi qiang": {
+    "origin": "arranged",
+    "source": "Hand-arranged heroic Guangdong martial-arts piano after Jiangjun Ling (commanding Gm/F fanfare strikes, brass-inspired cadence fills, bold marching stride, triumphant climax)",
+    "style": "guangdong-martial-fanfare-piano"
+  },
+  "hong kong/shanghai bund": {
+    "origin": "arranged",
+    "source": "Hand-arranged sweeping TVB cinematic ballad piano (rolling surging-river left-hand arpeggios, theatrical dramatic accents, passionate chorus swell, grand triumphant reprise)",
+    "style": "cantopop-cinematic-ballad-piano"
+  },
+  "hong kong/truly love you": {
+    "origin": "arranged",
+    "source": "Hand-arranged warm 1989 Cantopop acoustic-ballad piano (una corda tender verse 1, sunlit breezy verse 2, lifting Bb-C pre-chorus, heartfelt joyous choruses)",
+    "style": "cantopop-acoustic-ballad-piano"
+  },
   "hungarian/bujj bujj zold ag": {
     "origin": "arranged",
     "source": "Generated klezmer-oompah piano arrangement from ABC chords & melody",
