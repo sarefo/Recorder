@@ -1,0 +1,17 @@
+X: 1
+T: Cast Away
+O: Alan Silvestri, Cast Away, 2000
+N: Main Theme (oboe & strings), orig. Ab major (-8st to C, C4-E5).
+N: Verified vs Joshua Sohn orchestral MIDI; rubato squared to 4/4.
+L: 1/8
+Q: 1/4=72
+M: 4/4
+%%MIDI gchord fGHIfGHI
+K: C
+"C"E8 | "G/B"D4 "C"E4- | E8 | "Am7"C2 D2 E2 G2 |
+"C/E"G2 G2 "F"F2 C2 | "G"D8 | "C"E8 | "G/B"D4 "C"E4- |
+E8 | "Am7"C2 D2 E2 G2 | "C/E"G2 c2 "G"d2 e2- | "C"e8 |
+"Am"E2 G2 G2 E2 | "C/G"E2 C2 E2 G2 | "F"A8- | A6 AB |
+"C/E"c4 B4 | "Am"A4 G4 | "G"D8- | D8 |
+"F"z2 A2 G2 E2 | "G"D8- | D4 z4 | "F"z2 A2 G2 E2 |
+"Dm7"F8 | "G"D8 | "C"C8- | C8 |]

@@ -1249,8 +1249,8 @@
   },
   "film/poledouris/robocop": {
     "origin": "arranged",
-    "source": "Generated cinematic-epic piano arrangement from ABC chords & melody",
-    "style": "cinematic-epic"
+    "source": "Hand-arranged Poledouris orchestral-march solo piano (una corda brooding armored patrol in A1 with beat-1 bass-octave stomps and dry unison E-D-C-B low-brass descent, open concert grand heroic Dm-Am-F-C-G-Esus4-E brass climax, fuller Pass 2 Rock Shop military ostinato with crisp 16th-pickup cadence, triumphant dry G-stab & resonant Am coda)",
+    "style": "cinematic-march-piano"
   },
   "film/poledouris/the hunt for red october": {
     "origin": "arranged",
@@ -1278,6 +1278,36 @@
     "origin": "midi",
     "source": "BitMidi (favorite-mid, 100% align)",
     "url": "https://bitmidi.com/favorite-mid"
+  },
+  "film/silvestri/back to the future": {
+    "origin": "arranged",
+    "source": "Hand-arranged Alan Silvestri heroic adventure-march solo piano (warm brass-to-piano fanfare intro in C, crisp Lydian D7/C & G7/F march voicings, buoyant G7 link, soaring F-major climb & resonant open-tenth C-major finale)",
+    "style": "cinematic-adventure-piano"
+  },
+  "film/silvestri/cast away": {
+    "origin": "arranged",
+    "source": "Hand-arranged Alan Silvestri horizon-wide pastoral cantabile piano (hushed una corda solo-oboe cradle, gentle rolling ocean-swell eighth-note arpeggios, heartfelt Am-C/G-F-C/E bloom, serene una corda twilight farewell)",
+    "style": "pastoral-cantabile-piano"
+  },
+  "film/silvestri/forrest gump": {
+    "origin": "arranged",
+    "source": "Hand-arranged Alan Silvestri Feather Theme solo piano (gossamer una corda rocking fifths opening pass, blooming cello-register C-C/B-Am-Am/G-F-F/E-Dm7-G7 descending bass arpeggios on Pass 2, hushed una corda Cadd9 fade)",
+    "style": "feather-cantabile-piano"
+  },
+  "film/silvestri/the avengers": {
+    "origin": "arranged",
+    "source": "Hand-arranged Alan Silvestri heroic orchestral solo piano (una corda brooding Dm tonic-pedal ostinato, resonant Pass 2 bass anchors, sweeping brass-to-piano octave climb into radiant triumphant Bm anthem & open-tenth Bm cadence)",
+    "style": "cinematic-heroic-piano"
+  },
+  "film/silvestri/when christmas comes to town": {
+    "origin": "arranged",
+    "source": "Hand-arranged Alan Silvestri & Glen Ballard snowlit winter-lullaby solo piano (hushed una corda music-box cradle arpeggios in C, warm hearth-lit chorus bloom with stepwise C-G-Am bass, tender una corda Cadd9 snowfall coda)",
+    "style": "winter-lullaby-piano"
+  },
+  "film/silvestri/who framed roger rabbit": {
+    "origin": "arranged",
+    "source": "Hand-arranged Alan Silvestri 1940s Hollywood jazz-noir solo piano after Valiant and Valiant (hushed una corda twilight G-G+-E7-Am-F-Eb7-D7 voicings, smoky walking noir bass across Bm7-E7-Am7-F#m7b5-B7-Em7-A7, velvety una corda G6/9 sigh)",
+    "style": "noir-jazz-ballad-piano"
   },
   "film/singin in the rain": {
     "matchPct": 85,
@@ -2336,6 +2366,11 @@
     "origin": "arranged",
     "source": "Generated jazz-swing piano arrangement from ABC chords & melody",
     "style": "jazz-swing"
+  },
+  "jazz/fever": {
+    "origin": "arranged",
+    "source": "Hand-arranged sultry cool-jazz solo piano (una corda Peggy Lee upright-bass groove & whisper off-beat shell snaps in Verse 1, dramatic stop-time breaks, open-grand midnight club comping & E7-Am punch on high 'Fever!', walking-bass Am7 bridge with Dm7/F voice leading, F7-E7 chromatic climax & smoky una corda Am6 coda)",
+    "style": "cool-jazz-piano"
   },
   "jazz/girl from ipanema": {
     "origin": "arranged",

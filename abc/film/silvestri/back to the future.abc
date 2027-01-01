@@ -1,0 +1,17 @@
+X: 1
+T: Back to the Future
+O: Alan Silvestri, Back to the Future, 1985
+N: Main Theme (fanfare, march & C-major finale), orig. C major (C4-A5).
+N: Verified vs orchestral MIDIs (hamienet 21799, 40289 & 24884).
+L: 1/8
+Q: 1/4=120
+M: 4/4
+%%MIDI gchord bzczbzcz
+K: C
+"C"z2 C2 "G/C"G3 c | "Bb/C"_B3 A/G/ "F/C"(3A2G2F2 | "C"G8- | "G7"G4 z4 |
+"C"G4 C4 | "D7/C"^F4- ^F3 G/A/ | "C"(3G2E2C2 "D7/C"^F3 G/A/ | "G/B"G2 D2 "Em"G2 d2 |
+"Asus4"d4 "A"^c3 B/^c/ | "D"d8 | "G7"DG DG cG dg | "F"c4 F4 |
+"G7/F"B4- B3 c/d/ | "F"(3c2A2F2 "G7/F"B3 c/d/ | "C/E"c2 G2 "Am"c2 g2 | "Dsus4"g4 "D"^f3 e/^f/ |
+"G"g8- | "G7"g8 | "Dm"f3 e/d/ "C/E"(3e2d2c2 | "G"d6 g2 |
+"Bb"f3 e/d/ "C"(3e2d2c2 | "D"d4 "E"(3D2A2B2 | "F"c3 e "Em"g3 a | "C"g3 f/e/ e4 |
+"F"(3G2F2E2 "G"(3E2D2C2 | "C"G3 c "Am"g3 f/e/ | "Dm"(3f2e2d2 "G7"(3f2e2d2 | "C"c8 |]

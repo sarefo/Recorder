@@ -1,14 +1,13 @@
 X: 1
 T: RoboCop
 O: Basil Poledouris, RoboCop, 1987
-N: From jss_-_robocop.xm (Am), cross-checked with robocop_theme.mod.
-N: Transposed +7st to Em (C4-G5); bar 14 C6 folded to C5 for recorder.
+N: Main march ("Rock Shop"), orig. Fm (+4st to Am, D4-E5).
+N: Verified vs orchestral MIDIs (hamienet 335675668103879, bitmidi).
 L: 1/8
-Q: 1/4=120
+Q: 1/4=112
 M: 4/4
-%%MIDI gchord bzczbzcz
-K: Em
-|: "Em"zE GE "D"F2 A2 | "Em"zE GE "C"C4 | "Em"zE GE "D"F2 A2 | "D"D4 dA D2 |
-"Em"zE GE "D"F2 A2 | "Am"zA cA "Em"B4 | "C"zc cA "G"B2 d2 | "D"d3 A/G/ A4 :|
-"Cm"zc cd d_e e2 | "Gm"g2 d2 "G"B2 z2 | "Cm"zc cd d_e e2 | "G"B4 z4 |
-"Cm"zc cd d_e e2 | "Cm"c2 g2 "G"d2 z2 | "Cm"zg g=f "Bb"f_e fg | "G"d2 d/c/d dd Bd |]
+%%MIDI gchord bzbzbzbz
+K: Am
+|: "Am"zA cA "G"B2 d2 | "Am"zA cA "F"F4 | "Am"zA cA "G"B2 d2 | "Em"G4 "E"z4 |
+"Am"zA cA "G"B2 d2 | "Dm"zD FD "Am"A4 | "F"zA cA "C"e2 c2 | "G"d6 dd |
+"Esus4"e4 "E"e4 :| "Am"zA2 "G"G "Am"A4- | A4 z4 |]

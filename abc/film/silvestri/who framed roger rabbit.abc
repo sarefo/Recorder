@@ -1,0 +1,14 @@
+X: 1
+T: Who Framed Roger Rabbit
+O: Alan Silvestri, Valiant and Valiant, 1988
+N: "Valiant and Valiant" (Eddie's noir theme) in orig. G major (C#4-A5).
+N: Verified from RMX Music Projects piano score PDF & MIDI.
+L: 1/8
+Q: 1/4=66
+M: 4/4
+%%MIDI gchord fzcfzcfz
+K: G
+(3z2^C2D2 | "G"B8 | "G+"^D2 A2 G2 F2 | "E7"=F4 (3:2:2F2D ^G2 | "E7"e4 (3e2_e2d2 |
+"Am"(3c2E2B2 (3c2_e2=e2 | "F"=f2 B2 A3 G | "Eb7"_B8 | "D7"e4 d2 e2 |
+"Bm7"d2 F2 A4 | "E7"=F2 ^G2 A2 B2 | "Am7"c2 e2 "G"a4 | "F#m7b5"(3cBc B2 "B7"f4 |
+"Em7"B2 e2 "A7"(3B2A2B2 | "Am7"d2 a2 "D7"f2 d2 | "G"g8- | g4 |]

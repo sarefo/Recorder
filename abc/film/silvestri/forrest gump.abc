@@ -1,0 +1,14 @@
+X: 1
+T: Forrest Gump
+O: Alan Silvestri, Feather Theme, 1994
+N: Main Title ("Feather Theme"), orig. G major (-7st to C, C4-D5).
+N: Verified vs bitmidi /forrest-mid & hamienet 12647, 81922.
+L: 1/8
+Q: 1/4=100
+M: 4/4
+%%MIDI gchord fGHIfGHI
+K: C
+|: "C"EF G G2 E2 G- | G c2 G2 E3 | "F/C"FG A A2 F2 A- | A6 z2 |
+"Dm7"FG A A2 F2 A- | "G7"A d2 B2 G3 | "C"EF G G2 c2 G- | "C/B"G6 z2 |
+"Am"AB c c2 A2 c- | "Am/G"c A2 c2 A3 | "F"FG A A2 F2 A- | "F/E"A6 z2 |
+"Dm7"FG A A2 F2 D- | "G7"D2 E F2 D3 | "C"C8- | C6 z2 :|

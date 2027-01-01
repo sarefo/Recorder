@@ -1,0 +1,17 @@
+X: 1
+T: The Avengers
+O: Alan Silvestri, The Avengers, 2012
+N: Main Theme (A, octave build & heroic fanfare), orig. Gm/Em (-5st, D4-A5).
+N: Verified vs hamienet 78387 (full orch.), 352494738371174 & 368607971635909.
+L: 1/8
+Q: 1/4=118
+M: 4/4
+%%MIDI gchord bzczbzcz
+K: Dm
+|: "Dm"D8 | "Bb"A2 G3/2F/ "C"F2 G3/2A/ | "Dm"A2 D6 | "Bb"A2 G3/2F/ "A"F2 E2 :|
+"Dm"z2 DD d4- | "G"d2 z2 G3 D | "Dm"AF DD d4 | "Eb"_e4 "D"d4 |
+"Gm"z2 GG g4- | "C"g2 z2 c3 G | "Am"A2 AA a4 | "F#7"^F2 ^F^F ^f4 |
+[K:Bm] "G"z2 B2 B3 f | "A"e8 | "G"d4 "F#"c4 | "Bm"B8 |
+"G"z2 B2 B3 f | "A"a4 e4 | "G"f8 | "Bm"B8 |
+"G"z2 B2 B3 f | "A"e8 | "G"d4 "F#"c4 | "Bm"B3 A/B/ "F#"c4 |
+"G"A>B z2 "A"B>c z2 | "Bm"B8 |]

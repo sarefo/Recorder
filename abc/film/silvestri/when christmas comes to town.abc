@@ -1,0 +1,15 @@
+X: 1
+T: When Christmas Comes to Town
+O: Alan Silvestri, The Polar Express, 2004
+N: Music by Alan Silvestri & Glen Ballard; orig. Eb (-3st to C, C4-G5).
+N: Verified vs hamienet 37037 & 82353.
+L: 1/8
+Q: 1/4=72
+M: 4/4
+%%MIDI gchord fGHIfGHI
+K: C
+"C"c2 d2 e3 G | "F/C"cG FG "C"E3 G | "C"c2 d2 e3 G | "F/C"cG FG "C"E4 |
+"Dm"z2 FA- A2 "G7/B"DG | "C"EG BG "F"AF GC | "Dm7"zF A2 "G7"G4 | "C"C2 D2 E2 G2 |
+"C"E2 D2 C4 | "Dm7"FA d2 "G7/B"GB dG | "C"c2 B2 "Am"A4 | "Dm7"FA c2 "G7"fe dc |
+"C"e4 "G7"d4 | "C"c2 d2 e2 g2 | "F/C"e2 d2 "C"c2 GF | "F/C"E2 F2 "C"G2 GF |
+"Dm7"E2 F2 "G7"G4 | "C"c8 |]
