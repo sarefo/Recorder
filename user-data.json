@@ -3276,8 +3276,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-12-20T03:10:05.921Z",
-      "playCount": 35,
+      "lastPlayed": "2027-01-01T09:28:49.030Z",
+      "playCount": 36,
       "createdAt": "2026-01-18T20:46:38.367Z"
     },
     "yiddish/in kamf.abc": {
@@ -3300,6 +3300,10 @@
   "collections": {},
   "deletedCollections": {},
   "recentlyPlayed": [
+    {
+      "filePath": "yiddish/dos kelbl.abc",
+      "timestamp": "2027-01-01T09:28:49.030Z"
+    },
     {
       "filePath": "austrian/es wird scho gleich dumpa.abc",
       "timestamp": "2027-01-01T07:49:45.491Z"
@@ -3375,10 +3379,6 @@
     {
       "filePath": "romanian/tarancuta.abc",
       "timestamp": "2026-12-29T06:00:13.668Z"
-    },
-    {
-      "filePath": "manx/ny kirree fo niaghtey.abc",
-      "timestamp": "2026-12-29T05:59:55.058Z"
     }
   ],
   "activity": {
@@ -4286,7 +4286,8 @@
       "occitan/la cambo me fai mau.abc": 13,
       "pop/derniere danse.abc": 2,
       "pop/jamiroquai/canned heat.abc": 1,
-      "pop/mad world.abc": 1
+      "pop/mad world.abc": 1,
+      "yiddish/dos kelbl.abc": 1
     }
   },
   "statusLog": [
