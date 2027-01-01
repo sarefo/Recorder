@@ -2465,8 +2465,8 @@
       "status": "needs-practice",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-12-28T08:07:37.617Z",
-      "playCount": 5,
+      "lastPlayed": "2027-01-01T07:48:52.969Z",
+      "playCount": 6,
       "createdAt": "2026-11-02T12:53:18.132Z",
       "updatedAt": "2026-11-02T13:06:05.893Z"
     },
@@ -3183,8 +3183,8 @@
       "status": "practicing",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-11-17T07:24:06.456Z",
-      "playCount": 4,
+      "lastPlayed": "2027-01-01T07:48:51.498Z",
+      "playCount": 5,
       "createdAt": "2026-11-07T03:10:49.713Z",
       "updatedAt": "2026-11-15T04:41:31.376Z"
     },
@@ -3301,6 +3301,14 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "pop/jamiroquai/canned heat.abc",
+      "timestamp": "2027-01-01T07:48:52.969Z"
+    },
+    {
+      "filePath": "tv/the waltons.abc",
+      "timestamp": "2027-01-01T07:48:51.498Z"
+    },
+    {
       "filePath": "pop/derniere danse.abc",
       "timestamp": "2027-01-01T07:42:52.333Z"
     },
@@ -3371,14 +3379,6 @@
     {
       "filePath": "macedonian/oj jano jano.abc",
       "timestamp": "2026-12-29T05:59:04.035Z"
-    },
-    {
-      "filePath": "greek/seikilos epitaph.abc",
-      "timestamp": "2026-12-29T05:58:11.014Z"
-    },
-    {
-      "filePath": "greek/o your eyes are dark and beautiful.abc",
-      "timestamp": "2026-12-29T05:57:40.382Z"
     }
   ],
   "activity": {
@@ -4284,6 +4284,7 @@
       "breton/toutouic.abc": 6,
       "occitan/la cambo me fai mau.abc": 13,
       "pop/derniere danse.abc": 2,
+      "pop/jamiroquai/canned heat.abc": 1,
       "pop/mad world.abc": 1
     }
   },
