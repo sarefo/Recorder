@@ -1523,12 +1523,13 @@
       "createdAt": "2026-12-29T06:22:26.540Z"
     },
     "hong kong/a chinese ghost story.abc": {
-      "status": null,
+      "status": "needs-practice",
       "favorite": false,
       "notes": "",
       "lastPlayed": "2027-01-01T11:49:39.202Z",
       "playCount": 1,
-      "createdAt": "2027-01-01T11:49:39.202Z"
+      "createdAt": "2027-01-01T11:49:39.202Z",
+      "updatedAt": "2027-01-01T11:51:19.121Z"
     },
     "hong kong/below the lion rock.abc": {
       "status": "needs-practice",
@@ -5615,6 +5616,11 @@
       "path": "hong kong/shanghai bund.abc",
       "status": "practicing",
       "at": "2027-01-01T11:23:08.055Z"
+    },
+    {
+      "path": "hong kong/a chinese ghost story.abc",
+      "status": "needs-practice",
+      "at": "2027-01-01T11:51:19.121Z"
     }
   ],
   "marks": {
