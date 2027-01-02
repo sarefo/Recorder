@@ -2402,6 +2402,13 @@
     "source": "Generated waltz-romantic piano arrangement from ABC chords & melody",
     "style": "waltz-romantic"
   },
+  "jazz/moon river.movie": {
+    "origin": "arranged",
+    "label": "Movie",
+    "style": "film-fire-escape-guitar",
+    "instruments": "Acoustic Guitar Nylon, Cello, String Ensemble 1",
+    "source": "Movie (Breakfast at Tiffany's fire-escape nylon guitar with Verse 2 whisper cello & strings, inspired by Audrey Hepburn's 1961 film version: https://www.youtube.com/watch?v=uirBWk-qd9A)"
+  },
   "jazz/my funny valentine": {
     "origin": "arranged",
     "source": "Generated jazz-swing piano arrangement from ABC chords & melody",
