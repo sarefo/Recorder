@@ -1839,8 +1839,8 @@
       "status": "good",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-11-26T10:53:52.556Z",
-      "playCount": 22,
+      "lastPlayed": "2027-01-02T13:18:23.242Z",
+      "playCount": 23,
       "createdAt": "2026-08-01T08:54:31.908Z",
       "updatedAt": "2026-11-01T10:15:51.983Z"
     },
@@ -3578,6 +3578,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "jamaican/banana boat song.abc",
+      "timestamp": "2027-01-02T13:18:23.242Z"
+    },
+    {
       "filePath": "pop/radiohead/creep.abc",
       "timestamp": "2027-01-01T16:30:09.674Z"
     },
@@ -3652,10 +3656,6 @@
     {
       "filePath": "hong kong/red bean.abc",
       "timestamp": "2027-01-01T11:57:16.676Z"
-    },
-    {
-      "filePath": "hong kong/next station tin hau.abc",
-      "timestamp": "2027-01-01T11:54:24.038Z"
     }
   ],
   "activity": {
@@ -4605,6 +4605,7 @@
       "yiddish/sheyn vi di levone.abc": 2
     },
     "2027-01-02": {
+      "jamaican/banana boat song.abc": 1,
       "pop/radiohead/creep.abc": 1,
       "pop/rammstein/engel.abc": 1,
       "pop/rammstein/sonne.abc": 1
