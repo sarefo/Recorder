@@ -3142,8 +3142,8 @@
       "status": "practicing",
       "favorite": true,
       "notes": "",
-      "lastPlayed": "2026-12-27T04:55:05.165Z",
-      "playCount": 16,
+      "lastPlayed": "2027-01-02T13:19:13.037Z",
+      "playCount": 17,
       "createdAt": "2026-08-31T03:23:32.151Z",
       "updatedAt": "2026-10-08T07:29:58.605Z"
     },
@@ -3578,6 +3578,10 @@
   "deletedCollections": {},
   "recentlyPlayed": [
     {
+      "filePath": "trinidadian/matilda.abc",
+      "timestamp": "2027-01-02T13:19:13.037Z"
+    },
+    {
       "filePath": "jamaican/banana boat song.abc",
       "timestamp": "2027-01-02T13:18:23.242Z"
     },
@@ -3652,10 +3656,6 @@
     {
       "filePath": "hong kong/truly love you.abc",
       "timestamp": "2027-01-01T11:57:58.753Z"
-    },
-    {
-      "filePath": "hong kong/red bean.abc",
-      "timestamp": "2027-01-01T11:57:16.676Z"
     }
   ],
   "activity": {
@@ -4608,7 +4608,8 @@
       "jamaican/banana boat song.abc": 1,
       "pop/radiohead/creep.abc": 1,
       "pop/rammstein/engel.abc": 1,
-      "pop/rammstein/sonne.abc": 1
+      "pop/rammstein/sonne.abc": 1,
+      "trinidadian/matilda.abc": 1
     }
   },
   "statusLog": [
