@@ -4174,8 +4174,9 @@
   },
   "trinidadian/jump in the line": {
     "origin": "arranged",
-    "source": "Generated classical-alberti piano arrangement from ABC chords & melody",
-    "style": "classical-alberti"
+    "style": "trinidadian-calypso-ensemble",
+    "instruments": "Acoustic Grand Piano, Steel Drums, Acoustic Guitar Nylon, Marimba, Acoustic Bass",
+    "source": "Hand-arranged Trinidadian calypso ensemble inspired by Harry Belafonte's 1961 recording (bouncing tresillo Acoustic Bass, syncopated montuno Acoustic Grand Piano, offbeat cuatro Acoustic Guitar Nylon, woody Marimba bounce, and call-and-response Steel Drums carnival echoes & fills across bars 4, 8, 12, 16)"
   },
   "trinidadian/matilda": {
     "origin": "arranged",
