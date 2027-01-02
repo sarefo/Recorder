@@ -4183,6 +4183,13 @@
     "source": "Generated classical-alberti piano arrangement from ABC chords & melody",
     "style": "classical-alberti"
   },
+  "trinidadian/matilda.calypso": {
+    "origin": "arranged",
+    "label": "Calypso",
+    "style": "trinidadian-calypso-ensemble",
+    "instruments": "Acoustic Grand Piano, Steel Drums, Acoustic Guitar Nylon, Marimba, Acoustic Bass",
+    "source": "Calypso (5-piece Trinidadian ensemble: bouncing tresillo Acoustic Bass, syncopated comping & light montuno Acoustic Grand Piano, offbeat cuatro Acoustic Guitar Nylon, woody Marimba pulse, and call-and-response Steel Drums carnival echoes across the Chorus 1/2 holds, C–C7–F verse lift, and final turnaround)"
+  },
   "turkish/damat halayi": {
     "origin": "arranged",
     "style": "klezmer-oompah",
